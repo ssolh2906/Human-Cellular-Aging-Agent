@@ -16,6 +16,9 @@ stage prompt is replaced with that path. The same timestamp names the run's pipe
 All stages: runs every stage of PIPELINE in order, up to the first one that has no prompt yet, and prints
 which stages are not built. Extra text is added to every stage. Stops early if a stage does not finish.
   python src/agent/run.py --stage all --max-iterations 60
+
+Pre-checks (PRE_CHECKS) run on the terminal before any stage starts, e.g. grn asks y/N to download the SCENIC
+resources if they are missing. A stage whose check fails is not run (in all mode, the run stops before it).
 """
 
 # IMPORTS
@@ -41,6 +44,18 @@ PIPELINE = [
 ]
 
 
+def _grn_ready():
+    # Folder names start with a digit, so they cannot be imported as packages
+    sys.path.insert(0, str(PROJECT_ROOT / "src" / "04_grn"))
+    import scenic_resources
+    return scenic_resources.ensure()
+
+
+# Terminal checks before a stage starts, so a missing input is handled by a person, not by the agent mid-run.
+# Each returns True when the stage can run.
+PRE_CHECKS = {"grn": _grn_ready}
+
+
 def built_stages():
     """Every prompts/*.md except the shared system prompt is a stage, so a new file needs no code change."""
     return sorted(p.stem for p in PROMPT_DIR.glob("*.md") if p.stem != "system")
@@ -54,13 +69,18 @@ def plan_all(built):
     return PIPELINE[:stop], PIPELINE[stop:]
 
 
-def print_not_built(skipped, built):
+def print_not_built(skipped, built, not_ready=()):
     if not skipped:
         print("\n[all] every pipeline stage is built.")
         return
-    print("\n[all] not built yet (no src/agent/prompts/<stage>.md):")
+    print("\n[all] not run (no src/agent/prompts/<stage>.md, or not ready):")
     for name, desc in skipped:
-        note = "prompt exists, but an earlier stage is missing" if name in built else "missing"
+        if name in not_ready:
+            note = "pre-check failed (see above)"
+        elif name in built:
+            note = "prompt exists, but an earlier stage is missing or not ready"
+        else:
+            note = "missing"
         print(f"  - {name:<13} {desc}  [{note}]")
 
 
@@ -104,12 +124,23 @@ def main():
         sys.exit("ANTHROPIC_API_KEY not set. Put it in .env (see README).")
 
     if args.stage != "all":
+        check = PRE_CHECKS.get(args.stage)
+        if check and not check():
+            sys.exit(f"[{args.stage}] not run: pre-check failed.")
         run_stage(args.stage, args.task, args)
         return
 
     to_run, skipped = plan_all(built)
+    # All checks up front, so questions come now and not after hours of earlier stages
+    not_ready = set()
+    for i, (name, _) in enumerate(to_run):
+        check = PRE_CHECKS.get(name)
+        if check and not check():
+            not_ready.add(name)
+            to_run, skipped = to_run[:i], to_run[i:] + skipped
+            break
     print("[all] will run: " + (" -> ".join(name for name, _ in to_run) or "nothing"))
-    print_not_built(skipped, built)
+    print_not_built(skipped, built, not_ready)
     for n, (name, desc) in enumerate(to_run, 1):
         print(f"\n{'=' * 60}\n[all] stage {n}/{len(to_run)}: {name} ({desc})\n{'=' * 60}")
         if not run_stage(name, args.task, args):
@@ -118,7 +149,7 @@ def main():
                   f"Check its log, then re-run from it with --stage {name}.")
             return
     print(f"\n[all] done: {len(to_run)} stage(s) finished.")
-    print_not_built(skipped, built)
+    print_not_built(skipped, built, not_ready)
 
 
 if __name__ == "__main__":
