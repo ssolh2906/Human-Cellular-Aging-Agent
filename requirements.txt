@@ -10,6 +10,9 @@ scanpy
 igraph
 leidenalg
 
+# 04_grn: SCENIC gene regulatory networks (pulls in arboreto/GRNBoost2, ctxcore, dask)
+pyscenic
+
 # agent (src/agent)
 anthropic
 python-dotenv
