@@ -8,18 +8,23 @@ Usage (from the project root, API key in .env):
   python src/agent/run.py --confirm "plot counts per cell for data/converted_h5ad_data/Sample_3444.h5ad"
 
 Stages: the task comes from src/agent/prompts/<stage>.md; text given after it is added as extra instructions.
+Each stage run gets its own results folder, analysis_results/<stage>_<YYYYMMDD_HHMMSS>/; `{results_dir}` in a
+stage prompt is replaced with that path. The same timestamp names the run's pipeline script.
   python src/agent/run.py --stage bubbletree --max-iterations 60
   python src/agent/run.py --stage bubbletree "Only process samples 3444 and 1931 for now."
 """
 
 # IMPORTS
 import argparse
+import datetime
 import os
 import sys
 
 from dotenv import load_dotenv
 
 from loop import PROJECT_ROOT, PROMPT_DIR, load_prompt, run_agent
+
+RESULTS_ROOT = PROJECT_ROOT / "analysis_results"
 
 
 def main():
@@ -42,10 +47,20 @@ def main():
     if not os.environ.get("ANTHROPIC_API_KEY"):
         sys.exit("ANTHROPIC_API_KEY not set. Put it in .env (see README).")
 
-    stage_prompt = load_prompt(args.stage) if args.stage else None
+    ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
+    run_ctx = {"stage": args.stage, "timestamp": ts}
+    stage_prompt = None
+    if args.stage:
+        # One dated folder per run, so re-runs never overwrite earlier results
+        results_dir = RESULTS_ROOT / f"{args.stage}_{ts}"
+        results_dir.mkdir(parents=True)
+        run_ctx["results_dir"] = results_dir.relative_to(PROJECT_ROOT).as_posix()
+        # Plain replace, not str.format: prompts contain literal braces (e.g. {"CDKN1A": "high"})
+        stage_prompt = load_prompt(args.stage).replace("{results_dir}", run_ctx["results_dir"])
+        print(f"[results] {run_ctx['results_dir']}")
     task = "\n\n".join(part for part in (stage_prompt, args.task) if part)
     label = f"Sample_{args.sample}" if args.sample else args.stage or "run"
-    run_agent(task, label=label, max_iterations=args.max_iterations, confirm=args.confirm)
+    run_agent(task, label=label, max_iterations=args.max_iterations, confirm=args.confirm, run_ctx=run_ctx)
 
 
 if __name__ == "__main__":

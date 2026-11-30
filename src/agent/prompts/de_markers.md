@@ -33,12 +33,14 @@ There is one sample per donor and every sample has a single age, so young vs old
 This stage ends once the DE tables and marker lists are saved. Do not do GRN inference, pseudotime or perturbation.
 
 ## Finish with
-Save under `analysis_results/de_markers/`:
+Once the work is final, call `save_pipeline_script` with one standalone script that reproduces this run's outputs (the parameters you settled on, not your earlier attempts). Do not call it before the analysis is complete.
+
+Save under `{results_dir}/`:
 - `celltype_labels.csv`: sample, bubble, cell_type, n_cells, the markers used
 - `de_heart_<cell_type>.csv`: one table per comparison (all donors and healthy only as columns or separate files)
 - `age_markers.csv`: the up/down lists, with the cell types each gene was found in and whether it holds on healthy donors only
 
-Write `analysis_results/de_markers_decision_log.md`, keeping it very short:
+Write `{results_dir}/de_markers_decision_log.md`, keeping it very short:
 - how bubbles were labeled, and how many were left `unknown` or flagged
 - which cell type comparisons were run, with donors per group, and which were skipped and why
 - the DE method and thresholds

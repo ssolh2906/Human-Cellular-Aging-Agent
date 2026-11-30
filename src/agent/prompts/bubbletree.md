@@ -21,7 +21,9 @@ Take every sample from its raw `.h5ad` through to a saved scBubbleTree, then sto
 This stage ends once the trees are saved. Do not do differential expression, marker gene or cell type analysis, cross-sample comparison (`find_profile`, `astar_path`), GRN inference, pseudotime or perturbation.
 
 ## Finish with
-Write `analysis_results/bubbletree_decision_log.md`, keeping it very short:
+Once the work is final, call `save_pipeline_script` with one standalone script that reproduces this run's outputs (the parameters you settled on, not your earlier attempts). Do not call it before the analysis is complete.
+
+Write `{results_dir}/bubbletree_decision_log.md`, keeping it very short:
 - the young/old grouping and why
 - one table row per sample: age, tissue, cells before and after QC, QC thresholds, resolution, number of bubbles, status
 - what you re-ran and why

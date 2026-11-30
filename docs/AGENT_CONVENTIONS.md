@@ -30,8 +30,7 @@ src/agent/          ← one shared agent for every step (importable: no leading 
 
 src/<NN_step>/      ← e.g. src/03_bubbletree, src/04_grn (see docs/TASKS.md)
 └── pipeline/
-    ├── Sample_1.py ← final confirmed script (Claude-generated, saved once)
-    └── Sample_2.py
+    └── <stage>_<YYYYMMDD_HHMMSS>.py ← final confirmed script (save_pipeline_script)
 
 logs/               ← full run logs (gitignored)
 └── <stage or sample>_run_<YYYYMMDD_HHMMSS>.json
@@ -45,19 +44,16 @@ A new stage needs only a new `prompts/<stage>.md`; `run.py` picks it up as a `--
 
 ### Save: final pipeline script only
 
-Save the generated script **only when Claude declares the analysis complete and correct** — not on every attempt.
+The agent calls the `save_pipeline_script` tool **only when it declares the stage complete and correct** — not on every attempt. Calling it again in the same run overwrites the file.
 
-- Location: `src/<step>/pipeline/<sample_name>.py`
-- One file per sample per pipeline step
-- The file must be runnable standalone (no agent loop required)
+- Location: `src/<NN_step>/pipeline/<stage>_<YYYYMMDD_HHMMSS>.py` (stage → folder map: `PIPELINE_DIRS` in `tools.py`)
+- One script per stage run, covering every sample it processed
+- Must run standalone from the project root (no agent loop, no kernel variables); `tools.py` refuses code that does not parse
+- Same timestamp as the run's results folder, so script and results match
 
-```python
-# In tools.py — save only on success signal
-def save_final_script(code: str, sample: str, step: str):
-    path = f"src/{step}/pipeline/{sample}.py"
-    with open(path, "w") as f:
-        f.write(code)
-```
+### Save: one dated results folder per stage run
+
+`run.py` creates `analysis_results/<stage>_<YYYYMMDD_HHMMSS>/` before the run and replaces `{results_dir}` in the stage prompt with it. Reports, decision logs and tables of that run go there, so a re-run never overwrites an earlier one.
 
 ### Save: full conversation log on every run
 
@@ -93,7 +89,8 @@ def save_log(messages: list, sample: str):
 
 | Type | Pattern | Example |
 |---|---|---|
-| Final pipeline script | `<Sample_name>.py` | `Sample_1.py` |
+| Final pipeline script | `src/<NN_step>/pipeline/<stage>_<YYYYMMDD_HHMMSS>.py` | `src/03_bubbletree/pipeline/de_markers_20261201_101500.py` |
+| Results folder | `analysis_results/<stage>_<YYYYMMDD_HHMMSS>/` | `analysis_results/de_markers_20261201_101500/` |
 | Run log | `<stage or Sample_name>_run_<YYYYMMDD_HHMMSS>.json` | `bubbletree_run_20261104_202055.json` |
 | Processed data output | `output/processed_h5ad/<Sample_name>_processed.h5ad` | `output/processed_h5ad/Sample_1931_processed.h5ad` |
 

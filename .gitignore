@@ -55,7 +55,6 @@ data/*
 *.tar
 *.tar.gz
 *.mtx
-*.h5ad 
 *.loom
 
 # Processed AnnData files
@@ -87,3 +86,6 @@ reg.csv
 *.log
 logs/*
 !logs/.gitkeep
+
+# Agent results: keep decision logs, labels and marker lists; full per-gene DE tables are too big for git
+analysis_results/*/de_*.csv
