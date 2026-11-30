@@ -12,6 +12,8 @@ leidenalg
 
 # 04_grn: SCENIC gene regulatory networks (pulls in arboreto/GRNBoost2, ctxcore, dask)
 pyscenic
+# ctxcore (used by pySCENIC) imports pkg_resources, which setuptools removed in 81
+setuptools<81
 
 # agent (src/agent)
 anthropic
