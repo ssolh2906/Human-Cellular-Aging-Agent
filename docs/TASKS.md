@@ -92,6 +92,12 @@ Agent stages for this step (`python src/agent/run.py --stage <name>`):
 
 ---
 
+## Decisions
+
+- **2026-11-30 — Solhee: Heart only from DE onward.** Brain samples are left out of DE and the later steps. Why: in brain, 3 of the 4 young donors have MS and only one healthy young donor exists, so age cannot be separated from disease. Heart has a clean healthy contrast (39/40/44 vs 68/71/75).
+
+---
+
 ## Key Tools
 
 | Task | Tool |

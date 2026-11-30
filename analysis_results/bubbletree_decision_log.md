@@ -1,21 +1,32 @@
-# Bubbletree decision log
+# scBubbleTree decision log (heart only)
 
-Scope: only samples 3444 and 1931 were run (as requested); the other 18 were not processed.
+Run dir: `C:\Users\10120\Workspace\Human-Cellular-Aging-Agent\analysis\bubbletree_20261130_123325`. Brain samples (3443-3460) were skipped on instruction (heart only). 13 heart samples, none missing.
 
 ## Age grouping
-old = age ≥ 60, young = age < 60. Ages across all 20 donors run 9–75 and cluster around 50–70, so there is no natural gap. 60 is a common cut-off for "older adult". It puts 3444 (50) in young and 1931 (68) in old.
-Overlap with other variables: tissue and disease are heavily confounded with age. Heart donors are mostly ≥ 60 or diseased (diabetes, DCM). Brain donors split into MS (younger, 34–50) and healthy (mostly old, 61–68). In the two samples run here, young = brain + MS and old = heart + normal, so age is fully confounded with tissue, disease and chemistry (3' v2 vs 5' v1). With one sample per group, nothing here can be read as an age effect.
 
-## Samples
-| sample | age | tissue | cells before QC | cells after QC | QC thresholds | resolution | bubbles | status |
-|---|---|---|---|---|---|---|---|---|
-| 3444 | 50 | brain | 6618 | 1946 | genes≥300, counts≥500, mito<10%, genes≤5588 (99.5th pct) | 0.5 | 12 | ok |
-| 1931 | 68 | heart | 8763 | 8717 | genes≥400, counts≥800, mito<5%, genes≤2719 (99.5th pct) | 0.5 | 11 | ok |
+young = age < 50 (9, 27, 39, 40, 44; n=5); old = age >= 50 (53-75; n=8). Cut sits in the natural gap between 44 and 53 and keeps both groups usable. Ages are a donor-level split, so group fractions per tree are all-or-none (each sample is wholly young or wholly old); age_group cannot differ within a tree.
+Overlap: all samples are heart, 10x 5' v1. Disease is confounded with age: young = 3 normal, 1 diabetes, 1 DCM; old = 3 normal, 3 diabetes, 1 DCM, 1 DCM+diabetes. Sex is also mixed (old group 4 of 8 female; young group 1 of 5 female). Any later age effect cannot be cleanly separated from disease or sex.
 
-Common to both: normalize to 1e4, log1p, 2000 HVGs (seurat flavor), PCA on HVGs (30 PCs, X not scaled or subset, all genes kept), 15 neighbors, Leiden. Raw counts are in layers['counts'].
+## QC (same for all samples)
 
-## Notes and re-runs
-- Brain 3444 is mostly empty or ambient droplets (median 197 UMI). Its thresholds are looser on mito but strict on counts, and 71% of cells were removed. Heart 1931 was already clean, so only 46 cells were removed.
-- Both samples were re-run once after I dropped a `filter_genes(min_cells=3)` step. It would have removed genes from X, and later cross-sample steps need all genes. The results barely changed. The first run folder was deleted.
-- Resolution was 0.5 for both. I did not tune it. The trees have 11–12 bubbles, which looks reasonable.
-- Unsure: in 3444, bubble C2 holds 40% of cells and has the lowest mean counts. It may be a low-quality or ambient-RNA group that survived QC. I did not check its identity, since that is outside this stage.
+Keep cells with >=500 genes, <5% mito, and <= max(4000, 99.5th pct) genes; genes in >=3 cells. Counts -> normalize_total 1e4 -> log1p -> 2000 HVG (seurat) -> PCA 30 (HVG mask, X not scaled/subset) -> kNN 15 (20 PCs) -> Leiden. Raw counts in layers['counts']. The input data already looked pre-filtered (min ~600 genes, low mito, nuclei-like), so QC removed almost nothing.
+
+| sample | age | group | disease | cells before | cells after | QC | resolution | bubbles | status |
+|---|---|---|---|---|---|---|---|---|---|
+| 1931 | 68 | old | normal | 8763 | 8754 | genes>=500, mito<5%, genes<=4000 | 0.5 | 11 | ok |
+| 1932 | 58 | old | dilated cardiomyopathy | 5431 | 5420 | genes>=500, mito<5%, genes<=4000 | 0.5 | 13 | ok |
+| 1933 | 53 | old | diabetes | 1744 | 1744 | genes>=500, mito<5%, genes<=4000 | 0.5 | 11 | ok |
+| 1934 | 62 | old | diabetes | 3849 | 3849 | genes>=500, mito<5%, genes<=4000 | 0.5 | 12 | ok |
+| 1935 | 61 | old | dilated cardiomyopathy, diabetes | 2798 | 2798 | genes>=500, mito<5%, genes<=4000 | 0.5 | 15 | ok |
+| 1936 | 60 | old | diabetes | 3965 | 3961 | genes>=500, mito<5%, genes<=4000 | 0.5 | 10 | ok |
+| 1939 | 27 | young | diabetes | 11813 | 11807 | genes>=500, mito<5%, genes<=4000 | 0.5 | 13 | ok |
+| 1940 | 44 | young | normal | 3967 | 3964 | genes>=500, mito<5%, genes<=4000 | 0.5 | 13 | ok |
+| 1941 | 9 | young | dilated cardiomyopathy | 5337 | 5336 | genes>=500, mito<5%, genes<=4000 | 0.5 | 12 | ok |
+| 1943 | 75 | old | normal | 5535 | 5533 | genes>=500, mito<5%, genes<=4000 | 0.5 | 17 | ok |
+| 1945 | 39 | young | normal | 5899 | 5896 | genes>=500, mito<5%, genes<=4000 | 0.5 | 11 | ok |
+| 1946 | 71 | old | normal | 8869 | 8865 | genes>=500, mito<5%, genes<=4000 | 0.5 | 10 | ok |
+| 1950 | 40 | young | normal | 2899 | 2896 | genes>=500, mito<5%, genes<=4000 | 0.5 | 15 | ok |
+
+## Re-runs
+
+None. Plotted trees for 1933 (smallest), 1939 (largest) and 1943 (most bubbles, 17); all looked sensible (largest bubble 14-35% of cells in every sample, 10-17 bubbles). Resolution 0.5 kept for all. Small bubbles (n<20) exist in 1933 (10, 16 cells).
