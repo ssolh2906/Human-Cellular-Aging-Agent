@@ -10,10 +10,8 @@ scanpy
 igraph
 leidenalg
 
-# 04_grn: SCENIC gene regulatory networks (pulls in arboreto/GRNBoost2, ctxcore, dask)
-pyscenic
-# ctxcore (used by pySCENIC) imports pkg_resources, which setuptools removed in 81
-setuptools<81
+# 04_grn: pySCENIC does not run on this Python/numpy; it has its own env (requirements-scenic.txt, .venv-scenic)
+pyarrow
 
 # agent (src/agent)
 anthropic

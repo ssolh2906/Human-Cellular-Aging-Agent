@@ -48,7 +48,8 @@ def _grn_ready():
     # Folder names start with a digit, so they cannot be imported as packages
     sys.path.insert(0, str(PROJECT_ROOT / "src" / "04_grn"))
     import scenic_resources
-    return scenic_resources.ensure()
+    # Env first: no point asking to download ~720 MB if pySCENIC cannot run anyway
+    return scenic_resources.env_ready() and scenic_resources.ensure()
 
 
 # Terminal checks before a stage starts, so a missing input is handled by a person, not by the agent mid-run.

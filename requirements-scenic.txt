@@ -1,0 +1,13 @@
+# Separate env for pySCENIC only (Step 2, src/04_grn). Python 3.10, in .venv-scenic (same Python as the official image).
+# pySCENIC 0.12.1 (last release, 2023) breaks on the main env: numpy>=1.24 removed np.object,
+# newer dask breaks arboreto's GRNBoost2, setuptools>=81 removed pkg_resources (used by ctxcore).
+# Not 3.11: dask 2023.x fails to import on Python 3.11.9+, and dask 2024+ needs pandas 2.
+# pyarrow 18+ needs numpy 2.
+# The main env writes each expression matrix as parquet; scripts run with this env read it and write CSVs back.
+pyscenic==0.12.1
+numpy==1.23.5
+pandas==1.5.3
+dask==2023.12.1
+distributed==2023.12.1
+setuptools<81
+pyarrow==17.0.0

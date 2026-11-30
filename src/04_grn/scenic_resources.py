@@ -8,6 +8,8 @@ to data/scenic/, so the agent never downloads anything itself. Can also be run o
 """
 
 # IMPORTS
+import subprocess
+import sys
 import urllib.request
 from pathlib import Path
 
@@ -25,6 +27,25 @@ RESOURCES = [
     ("hg38_500bp_up_100bp_down_full_tx_v10_clust.genes_vs_motifs.rankings.feather",
      f"{_DB}/hg38_500bp_up_100bp_down_full_tx_v10_clust.genes_vs_motifs.rankings.feather"),
 ]
+
+
+SCENIC_PY = ROOT / ".venv-scenic" / ("Scripts/python.exe" if sys.platform == "win32" else "bin/python")
+_ENV_HELP = ("Create it from the project root:\n"
+             "  uv venv .venv-scenic --python 3.10\n"
+             "  uv pip install --python .venv-scenic/Scripts/python.exe -r requirements-scenic.txt")
+
+
+def env_ready():
+    """pySCENIC only runs in its own env (requirements-scenic.txt). True if that env exists and its imports work."""
+    if not SCENIC_PY.exists():
+        print(f"\n[grn] SCENIC env not found ({SCENIC_PY.relative_to(ROOT).as_posix()}).\n{_ENV_HELP}")
+        return False
+    r = subprocess.run([str(SCENIC_PY), "-c", "import pyscenic.prune, pyscenic.aucell, arboreto.algo"],
+                       capture_output=True, text=True)
+    if r.returncode:
+        print(f"\n[grn] SCENIC env is broken:\n{r.stderr.strip().splitlines()[-1]}\n{_ENV_HELP}")
+        return False
+    return True
 
 
 def missing():
@@ -76,3 +97,4 @@ def ensure(ask=None):
 
 if __name__ == "__main__":
     ensure()
+    env_ready()
