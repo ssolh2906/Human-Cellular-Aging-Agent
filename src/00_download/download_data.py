@@ -29,7 +29,7 @@ FOLDER_ID = "1_y2Jj-R9n8_xV_ifoIbqlWGgoFYBfVg-"
 ROOT = Path(__file__).resolve().parents[2]
 CREDENTIALS_PATH = ROOT / "config" / "credentials.json"
 TOKEN_PATH = ROOT / "config" / "token.json"
-OUTPUT_DIR = ROOT / "data"
+OUTPUT_DIR = ROOT / "data" / "broad"   # raw tars + metadata.json, read by 01_preprocess
 
 
 def get_credentials() -> Credentials:

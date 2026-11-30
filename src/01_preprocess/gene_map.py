@@ -3,7 +3,7 @@
 Ensembl ID -> gene symbol / chromosome table. The raw data only has ENSG IDs, so MT- genes
 and marker genes can't be found by name without it.
 
-The table (data/gene_map.tsv, gitignored) is built once from the Ensembl release-98 GTF
+The table (data/broad/gene_map.tsv, gitignored) is built once from the Ensembl release-98 GTF
 (the release the 10x GRCh38-2020 reference is based on). If it is missing, run:
   python src/01_preprocess/gene_map.py          # asks y/N, then downloads (~47 MB, keeps ~2 MB)
 

@@ -3,9 +3,9 @@
 Entry point for the agent.
 
 Usage (from the project root, API key in .env):
-  python src/agent/run.py "describe data/Sample_3444.h5ad"
+  python src/agent/run.py "describe data/converted_h5ad_data/Sample_3444.h5ad"
   python src/agent/run.py --sample 3444 --max-iterations 10 "describe this sample"
-  python src/agent/run.py --confirm "plot counts per cell for data/Sample_3444.h5ad"
+  python src/agent/run.py --confirm "plot counts per cell for data/converted_h5ad_data/Sample_3444.h5ad"
 
 Stages: the task comes from src/agent/prompts/<stage>.md; text given after it is added as extra instructions.
   python src/agent/run.py --stage bubbletree --max-iterations 60

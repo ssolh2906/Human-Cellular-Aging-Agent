@@ -69,7 +69,7 @@ def read_file(path):
 
 
 def _sample_metadata(p):
-    """Row of data/metadata.json for Sample_<id>.h5ad, or None."""
+    """Row of data/broad/metadata.json for Sample_<id>.h5ad, or None."""
     m = re.fullmatch(r"Sample_(\d+)", p.stem)
     meta_file = DATA_DIR / "metadata.json"
     if not m or not meta_file.exists():
@@ -155,7 +155,7 @@ TOOLS = [
         "description": "Read a UTF-8 text file in the project (docs, metadata.json, scripts). Output is truncated at ~20k chars.",
         "input_schema": {
             "type": "object",
-            "properties": {"path": {"type": "string", "description": "e.g. 'data/metadata.json'"}},
+            "properties": {"path": {"type": "string", "description": "e.g. 'data/broad/metadata.json'"}},
             "required": ["path"],
         },
         "eager_input_streaming": True,
@@ -168,7 +168,7 @@ TOOLS = [
         ),
         "input_schema": {
             "type": "object",
-            "properties": {"path": {"type": "string", "description": "e.g. 'data/Sample_3444.h5ad'"}},
+            "properties": {"path": {"type": "string", "description": "e.g. 'data/converted_h5ad_data/Sample_3444.h5ad'"}},
             "required": ["path"],
         },
         "eager_input_streaming": True,
@@ -191,7 +191,7 @@ def view_image(path):
 
 
 def fetch_gene_map(ask):
-    """Builds data/gene_map.tsv if missing; downloads only after the user says yes."""
+    """Builds data/broad/gene_map.tsv if missing; downloads only after the user says yes."""
     if GENE_MAP_PATH.exists():
         return f"{GENE_MAP_PATH.name} already exists. Use add_gene_info(adata) in run_python."
     if not ask(f"fetch_gene_map wants to download: {DOWNLOAD_NOTE}"):
@@ -204,7 +204,7 @@ TOOLS += [
     {
         "name": "fetch_gene_map",
         "description": (
-            "Create the Ensembl ID -> gene symbol/chromosome table (data/gene_map.tsv) if it is missing. "
+            "Create the Ensembl ID -> gene symbol/chromosome table (data/broad/gene_map.tsv) if it is missing. "
             "The data only has ENSG IDs, so call this before you need symbols or mitochondrial genes. "
             "The user is asked to approve the download. If the table already exists it does nothing."
         ),
