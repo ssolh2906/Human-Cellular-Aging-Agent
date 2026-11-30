@@ -36,19 +36,65 @@ Every new Python run configuration inherits these.
 
 </details>
 
+## Running the analysis
+
+The analysis is run by an agent (Claude) in **stages**. Each stage is one instruction file in `src/agent/prompts/<stage>.md`; the agent reads it, writes and runs the analysis code itself, and stops when the stage is done.
+
+Run everything that is built so far, in order (use this when you take over the project):
+
+```
+python src/agent/run.py --stage all --max-iterations 60
+```
+
+- Stages run one after another: `bubbletree` → `de_markers` → (later steps once their prompts exist).
+- Stages that are not built yet are listed in the terminal at the start and at the end.
+- If a stage does not finish (it hits `--max-iterations` or stops on an error), the run stops there so later stages never read half-finished results. Fix it, then re-run that stage alone.
+- Text in quotes is added to every stage, e.g. `--stage all "Only process heart samples."`
+
+Run one stage (use this while you are developing or checking a stage):
+
+```
+python src/agent/run.py --stage bubbletree --max-iterations 60
+python src/agent/run.py --stage de_markers --max-iterations 60
+```
+
+| Stage | What it does | Reads | Writes |
+|---|---|---|---|
+| `bubbletree` | QC, clustering, young/old grouping, one tree per sample | `data/converted_h5ad_data/` | `output/processed_h5ad/`, `analysis/bubbletree_<time>/` |
+| `de_markers` | Cell-type labels, young vs old DE per cell type (heart only), age markers | trees + processed h5ad | results folder (below) |
+
+Every stage run leaves three things with the **same timestamp**:
+
+| What | Where | In git? |
+|---|---|---|
+| Results (reports, decision log, tables) | `analysis_results/<stage>_<YYYYMMDD_HHMMSS>/` | yes, except full DE tables (`de_*.csv`) |
+| Final script that reproduces the results without the agent | `src/<NN_step>/pipeline/<stage>_<YYYYMMDD_HHMMSS>.py` | yes |
+| Full conversation log, for debugging | `logs/<stage>_run_<YYYYMMDD_HHMMSS>.json` | no |
+
+Add a new stage by writing `src/agent/prompts/<stage>.md`; `--stage <stage>` works without code changes. To include it in `--stage all`, its name must also be in `PIPELINE` in `src/agent/run.py`.
+
+More detail: `docs/TASKS.md` (what each step is for), `docs/AGENT_CONVENTIONS.md` (how the agent saves files).
+
+## Project layout
+
 ```
 Human-Cellular-Aging-Agent/
-├── data/                  # raw h5ad
-├── output/                # processed h5ad
-├── analysis/              # scBubbleTree
-├── analysis_results/      # project analysis
+├── data/
+│   ├── broad/                 # raw Sample_<id>.tar.gz, metadata.json, gene_map.tsv
+│   └── converted_h5ad_data/   # raw h5ad, one per donor
+├── output/processed_h5ad/     # processed h5ad (Step 1)
+├── analysis/                  # saved scBubbleTrees
+├── analysis_results/          # one dated folder per stage run
 ├── src/
+│   ├── 00_download/
 │   ├── 01_preprocess/
-│   ├── 02_bubbletree/
-│   ├── 03_grn/
-│   ├── 04_pseudotime/
+│   ├── 02_scRNA_analysis/
+│   ├── 03_bubbletree/         # bubbletree.py + pipeline/ (final scripts)
+│   ├── 04_grn/
 │   ├── 05_perturbation/
-│   └── 06_validation/
+│   ├── 06_pseudotime/
+│   ├── 07_validation/
+│   └── agent/                 # run.py, loop.py, tools.py, kernel.py, prompts/
 ├── notebooks/
 ├── docs/
 ├── logs/

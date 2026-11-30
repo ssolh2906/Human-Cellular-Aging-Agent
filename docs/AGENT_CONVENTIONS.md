@@ -18,7 +18,7 @@ Thought  →  adjust and continue, or declare done
 
 ```
 src/agent/          ← one shared agent for every step (importable: no leading digit)
-├── run.py          ← entry point (--stage, --sample, --max-iterations, --confirm)
+├── run.py          ← entry point (--stage <name>|all, --sample, --max-iterations, --confirm)
 ├── loop.py         ← agent loop (hand-written)
 ├── tools.py        ← tool definitions (hand-written)
 ├── kernel.py       ← persistent Python kernel for run_python
