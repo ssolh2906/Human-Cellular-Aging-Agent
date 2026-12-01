@@ -1,7 +1,7 @@
 #NAME: h5ad_utils.py
 # ST
 """
-Converts raw data/Sample_<id>.tar(.gz) archives to data/Sample_<id>.h5ad.
+Converts raw data/broad/Sample_<id>.tar(.gz) archives to data/converted_h5ad_data/Sample_<id>.h5ad.
 
 Usage (from the project root):
   python src/01_preprocess/h5ad_utils.py                    # every sample in metadata.json
@@ -16,7 +16,7 @@ from cs223_scRNAdataset_read_funs import DATA_DIR, OUTPUT_DIR, _sample_name, loa
 
 
 def h5ad_path(sample_id):
-    return DATA_DIR / f"{_sample_name(sample_id)}.h5ad"
+    return OUTPUT_DIR / f"{_sample_name(sample_id)}.h5ad"   # converted files live in data/converted_h5ad_data
 
 def h5ad_output_path(sample_id):
     return OUTPUT_DIR / f"{_sample_name(sample_id)}.h5ad"

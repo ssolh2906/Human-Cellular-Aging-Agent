@@ -10,6 +10,9 @@ scanpy
 igraph
 leidenalg
 
+# 04_grn: pySCENIC does not run on this Python/numpy; it has its own env (requirements-scenic.txt, .venv-scenic)
+pyarrow
+
 # agent (src/agent)
 anthropic
 python-dotenv

@@ -31,7 +31,7 @@ Build a computational pipeline using **scRNA-seq data** to:
 - Each `Sample_<#>.tar` unpacks to 3 files: `_matrix.mtx`, `_feature.tsv`, `_barcodes.tsv`
 - `metadata.json` gives each sample's numeric age (plus tissue, sex, disease status); there is no young/old label, so the agent defines the grouping
 - Convert all `.mtx`/`.tsv` trios to `.h5ad` with `src/01_preprocess/convert_to_h5ad.py` (plain script, no agent)
-- Save `.h5ad` files to `./data/Sample_<id>.h5ad`
+- Raw `.tar` files and `metadata.json` go in `./data/broad/`; `.h5ad` files are saved to `./data/converted_h5ad_data/Sample_<id>.h5ad`
 
 **Analysis (AI agent, Claude Sonnet 5.5 — `claude-sonnet-5-5`):**
 - Everything after the h5ad conversion runs through the ReAct agent in `src/agent/`
@@ -44,6 +44,10 @@ Build a computational pipeline using **scRNA-seq data** to:
 - Use trees to:
   - **Differential Expression (DE):** compare young vs old within the same cell type
   - **Age-associated markers:** identify up-regulated genes (senescence, inflammation, dysfunction) and down-regulated genes (metabolism, proteostasis)
+
+Agent stages for this step (`python src/agent/run.py --stage <name>`):
+- `bubbletree`: QC → clustering → young/old grouping → one saved tree per sample
+- `de_markers`: cell-type labels for bubbles, young vs old DE within each cell type, age-associated marker lists
 
 **Report** (written by the agent to `./analysis_results/`), two tabs:
 - **Final results:** the pipeline run with the final chosen parameters, from intermediate outputs to final results
@@ -88,6 +92,12 @@ Build a computational pipeline using **scRNA-seq data** to:
 
 ---
 
+## Decisions
+
+- **2026-11-30 — Solhee: Heart only from DE onward.** Brain samples are left out of DE and the later steps. Why: in brain, 3 of the 4 young donors have MS and only one healthy young donor exists, so age cannot be separated from disease. Heart has a clean healthy contrast (39/40/44 vs 68/71/75).
+
+---
+
 ## Key Tools
 
 | Task | Tool |
@@ -106,13 +116,23 @@ Build a computational pipeline using **scRNA-seq data** to:
 
 | Path | Contents |
 |---|---|
-| `data/` | Input `.h5ad` files (converted from raw `.mtx`/`.tsv`) |
-| `output/` | Processed `.h5ad` files after QC + normalization |
-| `results/` | Figures, reports, candidate lists |
-| `src/01_preprocess/` | Data loading, QC, normalization scripts |
-| `src/02_bubbletree/` | scBubbleTree construction + DE analysis |
-| `src/03_grn/` | SCENIC GRN inference |
-| `src/04_pseudotime/` | Monocle3 / Palantir trajectory analysis |
-| `src/05_perturbation/` | CellOracle, scGPT, GEARS perturbation scripts |
-| `src/06_validation/` | Candidate prioritization and DGIdb lookup |
+| `data/broad/` | Raw `Sample_<id>.tar(.gz)`, `metadata.json`, `gene_map.tsv` |
+| `data/converted_h5ad_data/` | Input `.h5ad` files (converted from raw `.mtx`/`.tsv`) |
+| `output/` | Step 1 outputs. Processed `.h5ad` files after QC + normalization go to `output/processed_h5ad/Sample_<id>_processed.h5ad` (both the agent and `02_scRNA_analysis`) |
+| `analysis/` | Saved scBubbleTrees, one folder per run: `analysis/bubbletree_<YYYYMMDD_HHMMSS>/` |
+| `analysis_results/` | Agent-written reports and decision logs, figures, candidate lists |
+| `logs/` | Full agent run logs (gitignored) |
+| `src/00_download/` | Download the raw `Sample_<#>.tar` files |
+| `src/01_preprocess/` | `.mtx`/`.tsv` → `.h5ad` conversion, gene symbol map |
+| `src/02_scRNA_analysis/` | Standalone LLM script for QC → normalization → clustering (Step 1) |
+| `src/03_bubbletree/` | scBubbleTree (`bubbletree.py`): tree construction, A*, cross-tree search |
+| `src/04_grn/` | SCENIC GRN inference (Step 2) |
+| `src/05_perturbation/` | CellOracle, scGPT, GEARS perturbation scripts (Step 4) |
+| `src/06_pseudotime/` | Monocle3 / Palantir trajectory analysis (Step 3) |
+| `src/07_validation/` | Candidate prioritization and DGIdb lookup (Step 5) |
+| `src/agent/` | Shared ReAct agent; one stage prompt per task in `src/agent/prompts/` |
 | `notebooks/` | Exploratory Jupyter notebooks |
+
+Folder numbers do not follow the Step numbers: pseudotime (Step 3) is `06`, perturbation (Step 4) is `05`.
+
+Every source file starts with its author's initials on the first line (e.g. `#ST`, `# HH`).

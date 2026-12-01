@@ -1,6 +1,6 @@
 #ST
 """
-Agent tools: list_dir, read_file, inspect_h5ad, view_image, run_python, fetch_gene_map.
+Agent tools: list_dir, read_file, inspect_h5ad, view_image, run_python, fetch_gene_map, save_pipeline_script.
 Each tool takes plain kwargs and returns a string (view_image returns image blocks);
 errors are raised and turned into is_error tool results by the loop.
 """
@@ -69,7 +69,7 @@ def read_file(path):
 
 
 def _sample_metadata(p):
-    """Row of data/metadata.json for Sample_<id>.h5ad, or None."""
+    """Row of data/broad/metadata.json for Sample_<id>.h5ad, or None."""
     m = re.fullmatch(r"Sample_(\d+)", p.stem)
     meta_file = DATA_DIR / "metadata.json"
     if not m or not meta_file.exists():
@@ -155,7 +155,7 @@ TOOLS = [
         "description": "Read a UTF-8 text file in the project (docs, metadata.json, scripts). Output is truncated at ~20k chars.",
         "input_schema": {
             "type": "object",
-            "properties": {"path": {"type": "string", "description": "e.g. 'data/metadata.json'"}},
+            "properties": {"path": {"type": "string", "description": "e.g. 'data/broad/metadata.json'"}},
             "required": ["path"],
         },
         "eager_input_streaming": True,
@@ -168,7 +168,7 @@ TOOLS = [
         ),
         "input_schema": {
             "type": "object",
-            "properties": {"path": {"type": "string", "description": "e.g. 'data/Sample_3444.h5ad'"}},
+            "properties": {"path": {"type": "string", "description": "e.g. 'data/converted_h5ad_data/Sample_3444.h5ad'"}},
             "required": ["path"],
         },
         "eager_input_streaming": True,
@@ -191,7 +191,7 @@ def view_image(path):
 
 
 def fetch_gene_map(ask):
-    """Builds data/gene_map.tsv if missing; downloads only after the user says yes."""
+    """Builds data/broad/gene_map.tsv if missing; downloads only after the user says yes."""
     if GENE_MAP_PATH.exists():
         return f"{GENE_MAP_PATH.name} already exists. Use add_gene_info(adata) in run_python."
     if not ask(f"fetch_gene_map wants to download: {DOWNLOAD_NOTE}"):
@@ -204,7 +204,7 @@ TOOLS += [
     {
         "name": "fetch_gene_map",
         "description": (
-            "Create the Ensembl ID -> gene symbol/chromosome table (data/gene_map.tsv) if it is missing. "
+            "Create the Ensembl ID -> gene symbol/chromosome table (data/broad/gene_map.tsv) if it is missing. "
             "The data only has ENSG IDs, so call this before you need symbols or mitochondrial genes. "
             "The user is asked to approve the download. If the table already exists it does nothing."
         ),
@@ -240,12 +240,50 @@ TOOLS += [
     },
 ]
 
+# Which src/<NN_step>/ folder each stage's final script belongs to (see docs/TASKS.md)
+PIPELINE_DIRS = {"bubbletree": "03_bubbletree", "de_markers": "03_bubbletree", "grn": "04_grn"}
+
+
+def save_pipeline_script(code, run_ctx):
+    """Writes the final, standalone script of a stage run to src/<NN_step>/pipeline/<stage>_<timestamp>.py.
+    Same timestamp as the run's results folder, so script and results can be matched.
+    Calling it again in the same run overwrites the file: the last call is the final version."""
+    stage = (run_ctx or {}).get("stage")
+    if stage not in PIPELINE_DIRS:
+        raise ValueError(f"no pipeline folder for stage {stage!r}; add it to PIPELINE_DIRS in tools.py")
+    compile(code, "<pipeline script>", "exec")   # refuse code that does not even parse
+    path = PROJECT_ROOT / "src" / PIPELINE_DIRS[stage] / "pipeline" / f"{stage}_{run_ctx['timestamp']}.py"
+    rel = path.relative_to(PROJECT_ROOT).as_posix()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    header = (f"#ST\n# Agent-generated final script for stage '{stage}', run {run_ctx['timestamp']}.\n"
+              f"# Results: {run_ctx.get('results_dir')}\n# Run from the project root: python {rel}\n\n")
+    path.write_text(header + code.strip() + "\n", encoding="utf-8")
+    return f"Saved {rel} ({len(code.splitlines())} lines)."
+
+
+TOOLS.append({
+    "name": "save_pipeline_script",
+    "description": (
+        "Save the final script of this stage, when the analysis is complete and correct. Give ONE standalone "
+        "Python script that reproduces this run's outputs from the input files with the parameters you settled on: "
+        "all imports, no reliance on kernel variables, runnable from the project root. Not for intermediate "
+        "attempts; calling it again overwrites the file. Saved to src/<step>/pipeline/<stage>_<timestamp>.py."
+    ),
+    "input_schema": {
+        "type": "object",
+        "properties": {"code": {"type": "string", "description": "the full script"}},
+        "required": ["code"],
+    },
+})
+
 _FUNCS = {"list_dir": list_dir, "read_file": read_file, "inspect_h5ad": inspect_h5ad, "view_image": view_image}
 
 
-def run_tool(name, tool_input, kernel=None, ask=None):
+def run_tool(name, tool_input, kernel=None, ask=None, run_ctx=None):
     """Dispatch one tool call; raises on bad input so the loop can report it as is_error.
-    `ask(question) -> bool` is how tools get the user's y/N."""
+    `ask(question) -> bool` is how tools get the user's y/N; run_ctx comes from run.py."""
+    if name == "save_pipeline_script":
+        return save_pipeline_script(tool_input["code"], run_ctx)
     if name == "fetch_gene_map":
         return fetch_gene_map(ask)
     if name == "run_python":

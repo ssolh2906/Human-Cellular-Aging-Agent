@@ -37,9 +37,9 @@ class PythonKernel:
         self.kc = self.km.client()
         self.kc.start_channels()
         self.kc.wait_for_ready(timeout=60)
-        # src/01_preprocess and src/02_bubbletree are not packages (leading digit); make
+        # src/01_preprocess and src/03_bubbletree are not packages (leading digit); make
         # `from gene_map import ...` and `import bubbletree` work
-        dirs = [str(PROJECT_ROOT / "src" / d) for d in ("01_preprocess", "02_bubbletree")]
+        dirs = [str(PROJECT_ROOT / "src" / d) for d in ("01_preprocess", "03_bubbletree")]
         self.execute(f"import sys; sys.path[:0] = {dirs!r}")
 
     def shutdown(self):

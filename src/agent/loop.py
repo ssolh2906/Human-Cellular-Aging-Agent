@@ -68,7 +68,10 @@ def _print_usage(totals):
           f"cache_read={totals['cache_read']:,} cache_write={totals['cache_write']:,}  ~${cost:.4f}")
 
 
-def run_agent(task, label="run", max_iterations=20, system_prompt=None, confirm=False):
+def run_agent(task, label="run", max_iterations=20, system_prompt=None, confirm=False, run_ctx=None):
+    """run_ctx: {'stage', 'timestamp', 'results_dir'} from run.py; save_pipeline_script needs it.
+    Returns (messages, completed): completed is True only if the model ended the task itself (end_turn)."""
+    completed = False
     client = anthropic.Anthropic()
     kernel = PythonKernel()   # starts on the first run_python call
     system = system_prompt or load_prompt()
@@ -105,6 +108,7 @@ def run_agent(task, label="run", max_iterations=20, system_prompt=None, confirm=
             messages.append({"role": "assistant", "content": response.content})
 
             if response.stop_reason == "end_turn":
+                completed = True
                 break
             if response.stop_reason in ("max_tokens", "refusal"):
                 print(f"[stopped] stop_reason={response.stop_reason}")
@@ -119,7 +123,8 @@ def run_agent(task, label="run", max_iterations=20, system_prompt=None, confirm=
                     if confirm and block.name == "run_python" and not _approved(block.input["code"]):
                         raise RuntimeError("the user declined to run this code")
                     results.append({"type": "tool_result", "tool_use_id": block.id,
-                                    "content": run_tool(block.name, block.input, kernel, ask=_yes)})
+                                    "content": run_tool(block.name, block.input, kernel, ask=_yes,
+                                                        run_ctx=run_ctx)})
                 except Exception as e:   # report to the model so it can adjust
                     results.append({"type": "tool_result", "tool_use_id": block.id,
                                     "content": f"Error: {e}", "is_error": True})
@@ -133,4 +138,4 @@ def run_agent(task, label="run", max_iterations=20, system_prompt=None, confirm=
         _print_usage(totals)
         print(f"[log] {save_log(messages, label)}")
 
-    return messages
+    return messages, completed
