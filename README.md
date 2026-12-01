@@ -1,5 +1,25 @@
 # Human-Cellular-Aging-Agent
 
+## Setup: Python environments
+
+The project uses two environments, made with [uv](https://docs.astral.sh/uv/) (it downloads the right Python if needed). Run from the project root:
+
+| Env | Python | Used for |
+|---|---|---|
+| `.venv` | 3.14 | everything: the agent, preprocessing, scBubbleTree, DE |
+| `.venv-scenic` | 3.10 | only pySCENIC in the `grn` stage (`src/04_grn/run_scenic.py`); the agent calls it for you |
+
+pySCENIC needs old numpy, pandas and dask that do not run on the main Python, so it has its own env (`requirements-scenic.txt`).
+
+```
+uv venv .venv --python 3.14
+uv pip install --python .venv/Scripts/python.exe -r requirements.txt
+uv venv .venv-scenic --python 3.10
+uv pip install --python .venv-scenic/Scripts/python.exe -r requirements-scenic.txt
+```
+
+On macOS/Linux use `.venv/bin/python` and `.venv-scenic/bin/python`. To start over, delete the folder (`Remove-Item -Recurse -Force .venv` in PowerShell) and run the commands again. If `.venv-scenic` is missing or broken, the `grn` stage says so and stops before it starts.
+
 ## Setup: Google Drive credentials
 
 To download data from a restricted Google Drive, you need OAuth credentials.
@@ -94,7 +114,7 @@ Human-Cellular-Aging-Agent/
 │   ├── 01_preprocess/
 │   ├── 02_scRNA_analysis/
 │   ├── 03_bubbletree/         # bubbletree.py + pipeline/ (final scripts)
-│   ├── 04_grn/                # scenic_resources.py + pipeline/
+│   ├── 04_grn/                # run_scenic.py (pySCENIC, .venv-scenic), scenic_resources.py, pipeline/
 │   ├── 05_perturbation/
 │   ├── 06_pseudotime/
 │   ├── 07_validation/
