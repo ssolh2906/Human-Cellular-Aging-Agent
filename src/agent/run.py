@@ -13,17 +13,17 @@ stage prompt is replaced with that path. The same timestamp names the run's pipe
   python src/agent/run.py --stage bubbletree --max-iterations 60
   python src/agent/run.py --stage bubbletree "Only process samples 3444 and 1931 for now."
 
-Script stages (SCRIPT_STAGES: download, convert) are plain code, no agent and no API calls. Both skip files that
+Script stages (SCRIPT_STAGES: download, preprocess) are plain code, no agent and no API calls. Both skip files that
 already exist, so re-running them is cheap.
   python src/agent/run.py --stage download
-  python src/agent/run.py --stage convert
+  python src/agent/run.py --stage preprocess
 
-All stages: runs every stage of PIPELINE in order (download -> convert -> preprocess -> bubbletree -> ...), up to
+All stages: runs every stage of PIPELINE in order (download -> preprocess -> qc -> bubbletree -> ...), up to
 the first one that is not built yet, and prints which stages are not built. Extra text is added to every agent
 stage. Stops early if a stage does not finish.
   python src/agent/run.py --stage all --max-iterations 60
 
-Pre-checks (PRE_CHECKS) run on the terminal before any stage starts, e.g. preprocess asks y/N to download the gene
+Pre-checks (PRE_CHECKS) run on the terminal before any stage starts, e.g. qc asks y/N to download the gene
 map and grn asks y/N to download the SCENIC resources if they are missing. A stage whose check fails is not run
 (in all mode, the run stops before it).
 """
@@ -43,9 +43,9 @@ RESULTS_ROOT = PROJECT_ROOT / "analysis_results"
 # Full pipeline in run order (docs/TASKS.md). An agent stage is "built" once prompts/<stage>.md exists.
 PIPELINE = [
     ("download", "Data: raw tars + metadata.json from Google Drive (script)"),
-    ("convert", "Data: tar -> h5ad, one per sample (script)"),
-    ("preprocess", "Step 1: QC, normalization, clustering per sample"),
-    ("bubbletree", "Step 1: young/old grouping, one bubbletree per sample"),
+    ("preprocess", "Data: tar -> raw h5ad, one per sample (script)"),
+    ("qc", "Step 1: QC, filtering, normalization, PCA per sample"),
+    ("bubbletree", "Step 1: clustering, young/old grouping, one bubbletree per sample"),
     ("de_markers", "Step 1: young vs old DE, age markers"),
     ("grn", "Step 2: SCENIC gene regulatory networks"),
     ("pseudotime", "Step 3: pseudotime trajectories"),
@@ -69,14 +69,14 @@ def _download():
     return (download_data.OUTPUT_DIR / "metadata.json").exists()
 
 
-def _convert():
+def _preprocess():
     _src("01_preprocess")
     import convert_to_h5ad
     return len(convert_to_h5ad.convert()) > 0
 
 
 # Plain-code stages: no agent, no results folder. Each returns True when it finished.
-SCRIPT_STAGES = {"download": _download, "convert": _convert}
+SCRIPT_STAGES = {"download": _download, "preprocess": _preprocess}
 
 
 def _credentials_ready():
@@ -90,17 +90,17 @@ def _credentials_ready():
 
 
 def _gene_map_ready():
-    """Asks now, not mid-run: preprocess and every later stage need gene symbols and MT genes."""
+    """Asks now, not mid-run: qc and every later stage need gene symbols and MT genes."""
     _src("01_preprocess")
     import gene_map
     if gene_map.GENE_MAP_PATH.exists():
         return True
-    print(f"\n[preprocess] gene map missing: {gene_map.GENE_MAP_PATH.relative_to(PROJECT_ROOT).as_posix()}")
+    print(f"\n[qc] gene map missing: {gene_map.GENE_MAP_PATH.relative_to(PROJECT_ROOT).as_posix()}")
     if input(f"Download {gene_map.DOWNLOAD_NOTE}?\n[y/N] ").strip().lower() != "y":
-        print("[preprocess] not downloaded. Run `python src/01_preprocess/gene_map.py` later.")
+        print("[qc] not downloaded. Run `python src/01_preprocess/gene_map.py` later.")
         return False
     table = gene_map.download_gene_map()
-    print(f"[preprocess] wrote {gene_map.GENE_MAP_PATH.name}: {len(table)} genes")
+    print(f"[qc] wrote {gene_map.GENE_MAP_PATH.name}: {len(table)} genes")
     return True
 
 
@@ -113,7 +113,7 @@ def _grn_ready():
 
 # Terminal checks before a stage starts, so a missing input is handled by a person, not by the agent mid-run.
 # Each returns True when the stage can run.
-PRE_CHECKS = {"download": _credentials_ready, "preprocess": _gene_map_ready, "grn": _grn_ready}
+PRE_CHECKS = {"download": _credentials_ready, "qc": _gene_map_ready, "grn": _grn_ready}
 
 
 def _scenic_python():

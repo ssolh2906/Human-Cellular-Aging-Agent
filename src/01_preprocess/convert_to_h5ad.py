@@ -3,7 +3,7 @@
 """
 Converts raw data/broad/Sample_<id>.tar(.gz) archives to data/converted_h5ad_data/Sample_<id>.h5ad.
 
-Usage (from the project root; `python src/agent/run.py --stage convert` runs the same thing):
+Usage (from the project root; `python src/agent/run.py --stage preprocess` runs the same thing):
   python src/01_preprocess/convert_to_h5ad.py                    # every sample in metadata.json
   python src/01_preprocess/convert_to_h5ad.py --samples 3444 1931
   python src/01_preprocess/convert_to_h5ad.py --overwrite

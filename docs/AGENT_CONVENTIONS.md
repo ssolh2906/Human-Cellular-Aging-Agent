@@ -19,15 +19,15 @@ Thought  →  adjust and continue, or declare done
 ```
 src/agent/          ← one shared agent for every step (importable: no leading digit)
 ├── run.py          ← entry point (--stage <name>|all, --sample, --max-iterations, --confirm);
-│                     also runs the plain-script stages download and convert
+│                     also runs the plain-script stages download and preprocess
 ├── loop.py         ← agent loop (hand-written)
 ├── tools.py        ← tool definitions (hand-written)
 ├── kernel.py       ← persistent Python kernel for run_python
 │                     (puts src/01_preprocess and src/03_bubbletree on sys.path)
 └── prompts/
     ├── system.md       ← shared system prompt (tools, bubbletree API)
-    ├── preprocess.md   ← Step 1: QC → normalization → clustering per sample
-    ├── bubbletree.md   ← Step 1: young/old grouping → one tree per sample
+    ├── qc.md           ← Step 1: QC → filtering → normalization → PCA per sample
+    ├── bubbletree.md   ← Step 1: Leiden clustering → young/old grouping → one tree per sample
     ├── de_markers.md   ← Step 1: young vs old DE + age markers
     └── grn.md          ← Step 2: SCENIC regulons + hub TFs
 
