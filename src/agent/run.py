@@ -13,12 +13,19 @@ stage prompt is replaced with that path. The same timestamp names the run's pipe
   python src/agent/run.py --stage bubbletree --max-iterations 60
   python src/agent/run.py --stage bubbletree "Only process samples 3444 and 1931 for now."
 
-All stages: runs every stage of PIPELINE in order, up to the first one that has no prompt yet, and prints
-which stages are not built. Extra text is added to every stage. Stops early if a stage does not finish.
+Script stages (SCRIPT_STAGES: download, convert) are plain code, no agent and no API calls. Both skip files that
+already exist, so re-running them is cheap.
+  python src/agent/run.py --stage download
+  python src/agent/run.py --stage convert
+
+All stages: runs every stage of PIPELINE in order (download -> convert -> preprocess -> bubbletree -> ...), up to
+the first one that is not built yet, and prints which stages are not built. Extra text is added to every agent
+stage. Stops early if a stage does not finish.
   python src/agent/run.py --stage all --max-iterations 60
 
-Pre-checks (PRE_CHECKS) run on the terminal before any stage starts, e.g. grn asks y/N to download the SCENIC
-resources if they are missing. A stage whose check fails is not run (in all mode, the run stops before it).
+Pre-checks (PRE_CHECKS) run on the terminal before any stage starts, e.g. preprocess asks y/N to download the gene
+map and grn asks y/N to download the SCENIC resources if they are missing. A stage whose check fails is not run
+(in all mode, the run stops before it).
 """
 
 # IMPORTS
@@ -33,9 +40,12 @@ from loop import PROJECT_ROOT, PROMPT_DIR, load_prompt, run_agent
 
 RESULTS_ROOT = PROJECT_ROOT / "analysis_results"
 
-# Full pipeline in run order (docs/TASKS.md). A stage is "built" once prompts/<stage>.md exists.
+# Full pipeline in run order (docs/TASKS.md). An agent stage is "built" once prompts/<stage>.md exists.
 PIPELINE = [
-    ("bubbletree", "Step 1: QC, clustering, one bubbletree per sample"),
+    ("download", "Data: raw tars + metadata.json from Google Drive (script)"),
+    ("convert", "Data: tar -> h5ad, one per sample (script)"),
+    ("preprocess", "Step 1: QC, normalization, clustering per sample"),
+    ("bubbletree", "Step 1: young/old grouping, one bubbletree per sample"),
     ("de_markers", "Step 1: young vs old DE, age markers"),
     ("grn", "Step 2: SCENIC gene regulatory networks"),
     ("pseudotime", "Step 3: pseudotime trajectories"),
@@ -44,9 +54,58 @@ PIPELINE = [
 ]
 
 
+def _src(folder):
+    """src/<NN_step>/ folder names start with a digit, so they are put on sys.path instead of imported as packages."""
+    path = str(PROJECT_ROOT / "src" / folder)
+    if path not in sys.path:
+        sys.path.insert(0, path)
+
+
+def _download():
+    _src("00_download")
+    import download_data
+    download_data.main()
+    # Every later stage needs the donor table, so its absence means the download did not work
+    return (download_data.OUTPUT_DIR / "metadata.json").exists()
+
+
+def _convert():
+    _src("01_preprocess")
+    import convert_to_h5ad
+    return len(convert_to_h5ad.convert()) > 0
+
+
+# Plain-code stages: no agent, no results folder. Each returns True when it finished.
+SCRIPT_STAGES = {"download": _download, "convert": _convert}
+
+
+def _credentials_ready():
+    _src("00_download")
+    import download_data
+    if download_data.CREDENTIALS_PATH.exists():
+        return True
+    print(f"\n[download] {download_data.CREDENTIALS_PATH.relative_to(PROJECT_ROOT).as_posix()} not found. "
+          "See README.md -> Setup: Google Drive credentials.")
+    return False
+
+
+def _gene_map_ready():
+    """Asks now, not mid-run: preprocess and every later stage need gene symbols and MT genes."""
+    _src("01_preprocess")
+    import gene_map
+    if gene_map.GENE_MAP_PATH.exists():
+        return True
+    print(f"\n[preprocess] gene map missing: {gene_map.GENE_MAP_PATH.relative_to(PROJECT_ROOT).as_posix()}")
+    if input(f"Download {gene_map.DOWNLOAD_NOTE}?\n[y/N] ").strip().lower() != "y":
+        print("[preprocess] not downloaded. Run `python src/01_preprocess/gene_map.py` later.")
+        return False
+    table = gene_map.download_gene_map()
+    print(f"[preprocess] wrote {gene_map.GENE_MAP_PATH.name}: {len(table)} genes")
+    return True
+
+
 def _grn_ready():
-    # Folder names start with a digit, so they cannot be imported as packages
-    sys.path.insert(0, str(PROJECT_ROOT / "src" / "04_grn"))
+    _src("04_grn")
     import scenic_resources
     # Env first: no point asking to download ~720 MB if pySCENIC cannot run anyway
     return scenic_resources.env_ready() and scenic_resources.ensure()
@@ -54,12 +113,20 @@ def _grn_ready():
 
 # Terminal checks before a stage starts, so a missing input is handled by a person, not by the agent mid-run.
 # Each returns True when the stage can run.
-PRE_CHECKS = {"grn": _grn_ready}
+PRE_CHECKS = {"download": _credentials_ready, "preprocess": _gene_map_ready, "grn": _grn_ready}
+
+
+def _scenic_python():
+    """.venv-scenic's interpreter for this OS, project-relative, for the grn prompt's {scenic_python}."""
+    _src("04_grn")
+    import scenic_resources
+    return scenic_resources.SCENIC_PY.relative_to(PROJECT_ROOT).as_posix()
 
 
 def built_stages():
-    """Every prompts/*.md except the shared system prompt is a stage, so a new file needs no code change."""
-    return sorted(p.stem for p in PROMPT_DIR.glob("*.md") if p.stem != "system")
+    """Script stages, plus every prompts/*.md except the shared system prompt, so a new file needs no code change."""
+    prompts = {p.stem for p in PROMPT_DIR.glob("*.md") if p.stem != "system"}
+    return sorted(prompts | set(SCRIPT_STAGES))
 
 
 def plan_all(built):
@@ -87,6 +154,8 @@ def print_not_built(skipped, built, not_ready=()):
 
 def run_stage(stage, extra, args):
     """One stage run: dated results folder, prompt with {results_dir} filled in. Returns True if it finished."""
+    if stage in SCRIPT_STAGES:
+        return SCRIPT_STAGES[stage]()
     ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
     run_ctx = {"stage": stage, "timestamp": ts}
     stage_prompt = None
@@ -96,7 +165,8 @@ def run_stage(stage, extra, args):
         results_dir.mkdir(parents=True)
         run_ctx["results_dir"] = results_dir.relative_to(PROJECT_ROOT).as_posix()
         # Plain replace, not str.format: prompts contain literal braces (e.g. {"CDKN1A": "high"})
-        stage_prompt = load_prompt(stage).replace("{results_dir}", run_ctx["results_dir"])
+        stage_prompt = (load_prompt(stage).replace("{results_dir}", run_ctx["results_dir"])
+                        .replace("{scenic_python}", _scenic_python()))
         print(f"[results] {run_ctx['results_dir']}")
     task = "\n\n".join(part for part in (stage_prompt, extra) if part)
     label = f"Sample_{args.sample}" if args.sample else stage or "run"
@@ -121,7 +191,8 @@ def main():
         parser.error("give a task, a --stage, or both")
 
     load_dotenv(PROJECT_ROOT / ".env")
-    if not os.environ.get("ANTHROPIC_API_KEY"):
+    # Script stages make no API calls, so they run without a key
+    if args.stage not in SCRIPT_STAGES and not os.environ.get("ANTHROPIC_API_KEY"):
         sys.exit("ANTHROPIC_API_KEY not set. Put it in .env (see README).")
 
     if args.stage != "all":

@@ -32,7 +32,7 @@ RESOURCES = [
 SCENIC_PY = ROOT / ".venv-scenic" / ("Scripts/python.exe" if sys.platform == "win32" else "bin/python")
 _ENV_HELP = ("Create it from the project root:\n"
              "  uv venv .venv-scenic --python 3.10\n"
-             "  uv pip install --python .venv-scenic/Scripts/python.exe -r requirements-scenic.txt")
+             f"  uv pip install --python {SCENIC_PY.relative_to(ROOT).as_posix()} -r requirements-scenic.txt")
 
 
 def env_ready():

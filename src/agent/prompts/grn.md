@@ -13,7 +13,7 @@ Heart only: skip every brain sample (tissue = brain).
 pySCENIC does not work in your kernel's Python; it has its own env, `.venv-scenic`. Do not import pyscenic or arboreto in `run_python`. Instead run the fixed, tested script `src/04_grn/run_scenic.py` with that env's Python, once per cell type:
 
 ```
-.venv-scenic/Scripts/python.exe src/04_grn/run_scenic.py --expr <cells x genes .parquet> --name <cell_type_tag> --out {results_dir} --seed 0 --workers 8
+{scenic_python} src/04_grn/run_scenic.py --expr <cells x genes .parquet> --name <cell_type_tag> --out {results_dir} --seed 0 --workers 8
 ```
 
 It runs GRNBoost2 → cisTarget pruning (both ranking databases) → AUCell, and writes to `--out`:
@@ -66,7 +66,7 @@ GRNs are built per cell type, pooling all heart donors of that cell type, so the
 This stage ends once the regulons, the regulon age tests and the hub TF list are saved. Do not do pseudotime or perturbation.
 
 ## Finish with
-Once the work is final, call `save_pipeline_script` with one standalone script that reproduces this run's outputs with the parameters you settled on, not your earlier attempts. It runs in the main env: it builds the matrices, calls `run_scenic.py` with `.venv-scenic`'s Python through `subprocess.run`, then runs the analysis. Do not call it before the analysis is complete.
+Once the work is final, call `save_pipeline_script` with one standalone script that reproduces this run's outputs with the parameters you settled on, not your earlier attempts. It runs in the main env: it builds the matrices, calls `run_scenic.py` with `.venv-scenic`'s Python (`{scenic_python}`) through `subprocess.run`, then runs the analysis. Do not call it before the analysis is complete.
 
 Under `{results_dir}/`, next to `run_scenic.py`'s outputs, save:
 - `regulon_activity_donor.csv`: mean AUCell per donor × cell type × regulon, with age and disease status

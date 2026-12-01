@@ -7,6 +7,7 @@ Manual loop, not the Tool Runner: we must keep the full `messages` log of every 
 # IMPORTS
 import datetime
 import json
+import re
 from pathlib import Path
 
 import anthropic
@@ -25,9 +26,9 @@ PRICE = {"input": 2.0, "output": 10.0, "cache_read": 0.2, "cache_write": 2.5}
 
 
 def load_prompt(name="system"):
-    """Reads prompts/<name>.md, dropping the '#ST' marker line."""
+    """Reads prompts/<name>.md, dropping author marker lines ('#ST', '#HH', '# HH')."""
     lines = (PROMPT_DIR / f"{name}.md").read_text(encoding="utf-8").splitlines()
-    return "\n".join(l for l in lines if l.strip() != "#ST").strip()
+    return "\n".join(l for l in lines if not re.fullmatch(r"#\s?[A-Z]{2}", l.strip())).strip()
 
 
 def _drop_image_data(obj):
