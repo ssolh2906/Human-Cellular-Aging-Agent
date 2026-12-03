@@ -4,7 +4,7 @@ pySCENIC for one expression matrix: GRNBoost2 -> cisTarget pruning -> AUCell.
 
 Runs ONLY with the SCENIC env (.venv-scenic, requirements-scenic.txt), not the main env. The main env prepares the
 matrix (cells x genes parquet, log-normalized) and analyses the outputs, so this script stays fixed and tested:
-  .venv-scenic/Scripts/python.exe src/04_grn/run_scenic.py --expr <cells_x_genes.parquet> --name fibroblasts --out <dir>
+  .venv-scenic/bin/python src/04_grn/run_scenic.py --expr   # Windows: .venv-scenic/Scripts/python.exe <cells_x_genes.parquet> --name fibroblasts --out <dir>
 
 Writes to --out: grn_adjacencies_<name>.csv, regulons_<name>.csv, aucell_<name>.parquet.
 An existing adjacency file is reused (GRNBoost2 is the slow step), so a crash in pruning does not cost a re-run.

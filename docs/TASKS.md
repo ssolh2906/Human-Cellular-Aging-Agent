@@ -30,7 +30,7 @@ Build a computational pipeline using **scRNA-seq data** to:
 - Download datasets from the "Cell Aging" Google Drive folder
 - Each `Sample_<#>.tar` unpacks to 3 files: `_matrix.mtx`, `_feature.tsv`, `_barcodes.tsv`
 - `metadata.json` gives each sample's numeric age (plus tissue, sex, disease status); there is no young/old label, so the agent defines the grouping
-- Convert all `.mtx`/`.tsv` trios to `.h5ad` with `src/01_preprocess/convert_to_h5ad.py` (plain script, no agent)
+- Convert all `.mtx`/`.tsv` trios to `.h5ad` with the `preprocess` stage (`src/01_preprocess/convert_to_h5ad.py`, plain script, no agent)
 - Raw `.tar` files and `metadata.json` go in `./data/broad/`; `.h5ad` files are saved to `./data/converted_h5ad_data/Sample_<id>.h5ad`
 
 **Analysis (AI agent, Claude Sonnet 5.5 — `claude-sonnet-5-5`):**
@@ -45,8 +45,10 @@ Build a computational pipeline using **scRNA-seq data** to:
   - **Differential Expression (DE):** compare young vs old within the same cell type
   - **Age-associated markers:** identify up-regulated genes (senescence, inflammation, dysfunction) and down-regulated genes (metabolism, proteostasis)
 
-Agent stages for this step (`python src/agent/run.py --stage <name>`):
-- `bubbletree`: QC → clustering → young/old grouping → one saved tree per sample
+Stages for this step (`python src/agent/run.py --stage <name>`; `--stage all` runs them in this order):
+- `download`, `preprocess` (plain scripts): Google Drive → `data/broad/` → `data/converted_h5ad_data/`
+- `qc`: QC metrics → filtering → normalization → PCA, one processed `.h5ad` per sample (prompt from Heather's `02_scRNA_analysis` script)
+- `bubbletree`: Leiden clustering → young/old grouping → one saved tree per sample
 - `de_markers`: cell-type labels for bubbles, young vs old DE within each cell type, age-associated marker lists
 
 **Report** (written by the agent to `./analysis_results/`), two tabs:
@@ -118,13 +120,13 @@ Agent stages for this step (`python src/agent/run.py --stage <name>`):
 |---|---|
 | `data/broad/` | Raw `Sample_<id>.tar(.gz)`, `metadata.json`, `gene_map.tsv` |
 | `data/converted_h5ad_data/` | Input `.h5ad` files (converted from raw `.mtx`/`.tsv`) |
-| `output/` | Step 1 outputs. Processed `.h5ad` files after QC + normalization go to `output/processed_h5ad/Sample_<id>_processed.h5ad` (both the agent and `02_scRNA_analysis`) |
+| `output/` | Step 1 outputs. Processed `.h5ad` files after QC + normalization go to `output/processed_h5ad/Sample_<id>_processed.h5ad` (written by the `qc` stage; `bubbletree` adds clusters and age groups) |
 | `analysis/` | Saved scBubbleTrees, one folder per run: `analysis/bubbletree_<YYYYMMDD_HHMMSS>/` |
 | `analysis_results/` | Agent-written reports and decision logs, figures, candidate lists |
 | `logs/` | Full agent run logs (gitignored) |
 | `src/00_download/` | Download the raw `Sample_<#>.tar` files |
-| `src/01_preprocess/` | `.mtx`/`.tsv` → `.h5ad` conversion, gene symbol map |
-| `src/02_scRNA_analysis/` | Standalone LLM script for QC → normalization → clustering (Step 1) |
+| `src/01_preprocess/` | `preprocess` stage: `.mtx`/`.tsv` → `.h5ad` conversion; gene symbol map |
+| `src/02_scRNA_analysis/` | Final scripts of the `qc` stage (`pipeline/`): QC → filtering → normalization → PCA (Step 1) |
 | `src/03_bubbletree/` | scBubbleTree (`bubbletree.py`): tree construction, A*, cross-tree search |
 | `src/04_grn/` | SCENIC GRN inference (Step 2) |
 | `src/05_perturbation/` | CellOracle, scGPT, GEARS perturbation scripts (Step 4) |
