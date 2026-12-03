@@ -48,6 +48,7 @@ docs/HANDOFF_*.md
 # ── Google credentials ────────────────────────────────────────────────────────
 config/credentials.json
 config/token.json
+config/
 
 # ── Bioinformatics data (large files — store externally) ──────────────────────
 # Raw input data
