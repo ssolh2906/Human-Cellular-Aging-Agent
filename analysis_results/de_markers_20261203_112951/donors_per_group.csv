@@ -1,0 +1,15 @@
+ct,old,young,healthy_young,healthy_old
+adipocytes,3,1,1,1
+cardiomyocytes,8,5,3,3
+endocardial cells,8,5,3,3
+endothelial cells,8,5,3,3
+fibroblasts,8,5,3,3
+lymphatic cells,5,3,1,2
+macrophages,8,5,3,3
+mast cells,3,3,2,1
+monocytes,1,2,1,0
+neurons,5,5,3,3
+nk cells,3,2,2,1
+pericytes,8,5,3,3
+smooth muscle cells,5,4,3,3
+t cells,3,3,1,2

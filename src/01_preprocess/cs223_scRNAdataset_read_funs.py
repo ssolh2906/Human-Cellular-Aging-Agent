@@ -26,9 +26,6 @@ and
 # Files may carry a sample prefix (e.g. Sample_3444_matrix.mtx) and may be gzipped.
 ###
 
-# TODO: Unzip tar files
-# TODO: Write the loop
-
 def _find_file(data_dir, suffixes):
     """Return the first file in data_dir whose name ends with one of `suffixes`."""
     for name in sorted(os.listdir(data_dir)):
