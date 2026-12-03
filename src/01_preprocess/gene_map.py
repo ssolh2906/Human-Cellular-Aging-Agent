@@ -43,7 +43,7 @@ def download_gene_map():
             if feature == "gene":
                 rows.append((_attr(attrs, "gene_id"), _attr(attrs, "gene_name"), chrom, _attr(attrs, "gene_biotype")))
     table = pd.DataFrame(rows, columns=["gene_id", "symbol", "chrom", "biotype"])
-    DATA_DIR.mkdir(exist_ok=True)
+    DATA_DIR.mkdir(parents=True, exist_ok=True)   # also makes data/ on a fresh clone
     tmp = GENE_MAP_PATH.with_suffix(".tmp")   # write then rename, so a failed download leaves no half file
     table.to_csv(tmp, sep="\t", index=False)
     tmp.replace(GENE_MAP_PATH)
