@@ -20,6 +20,7 @@ uv venv .venv --python 3.14
 uv pip install --python .venv/Scripts/python.exe -r requirements.txt
 uv venv .venv-scenic --python 3.10
 uv pip install --python .venv-scenic/Scripts/python.exe -r requirements-scenic.txt
+.venv\Scripts\Activate.ps1 # Activate the environment
 ```
 
 **macOS / Linux**
@@ -29,6 +30,7 @@ uv venv .venv --python 3.14
 uv pip install --python .venv/bin/python -r requirements.txt
 uv venv .venv-scenic --python 3.10
 uv pip install --python .venv-scenic/bin/python -r requirements-scenic.txt
+source .venv/Scripts/activate # Activate the environment
 ```
 
 To start over, delete the folder (`Remove-Item -Recurse -Force .venv` in PowerShell, `rm -rf .venv` on macOS/Linux) and run the commands again. If `.venv-scenic` is missing or broken, the `grn` stage says so and stops before it starts.
