@@ -83,7 +83,7 @@ analysis/*
 pyscenic_output/
 adj.csv
 reg.csv
-*.csv
+
 
 # ── Local pipeline folders ────────────────────────────────────────────────────
 src/*/pipeline/
