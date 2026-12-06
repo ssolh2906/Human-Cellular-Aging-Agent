@@ -84,10 +84,6 @@ pyscenic_output/
 adj.csv
 reg.csv
 
-
-# ── Local pipeline folders ────────────────────────────────────────────────────
-src/*/pipeline/
-
 # ── Logs (run-specific, not part of codebase) ─────────────────────────────────
 *.log
 logs/*

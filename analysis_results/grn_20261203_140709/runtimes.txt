@@ -1,4 +1,0 @@
-fibroblasts	3980	0
-endothelial_cells	3497	0
-smooth_muscle_cells	2959	0
-macrophages	6007	0
