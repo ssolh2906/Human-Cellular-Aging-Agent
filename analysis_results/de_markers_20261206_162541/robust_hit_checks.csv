@@ -1,0 +1,312 @@
+ct,symbol,loo_all_frac_p<0.1_same_sign,loo_healthy_same_sign_frac,same_sign_without_DCM,p_without_DCM,same_sign_without_diabetes,p_without_diabetes,stable
+cardiomyocytes,ABHD11,1.0,1.0,True,0.0032102251,True,0.0046920204,True
+cardiomyocytes,RAB1A,1.0,1.0,True,0.008799348,True,0.012934648,True
+cardiomyocytes,COPE,1.0,1.0,True,0.0136372335,True,0.007641426,True
+cardiomyocytes,LPCAT2,1.0,1.0,True,0.00035654823,True,0.023504153,True
+cardiomyocytes,ZNF74,1.0,1.0,True,0.009418208,True,0.016568301,True
+cardiomyocytes,MXRA7,1.0,1.0,True,0.013515329,True,0.005855602,True
+cardiomyocytes,BBC3,1.0,1.0,True,0.026999533,True,0.0026468292,True
+cardiomyocytes,ENSG00000276879,1.0,1.0,True,0.024460705,True,0.0026954988,True
+cardiomyocytes,AC233296.1,1.0,1.0,True,0.0060442556,True,0.009000475,True
+cardiomyocytes,SRRD,1.0,1.0,True,0.0036190443,True,0.03924657,True
+cardiomyocytes,PLA2G15,1.0,1.0,True,0.0086626625,True,0.023985133,True
+cardiomyocytes,CKAP2,1.0,1.0,True,0.01979882,True,0.012002374,True
+cardiomyocytes,JUND,1.0,1.0,True,0.014696659,True,0.041739672,True
+cardiomyocytes,ANKRD20A1,1.0,1.0,True,0.002700843,True,0.0282186,True
+cardiomyocytes,TTC16,1.0,1.0,True,0.0019193394,True,0.011237471,True
+cardiomyocytes,MTAP,1.0,1.0,True,0.03456356,True,0.01794092,True
+cardiomyocytes,POLD1,1.0,1.0,True,0.013875559,True,0.036903907,True
+cardiomyocytes,NIT1,1.0,1.0,True,0.002003284,True,0.14896813,True
+cardiomyocytes,ZNF738,1.0,1.0,True,0.009233583,True,0.044913005,True
+cardiomyocytes,CCDC85A,1.0,1.0,True,0.004268542,True,0.014797234,True
+cardiomyocytes,EFNB1,1.0,1.0,True,0.005976158,True,0.0016590388,True
+cardiomyocytes,CCDC144A,1.0,1.0,True,0.055262,True,0.0062317285,True
+cardiomyocytes,ARNTL,1.0,1.0,True,0.05573376,True,0.013493344,True
+cardiomyocytes,SIRT1,1.0,1.0,True,0.018847264,True,0.03813792,True
+cardiomyocytes,RABL6,1.0,1.0,True,0.037501715,True,0.04994795,True
+cardiomyocytes,ELMO1,1.0,1.0,True,0.0057325913,True,0.045793694,True
+cardiomyocytes,GRB10,1.0,1.0,True,0.004799209,True,0.043494932,True
+cardiomyocytes,NCAM2,1.0,1.0,True,0.13734758,True,0.003704841,True
+cardiomyocytes,CADM2,1.0,1.0,True,0.09831063,True,0.02534611,True
+cardiomyocytes,RRAS,1.0,1.0,True,0.11613145,True,0.007420122,True
+cardiomyocytes,MYO15B,1.0,1.0,True,0.034728553,True,0.0073347627,True
+cardiomyocytes,TNFAIP2,1.0,1.0,True,0.0111168325,True,0.09020076,True
+cardiomyocytes,LINC00907,1.0,1.0,True,0.102519765,True,0.031440377,True
+cardiomyocytes,AAAS,1.0,1.0,True,0.026530415,True,0.0018572401,True
+cardiomyocytes,UCP3,1.0,1.0,True,0.01843998,True,0.08329609,True
+cardiomyocytes,NLRX1,1.0,1.0,True,0.0032146617,True,0.2682329,True
+endocardial cells,EXOC3,1.0,1.0,True,0.003554475,True,0.027810456,True
+endocardial cells,SNAI2,1.0,1.0,True,0.00932625,True,0.008942014,True
+endocardial cells,TMEM71,1.0,1.0,True,0.020467686,True,0.01674497,True
+endocardial cells,SRI,1.0,1.0,True,0.023204494,True,0.009559239,True
+endocardial cells,GNA14,1.0,1.0,True,0.00013455615,True,0.027307384,True
+endocardial cells,PTH2R,1.0,1.0,True,0.005725839,True,0.0013717193,True
+endocardial cells,PCSK5,1.0,1.0,True,0.0057934686,True,0.108143754,True
+endocardial cells,ITGB6,1.0,1.0,True,0.029699318,True,0.014279217,True
+endocardial cells,WWTR1,1.0,1.0,True,0.000517706,True,0.108458444,True
+endocardial cells,TADA1,1.0,1.0,True,0.010424133,True,0.07132759,True
+endocardial cells,ANKDD1B,1.0,1.0,True,0.013992762,True,0.10119156,True
+endocardial cells,ABCA6,1.0,1.0,True,0.075860605,True,0.0071262144,True
+endocardial cells,XKR9,1.0,1.0,True,0.0058827684,True,0.04501754,True
+endocardial cells,PANK1,1.0,1.0,True,0.035019897,True,0.06278221,True
+endocardial cells,LGR4,1.0,1.0,True,0.015722092,True,0.033716857,True
+endocardial cells,ZNF354B,1.0,1.0,True,0.026373383,True,0.06461354,True
+endocardial cells,STYX,1.0,1.0,True,0.008913179,True,0.18209207,True
+endocardial cells,IRS2,1.0,1.0,True,0.005979689,True,0.1034723,True
+endocardial cells,RNF123,1.0,1.0,True,0.026043525,True,0.026128454,True
+endocardial cells,A2M-AS1,1.0,1.0,True,0.019020244,True,0.0778816,True
+endocardial cells,ENSG00000276910,1.0,1.0,True,0.008096545,True,0.16556785,True
+endocardial cells,CARMN,1.0,1.0,True,0.03736594,True,0.13188747,True
+endocardial cells,ZNF385C,0.8461538461538461,1.0,True,0.053481642,True,0.020477826,True
+endothelial cells,CASS4,1.0,1.0,True,0.0053202095,True,0.015709441,True
+endothelial cells,RYR3,1.0,1.0,True,0.009404664,True,0.0045739487,True
+endothelial cells,CADM2,1.0,1.0,True,0.0042005344,True,0.020803569,True
+endothelial cells,ZNF688,1.0,1.0,True,0.017600602,True,0.0022507613,True
+endothelial cells,TMEM101,1.0,1.0,True,0.0058068237,True,0.0067276503,True
+endothelial cells,ALAD,1.0,1.0,True,0.0008973625,True,0.007518148,True
+endothelial cells,ZDHHC2,1.0,1.0,True,0.025218548,True,0.010046719,True
+endothelial cells,ZNF324,1.0,1.0,True,0.0051209354,True,0.010663138,True
+endothelial cells,TAF1B,1.0,1.0,True,0.02339603,True,0.004831233,True
+endothelial cells,FAM149A,1.0,1.0,True,0.0035233276,True,0.032821104,True
+endothelial cells,GPR108,1.0,1.0,True,0.016895095,True,0.0033405984,True
+endothelial cells,GCH1,1.0,1.0,True,0.050075047,True,0.0019895541,True
+endothelial cells,ARID5A,1.0,1.0,True,0.0021118105,True,0.10500913,True
+endothelial cells,MYO5A,1.0,1.0,True,0.0023757054,True,0.06732611,True
+endothelial cells,PDGFD,1.0,1.0,True,0.011120435,True,0.039655507,True
+endothelial cells,ENSG00000282928,1.0,1.0,True,0.011086133,True,0.032614898,True
+endothelial cells,ATIC,1.0,1.0,True,0.075412564,True,0.015120863,True
+endothelial cells,ARAP2,1.0,1.0,True,0.037011035,True,0.029693346,True
+endothelial cells,FOXP2,1.0,1.0,True,0.06956068,True,0.00801394,True
+endothelial cells,C8orf33,1.0,1.0,True,0.011716971,True,0.008128978,True
+endothelial cells,ENSG00000275571,1.0,1.0,True,0.04222111,True,0.031367477,True
+endothelial cells,ENSG00000275031,1.0,1.0,True,0.050471928,True,0.015940756,True
+endothelial cells,CP,1.0,1.0,True,0.064258054,True,0.025453985,True
+endothelial cells,FEZ1,1.0,1.0,True,0.012672973,True,0.02906425,True
+endothelial cells,ATE1-AS1,1.0,1.0,True,0.0031105005,True,0.12976666,True
+endothelial cells,ELOVL7,1.0,1.0,True,0.109383315,True,0.012788297,True
+endothelial cells,POFUT1,1.0,1.0,True,0.0051218057,True,0.19206406,True
+endothelial cells,REC114,1.0,1.0,True,0.06321327,True,0.010478823,True
+endothelial cells,STK32B,1.0,1.0,True,0.0014842432,True,0.22993018,True
+endothelial cells,GLI4,1.0,1.0,True,0.035263564,True,0.058631152,True
+endothelial cells,SH3D21,1.0,1.0,True,0.0009849067,True,0.1654599,True
+endothelial cells,TRPS1,1.0,1.0,True,0.0762257,True,0.007256126,True
+endothelial cells,IFIT5,1.0,1.0,True,0.007944603,True,0.027461192,True
+endothelial cells,FMO2,1.0,1.0,True,0.010487225,True,0.1360811,True
+endothelial cells,STX16,1.0,1.0,True,0.04136103,True,0.020580124,True
+endothelial cells,NPR3,1.0,1.0,True,0.0068007754,True,0.24609302,True
+endothelial cells,DIRAS1,1.0,1.0,True,0.031291932,True,0.0118655665,True
+endothelial cells,PDLIM3,1.0,1.0,True,0.0008397954,True,0.13000466,True
+fibroblasts,PTOV1-AS1,1.0,1.0,True,2.657945e-07,True,2.1663205e-05,True
+fibroblasts,CCDC85B,1.0,1.0,True,0.00058147946,True,0.001857553,True
+fibroblasts,PSAT1,1.0,1.0,True,0.0016355913,True,0.0018488936,True
+fibroblasts,FBXO31,1.0,1.0,True,0.0025814553,True,0.003027855,True
+fibroblasts,PYCR1,1.0,1.0,True,0.0024090041,True,0.0022055649,True
+fibroblasts,GNA12,1.0,1.0,True,0.00556217,True,0.0044969674,True
+fibroblasts,MYCBP2-AS1,1.0,1.0,True,0.0024006392,True,0.0030116895,True
+fibroblasts,SYNC,1.0,1.0,True,0.009025777,True,0.0057310676,True
+fibroblasts,ARF3,1.0,1.0,True,0.0004263789,True,0.012318317,True
+fibroblasts,ZNF793,1.0,1.0,True,0.00093103346,True,3.0790212e-05,True
+fibroblasts,TEX22,1.0,1.0,True,0.0015160921,True,0.00616329,True
+fibroblasts,MEIS1,1.0,1.0,True,0.0025403935,True,0.033048283,True
+fibroblasts,GPC5,1.0,1.0,True,0.0022167207,True,0.0039978116,True
+fibroblasts,PVR,1.0,1.0,True,0.025377184,True,0.003378812,True
+fibroblasts,CCDC8,1.0,1.0,True,0.020194983,True,0.005658415,True
+fibroblasts,AMZ1,1.0,1.0,True,0.0052180556,True,0.00011331035,True
+fibroblasts,GMFG,1.0,1.0,True,0.027815389,True,0.013823381,True
+fibroblasts,FAM107B,1.0,1.0,True,0.0052369153,True,0.0018034994,True
+fibroblasts,ZNF454,1.0,1.0,True,0.0028516909,True,0.0085247075,True
+fibroblasts,TKT,1.0,1.0,True,0.004059167,True,0.052134316,True
+fibroblasts,PABPC4L,1.0,1.0,True,0.032542635,True,0.02429432,True
+fibroblasts,SPECC1L,1.0,1.0,True,0.03166113,True,0.001123781,True
+fibroblasts,HEBP1,1.0,1.0,True,0.005234623,True,0.019444695,True
+fibroblasts,DPT,1.0,1.0,True,0.008785444,True,0.01675399,True
+fibroblasts,GPC1,1.0,1.0,True,0.0030846603,True,0.008346275,True
+fibroblasts,CERCAM,1.0,1.0,True,0.0007533506,True,0.0032258574,True
+fibroblasts,RHOQ,1.0,1.0,True,0.0016093511,True,0.0046701427,True
+fibroblasts,SIGMAR1,1.0,1.0,True,7.081628e-05,True,0.09417389,True
+fibroblasts,ATE1-AS1,1.0,1.0,True,0.0039598886,True,0.0364264,True
+fibroblasts,RANBP17,1.0,1.0,True,0.0019769026,True,0.084144115,True
+fibroblasts,PPM1N,1.0,1.0,True,0.005015757,True,0.017425109,True
+fibroblasts,SDSL,1.0,1.0,True,0.011498207,True,0.005632448,True
+fibroblasts,CRTAP,1.0,1.0,True,0.00084304676,True,0.054620937,True
+fibroblasts,XYLB,1.0,1.0,True,0.031117253,True,0.0050634886,True
+fibroblasts,CARMN,1.0,1.0,True,0.023949228,True,0.018558938,True
+fibroblasts,ETFB,1.0,1.0,True,0.013800565,True,0.02504773,True
+fibroblasts,DOLPP1,1.0,1.0,True,0.031325053,True,0.0005871154,True
+fibroblasts,NDRG1,1.0,1.0,True,0.01210352,True,0.002103992,True
+fibroblasts,NELL2,1.0,1.0,True,0.02403368,True,0.011475391,True
+fibroblasts,NT5DC2,1.0,1.0,True,0.00034562225,True,0.05647329,True
+fibroblasts,ENSG00000236560,1.0,1.0,True,0.0069396887,True,0.058829483,True
+fibroblasts,SMIM7,1.0,1.0,True,0.06253874,True,0.011342686,True
+fibroblasts,SMAD3,1.0,1.0,True,0.0019040682,True,0.013483842,True
+fibroblasts,CKAP2,1.0,1.0,True,0.00049560785,True,0.0164504,True
+fibroblasts,POFUT1,1.0,1.0,True,0.0076122084,True,0.08364581,True
+fibroblasts,SMARCE1,1.0,1.0,True,0.025524398,True,0.0153648835,True
+fibroblasts,ENSG00000284838,1.0,1.0,True,0.06704232,True,0.0034579164,True
+fibroblasts,RHBDD2,1.0,1.0,True,0.03699086,True,0.031458665,True
+fibroblasts,CHTF18,1.0,1.0,True,0.019096686,True,0.017365983,True
+fibroblasts,ZNF576,1.0,1.0,True,0.061365955,True,0.0019767666,True
+fibroblasts,LRRC7,1.0,1.0,True,0.04383571,True,0.04299428,True
+fibroblasts,KDM7A,1.0,1.0,True,0.02631706,True,0.004462669,True
+fibroblasts,ELOVL6,1.0,1.0,True,0.00078494055,True,0.3508117,True
+fibroblasts,CP,1.0,1.0,True,0.01389098,True,0.015044228,True
+fibroblasts,NFIL3,1.0,1.0,True,0.076866485,True,0.0029654172,True
+fibroblasts,MIR646HG,1.0,1.0,True,0.16014884,True,0.0066841617,True
+fibroblasts,P4HA2-AS1,1.0,1.0,True,0.07930248,True,0.0062528634,True
+fibroblasts,GAP43,1.0,1.0,True,0.03651008,True,0.023623284,True
+fibroblasts,CDKN2B,1.0,1.0,True,0.008209249,True,0.10317217,True
+fibroblasts,STOML1,1.0,1.0,True,0.048428543,True,0.0096336445,True
+fibroblasts,ENSG00000230293,1.0,1.0,True,0.091860324,True,0.0164438,True
+fibroblasts,EIF4EBP1,1.0,1.0,True,0.08555635,True,0.07037472,True
+fibroblasts,CBLB,1.0,1.0,True,0.030081084,True,0.021092497,True
+fibroblasts,FBXL13,1.0,1.0,True,0.014912248,True,0.10977169,True
+fibroblasts,ELL2,1.0,1.0,True,0.0036127495,True,0.10340732,True
+fibroblasts,AFF3,1.0,1.0,True,0.0013958,True,0.05127759,True
+fibroblasts,ENSG00000263163,1.0,1.0,True,0.0069670416,True,0.17958346,True
+fibroblasts,CCDC158,1.0,1.0,True,0.03686347,True,0.075650066,True
+fibroblasts,CTSS,1.0,1.0,True,0.009446216,True,0.013372984,True
+fibroblasts,NLRX1,1.0,1.0,True,0.004771127,True,0.14386259,True
+fibroblasts,OGN,0.9230769230769231,1.0,True,0.00820621,True,0.17381918,True
+fibroblasts,SC5D,1.0,1.0,True,0.17507924,True,0.0010697712,True
+fibroblasts,CNPY4,1.0,1.0,True,0.13891323,True,0.013147588,True
+fibroblasts,ICMT,0.9230769230769231,1.0,True,0.03607105,True,0.058719367,True
+macrophages,CCDC85B,1.0,1.0,True,0.003279458,True,0.0013144079,True
+macrophages,TSNAX-DISC1,1.0,1.0,True,0.008115013,True,0.016542787,True
+macrophages,ZNF415,1.0,1.0,True,0.0041495217,True,0.021757724,True
+macrophages,CBX8,1.0,1.0,True,0.0015423674,True,0.03229608,True
+macrophages,GAL3ST4,1.0,1.0,True,0.0013733003,True,0.04464152,True
+macrophages,ENSG00000278550,1.0,1.0,True,0.0023108374,True,0.013119286,True
+macrophages,ADAP1,1.0,1.0,True,0.018921051,True,0.002689917,True
+macrophages,ITPRIP,1.0,1.0,True,0.002063705,True,0.030937638,True
+macrophages,ZBTB18,1.0,1.0,True,0.022193074,True,0.0011814984,True
+macrophages,CA2,1.0,1.0,True,0.039489806,True,0.0063464013,True
+macrophages,SMIM3,1.0,1.0,True,0.04287434,True,0.0068107974,True
+macrophages,UBE2D4,1.0,1.0,True,0.0021326912,True,0.04021322,True
+macrophages,TCP11L2,1.0,1.0,True,0.012300805,True,0.022632282,True
+macrophages,PEF1,1.0,1.0,True,0.024256168,True,0.0032035518,True
+macrophages,LINC00926,1.0,1.0,True,0.042517837,True,0.0049456223,True
+macrophages,POFUT2,1.0,1.0,True,0.0038579556,True,0.07696591,True
+macrophages,TRIM68,1.0,1.0,True,0.016977666,True,0.013057256,True
+macrophages,SPEG,1.0,1.0,True,0.07151599,True,0.02134726,True
+macrophages,RNF122,1.0,1.0,True,0.018389799,True,0.032132305,True
+macrophages,ENDOV,1.0,1.0,True,0.029475579,True,0.011567508,True
+macrophages,XKR9,1.0,1.0,True,0.03114223,True,0.005354628,True
+macrophages,SRR,1.0,1.0,True,0.0030210381,True,0.028111078,True
+macrophages,MPHOSPH10,1.0,1.0,True,0.026843287,True,0.048987664,True
+macrophages,STX16,1.0,1.0,True,0.032788888,True,0.021034885,True
+macrophages,S100Z,1.0,1.0,True,0.00022147325,True,0.008854818,True
+macrophages,PTPN3,1.0,1.0,True,0.02066807,True,0.017536545,True
+macrophages,GRK4,1.0,1.0,True,0.040332872,True,0.011398083,True
+macrophages,PPP1R26-AS1,1.0,1.0,True,0.05761098,True,0.018856779,True
+macrophages,SPINT1,1.0,1.0,True,0.048830114,True,0.013969234,True
+macrophages,PEBP4,1.0,1.0,True,0.10323385,True,0.002355514,True
+macrophages,USP54,1.0,1.0,True,0.099715695,True,0.017395692,True
+macrophages,APBB2,1.0,1.0,True,0.024246192,True,0.026514167,True
+macrophages,SLC1A5,1.0,1.0,True,0.031088797,True,0.0010652823,True
+macrophages,TEF,1.0,1.0,True,0.01252279,True,0.015775409,True
+macrophages,ABLIM2,1.0,1.0,True,0.08650441,True,0.018681569,True
+macrophages,DND1,1.0,1.0,True,0.001889697,True,0.09801508,True
+macrophages,SWI5,1.0,1.0,True,0.06934803,True,0.022978516,True
+macrophages,MID1,1.0,1.0,True,0.0068175695,True,0.0149249025,True
+macrophages,CNNM4,1.0,1.0,True,0.05395868,True,0.05703089,True
+macrophages,STAMBPL1,1.0,1.0,True,0.050361436,True,0.06482023,True
+macrophages,SYS1-DBNDD2,1.0,1.0,True,0.15138166,True,0.0072920676,True
+macrophages,STK33,1.0,1.0,True,0.19051947,True,0.04771688,True
+macrophages,PPP1R3C,1.0,1.0,True,0.0063192174,True,0.081356466,True
+macrophages,ENSG00000236873,1.0,1.0,True,0.0981797,True,0.010091653,True
+macrophages,S100A13,1.0,1.0,True,0.028752632,True,0.00060315203,True
+macrophages,LMOD2,1.0,1.0,True,0.01963442,True,0.104921564,True
+neurons,KAT8,1.0,1.0,True,0.011144412,True,0.0026921062,True
+neurons,PCM1,1.0,1.0,True,0.011252656,True,0.0054449537,True
+neurons,RBM25,1.0,1.0,True,0.009497043,True,0.002651309,True
+neurons,RPRD2,1.0,1.0,True,0.016379265,True,0.0070225275,True
+neurons,TET2,1.0,1.0,True,0.0134064965,True,0.00768002,True
+neurons,ARL6IP4,1.0,1.0,True,0.0075690323,True,0.017107392,True
+neurons,FLNA,1.0,1.0,True,0.0004070693,True,0.014094658,True
+neurons,PSMD7,1.0,1.0,True,0.0022049714,True,0.011509089,True
+neurons,TTC19,1.0,1.0,True,0.009703705,True,0.001496056,True
+neurons,ZFHX4,1.0,1.0,True,0.03541727,True,0.007331573,True
+neurons,VWA1,1.0,1.0,True,0.0008895423,True,0.031528074,True
+neurons,MXRA8,1.0,1.0,True,0.018096214,True,0.006779553,True
+neurons,ENSG00000206281,1.0,1.0,True,0.016618952,True,0.0063418155,True
+neurons,ENSG00000276910,1.0,1.0,True,0.0007838361,True,0.031562362,True
+neurons,MPP7,1.0,1.0,True,0.039393064,True,0.0026159682,True
+neurons,HDAC3,1.0,1.0,True,0.0003034117,True,0.028047776,True
+neurons,PIN4,1.0,1.0,True,0.017565114,True,0.008734669,True
+neurons,SCAF11,1.0,1.0,True,0.058113713,True,0.0015877517,True
+neurons,CTDSP1,1.0,1.0,True,0.018060483,True,0.015464722,True
+neurons,CDH6,1.0,1.0,True,0.006022632,True,0.04372739,True
+neurons,MTMR3,1.0,1.0,True,0.028563747,True,0.013771973,True
+neurons,DLGAP1-AS1,1.0,1.0,True,0.023032479,True,0.016520875,True
+neurons,BMS1P14,1.0,1.0,True,0.032251187,True,0.0055080415,True
+neurons,MTX2,1.0,1.0,True,0.009855755,True,0.022438148,True
+neurons,C1QTNF3-AMACR,1.0,1.0,True,0.010135639,True,0.0656628,True
+neurons,YWHAG,1.0,1.0,True,0.05564558,True,0.008474379,True
+neurons,PHF21A,1.0,1.0,True,0.0132086165,True,0.048908222,True
+neurons,ANKS1B,1.0,1.0,True,0.028610723,True,0.013507309,True
+neurons,ECE1,1.0,1.0,True,0.009883211,True,0.074789606,True
+neurons,IWS1,1.0,1.0,True,0.00880978,True,0.038903672,True
+neurons,AIG1,1.0,1.0,True,0.026511224,True,0.04179113,True
+neurons,FBLN2,1.0,1.0,True,0.07273768,True,0.0029362035,True
+neurons,HIPK1,1.0,1.0,True,0.048421733,True,0.020511417,True
+neurons,ACTR1B,1.0,1.0,True,3.7614474e-05,True,0.09204206,True
+neurons,MT-ND5,1.0,1.0,True,0.020395555,True,0.015836036,True
+neurons,WWP1,1.0,1.0,True,0.09494777,True,0.0069770897,True
+neurons,SCAI,1.0,1.0,True,0.010298314,True,0.04828659,True
+neurons,KCTD20,1.0,1.0,True,0.078632526,True,0.004584059,True
+neurons,GFRA2,1.0,1.0,True,0.05048757,True,0.0045263767,True
+neurons,SON,1.0,1.0,True,0.050294735,True,0.008129151,True
+neurons,ZDHHC17,1.0,1.0,True,0.04857101,True,0.026093407,True
+neurons,SMYD3,1.0,1.0,True,0.0012258126,True,0.08731855,True
+neurons,ATF3,1.0,1.0,True,0.12674674,True,0.107549645,True
+neurons,NPTN,1.0,1.0,True,0.013635942,True,0.07615588,True
+neurons,GALNT7,1.0,1.0,True,0.00072820764,True,0.12885113,True
+neurons,AP4E1,1.0,1.0,True,0.006188279,True,0.067362554,True
+neurons,SPPL2A,1.0,1.0,True,0.008724792,True,0.05173187,True
+neurons,TMEM245,1.0,1.0,True,0.05096421,True,0.010885901,True
+neurons,HECA,1.0,1.0,True,0.0051114378,True,0.06884725,True
+neurons,ENSG00000285049,1.0,1.0,True,0.04421787,True,0.02670688,True
+neurons,PPP2R3C,1.0,1.0,True,0.013487089,True,0.11532031,True
+neurons,CREB1,1.0,1.0,True,0.09307098,True,0.013530993,True
+neurons,TTBK2,0.9,1.0,True,0.052890196,True,0.040173963,True
+neurons,GFRA3,1.0,1.0,True,0.17899545,True,0.0053489907,True
+neurons,LAMTOR2,1.0,1.0,True,0.0966014,True,0.11845125,True
+neurons,MIEN1,1.0,1.0,True,0.094763756,True,0.1021284,True
+neurons,DRG1,0.7,1.0,True,0.09569147,True,0.0042192065,False
+neurons,GTF2A2,0.7,1.0,True,0.0010946471,True,0.13982429,False
+pericytes,CDK12,1.0,1.0,True,0.0016787308,True,0.0029305392,True
+pericytes,PIGP,1.0,1.0,True,0.0049115065,True,0.023862744,True
+pericytes,TAX1BP3,1.0,1.0,True,0.01151907,True,0.0059444206,True
+pericytes,FOSL2,1.0,1.0,True,0.008992961,True,0.010851844,True
+pericytes,MED25,1.0,1.0,True,0.017659543,True,0.00046452275,True
+pericytes,GAS2,1.0,1.0,True,0.005848447,True,0.04981724,True
+pericytes,EYA4,1.0,1.0,True,0.00016779981,True,0.0022149323,True
+pericytes,PLA2G4C,1.0,1.0,True,0.014983156,True,0.006712378,True
+pericytes,ALDH2,1.0,1.0,True,0.025678929,True,0.0064846287,True
+pericytes,ADAMTS15,1.0,1.0,True,0.002831936,True,0.036221277,True
+pericytes,EMILIN2,1.0,1.0,True,0.029945405,True,0.0070376685,True
+pericytes,POGK,1.0,1.0,True,0.0005833794,True,0.11979744,True
+pericytes,FARSA,1.0,1.0,True,0.0026086185,True,0.13489857,True
+pericytes,ZNF516,1.0,1.0,True,0.003945656,True,0.07524965,True
+pericytes,MXRA7,1.0,1.0,True,0.017039863,True,0.022843001,True
+pericytes,ZNF383,1.0,1.0,True,0.02052585,True,0.021741817,True
+pericytes,ENSG00000262911,1.0,1.0,True,0.0060762134,True,0.050996907,True
+pericytes,TRDMT1,1.0,1.0,True,0.085266724,True,0.0010249498,True
+pericytes,AIMP2,1.0,1.0,True,0.0010947672,True,0.25864634,True
+pericytes,NUF2,1.0,1.0,True,0.033808,True,0.018838355,True
+pericytes,NEGR1,1.0,1.0,True,0.10597093,True,0.0014365086,True
+pericytes,VIPR1,1.0,1.0,True,0.077641614,True,0.0076524443,True
+pericytes,PDE4D,1.0,1.0,True,0.050174426,True,0.043679487,True
+pericytes,PARS2,1.0,1.0,True,0.04202513,True,0.1335939,True
+pericytes,ABCD1,1.0,1.0,True,0.13776752,True,0.0147173805,True
+pericytes,SDC4,1.0,1.0,True,0.056947898,True,0.05690277,True
+pericytes,TSHZ2,1.0,1.0,True,0.04337297,True,0.055291824,True
+pericytes,EIF5A2,1.0,1.0,True,0.16294773,True,0.05364282,True
+pericytes,SLC1A4,1.0,1.0,True,0.098416574,True,0.021735428,True
+pericytes,NFIL3,1.0,1.0,True,0.08869583,True,0.026810326,True
+pericytes,HAND2-AS1,1.0,1.0,True,0.17242123,True,0.022147821,True
+pericytes,PLA2G15,0.8461538461538461,1.0,True,0.05114757,True,0.05365623,True
+pericytes,GALT,1.0,1.0,True,0.020692457,True,0.02014308,True
+pericytes,PPIL3,0.9230769230769231,1.0,True,0.016191786,True,0.26373917,True
+pericytes,PIGV,1.0,1.0,True,0.10133567,True,0.00644557,True
+pericytes,ADORA2B,1.0,1.0,True,0.0019797585,True,0.30245498,True

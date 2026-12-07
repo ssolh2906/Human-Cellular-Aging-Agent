@@ -1,0 +1,728 @@
+symbol,direction,category,n_cell_types_all_donors,cell_types_all_donors,n_cell_types_healthy_only,cell_types_healthy_only,n_cell_types_robust,cell_types_robust,holds_on_healthy,shared_robust,cell_types_stable_LOO_noDCM_noDiabetes,mean_log2FC_all,min_p_all,min_padj_all,symbol_is_ensembl
+STX16,down,,5,cardiomyocytes;endothelial cells;fibroblasts;macrophages;smooth muscle cells,2,endothelial cells;macrophages,2,endothelial cells;macrophages,True,True,endothelial cells;macrophages,-0.6554909706115722,0.008955925703048706,0.9141270843178142,False
+NFIL3,up,,3,cardiomyocytes;fibroblasts;pericytes,2,fibroblasts;pericytes,2,fibroblasts;pericytes,True,True,fibroblasts;pericytes,0.9699907302856445,0.011794102378189564,0.9981726582924684,False
+XKR9,down,,3,endocardial cells;endothelial cells;macrophages,2,endocardial cells;macrophages,2,endocardial cells;macrophages,True,True,endocardial cells;macrophages,-1.1272857189178467,0.010964318178594112,0.9983754516286449,False
+ENSG00000276910,down,,2,endocardial cells;neurons,4,endocardial cells;fibroblasts;macrophages;neurons,2,endocardial cells;neurons,True,True,endocardial cells;neurons,-0.9871108531951904,0.008008033037185669,0.9643161215532421,True
+MXRA7,up,,2,cardiomyocytes;pericytes,3,cardiomyocytes;fibroblasts;pericytes,2,cardiomyocytes;pericytes,True,True,cardiomyocytes;pericytes,0.7547845840454102,0.0025495702866464853,0.9981726582924684,False
+CADM2,down,,2,cardiomyocytes;endothelial cells,3,cardiomyocytes;endothelial cells;macrophages,2,cardiomyocytes;endothelial cells,True,True,cardiomyocytes;endothelial cells,-1.6236008405685425,0.001389098702929914,0.9983754516286449,False
+ATE1-AS1,down,,2,endothelial cells;fibroblasts,3,endothelial cells;fibroblasts;macrophages,2,endothelial cells;fibroblasts,True,True,endothelial cells;fibroblasts,-0.7817339897155762,0.007141626439988613,0.9855318093323149,False
+PLA2G15,up,,2,cardiomyocytes;pericytes,2,cardiomyocytes;pericytes,2,cardiomyocytes;pericytes,True,True,cardiomyocytes;pericytes,0.8537051677703857,0.006561195477843285,0.9981726582924684,False
+CKAP2,down,,2,cardiomyocytes;fibroblasts,2,cardiomyocytes;fibroblasts,2,cardiomyocytes;fibroblasts,True,True,cardiomyocytes;fibroblasts,-0.6994118690490723,0.006663518492132425,0.9996934857725808,False
+NLRX1,down,,2,cardiomyocytes;fibroblasts,2,cardiomyocytes;fibroblasts,2,cardiomyocytes;fibroblasts,True,True,cardiomyocytes;fibroblasts,-0.5256564617156982,0.035955917090177536,0.9996934857725808,False
+CARMN,down,,2,endocardial cells;fibroblasts,2,endocardial cells;fibroblasts,2,endocardial cells;fibroblasts,True,True,endocardial cells;fibroblasts,-0.944788932800293,0.009966973215341568,0.9996934857725808,False
+CP,up,,2,endothelial cells;fibroblasts,2,endothelial cells;fibroblasts,2,endothelial cells;fibroblasts,True,True,endothelial cells;fibroblasts,1.3538689613342285,0.022901782765984535,0.9983754516286449,False
+POFUT1,down,,2,endothelial cells;fibroblasts,2,endothelial cells;fibroblasts,2,endothelial cells;fibroblasts,True,True,endothelial cells;fibroblasts,-0.5603339672088623,0.014903969131410122,0.9983754516286449,False
+CCDC85B,down,,2,fibroblasts;macrophages,2,fibroblasts;macrophages,2,fibroblasts;macrophages,True,True,fibroblasts;macrophages,-1.0389283895492554,4.200571129331365e-05,0.18485313349810895,False
+RANBP17,down,,4,endocardial cells;endothelial cells;fibroblasts;mast cells,2,fibroblasts;macrophages,1,fibroblasts,True,False,fibroblasts,-1.0739079713821411,0.00757755059748888,0.9912153855583371,False
+FAM107B,up,,4,NK cells;endocardial cells;endothelial cells;fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.8188681602478027,0.0026232455857098103,0.9482482024707468,False
+TMEM71,up,,4,NK cells;endocardial cells;fibroblasts;macrophages,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,0.7254200577735901,0.004326216876506805,0.9482482024707468,False
+EYA4,up,,4,endocardial cells;fibroblasts;macrophages;pericytes,1,pericytes,1,pericytes,True,False,pericytes,1.233518809080124,0.0029511956963688135,0.9981726582924684,False
+EXOC3,up,,3,NK cells;endocardial cells;endothelial cells,2,endocardial cells;pericytes,1,endocardial cells,True,False,endocardial cells,0.8663608233133951,0.0009795796358957887,0.9482482024707468,False
+NDRG1,up,,3,endothelial cells;fibroblasts;smooth muscle cells,2,fibroblasts;macrophages,1,fibroblasts,True,False,fibroblasts,0.8834611574808756,0.007536803372204304,0.9141270843178142,False
+RHOQ,up,,3,NK cells;fibroblasts;pericytes,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.8535170555114746,0.0061144097708165646,0.9482482024707468,False
+JUND,up,stress,3,cardiomyocytes;endothelial cells;pericytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.8353451093037924,0.004148805048316717,0.9981726582924684,False
+ANKRD20A1,down,,3,cardiomyocytes;endocardial cells;endothelial cells,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-1.213606874148051,0.0077303070574998856,0.9983754516286449,False
+CCDC144A,down,,3,cardiomyocytes;endothelial cells;fibroblasts,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-1.6923071543375652,0.0031046541407704353,0.9534935919694941,False
+GMFG,up,,3,cardiomyocytes;endocardial cells;fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.6217352946599325,0.0024766232818365097,0.9534935919694941,False
+TSNAX-DISC1,down,,3,endothelial cells;macrophages;mast cells,1,macrophages,1,macrophages,True,False,macrophages,-0.964674154917399,0.0009962072363123298,0.9912153855583371,False
+HIPK1,up,,3,endothelial cells;lymphatic cells;neurons,1,neurons,1,neurons,True,False,neurons,0.971525510152181,0.014676084741950035,0.9643161215532421,False
+MED25,up,,3,lymphatic cells;macrophages;pericytes,1,pericytes,1,pericytes,True,False,pericytes,0.8734066486358643,0.0022925976663827896,0.986910180572991,False
+EMILIN2,up,,2,endocardial cells;pericytes,3,fibroblasts;macrophages;pericytes,1,pericytes,True,False,pericytes,1.1758150458335876,0.008673145435750484,0.9981726582924684,False
+IRS2,up,,2,cardiomyocytes;endocardial cells,2,endocardial cells;endothelial cells,1,endocardial cells,True,False,endocardial cells,0.9813601970672607,0.015334813855588436,0.999893606636829,False
+FOSL2,up,stress,2,cardiomyocytes;pericytes,2,fibroblasts;pericytes,1,pericytes,True,False,pericytes,0.818943977355957,0.0015273598255589604,0.9981726582924684,False
+ZNF688,down,,2,endothelial cells;pericytes,2,endothelial cells;fibroblasts,1,endothelial cells,True,False,endothelial cells,-0.8190904855728149,0.0017152961809188128,0.9981726582924684,False
+SLC1A5,down,,2,endothelial cells;macrophages,2,fibroblasts;macrophages,1,macrophages,True,False,macrophages,-0.7500014305114746,0.02306106872856617,0.9983754516286449,False
+NIT1,down,,2,NK cells;cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-0.710310697555542,0.012844143435359001,0.9482482024707468,False
+POFUT2,up,,2,T cells;macrophages,1,macrophages,1,macrophages,True,False,macrophages,1.3905361890792847,0.006050829775631428,0.9986253880143258,False
+MYO15B,down,,2,T cells;cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-1.4590003490447998,0.02448674663901329,0.999357161732355,False
+LPCAT2,up,,2,cardiomyocytes;fibroblasts,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.8180153369903564,0.002020705258473754,0.9995584647986107,False
+ENSG00000276879,up,,2,cardiomyocytes;pericytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.759101152420044,0.004189874976873398,0.9981726582924684,True
+ECE1,up,,2,cardiomyocytes;neurons,1,neurons,1,neurons,True,False,neurons,0.7257134914398193,0.00477232551202178,0.9643161215532421,False
+SIRT1,up,,2,cardiomyocytes;pericytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.5337506532669067,0.016857905313372612,0.9981726582924684,False
+RABL6,up,,2,cardiomyocytes;endothelial cells,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.5445866584777832,0.0173712857067585,0.9983754516286449,False
+TAX1BP3,up,,2,cardiomyocytes;pericytes,1,pericytes,1,pericytes,True,False,pericytes,1.0428227186203003,0.0014709144597873092,0.9981726582924684,False
+SDC4,up,,2,cardiomyocytes;pericytes,1,pericytes,1,pericytes,True,False,pericytes,0.9432690143585205,0.021953849121928215,0.9981726582924684,False
+OGN,down,,2,cardiomyocytes;fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.7371013164520264,0.03945107012987137,0.9996934857725808,False
+GNA12,up,,2,endocardial cells;fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.5843567848205566,0.00046328091411851346,0.8034040585262119,False
+GRK4,down,,2,endocardial cells;macrophages,1,macrophages,1,macrophages,True,False,macrophages,-0.6390774250030518,0.018783211708068848,0.9986253880143258,False
+GCH1,up,,2,endothelial cells;fibroblasts,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,1.1562649011611938,0.006029326934367418,0.9983754516286449,False
+ARAP2,up,,2,endothelial cells;pericytes,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,1.3615602254867554,0.0143441678956151,0.9981726582924684,False
+PABPC4L,down,,2,endothelial cells;fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.8076610565185547,0.004200101364403963,0.9534935919694941,False
+C8orf33,down,,2,endothelial cells;neurons,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,-0.878911018371582,0.017551984637975693,0.9643161215532421,False
+CCDC8,down,,2,fibroblasts;smooth muscle cells,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-1.1148074865341187,0.001996952574700117,0.9393016107740073,False
+RHBDD2,down,,2,fibroblasts;neurons,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.8358259201049805,0.019535664469003677,0.9643161215532421,False
+ELL2,up,,2,fibroblasts;pericytes,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,1.068624496459961,0.033332206308841705,0.9981726582924684,False
+GTF2A2,down,,2,lymphatic cells;neurons,1,neurons,1,neurons,True,False,,-0.7578201293945312,0.012046664953231812,0.9643161215532421,False
+PPP2R3C,down,,2,lymphatic cells;neurons,1,neurons,1,neurons,True,False,neurons,-0.8011875152587891,0.03936636075377464,0.9643161215532421,False
+TCP11L2,up,proteostasis/chaperone,2,macrophages;smooth muscle cells,1,macrophages,1,macrophages,True,False,macrophages,1.016144037246704,0.005617186892777681,0.9166818019501599,False
+NUF2,up,,2,macrophages;pericytes,1,pericytes,1,pericytes,True,False,pericytes,1.3528286218643188,0.023951338604092598,0.9981726582924684,False
+CNNM4,up,,2,macrophages;pericytes,1,macrophages,1,macrophages,True,False,macrophages,1.1572260856628418,0.01037104893475771,0.9981726582924684,False
+CTDSP1,down,,2,mast cells;neurons,1,neurons,1,neurons,True,False,neurons,-1.234508991241455,0.009868890047073364,0.9643161215532421,False
+MIEN1,down,,2,mast cells;neurons,1,neurons,1,neurons,True,False,neurons,-1.9148962497711182,0.027347693219780922,0.9643161215532421,False
+ZFHX4,up,,2,neurons;pericytes,1,neurons,1,neurons,True,False,neurons,1.4454712867736816,0.00590352900326252,0.9643161215532421,False
+KCTD20,up,,2,neurons;pericytes,1,neurons,1,neurons,True,False,neurons,0.9074854850769043,0.01573086902499199,0.9643161215532421,False
+PDE4D,up,,2,neurons;pericytes,1,pericytes,1,pericytes,True,False,pericytes,0.7809081077575684,0.024907317012548447,0.9643161215532421,False
+PLA2G4C,up,,2,pericytes;smooth muscle cells,1,pericytes,1,pericytes,True,False,pericytes,0.7341282367706299,0.0037133917212486267,0.9393016107740073,False
+ADORA2B,down,,2,pericytes;smooth muscle cells,1,pericytes,1,pericytes,True,False,pericytes,-1.7918866872787476,0.0029954472556710243,0.8675671094496336,False
+ZNF324,down,,1,endothelial cells,4,cardiomyocytes;endothelial cells;fibroblasts;macrophages,1,endothelial cells,True,False,endothelial cells,-0.9846575260162354,0.0041306898929178715,0.9983754516286449,False
+TEF,down,,1,macrophages,3,endocardial cells;fibroblasts;macrophages,1,macrophages,True,False,macrophages,-1.0061837434768677,0.029718415811657906,0.9986253880143258,False
+ETFB,up,metabolism/OXPHOS,1,fibroblasts,3,fibroblasts;macrophages;pericytes,1,fibroblasts,True,False,fibroblasts,0.721933126449585,0.0103127621114254,0.9996934857725808,False
+POGK,down,,1,pericytes,3,fibroblasts;neurons;pericytes,1,pericytes,True,False,pericytes,-0.6158246994018555,0.009550999850034714,0.9981726582924684,False
+ARNTL,up,,1,cardiomyocytes,2,cardiomyocytes;macrophages,1,cardiomyocytes,True,False,cardiomyocytes,0.9518904685974121,0.01624244637787342,0.9999973177909851,False
+S100A13,up,,1,macrophages,2,cardiomyocytes;macrophages,1,macrophages,True,False,macrophages,0.6857857704162598,0.048432450741529465,0.9986253880143258,False
+ABCA6,up,,1,endocardial cells,2,endocardial cells;pericytes,1,endocardial cells,True,False,endocardial cells,1.1216273307800293,0.02051769383251667,0.999893606636829,False
+LGR4,up,,1,endocardial cells,2,endocardial cells;fibroblasts,1,endocardial cells,True,False,endocardial cells,0.632624626159668,0.02834806963801384,0.999893606636829,False
+MXRA8,down,,1,neurons,2,endocardial cells;neurons,1,neurons,True,False,neurons,-0.962714672088623,0.00602257065474987,0.9643161215532421,False
+CHTF18,down,,1,fibroblasts,2,endocardial cells;fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5817065238952637,0.020333964377641678,0.9996934857725808,False
+GPR108,down,,1,endothelial cells,2,endothelial cells;pericytes,1,endothelial cells,True,False,endothelial cells,-0.6535568237304688,0.004937206394970417,0.9983754516286449,False
+ARID5A,up,,1,endothelial cells,2,endothelial cells;fibroblasts,1,endothelial cells,True,False,endothelial cells,1.016613483428955,0.010482014156877995,0.9983754516286449,False
+ENSG00000282928,down,,1,endothelial cells,2,endothelial cells;macrophages,1,endothelial cells,True,False,endothelial cells,-1.1017533540725708,0.013503517024219036,0.9983754516286449,True
+ENSG00000275571,down,,1,endothelial cells,2,endothelial cells;fibroblasts,1,endothelial cells,True,False,endothelial cells,-0.7201942205429077,0.022330911830067635,0.9983754516286449,True
+GLI4,up,,1,endothelial cells,2,endothelial cells;macrophages,1,endothelial cells,True,False,endothelial cells,0.968778133392334,0.030749963596463203,0.9983754516286449,False
+FMO2,down,,1,endothelial cells,2,endothelial cells;fibroblasts,1,endothelial cells,True,False,endothelial cells,-0.9535675048828125,0.03740224987268448,0.9983754516286449,False
+SPECC1L,down,,1,fibroblasts,2,fibroblasts;macrophages,1,fibroblasts,True,False,fibroblasts,-0.7554583549499512,0.004289095755666494,0.9534935919694941,False
+TSHZ2,up,,1,pericytes,2,fibroblasts;pericytes,1,pericytes,True,False,pericytes,0.8184995651245117,0.03871230408549309,0.9981726582924684,False
+MT-ND5,down,metabolism/OXPHOS,1,neurons,2,fibroblasts;neurons,1,neurons,True,False,neurons,-0.8566064834594727,0.02900652214884758,0.9643161215532421,False
+MPHOSPH10,down,,1,macrophages,2,macrophages;pericytes,1,macrophages,True,False,macrophages,-0.54547119140625,0.013582765124738216,0.9986253880143258,False
+PEBP4,up,,1,macrophages,2,macrophages;pericytes,1,macrophages,True,False,macrophages,0.8980264663696289,0.0210682712495327,0.9986253880143258,False
+ABHD11,down,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-0.7294156551361084,0.0002126408217009157,0.9999973177909851,False
+RAB1A,up,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.5053391456604004,0.0010856749722734094,0.9999973177909851,False
+COPE,up,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.6519448757171631,0.0018701259978115559,0.9999973177909851,False
+ZNF74,down,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-0.5544681549072266,0.002405850449576974,0.9999973177909851,False
+BBC3,up,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.7401528358459473,0.0035781983751803637,0.9999973177909851,False
+AC233296.1,up,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.7361066341400146,0.005669238045811653,0.9999973177909851,False
+SRRD,up,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.6269259452819824,0.006051263306289911,0.9999973177909851,False
+TTC16,down,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-0.6681307554244995,0.008217871189117432,0.9999973177909851,False
+MTAP,down,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-0.8282508850097656,0.008812831714749336,0.9999973177909851,False
+POLD1,down,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-0.6143102645874023,0.011788588017225266,0.9999973177909851,False
+ZNF738,down,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-0.5183110237121582,0.013343524187803268,0.9999973177909851,False
+CCDC85A,down,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-1.3786554336547852,0.013650939799845219,0.9999973177909851,False
+EFNB1,down,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-0.6428025960922241,0.01447062287479639,0.9999973177909851,False
+ELMO1,up,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.544273853302002,0.019192324951291084,0.9999973177909851,False
+GRB10,up,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.6069016456604004,0.02037847600877285,0.9999973177909851,False
+NCAM2,up,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.7965743541717529,0.02086803875863552,0.9999973177909851,False
+RRAS,up,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.6696594953536987,0.024269379675388336,0.9999973177909851,False
+TNFAIP2,down,inflammation/SASP,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-0.5437347888946533,0.026841681450605392,0.9999973177909851,False
+LINC00907,up,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,0.5103492736816406,0.026853958144783974,0.9999973177909851,False
+AAAS,down,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-0.5026788711547852,0.03390548750758171,0.9999973177909851,False
+UCP3,down,,1,cardiomyocytes,1,cardiomyocytes,1,cardiomyocytes,True,False,cardiomyocytes,-0.6807042360305786,0.03440285101532936,0.9999973177909851,False
+SNAI2,down,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,-1.7452720403671265,0.0019458214519545436,0.999893606636829,False
+SRI,down,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,-0.7525167465209961,0.004651506431400776,0.999893606636829,False
+GNA14,up,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,0.5544767379760742,0.005107271019369364,0.999893606636829,False
+PTH2R,down,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,-0.9901862144470215,0.010595965199172497,0.999893606636829,False
+PCSK5,down,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,-0.825042724609375,0.012418747879564762,0.999893606636829,False
+ITGB6,down,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,-1.2787679433822632,0.013402482494711876,0.999893606636829,False
+WWTR1,up,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,0.7976093292236328,0.01383114978671074,0.999893606636829,False
+TADA1,down,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,-0.7833819389343262,0.01626819744706154,0.999893606636829,False
+ANKDD1B,down,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,-0.804893970489502,0.019959527999162674,0.999893606636829,False
+PANK1,down,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,-1.0926086902618408,0.023504050448536873,0.999893606636829,False
+ZNF354B,down,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,-0.5355801582336426,0.02859799563884735,0.999893606636829,False
+STYX,down,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,-0.5710220336914062,0.0302681103348732,0.999893606636829,False
+RNF123,down,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,-0.5996119976043701,0.03946353495121002,0.999893606636829,False
+A2M-AS1,down,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,-1.015950322151184,0.04024287313222885,0.999893606636829,False
+ZNF385C,down,,1,endocardial cells,1,endocardial cells,1,endocardial cells,True,False,endocardial cells,-0.9110485315322876,0.04856157675385475,0.999893606636829,False
+CASS4,down,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,-1.2548329830169678,0.0010947773698717356,0.9983754516286449,False
+RYR3,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,1.8360991477966309,0.0011440441012382507,0.9983754516286449,False
+TMEM101,down,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,-1.1263682842254639,0.002182170283049345,0.9983754516286449,False
+ALAD,down,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,-0.6404159069061279,0.002491211984306574,0.9983754516286449,False
+ZDHHC2,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,0.8719217777252197,0.0027885688468813896,0.9983754516286449,False
+TAF1B,down,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,-0.5566778182983398,0.004664231091737747,0.9983754516286449,False
+FAM149A,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,0.9427293539047241,0.004704693332314491,0.9983754516286449,False
+MYO5A,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,0.9779095649719238,0.012038316577672958,0.9983754516286449,False
+PDGFD,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,0.7295713424682617,0.012165915220975876,0.9983754516286449,False
+ATIC,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,1.007117748260498,0.013872433453798294,0.9983754516286449,False
+FOXP2,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,1.1981894969940186,0.016054734587669373,0.9983754516286449,False
+ENSG00000275031,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,1.124771237373352,0.022548895329236984,0.9983754516286449,True
+FEZ1,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,1.1064962148666382,0.025778522714972496,0.9983754516286449,False
+ELOVL7,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,1.3826994895935059,0.026118766516447067,0.9983754516286449,False
+REC114,down,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,-0.5749917030334473,0.030248448252677917,0.9983754516286449,False
+STK32B,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,1.4599512815475464,0.030634714290499687,0.9983754516286449,False
+SH3D21,down,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,-1.072310447692871,0.03130478039383888,0.9983754516286449,False
+TRPS1,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,0.7504453659057617,0.03282596543431282,0.9983754516286449,False
+IFIT5,down,inflammation/SASP,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,-0.5881748199462891,0.03675068914890289,0.9983754516286449,False
+NPR3,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,2.0239665508270264,0.040240149945020676,0.9983754516286449,False
+DIRAS1,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,0.9478851556777954,0.04088887199759483,0.9983754516286449,False
+PDLIM3,up,,1,endothelial cells,1,endothelial cells,1,endothelial cells,True,False,endothelial cells,0.7009267807006836,0.04578600823879242,0.9983754516286449,False
+PTOV1-AS1,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5734364986419678,8.133093842843664e-07,0.010737310491322205,False
+PSAT1,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-1.2167158126831055,0.00011023264960385859,0.3638228600175353,False
+FBXO31,up,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.5496125221252441,0.00015223730588331819,0.40196738245431335,False
+PYCR1,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-1.4931634664535522,0.00043694116175174713,0.8034040585262119,False
+MYCBP2-AS1,up,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.8816463947296143,0.0004868377873208374,0.8034040585262119,False
+SYNC,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.6713626384735107,0.0007225341396406293,0.8148346349545237,False
+ARF3,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.8924839496612549,0.0008034054189920425,0.8148346349545237,False
+ZNF793,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5586509704589844,0.0009793131612241268,0.8148346349545237,False
+TEX22,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.8077759742736816,0.0010312695521861315,0.8148346349545237,False
+MEIS1,up,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.6924748420715332,0.001367578050121665,0.8911272946279496,False
+GPC5,up,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,1.160797119140625,0.0013709664344787598,0.8911272946279496,False
+PVR,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.6996173858642578,0.0019133618334308267,0.9534935919694941,False
+AMZ1,up,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.7760543823242188,0.0021182710770517588,0.9534935919694941,False
+ZNF454,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.7404007911682129,0.003407934447750449,0.9534935919694941,False
+TKT,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.6201291084289551,0.003611915512010455,0.9534935919694941,False
+HEBP1,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5719366073608398,0.004698425997048616,0.9534935919694941,False
+DPT,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.9788603782653809,0.0053910622373223305,0.9534935919694941,False
+GPC1,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.7357256412506104,0.005990390200167894,0.9534935919694941,False
+CERCAM,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5831646919250488,0.006103964522480965,0.9534935919694941,False
+SIGMAR1,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.7404513359069824,0.006709940731525421,0.9820692114388714,False
+PPM1N,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.7727984189987183,0.008573460392653942,0.9995584647986107,False
+SDSL,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-1.090403437614441,0.008692381903529167,0.9995584647986107,False
+CRTAP,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5086007118225098,0.008946754038333893,0.9995584647986107,False
+XYLB,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5219364166259766,0.00969121977686882,0.9995584647986107,False
+DOLPP1,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5688899755477905,0.01052812859416008,0.9996934857725808,False
+NELL2,up,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.9296202659606934,0.011025749146938324,0.9996934857725808,False
+NT5DC2,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.6580023765563965,0.011254031211137772,0.9996934857725808,False
+ENSG00000236560,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.655754804611206,0.011681966483592987,0.9996934857725808,True
+SMIM7,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-1.1401511430740356,0.012147231958806515,0.9996934857725808,False
+SMAD3,up,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.7572174072265625,0.0138831352815032,0.9996934857725808,False
+SMARCE1,up,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.5140762329101562,0.015415506437420845,0.9996934857725808,False
+ENSG00000284838,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.9653115272521973,0.01835540495812893,0.9996934857725808,True
+ZNF576,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.7124340534210205,0.02230275422334671,0.9996934857725808,False
+LRRC7,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.6439716815948486,0.02462446130812168,0.9996934857725808,False
+KDM7A,up,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.6273999214172363,0.025690611451864243,0.9996934857725808,False
+ELOVL6,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5428271293640137,0.026728712022304535,0.9996934857725808,False
+MIR646HG,up,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,1.4674201011657715,0.030986575409770012,0.9996934857725808,False
+P4HA2-AS1,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.7937633991241455,0.03249044343829155,0.9996934857725808,False
+GAP43,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.9859132766723633,0.03304508700966835,0.9996934857725808,False
+CDKN2B,up,senescence,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.757072925567627,0.03330652788281441,0.9996934857725808,False
+STOML1,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5792081356048584,0.033950626850128174,0.9996934857725808,False
+ENSG00000230293,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.6456303596496582,0.034826796501874924,0.9996934857725808,True
+EIF4EBP1,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.696915864944458,0.03502795845270157,0.9996934857725808,False
+CBLB,up,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,0.8117284774780273,0.03503607213497162,0.9996934857725808,False
+FBXL13,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5770201683044434,0.03585386276245117,0.9996934857725808,False
+AFF3,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.7335214614868164,0.03771976754069328,0.9996934857725808,False
+ENSG00000263163,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.6483783721923828,0.037893570959568024,0.9996934857725808,True
+CCDC158,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5390632152557373,0.038713205605745316,0.9996934857725808,False
+CTSS,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5048460960388184,0.042613010853528976,0.9996934857725808,False
+SC5D,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.7006180286407471,0.04445056617259979,0.9996934857725808,False
+CNPY4,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5857720375061035,0.04653896018862724,0.9996934857725808,False
+ICMT,down,,1,fibroblasts,1,fibroblasts,1,fibroblasts,True,False,fibroblasts,-0.5670773983001709,0.046712279319763184,0.9996934857725808,False
+ZNF415,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-1.0629761219024658,0.001142430235631764,0.9986253880143258,False
+CBX8,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.9059171676635742,0.0012845949968323112,0.9986253880143258,False
+GAL3ST4,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-1.291187047958374,0.00177486939355731,0.9986253880143258,False
+ENSG00000278550,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.6250247955322266,0.0022472029086202383,0.9986253880143258,True
+ADAP1,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.7158432006835938,0.0026332696434110403,0.9986253880143258,False
+ITPRIP,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-0.9205150604248047,0.002668301574885845,0.9986253880143258,False
+ZBTB18,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.5457730293273926,0.004095420241355896,0.9986253880143258,False
+CA2,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-0.8342758417129517,0.005228341091424227,0.9986253880143258,False
+SMIM3,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-0.764132022857666,0.005314629524946213,0.9986253880143258,False
+UBE2D4,up,proteostasis/chaperone,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.5405747890472412,0.005600477568805218,0.9986253880143258,False
+PEF1,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.7188434600830078,0.00649783993139863,0.9986253880143258,False
+LINC00926,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.8980109691619873,0.00658585038036108,0.9986253880143258,False
+TRIM68,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-0.7446556091308594,0.007752318866550922,0.9986253880143258,False
+SPEG,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,1.5282541513442993,0.009974751621484756,0.9986253880143258,False
+RNF122,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-0.6048233509063721,0.010788023471832275,0.9986253880143258,False
+ENDOV,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-0.5161685943603516,0.010794895701110363,0.9986253880143258,False
+SRR,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-0.5875744819641113,0.012795877642929554,0.9986253880143258,False
+S100Z,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-1.1291313171386719,0.014009691774845123,0.9986253880143258,False
+PTPN3,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,1.0839487314224243,0.014969317242503166,0.9986253880143258,False
+PPP1R26-AS1,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-0.8197591304779053,0.01905403472483158,0.9986253880143258,False
+SPINT1,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-0.8829026222229004,0.02082393877208233,0.9986253880143258,False
+USP54,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.6035289764404297,0.02190643548965454,0.9986253880143258,False
+APBB2,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.7313480377197266,0.023051947355270386,0.9986253880143258,False
+ABLIM2,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.8079543113708496,0.030869582667946815,0.9986253880143258,False
+DND1,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.5910080671310425,0.03192948177456856,0.9986253880143258,False
+SWI5,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.5531797409057617,0.03835218399763107,0.9986253880143258,False
+MID1,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.656775712966919,0.03918561339378357,0.9986253880143258,False
+STAMBPL1,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-0.6204628944396973,0.0422869473695755,0.9986253880143258,False
+SYS1-DBNDD2,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.6988189220428467,0.04299508035182953,0.9986253880143258,False
+STK33,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,1.3443015813827515,0.04336360841989517,0.9986253880143258,False
+PPP1R3C,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,0.9377654790878296,0.04561401903629303,0.9986253880143258,False
+ENSG00000236873,down,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,-0.7965226173400879,0.04761653393507004,0.9986253880143258,True
+LMOD2,up,,1,macrophages,1,macrophages,1,macrophages,True,False,macrophages,1.070235252380371,0.04902525246143341,0.9986253880143258,False
+KAT8,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-1.4954423904418945,0.001323116128332913,0.9643161215532421,False
+PCM1,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,0.7421131134033203,0.0016769840149208903,0.9643161215532421,False
+RBM25,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.6673955917358398,0.0019838844891637564,0.9643161215532421,False
+RPRD2,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,0.8688263893127441,0.002435392001643777,0.9643161215532421,False
+TET2,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,1.0652551651000977,0.0029485321138054132,0.9643161215532421,False
+ARL6IP4,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.7158241271972656,0.003151393262669444,0.9643161215532421,False
+FLNA,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.8951907157897949,0.003222671803086996,0.9643161215532421,False
+PSMD7,down,proteostasis/chaperone,1,neurons,1,neurons,1,neurons,True,False,neurons,-1.4459748268127441,0.0034818267449736595,0.9643161215532421,False
+TTC19,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,0.9455718994140625,0.0034899532329291105,0.9643161215532421,False
+VWA1,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-1.440913200378418,0.0059220558032393456,0.9643161215532421,False
+ENSG00000206281,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-1.1245121955871582,0.006453339476138353,0.9643161215532421,True
+MPP7,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,1.534883975982666,0.008956053294241428,0.9643161215532421,False
+HDAC3,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.8701968193054199,0.009100339375436306,0.9643161215532421,False
+PIN4,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-1.3623147010803223,0.009717287495732307,0.9643161215532421,False
+SCAF11,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,0.7166781425476074,0.01187299843877554,0.9643161215532421,False
+CDH6,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-1.7299880981445312,0.012280232273042202,0.9643161215532421,False
+MTMR3,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,0.5501747131347656,0.012641815468668938,0.9643161215532421,False
+DLGAP1-AS1,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,1.3214068412780762,0.01271813828498125,0.9643161215532421,False
+BMS1P14,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,1.3552160263061523,0.013602345250546932,0.9643161215532421,False
+MTX2,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,1.0189967155456543,0.014053459279239178,0.9643161215532421,False
+C1QTNF3-AMACR,up,inflammation/SASP,1,neurons,1,neurons,1,neurons,True,False,neurons,1.4233198165893555,0.016001466661691666,0.9643161215532421,False
+YWHAG,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-1.3283782005310059,0.01746804267168045,0.9643161215532421,False
+PHF21A,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,0.8510546684265137,0.01896912418305874,0.9643161215532421,False
+ANKS1B,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.8339362144470215,0.020084016025066376,0.9643161215532421,False
+IWS1,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,0.8739967346191406,0.02233244478702545,0.9643161215532421,False
+AIG1,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.5887308120727539,0.02233560010790825,0.9643161215532421,False
+FBLN2,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.8087625503540039,0.022742345929145813,0.9643161215532421,False
+ACTR1B,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-1.0502738952636719,0.024767054244875908,0.9643161215532421,False
+WWP1,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,0.8074021339416504,0.02944997511804104,0.9643161215532421,False
+SCAI,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,0.5596928596496582,0.029735606163740158,0.9643161215532421,False
+GFRA2,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-2.5448319911956787,0.03214169666171074,0.9643161215532421,False
+SON,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.5682859420776367,0.03269047662615776,0.9643161215532421,False
+ZDHHC17,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,1.1300382614135742,0.03501472249627113,0.9643161215532421,False
+SMYD3,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,0.7305116653442383,0.035747185349464417,0.9643161215532421,False
+ATF3,down,stress,1,neurons,1,neurons,1,neurons,True,False,neurons,-2.7622885704040527,0.03624267503619194,0.9643161215532421,False
+NPTN,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.7718510627746582,0.03689415007829666,0.9643161215532421,False
+GALNT7,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.9582052230834961,0.03697185218334198,0.9643161215532421,False
+AP4E1,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,0.9961743354797363,0.038589511066675186,0.9643161215532421,False
+SPPL2A,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-1.133535385131836,0.03942490741610527,0.9643161215532421,False
+TMEM245,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,1.1872363090515137,0.03985423222184181,0.9643161215532421,False
+HECA,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.9574298858642578,0.04160841181874275,0.9643161215532421,False
+ENSG00000285049,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.842137336730957,0.04241164028644562,0.9643161215532421,True
+CREB1,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.6605362892150879,0.04480975493788719,0.9643161215532421,False
+TTBK2,up,,1,neurons,1,neurons,1,neurons,True,False,neurons,0.8604488372802734,0.04610876366496086,0.9643161215532421,False
+GFRA3,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-0.7753844261169434,0.04638100042939186,0.9643161215532421,False
+LAMTOR2,down,,1,neurons,1,neurons,1,neurons,True,False,neurons,-2.7492058277130127,0.04669670760631561,0.9643161215532421,False
+DRG1,down,,1,neurons,1,neurons,1,neurons,True,False,,-0.7438783645629883,0.04801955446600914,0.9643161215532421,False
+CDK12,down,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,-0.5563931465148926,0.00030694299493916333,0.9981726582924684,False
+PIGP,down,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,-0.6568460464477539,0.0009435948450118303,0.9981726582924684,False
+GAS2,down,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,-1.2348613739013672,0.002479175105690956,0.9981726582924684,False
+ALDH2,up,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,0.8459393978118896,0.0049277921207249165,0.9981726582924684,False
+ADAMTS15,up,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,1.8685221672058105,0.00618145102635026,0.9981726582924684,False
+FARSA,down,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,-0.507758617401123,0.009665008634328842,0.9981726582924684,False
+ZNF516,up,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,0.7458558082580566,0.010719754733145237,0.9981726582924684,False
+ZNF383,down,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,-0.7244119644165039,0.014491909183561802,0.9981726582924684,False
+ENSG00000262911,down,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,-1.4761874675750732,0.01641068048775196,0.9981726582924684,True
+TRDMT1,down,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,-0.6340723037719727,0.01651408150792122,0.9981726582924684,False
+AIMP2,down,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,-0.7467789649963379,0.022087600082159042,0.9981726582924684,False
+NEGR1,up,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,1.1565494537353516,0.023975776508450508,0.9981726582924684,False
+VIPR1,down,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,-0.9264864921569824,0.024730516597628593,0.9981726582924684,False
+PARS2,down,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,-1.229714035987854,0.027468010783195496,0.9981726582924684,False
+ABCD1,up,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,0.5493769645690918,0.0349334292113781,0.9981726582924684,False
+EIF5A2,up,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,1.3219199180603027,0.04029364511370659,0.9981726582924684,False
+SLC1A4,up,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,1.2280704975128174,0.040951553732156754,0.9981726582924684,False
+HAND2-AS1,up,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,1.384901762008667,0.0432647168636322,0.9981726582924684,False
+GALT,down,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,-0.8464126586914062,0.044702380895614624,0.9981726582924684,False
+PPIL3,down,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,-0.5508732795715332,0.04749063402414322,0.9981726582924684,False
+PIGV,down,,1,pericytes,1,pericytes,1,pericytes,True,False,pericytes,-1.1514794826507568,0.0480009987950325,0.9981726582924684,False
+CHSY1,up,,5,endocardial cells;endothelial cells;fibroblasts;pericytes;smooth muscle cells,0,,0,,False,False,,0.7607887268066407,0.004762404598295689,0.9393016107740073,False
+ZNF331,up,,4,cardiomyocytes;fibroblasts;neurons;pericytes,0,,0,,False,False,,1.142657995223999,0.015342419035732746,0.9643161215532421,False
+CCDC80,down,,4,endocardial cells;endothelial cells;fibroblasts;pericytes,0,,0,,False,False,,-1.0484498739242554,0.002980027114972472,0.9534935919694941,False
+IDH1,down,,4,lymphatic cells;macrophages;mast cells;neurons,0,,0,,False,False,,-1.4023735523223877,0.0006550037651322782,0.9643161215532421,False
+TGFBR3,up,,3,NK cells;endothelial cells;smooth muscle cells,1,fibroblasts,0,,False,False,,0.8480725288391113,0.0322427861392498,0.9393016107740073,False
+ENSG00000282853,up,,3,fibroblasts;macrophages;pericytes,1,endothelial cells,0,,False,False,,1.0807087421417236,0.028118615970015526,0.9981726582924684,True
+SOCS2,down,,3,fibroblasts;pericytes;smooth muscle cells,1,endothelial cells,0,,False,False,,-1.0456635157267253,0.005604288075119257,0.9141270843178142,False
+MMD,down,,3,NK cells;cardiomyocytes;neurons,0,,0,,False,False,,-1.641782283782959,0.011475238017737865,0.9482482024707468,False
+ZC3H6,up,,3,NK cells;mast cells;smooth muscle cells,0,,0,,False,False,,1.2897857030232747,0.0012023048475384712,0.6617572260042652,False
+UBE2K,up,proteostasis/chaperone,3,NK cells;mast cells;smooth muscle cells,0,,0,,False,False,,0.6897555987040201,0.015812508761882782,0.9393016107740073,False
+ZBTB49,up,,3,T cells;neurons;smooth muscle cells,0,,0,,False,False,,1.6881312529246013,0.00968359038233757,0.9141270843178142,False
+CTSZ,up,,3,T cells;pericytes;smooth muscle cells,0,,0,,False,False,,0.9026301701863607,0.020059995353221893,0.9393016107740073,False
+RNF185,up,,3,cardiomyocytes;neurons;smooth muscle cells,0,,0,,False,False,,0.7714282671610514,0.007502922788262367,0.9393016107740073,False
+ARHGEF28,up,,3,cardiomyocytes;fibroblasts;smooth muscle cells,0,,0,,False,False,,1.3196361064910889,0.012455868534743786,0.9393016107740073,False
+CRISPLD2,up,,3,cardiomyocytes;endocardial cells;pericytes,0,,0,,False,False,,1.2933545112609863,0.016541773453354836,0.9981726582924684,False
+RASSF5,up,,3,endocardial cells;mast cells;pericytes,0,,0,,False,False,,1.4075888792673747,0.020291797816753387,0.9912153855583371,False
+ZNF830,down,,3,endocardial cells;endothelial cells;pericytes,0,,0,,False,False,,-0.8736059665679932,0.02124936692416668,0.9981726582924684,False
+MYO7A,up,,3,endocardial cells;endothelial cells;fibroblasts,0,,0,,False,False,,0.8458953897158304,0.006451668217778206,0.9570216158551446,False
+PTCHD4,up,,3,endothelial cells;fibroblasts;lymphatic cells,0,,0,,False,False,,1.3922994136810303,0.008327352814376354,0.986910180572991,False
+FTL,down,,3,endothelial cells;fibroblasts;neurons,0,,0,,False,False,,-0.8324836095174154,0.020907877013087273,0.9643161215532421,False
+MIR34AHG,up,,3,fibroblasts;lymphatic cells;pericytes,0,,0,,False,False,,1.190494696299235,0.0017170605715364218,0.986910180572991,False
+NR4A2,up,stress,3,fibroblasts;neurons;pericytes,0,,0,,False,False,,2.5097408294677734,0.013654621317982674,0.9643161215532421,False
+AUP1,down,,3,mast cells;neurons;smooth muscle cells,0,,0,,False,False,,-1.0022342999776204,0.031686607748270035,0.9393016107740073,False
+ZNF511,down,,3,mast cells;neurons;smooth muscle cells,0,,0,,False,False,,-1.4258286158243816,0.028601935133337975,0.9393016107740073,False
+MAFK,up,,2,endothelial cells;smooth muscle cells,2,fibroblasts;macrophages,0,,False,False,,0.6577227115631104,0.017909472808241844,0.9393016107740073,False
+YBX3,up,,2,pericytes;smooth muscle cells,2,fibroblasts;neurons,0,,False,False,,0.7596817016601562,0.014162407256662846,0.9393016107740073,False
+CLIP4,up,,2,NK cells;neurons,1,macrophages,0,,False,False,,1.0068871974945068,0.013336580246686935,0.9482482024707468,False
+PRKCA,up,,2,NK cells;lymphatic cells,1,endothelial cells,0,,False,False,,1.0280580520629883,0.029796535149216652,0.9482482024707468,False
+IFFO1,down,,2,T cells;smooth muscle cells,1,fibroblasts,0,,False,False,,-0.6497044563293457,0.017207102850079536,0.9393016107740073,False
+ARRDC3,up,,2,T cells;neurons,1,endothelial cells,0,,False,False,,2.275632381439209,0.03848247230052948,0.9643161215532421,False
+LITAF,up,,2,cardiomyocytes;pericytes,1,endocardial cells,0,,False,False,,1.3033854961395264,0.004090136848390102,0.9981726582924684,False
+PGRMC1,down,,2,cardiomyocytes;fibroblasts,1,neurons,0,,False,False,,-0.6166583299636841,0.010172366164624691,0.9996934857725808,False
+GAS2L1,down,,2,cardiomyocytes;fibroblasts,1,pericytes,0,,False,False,,-0.7292559146881104,0.030684245750308037,0.9996934857725808,False
+RBM47,up,,2,endocardial cells;fibroblasts,1,cardiomyocytes,0,,False,False,,0.6222164630889893,0.04342178255319595,0.9996934857725808,False
+ADAP2,down,,2,pericytes;smooth muscle cells,1,cardiomyocytes,0,,False,False,,-0.8736569881439209,0.01616421528160572,0.9393016107740073,False
+ENSG00000285023,up,,2,lymphatic cells;neurons,1,cardiomyocytes,0,,False,False,,2.020645499229431,0.02627730183303356,0.9643161215532421,True
+MB21D2,up,,2,endocardial cells;fibroblasts,1,endothelial cells,0,,False,False,,0.7696530818939209,0.016826817765831947,0.9996934857725808,False
+ZBED3,down,,2,endocardial cells;lymphatic cells,1,pericytes,0,,False,False,,-0.8125686645507812,0.008605851791799068,0.986910180572991,False
+DYNC2LI1,up,,2,endothelial cells;mast cells,1,neurons,0,,False,False,,0.8027408123016357,0.001314816065132618,0.9912153855583371,False
+RAB11FIP1,up,,2,macrophages;smooth muscle cells,1,endothelial cells,0,,False,False,,1.326033353805542,0.009940757416188717,0.9141270843178142,False
+ABCA8,up,,2,macrophages;neurons,1,pericytes,0,,False,False,,0.8688094615936279,0.030530203133821487,0.9643161215532421,False
+PLXNC1,up,,2,NK cells;mast cells,0,,0,,False,False,,1.2594730854034424,0.0006103008054196835,0.94458162272349,False
+EXD3,up,,2,NK cells;lymphatic cells,0,,0,,False,False,,1.0120203495025635,0.0015352115733548999,0.9482482024707468,False
+APTR,down,,2,NK cells;endocardial cells,0,,0,,False,False,,-0.9079309701919556,0.003805553773418069,0.9482482024707468,False
+NELFCD,down,,2,NK cells;smooth muscle cells,0,,0,,False,False,,-1.0845131874084473,0.011415759101510048,0.9393016107740073,False
+HERPUD1,down,proteostasis/chaperone,2,NK cells;endocardial cells,0,,0,,False,False,,-1.0712194442749023,0.015771394595503807,0.9482482024707468,False
+SNX5,down,,2,NK cells;mast cells,0,,0,,False,False,,-0.9297339916229248,0.016485299915075302,0.9482482024707468,False
+SRFBP1,down,,2,NK cells;lymphatic cells,0,,0,,False,False,,-0.6961603164672852,0.007184301037341356,0.9482482024707468,False
+NSUN2,up,,2,NK cells;smooth muscle cells,0,,0,,False,False,,0.9455077648162842,0.013910853303968906,0.9166818019501599,False
+PTPN11,down,,2,NK cells;T cells,0,,0,,False,False,,-0.9660525321960449,0.018648497760295868,0.9482482024707468,False
+ENG,down,,2,NK cells;lymphatic cells,0,,0,,False,False,,-0.7986624240875244,0.018890168517827988,0.9482482024707468,False
+UST,up,,2,NK cells;neurons,0,,0,,False,False,,0.7485475540161133,0.013250128366053104,0.9482482024707468,False
+CBX1,down,,2,NK cells;neurons,0,,0,,False,False,,-1.9682884216308594,0.006365291308611631,0.9482482024707468,False
+STX16-NPEPL1,down,,2,NK cells;fibroblasts,0,,0,,False,False,,-0.5696583986282349,0.025397805497050285,0.9482482024707468,False
+NOM1,up,,2,NK cells;T cells,0,,0,,False,False,,0.92490553855896,0.02262957952916622,0.9482482024707468,False
+TMEM30A,down,,2,NK cells;smooth muscle cells,0,,0,,False,False,,-1.2640008926391602,0.020789984613656998,0.9393016107740073,False
+KBTBD2,up,,2,NK cells;T cells,0,,0,,False,False,,0.6540956497192383,0.04306682199239731,0.9482482024707468,False
+TSPAN14,up,,2,NK cells;neurons,0,,0,,False,False,,0.8015615940093994,0.04479750618338585,0.9482482024707468,False
+UNKL,up,,2,NK cells;lymphatic cells,0,,0,,False,False,,1.51542329788208,0.00263616512529552,0.9482482024707468,False
+MOGS,down,,2,NK cells;pericytes,0,,0,,False,False,,-0.8113858699798584,0.024131687358021736,0.9482482024707468,False
+AHSA1,down,,2,T cells;endocardial cells,0,,0,,False,False,,-0.8888437747955322,0.007890889421105385,0.999357161732355,False
+XRRA1,down,,2,T cells;macrophages,0,,0,,False,False,,-1.195549488067627,0.021860294044017792,0.9986253880143258,False
+AOAH,down,,2,T cells;macrophages,0,,0,,False,False,,-0.7708215713500977,0.02368048205971718,0.9986253880143258,False
+ORC2,down,,2,T cells;lymphatic cells,0,,0,,False,False,,-0.8369677066802979,0.027702147141098976,0.986910180572991,False
+CRKL,up,,2,T cells;lymphatic cells,0,,0,,False,False,,1.1608353853225708,0.0036035527009516954,0.986910180572991,False
+PHKA2,up,,2,T cells;lymphatic cells,0,,0,,False,False,,1.0954787731170654,0.026956595480442047,0.986910180572991,False
+TMEM138,down,,2,T cells;lymphatic cells,0,,0,,False,False,,-1.1476051807403564,0.011969511397182941,0.986910180572991,False
+YTHDF1,up,,2,T cells;endocardial cells,0,,0,,False,False,,1.2474478483200073,0.018983229994773865,0.999357161732355,False
+DLGAP4-AS1,up,,2,T cells;cardiomyocytes,0,,0,,False,False,,0.895175576210022,0.014944396913051605,0.999357161732355,False
+SRP72,up,,2,T cells;mast cells,0,,0,,False,False,,0.7639205455780029,0.04008963704109192,0.9912153855583371,False
+CBWD5,down,,2,T cells;smooth muscle cells,0,,0,,False,False,,-0.8446476459503174,0.026557236909866333,0.9393016107740073,False
+HLF,up,,2,T cells;smooth muscle cells,0,,0,,False,False,,1.6437077522277832,0.020599041134119034,0.9393016107740073,False
+C11orf80,up,,2,T cells;smooth muscle cells,0,,0,,False,False,,1.0550192594528198,0.02874283865094185,0.9393016107740073,False
+RGPD3,up,,2,cardiomyocytes;pericytes,0,,0,,False,False,,0.9736239314079285,0.015053413808345795,0.9981726582924684,False
+AZGP1,up,,2,cardiomyocytes;macrophages,0,,0,,False,False,,1.2809878587722778,0.015939243137836456,0.9986253880143258,False
+ENSG00000276358,up,,2,cardiomyocytes;lymphatic cells,0,,0,,False,False,,0.6096842288970947,0.02730603702366352,0.986910180572991,True
+MMP23B,down,,2,cardiomyocytes;fibroblasts,0,,0,,False,False,,-0.787264347076416,0.01607799157500267,0.9996934857725808,False
+DPP6,up,,2,cardiomyocytes;fibroblasts,0,,0,,False,False,,1.3930206894874573,0.0026956035289913416,0.9534935919694941,False
+NMRK1,up,,2,cardiomyocytes;lymphatic cells,0,,0,,False,False,,0.8921469449996948,0.02806127816438675,0.986910180572991,False
+KCNMA1,up,,2,cardiomyocytes;endothelial cells,0,,0,,False,False,,0.7521412372589111,0.02976401150226593,0.9983754516286449,False
+XRCC2,down,,2,cardiomyocytes;fibroblasts,0,,0,,False,False,,-0.6975879371166229,0.00868827011436224,0.9995584647986107,False
+ISY1,down,,2,cardiomyocytes;endothelial cells,0,,0,,False,False,,-0.527401328086853,0.032811377197504044,0.9983754516286449,False
+ACVR1C,up,,2,cardiomyocytes;macrophages,0,,0,,False,False,,0.7710340023040771,0.015239521861076355,0.9986253880143258,False
+SLC50A1,down,,2,cardiomyocytes;fibroblasts,0,,0,,False,False,,-0.5891096591949463,0.02352549135684967,0.9996934857725808,False
+TMEM86B,up,,2,cardiomyocytes;macrophages,0,,0,,False,False,,0.8011779189109802,0.011645681224763393,0.9986253880143258,False
+BACH1,up,,2,cardiomyocytes;endocardial cells,0,,0,,False,False,,0.5342893600463867,0.010277952998876572,0.999893606636829,False
+EXTL3,down,,2,cardiomyocytes;smooth muscle cells,0,,0,,False,False,,-0.9014377593994141,0.03898437321186066,0.9393016107740073,False
+GRK5,up,,2,endocardial cells;macrophages,0,,0,,False,False,,0.5799655914306641,0.00589932594448328,0.9986253880143258,False
+ZNF843,down,,2,endocardial cells;endothelial cells,0,,0,,False,False,,-1.2781910002231598,0.006400446407496929,0.9983754516286449,False
+TPTEP1,up,,2,endocardial cells;endothelial cells,0,,0,,False,False,,1.897989273071289,0.009050223045051098,0.9983754516286449,False
+DNAJC2,down,proteostasis/chaperone,2,endocardial cells;lymphatic cells,0,,0,,False,False,,-0.7164592742919922,0.012901965528726578,0.986910180572991,False
+MPV17,up,,2,endocardial cells;pericytes,0,,0,,False,False,,0.5089359283447266,0.013543615117669106,0.9981726582924684,False
+HAUS7,down,,2,endocardial cells;fibroblasts,0,,0,,False,False,,-1.232236623764038,0.007850991562008858,0.9995584647986107,False
+CNTN3,up,,2,endocardial cells;fibroblasts,0,,0,,False,False,,1.2916575074195862,0.01864999160170555,0.9996934857725808,False
+SLC26A11,up,,2,endocardial cells;macrophages,0,,0,,False,False,,0.5824294090270996,0.019851112738251686,0.9986253880143258,False
+ZNF674,up,,2,endocardial cells;lymphatic cells,0,,0,,False,False,,0.9757404327392578,0.024233585223555565,0.986910180572991,False
+ULK1,up,,2,endocardial cells;lymphatic cells,0,,0,,False,False,,1.0777814388275146,0.03101586364209652,0.986910180572991,False
+LINC01273,up,,2,endocardial cells;fibroblasts,0,,0,,False,False,,0.8582294583320618,0.020557153970003128,0.9996934857725808,False
+METTL8,down,,2,endocardial cells;lymphatic cells,0,,0,,False,False,,-0.7974350452423096,0.03576887398958206,0.986910180572991,False
+SLC45A4,up,,2,endocardial cells;neurons,0,,0,,False,False,,2.5700448751449585,0.011702832765877247,0.9643161215532421,False
+ABTB2,up,,2,endocardial cells;smooth muscle cells,0,,0,,False,False,,1.4905608892440796,0.01726924628019333,0.9393016107740073,False
+SLC9A6,up,,2,endocardial cells;endothelial cells,0,,0,,False,False,,0.6020928621292114,0.02990793064236641,0.9983754516286449,False
+LGALSL,down,inflammation/SASP,2,endocardial cells;macrophages,0,,0,,False,False,,-0.67042475938797,0.042756155133247375,0.9986253880143258,False
+LRFN5,down,,2,endocardial cells;endothelial cells,0,,0,,False,False,,-1.9101111888885498,0.004077322781085968,0.9983754516286449,False
+FN1,down,,2,endocardial cells;fibroblasts,0,,0,,False,False,,-0.7189512252807617,0.017385518178343773,0.9996934857725808,False
+ENC1,down,,2,endothelial cells;fibroblasts,0,,0,,False,False,,-0.9594870805740356,0.006531025283038616,0.9983754516286449,False
+FOXO1,up,,2,endothelial cells;smooth muscle cells,0,,0,,False,False,,1.0946033000946045,0.008401993662118912,0.9141270843178142,False
+RSPO3,up,,2,endothelial cells;fibroblasts,0,,0,,False,False,,1.2687273621559143,0.008583098649978638,0.9983754516286449,False
+HDAC10,up,,2,endothelial cells;macrophages,0,,0,,False,False,,0.9130476713180542,0.00861060619354248,0.9983754516286449,False
+AMER1,down,,2,endothelial cells;fibroblasts,0,,0,,False,False,,-0.9618787169456482,0.013930050656199455,0.9983754516286449,False
+AK5,up,,2,endothelial cells;smooth muscle cells,0,,0,,False,False,,1.9070711135864258,0.013307188637554646,0.9166818019501599,False
+ENSG00000276219,up,,2,endothelial cells;lymphatic cells,0,,0,,False,False,,1.6669001579284668,0.02034759148955345,0.986910180572991,True
+HGD,down,,2,endothelial cells;macrophages,0,,0,,False,False,,-1.093415081501007,0.01402957085520029,0.9983754516286449,False
+PPT1,down,,2,endothelial cells;neurons,0,,0,,False,False,,-2.128070116043091,0.007671241648495197,0.9643161215532421,False
+SAC3D1,down,,2,endothelial cells;fibroblasts,0,,0,,False,False,,-0.5957554578781128,0.025920771062374115,0.9983754516286449,False
+NT5M,down,,2,endothelial cells;fibroblasts,0,,0,,False,False,,-0.9091309309005737,0.03203500807285309,0.9983754516286449,False
+ATP6V1B2,down,,2,endothelial cells;neurons,0,,0,,False,False,,-0.7878997325897217,0.03362656384706497,0.9643161215532421,False
+PTER,up,,2,endothelial cells;mast cells,0,,0,,False,False,,0.8470172882080078,0.02246471680700779,0.9912153855583371,False
+HPSE2,down,,2,endothelial cells;pericytes,0,,0,,False,False,,-1.2711171507835388,0.02848733961582184,0.9981726582924684,False
+ABI3BP,up,,2,endothelial cells;smooth muscle cells,0,,0,,False,False,,1.8873002529144287,0.02046935074031353,0.9393016107740073,False
+TPD52,up,,2,endothelial cells;smooth muscle cells,0,,0,,False,False,,1.0506023168563843,0.012325565330684185,0.9141270843178142,False
+ABCA10,up,,2,endothelial cells;neurons,0,,0,,False,False,,1.5485641956329346,0.013135863468050957,0.9643161215532421,False
+LMNB2,down,,2,fibroblasts;smooth muscle cells,0,,0,,False,False,,-0.8674925565719604,0.0010534707689657807,0.8148346349545237,False
+ABL1,up,,2,fibroblasts;pericytes,0,,0,,False,False,,0.6177208423614502,0.001550631015561521,0.9305195757928728,False
+KLHL15,up,,2,fibroblasts;pericytes,0,,0,,False,False,,0.9821628332138062,0.003109268145635724,0.9534935919694941,False
+NR4A3,up,stress,2,fibroblasts;pericytes,0,,0,,False,False,,2.412712574005127,0.00626930920407176,0.9534935919694941,False
+SPARC,down,,2,fibroblasts;neurons,0,,0,,False,False,,-0.7677597999572754,0.006960588973015547,0.9643161215532421,False
+BARD1,down,,2,fibroblasts;pericytes,0,,0,,False,False,,-0.540083646774292,0.00742839090526104,0.9981726582924684,False
+RNF122,up,,2,fibroblasts;pericytes,0,,0,,False,False,macrophages,1.0603082180023193,0.009395030327141285,0.9981726582924684,False
+RABAC1,down,,2,fibroblasts;neurons,0,,0,,False,False,,-0.7297322750091553,0.011922827921807766,0.9643161215532421,False
+CTCF,up,,2,fibroblasts;lymphatic cells,0,,0,,False,False,,0.6228325366973877,0.002327180467545986,0.986910180572991,False
+ZKSCAN5,up,,2,fibroblasts;lymphatic cells,0,,0,,False,False,,1.6144901514053345,0.012319314293563366,0.986910180572991,False
+NR4A1,up,stress,2,fibroblasts;pericytes,0,,0,,False,False,,2.426421880722046,0.011070526205003262,0.9981726582924684,False
+COL1A2,down,,2,fibroblasts;neurons,0,,0,,False,False,,-0.9351139068603516,0.00603087805211544,0.9643161215532421,False
+SERPINH1,down,proteostasis/chaperone,2,fibroblasts;macrophages,0,,0,,False,False,,-0.9018646478652954,0.012450383976101875,0.9986253880143258,False
+ENSG00000278501,down,,2,fibroblasts;lymphatic cells,0,,0,,False,False,,-1.6041945219039917,0.018531566485762596,0.986910180572991,True
+ANKH,up,,2,fibroblasts;smooth muscle cells,0,,0,,False,False,,1.0237853527069092,0.019022831693291664,0.9393016107740073,False
+RPL34,down,,2,fibroblasts;neurons,0,,0,,False,False,,-1.5000205039978027,0.02741498127579689,0.9643161215532421,False
+PI16,down,,2,fibroblasts;pericytes,0,,0,,False,False,,-1.0657622814178467,0.0281087514013052,0.9981726582924684,False
+ZHX1,down,,2,fibroblasts;pericytes,0,,0,,False,False,,-0.8172879219055176,0.02861146256327629,0.9981726582924684,False
+NDST2,down,,2,fibroblasts;macrophages,0,,0,,False,False,,-1.3006329238414764,0.015094265341758728,0.9986253880143258,False
+NACC1,down,,2,fibroblasts;smooth muscle cells,0,,0,,False,False,,-0.7565383911132812,0.030850335955619812,0.9393016107740073,False
+WDR18,down,,2,fibroblasts;smooth muscle cells,0,,0,,False,False,,-1.0790609121322632,0.022783206775784492,0.9393016107740073,False
+LMO3,up,,2,fibroblasts;pericytes,0,,0,,False,False,,1.611263632774353,0.027147414162755013,0.9981726582924684,False
+IGFBP7,down,senescence,2,fibroblasts;neurons,0,,0,,False,False,,-0.5687646865844727,0.018350999802350998,0.9643161215532421,False
+ZRSR2,up,,2,fibroblasts;smooth muscle cells,0,,0,,False,False,,0.8473820686340332,0.006909196265041828,0.9141270843178142,False
+SLC45A1,down,,2,fibroblasts;smooth muscle cells,0,,0,,False,False,,-1.2557650804519653,0.045819662511348724,0.9393016107740073,False
+DNAJC5,up,proteostasis/chaperone,2,fibroblasts;pericytes,0,,0,,False,False,,0.681797981262207,0.0075951749458909035,0.9981726582924684,False
+TPRG1,down,,2,lymphatic cells;neurons,0,,0,,False,False,,-2.1084892749786377,0.004883171524852514,0.9643161215532421,False
+SGSM1,up,,2,lymphatic cells;smooth muscle cells,0,,0,,False,False,,1.8524571657180786,0.011250069364905357,0.9393016107740073,False
+MCFD2,down,,2,lymphatic cells;neurons,0,,0,,False,False,,-1.7997437715530396,0.013602927327156067,0.9643161215532421,False
+ENSG00000284468,down,,2,lymphatic cells;neurons,0,,0,,False,False,,-0.999387264251709,0.00619153305888176,0.9643161215532421,True
+GTF3C2,up,,2,lymphatic cells;pericytes,0,,0,,False,False,,0.9152812957763672,0.01560192834585905,0.986910180572991,False
+ENSG00000284017,down,,2,lymphatic cells;smooth muscle cells,0,,0,,False,False,,-0.6608016490936279,0.01633947342634201,0.9393016107740073,True
+BIN3,up,,2,lymphatic cells;neurons,0,,0,,False,False,,1.0310568809509277,0.021612713113427162,0.9643161215532421,False
+PTRH2,down,,2,lymphatic cells;mast cells,0,,0,,False,False,,-0.780468225479126,0.022217554971575737,0.986910180572991,False
+LY96,down,,2,lymphatic cells;macrophages,0,,0,,False,False,,-0.9005467891693115,0.007271265611052513,0.986910180572991,False
+TM2D1,up,,2,lymphatic cells;neurons,0,,0,,False,False,,0.7114155292510986,0.012352200224995613,0.9643161215532421,False
+TIMM9,down,metabolism/OXPHOS,2,lymphatic cells;neurons,0,,0,,False,False,,-1.7120475769042969,0.036555975675582886,0.9643161215532421,False
+OTULIN,up,,2,lymphatic cells;pericytes,0,,0,,False,False,,0.6472892761230469,0.016524875536561012,0.986910180572991,False
+PDE2A,up,,2,lymphatic cells;macrophages,0,,0,,False,False,,0.9604625701904297,0.012718846090137959,0.986910180572991,False
+YES1,up,,2,lymphatic cells;smooth muscle cells,0,,0,,False,False,,0.8906505107879639,0.022412851452827454,0.9393016107740073,False
+TBC1D14,down,,2,lymphatic cells;neurons,0,,0,,False,False,,-0.8389880657196045,0.040498245507478714,0.9643161215532421,False
+PAPSS2,up,,2,macrophages;smooth muscle cells,0,,0,,False,False,,1.298814058303833,0.005264628678560257,0.9141270843178142,False
+TMEM222,down,,2,macrophages;mast cells,0,,0,,False,False,,-1.0394015312194824,0.008428281173110008,0.9912153855583371,False
+KDSR,down,,2,macrophages;pericytes,0,,0,,False,False,,-0.5413112640380859,0.02187356911599636,0.9981726582924684,False
+PSMC3IP,up,proteostasis/chaperone,2,macrophages;pericytes,0,,0,,False,False,,1.1381214261054993,0.015791917219758034,0.9981726582924684,False
+PGR,up,,2,macrophages;smooth muscle cells,0,,0,,False,False,,0.9519093632698059,0.03796049579977989,0.9393016107740073,False
+SH3BP5-AS1,up,,2,mast cells;smooth muscle cells,0,,0,,False,False,,1.0582668781280518,0.018548304215073586,0.9393016107740073,False
+DAPK3,up,,2,mast cells;neurons,0,,0,,False,False,,1.11057448387146,0.018804362043738365,0.9643161215532421,False
+ANK3,up,,2,mast cells;smooth muscle cells,0,,0,,False,False,,1.4426021575927734,0.0270963367074728,0.9393016107740073,False
+RFT1,up,,2,neurons;pericytes,0,,0,,False,False,,2.097192168235779,0.00931641086935997,0.9643161215532421,False
+FAAP20,down,,2,neurons;smooth muscle cells,0,,0,,False,False,,-2.3912638425827026,0.01838415116071701,0.9393016107740073,False
+SLK,up,,2,neurons;pericytes,0,,0,,False,False,,0.6767659187316895,0.008862114511430264,0.9643161215532421,False
+ACSL3,down,,2,neurons;smooth muscle cells,0,,0,,False,False,,-0.6112194061279297,0.022595107555389404,0.9393016107740073,False
+CLSTN2,up,,2,neurons;smooth muscle cells,0,,0,,False,False,,2.789771318435669,0.031835343688726425,0.9393016107740073,False
+REPS2,up,,2,neurons;smooth muscle cells,0,,0,,False,False,,2.1859655380249023,0.023873109370470047,0.9393016107740073,False
+GJC1,down,,2,neurons;smooth muscle cells,0,,0,,False,False,,-2.1881810426712036,0.010094158351421356,0.9141270843178142,False
+FBXO32,up,,2,neurons;smooth muscle cells,0,,0,,False,False,,1.1486952304840088,0.018458833917975426,0.9393016107740073,False
+ENSG00000284126,up,,2,pericytes;smooth muscle cells,0,,0,,False,False,,0.7508575916290283,0.0019293634686619043,0.9393016107740073,True
+HLTF,down,,2,pericytes;smooth muscle cells,0,,0,,False,False,,-0.5739989280700684,0.009771965444087982,0.9393016107740073,False
+DYRK3,up,,2,pericytes;smooth muscle cells,0,,0,,False,False,,1.2668855786323547,0.02574339136481285,0.9393016107740073,False
+ENSG00000223887,down,,1,mast cells,2,cardiomyocytes;endothelial cells,0,,False,False,,-1.1396398544311523,0.02119961939752102,0.9912153855583371,True
+IGF1R,up,,1,smooth muscle cells,2,cardiomyocytes;neurons,0,,False,False,,1.077927589416504,0.0049755810759961605,0.9141270843178142,False
+ISYNA1,down,,1,smooth muscle cells,2,cardiomyocytes;pericytes,0,,False,False,,-0.7375450134277344,0.03717130050063133,0.9393016107740073,False
+C20orf96,down,,1,smooth muscle cells,2,cardiomyocytes;fibroblasts,0,,False,False,,-1.6508607864379883,0.033910878002643585,0.9393016107740073,False
+MAML2,up,,1,neurons,2,cardiomyocytes;fibroblasts,0,,False,False,,0.6006107330322266,0.046519141644239426,0.9643161215532421,False
+ATP13A3,up,,1,smooth muscle cells,2,endocardial cells;endothelial cells,0,,False,False,,1.0094990730285645,0.04562142863869667,0.9393016107740073,False
+ZNF70,down,,1,smooth muscle cells,2,endocardial cells;endothelial cells,0,,False,False,,-2.1697051525115967,0.0004922669613733888,0.48570921879515727,False
+PDCD7,down,,1,pericytes,2,endocardial cells;macrophages,0,,False,False,,-0.5336785316467285,0.017512479797005653,0.9981726582924684,False
+NCAPD3,down,,1,lymphatic cells,2,endothelial cells;fibroblasts,0,,False,False,,-0.6314258575439453,0.04600098729133606,0.986910180572991,False
+HEBP2,up,,1,pericytes,2,endothelial cells;fibroblasts,0,,False,False,,0.6383612155914307,0.020360814407467842,0.9981726582924684,False
+TARDBP,down,,1,smooth muscle cells,2,endothelial cells;pericytes,0,,False,False,,-0.8510515689849854,0.03505581617355347,0.9393016107740073,False
+POGLUT1,down,,1,lymphatic cells,2,fibroblasts;macrophages,0,,False,False,,-1.464919090270996,0.01393144391477108,0.986910180572991,False
+TAPBPL,down,inflammation/SASP,1,NK cells,1,endothelial cells,0,,False,False,,-1.2204585075378418,0.02390195056796074,0.9482482024707468,False
+ACADVL,down,metabolism/OXPHOS,1,smooth muscle cells,1,pericytes,0,,False,False,,-1.3883709907531738,0.0015961547615006566,0.6617572260042652,False
+FKBP4,down,proteostasis/chaperone,1,smooth muscle cells,1,pericytes,0,,False,False,,-1.539431095123291,0.007116424385458231,0.9141270843178142,False
+DNAJC10,down,proteostasis/chaperone,1,NK cells,0,,0,,False,False,,-1.3111562728881836,0.005656647030264139,0.9482482024707468,False
+ATG12,down,proteostasis/chaperone,1,NK cells,0,,0,,False,False,,-0.6131472587585449,0.038809727877378464,0.9482482024707468,False
+ICAM1,down,inflammation/SASP,1,NK cells,0,,0,,False,False,,-1.5886220932006836,0.048444464802742004,0.9482482024707468,False
+IL7R,up,inflammation/SASP,1,T cells,0,,0,,False,False,,0.5975198745727539,0.0010568966390565038,0.999357161732355,False
+TIMM50,up,metabolism/OXPHOS,1,T cells,0,,0,,False,False,,0.8557963371276855,0.005139980465173721,0.999357161732355,False
+MDM2,up,senescence,1,T cells,0,,0,,False,False,,0.7004923820495605,0.017649564892053604,0.999357161732355,False
+COA3,up,metabolism/OXPHOS,1,T cells,0,,0,,False,False,,1.7789080142974854,0.023680301383137703,0.999357161732355,False
+UBE2B,down,proteostasis/chaperone,1,T cells,0,,0,,False,False,,-0.7326574325561523,0.026416335254907608,0.999357161732355,False
+PDIA6,down,proteostasis/chaperone,1,T cells,0,,0,,False,False,,-0.6810479164123535,0.028092488646507263,0.999357161732355,False
+UBE2Q2,up,proteostasis/chaperone,1,T cells,0,,0,,False,False,,1.072695255279541,0.028792371973395348,0.999357161732355,False
+DNAJC3,down,proteostasis/chaperone,1,T cells,0,,0,,False,False,,-0.5078954696655273,0.03242240101099014,0.999357161732355,False
+NDUFAF6,down,metabolism/OXPHOS,1,T cells,0,,0,,False,False,,-0.7330389022827148,0.036004289984703064,0.999357161732355,False
+ATG13,up,proteostasis/chaperone,1,T cells,0,,0,,False,False,,0.9715614318847656,0.03879785165190697,0.999357161732355,False
+PDIA2,up,proteostasis/chaperone,1,cardiomyocytes,0,,0,,False,False,,1.0903338193893433,0.006854905281215906,0.9999973177909851,False
+ISG15,up,inflammation/SASP,1,cardiomyocytes,0,,0,,False,False,,0.867478609085083,0.017818298190832138,0.9999973177909851,False
+UBE2QL1,up,proteostasis/chaperone,1,cardiomyocytes,0,,0,,False,False,,0.5585904121398926,0.02481156773865223,0.9999973177909851,False
+ATG101,up,proteostasis/chaperone,1,cardiomyocytes,0,,0,,False,False,,0.5094616413116455,0.04343515262007713,0.9999973177909851,False
+DNAJC15,down,proteostasis/chaperone,1,endocardial cells,0,,0,,False,False,,-0.7683572769165039,0.016768762841820717,0.999893606636829,False
+UBA1,up,proteostasis/chaperone,1,endocardial cells,0,,0,,False,False,,0.6519222259521484,0.018482066690921783,0.999893606636829,False
+PDIA3,down,proteostasis/chaperone,1,endocardial cells,0,,0,,False,False,,-0.6778888702392578,0.024128317832946777,0.999893606636829,False
+ISG20,up,inflammation/SASP,1,endocardial cells,0,,0,,False,False,,0.7486462593078613,0.03909268230199814,0.999893606636829,False
+UBE2F-SCLY,down,proteostasis/chaperone,1,endocardial cells,0,,0,,False,False,,-0.5414843559265137,0.041976671665906906,0.999893606636829,False
+LGALS3BP,up,inflammation/SASP,1,endocardial cells,0,,0,,False,False,,0.9560444355010986,0.04280099645256996,0.999893606636829,False
+LMNB1,down,senescence,1,endothelial cells,0,,0,,False,False,,-1.4061330556869507,0.023990290239453316,0.9983754516286449,False
+IL18,up,inflammation/SASP,1,endothelial cells,0,,0,,False,False,,1.4256439208984375,0.027043798938393593,0.9983754516286449,False
+DNAJB1,down,proteostasis/chaperone,1,endothelial cells,0,,0,,False,False,,-0.5290834903717041,0.031097399070858955,0.9983754516286449,False
+DNAJC30,down,proteostasis/chaperone,1,endothelial cells,0,,0,,False,False,,-0.6404767036437988,0.03203507140278816,0.9983754516286449,False
+SDHD,down,metabolism/OXPHOS,1,endothelial cells,0,,0,,False,False,,-1.072455883026123,0.036984242498874664,0.9983754516286449,False
+CDKN2B,down,senescence,1,endothelial cells,0,,0,,False,False,fibroblasts,-0.8988538980484009,0.046760693192481995,0.9983754516286449,False
+FKBP10,down,proteostasis/chaperone,1,fibroblasts,0,,0,,False,False,,-0.6067867279052734,0.000689546053763479,0.8148346349545237,False
+ATF3,up,stress,1,fibroblasts,0,,0,,False,False,neurons,1.3684581518173218,0.010039971210062504,0.9996934857725808,False
+IL10RA,up,inflammation/SASP,1,fibroblasts,0,,0,,False,False,,0.6732317209243774,0.036117203533649445,0.9996934857725808,False
+PSMD10,down,proteostasis/chaperone,1,fibroblasts,0,,0,,False,False,,-0.5077111721038818,0.04064152017235756,0.9996934857725808,False
+HSPB2-C11orf52,up,proteostasis/chaperone,1,fibroblasts,0,,0,,False,False,,0.6339846849441528,0.043179627507925034,0.9996934857725808,False
+HSP90AB1,down,proteostasis/chaperone,1,fibroblasts,0,,0,,False,False,,-0.542839527130127,0.04535090923309326,0.9996934857725808,False
+PSMC5,down,proteostasis/chaperone,1,lymphatic cells,0,,0,,False,False,,-1.1021051406860352,0.000494122039526701,0.986910180572991,False
+UBE2G2,down,proteostasis/chaperone,1,lymphatic cells,0,,0,,False,False,,-1.0844674110412598,0.004413748160004616,0.986910180572991,False
+PSMD7,up,proteostasis/chaperone,1,lymphatic cells,0,,0,,False,False,neurons,0.7224335670471191,0.007493691984564066,0.986910180572991,False
+CCT4,down,proteostasis/chaperone,1,lymphatic cells,0,,0,,False,False,,-0.8332724571228027,0.00844667199999094,0.986910180572991,False
+COA4,down,metabolism/OXPHOS,1,lymphatic cells,0,,0,,False,False,,-1.5521130561828613,0.011374108493328094,0.986910180572991,False
+NDUFB1,up,metabolism/OXPHOS,1,lymphatic cells,0,,0,,False,False,,1.3521811962127686,0.012348482385277748,0.986910180572991,False
+PSMB7,up,proteostasis/chaperone,1,lymphatic cells,0,,0,,False,False,,1.4893712997436523,0.012560773640871048,0.986910180572991,False
+ETFA,up,metabolism/OXPHOS,1,lymphatic cells,0,,0,,False,False,,0.8892574310302734,0.01797945238649845,0.986910180572991,False
+ACAD8,up,metabolism/OXPHOS,1,lymphatic cells,0,,0,,False,False,,1.27862548828125,0.027048476040363312,0.986910180572991,False
+DNAJC27,up,proteostasis/chaperone,1,lymphatic cells,0,,0,,False,False,,2.607231616973877,0.03276965767145157,0.986910180572991,False
+DNAJC7,up,proteostasis/chaperone,1,lymphatic cells,0,,0,,False,False,,0.6366105079650879,0.03336348012089729,0.986910180572991,False
+C1QC,down,inflammation/SASP,1,macrophages,0,,0,,False,False,,-0.7584128379821777,0.00859671551734209,0.9986253880143258,False
+TIMM44,up,metabolism/OXPHOS,1,macrophages,0,,0,,False,False,,0.5095219612121582,0.016763174906373024,0.9986253880143258,False
+FKBP7,down,proteostasis/chaperone,1,macrophages,0,,0,,False,False,,-0.795640230178833,0.020351402461528778,0.9986253880143258,False
+TNFSF8,down,inflammation/SASP,1,macrophages,0,,0,,False,False,,-0.5967364311218262,0.022310378029942513,0.9986253880143258,False
+HSPE1,down,proteostasis/chaperone,1,macrophages,0,,0,,False,False,,-1.1110889911651611,0.02510322630405426,0.9986253880143258,False
+HLA-DRB5,down,inflammation/SASP,1,macrophages,0,,0,,False,False,,-1.1647415161132812,0.02787846140563488,0.9986253880143258,False
+FKBP1A,down,proteostasis/chaperone,1,macrophages,0,,0,,False,False,,-0.7725009918212891,0.03169266879558563,0.9986253880143258,False
+CXCL13,down,inflammation/SASP,1,macrophages,0,,0,,False,False,,-1.103029489517212,0.0354648195207119,0.9986253880143258,False
+DUSP10,up,stress,1,macrophages,0,,0,,False,False,,0.6738667488098145,0.04732327163219452,0.9986253880143258,False
+IL13RA1,up,inflammation/SASP,1,mast cells,0,,0,,False,False,,0.9267587661743164,0.03219679370522499,0.9912153855583371,False
+IFIH1,down,inflammation/SASP,1,mast cells,0,,0,,False,False,,-3.5083088874816895,0.0446186400949955,0.9912153855583371,False
+HSPBAP1,up,proteostasis/chaperone,1,mast cells,0,,0,,False,False,,1.3168644905090332,0.04475843906402588,0.9912153855583371,False
+UBE2H,up,proteostasis/chaperone,1,mast cells,0,,0,,False,False,,0.5518326759338379,0.04882871359586716,0.9912153855583371,False
+NDUFS2,down,metabolism/OXPHOS,1,neurons,0,,0,,False,False,,-1.859184741973877,0.004176033660769463,0.9643161215532421,False
+ATG2B,up,proteostasis/chaperone,1,neurons,0,,0,,False,False,,0.6083273887634277,0.006028549745678902,0.9643161215532421,False
+NFKBIA,down,inflammation/SASP,1,neurons,0,,0,,False,False,,-1.6646928787231445,0.02252953127026558,0.9643161215532421,False
+CCT2,down,proteostasis/chaperone,1,neurons,0,,0,,False,False,,-1.1861891746520996,0.025467820465564728,0.9643161215532421,False
+ATG2A,up,proteostasis/chaperone,1,neurons,0,,0,,False,False,,3.1451034545898438,0.025663286447525024,0.9643161215532421,False
+COX6A1,down,metabolism/OXPHOS,1,neurons,0,,0,,False,False,,-1.3895254135131836,0.026341207325458527,0.9643161215532421,False
+MT2A,down,stress,1,neurons,0,,0,,False,False,,-1.412156105041504,0.031680017709732056,0.9643161215532421,False
+IL6ST,down,inflammation/SASP,1,neurons,0,,0,,False,False,,-0.8146505355834961,0.041380420327186584,0.9643161215532421,False
+MAP1LC3B,up,proteostasis/chaperone,1,neurons,0,,0,,False,False,,3.4494967460632324,0.0430234894156456,0.9643161215532421,False
+IER5L,up,stress,1,pericytes,0,,0,,False,False,,0.8987171649932861,0.024400673806667328,0.9981726582924684,False
+SDHAF3,up,metabolism/OXPHOS,1,pericytes,0,,0,,False,False,,0.5804855823516846,0.03609037771821022,0.9981726582924684,False
+PPARGC1A,up,metabolism/OXPHOS,1,pericytes,0,,0,,False,False,,0.9250588417053223,0.03729735687375069,0.9981726582924684,False
+UBE2F,down,proteostasis/chaperone,1,pericytes,0,,0,,False,False,,-1.1456966400146484,0.04093505069613457,0.9981726582924684,False
+JUNB,up,stress,1,pericytes,0,,0,,False,False,,1.2023463249206543,0.04395216330885887,0.9981726582924684,False
+UBE2N,down,proteostasis/chaperone,1,smooth muscle cells,0,,0,,False,False,,-0.5743131637573242,0.004042197484523058,0.9141270843178142,False
+UBAP1L,up,proteostasis/chaperone,1,smooth muscle cells,0,,0,,False,False,,1.709871768951416,0.011523923836648464,0.9141270843178142,False
+DNAJC17,down,proteostasis/chaperone,1,smooth muscle cells,0,,0,,False,False,,-1.0096282958984375,0.011700938455760479,0.9141270843178142,False
+PPARGC1B,down,metabolism/OXPHOS,1,smooth muscle cells,0,,0,,False,False,,-1.661637783050537,0.017036357894539833,0.9393016107740073,False
+FABP5,down,metabolism/OXPHOS,1,smooth muscle cells,0,,0,,False,False,,-1.6197443008422852,0.01930871047079563,0.9393016107740073,False
+DNAJC19,up,proteostasis/chaperone,1,smooth muscle cells,0,,0,,False,False,,0.6062192916870117,0.02795439586043358,0.9393016107740073,False
+PSMB4,down,proteostasis/chaperone,1,smooth muscle cells,0,,0,,False,False,,-0.9996590614318848,0.02939172275364399,0.9393016107740073,False
+PSMB5,down,proteostasis/chaperone,1,smooth muscle cells,0,,0,,False,False,,-0.6768832206726074,0.030597874894738197,0.9393016107740073,False
+COX17,down,metabolism/OXPHOS,1,smooth muscle cells,0,,0,,False,False,,-0.6774215698242188,0.03275805711746216,0.9393016107740073,False
+ATG10,up,proteostasis/chaperone,1,smooth muscle cells,0,,0,,False,False,,0.6260724067687988,0.04012293741106987,0.9393016107740073,False
+GPX3,up,stress,0,,5,cardiomyocytes;endocardial cells;endothelial cells;macrophages;pericytes,0,,False,False,,,,,False
+MT-ND4L,down,metabolism/OXPHOS,0,,5,endocardial cells;endothelial cells;fibroblasts;macrophages;neurons,0,,False,False,,,,,False
+RAMP1,up,,0,,5,endocardial cells;endothelial cells;fibroblasts;macrophages;pericytes,0,,False,False,,,,,False
+MT-ND1,down,metabolism/OXPHOS,0,,5,endothelial cells;fibroblasts;macrophages;neurons;pericytes,0,,False,False,,,,,False
+PER3,down,,0,,4,cardiomyocytes;endothelial cells;fibroblasts;macrophages,0,,False,False,,,,,False
+ENSG00000280706,down,,0,,4,cardiomyocytes;endothelial cells;fibroblasts;macrophages,0,,False,False,,,,,True
+MT-CO2,down,metabolism/OXPHOS,0,,4,endocardial cells;endothelial cells;fibroblasts;neurons,0,,False,False,,,,,False
+HSPB7,up,proteostasis/chaperone,0,,4,endocardial cells;endothelial cells;fibroblasts;pericytes,0,,False,False,,,,,False
+SH3BGR,up,,0,,4,endothelial cells;fibroblasts;macrophages;neurons,0,,False,False,,,,,False
+MT-ND4,down,metabolism/OXPHOS,0,,4,endothelial cells;fibroblasts;macrophages;neurons,0,,False,False,,,,,False
+MT-ND2,down,metabolism/OXPHOS,0,,4,endothelial cells;fibroblasts;neurons;pericytes,0,,False,False,,,,,False
+PRPF18,down,,0,,3,cardiomyocytes;fibroblasts;pericytes,0,,False,False,,,,,False
+NNMT,up,,0,,3,cardiomyocytes;fibroblasts;macrophages,0,,False,False,,,,,False
+KMT5C,down,,0,,3,cardiomyocytes;endothelial cells;fibroblasts,0,,False,False,,,,,False
+ADGRL4,up,,0,,3,cardiomyocytes;endocardial cells;macrophages,0,,False,False,,,,,False
+NQO2,down,,0,,3,cardiomyocytes;endocardial cells;pericytes,0,,False,False,,,,,False
+NBPF26,down,,0,,3,cardiomyocytes;endocardial cells;fibroblasts,0,,False,False,,,,,False
+NDUFC2,up,metabolism/OXPHOS,0,,3,cardiomyocytes;macrophages;pericytes,0,,False,False,,,,,False
+ACTC1,up,,0,,3,endocardial cells;neurons;pericytes,0,,False,False,,,,,False
+TEX30,down,,0,,3,endothelial cells;fibroblasts;macrophages,0,,False,False,,,,,False
+ALKBH4,down,,0,,3,endothelial cells;neurons;pericytes,0,,False,False,,,,,False
+SLC46A1,down,,0,,3,endothelial cells;fibroblasts;macrophages,0,,False,False,,,,,False
+BLMH,down,,0,,3,fibroblasts;macrophages;neurons,0,,False,False,,,,,False
+ANKRD52,down,,0,,3,fibroblasts;macrophages;pericytes,0,,False,False,,,,,False
+MT-CYB,down,metabolism/OXPHOS,0,,3,fibroblasts;macrophages;neurons,0,,False,False,,,,,False
+NMRK2,up,,0,,3,fibroblasts;macrophages;pericytes,0,,False,False,,,,,False
+USP46,down,,0,,2,cardiomyocytes;fibroblasts,0,,False,False,,,,,False
+THSD4-AS1,up,,0,,2,cardiomyocytes;endocardial cells,0,,False,False,,,,,False
+MGST1,up,,0,,2,cardiomyocytes;pericytes,0,,False,False,,,,,False
+KIF21A,down,,0,,2,cardiomyocytes;endocardial cells,0,,False,False,,,,,False
+RCSD1,down,,0,,2,cardiomyocytes;endothelial cells,0,,False,False,,,,,False
+C5AR1,up,,0,,2,cardiomyocytes;fibroblasts,0,,False,False,,,,,False
+LRRC23,down,,0,,2,cardiomyocytes;endocardial cells,0,,False,False,,,,,False
+MAFG,down,,0,,2,cardiomyocytes;macrophages,0,,False,False,,,,,False
+RPS20,up,,0,,2,cardiomyocytes;macrophages,0,,False,False,,,,,False
+OOEP,up,,0,,2,cardiomyocytes;macrophages,0,,False,False,,,,,False
+TMEM106C,down,,0,,2,cardiomyocytes;pericytes,0,,False,False,,,,,False
+RPL32,up,,0,,2,cardiomyocytes;endocardial cells,0,,False,False,,,,,False
+MT2A,up,stress,0,,2,cardiomyocytes;macrophages,0,,False,False,,,,,False
+BHMT2,down,,0,,2,cardiomyocytes;fibroblasts,0,,False,False,,,,,False
+UQCRHL,up,metabolism/OXPHOS,0,,2,cardiomyocytes;endocardial cells,0,,False,False,,,,,False
+TMEM161A,down,,0,,2,endocardial cells;fibroblasts,0,,False,False,,,,,False
+TRIM14,down,,0,,2,endocardial cells;endothelial cells,0,,False,False,,,,,False
+ZNF234,down,,0,,2,endocardial cells;macrophages,0,,False,False,,,,,False
+TTC9C,down,,0,,2,endocardial cells;fibroblasts,0,,False,False,,,,,False
+TMEM106A,down,,0,,2,endocardial cells;fibroblasts,0,,False,False,,,,,False
+BTBD19,down,,0,,2,endocardial cells;endothelial cells,0,,False,False,,,,,False
+XIRP2,up,,0,,2,endocardial cells;pericytes,0,,False,False,,,,,False
+ZNF701,down,,0,,2,endocardial cells;endothelial cells,0,,False,False,,,,,False
+GPR173,down,,0,,2,endocardial cells;neurons,0,,False,False,,,,,False
+PARP10,down,,0,,2,endocardial cells;endothelial cells,0,,False,False,,,,,False
+FHOD3,down,,0,,2,endocardial cells;endothelial cells,0,,False,False,,,,,False
+POSTN,up,,0,,2,endocardial cells;fibroblasts,0,,False,False,,,,,False
+MX1,down,,0,,2,endocardial cells;endothelial cells,0,,False,False,,,,,False
+MRPS5,down,,0,,2,endocardial cells;endothelial cells,0,,False,False,,,,,False
+RPLP1,up,,0,,2,endocardial cells;macrophages,0,,False,False,,,,,False
+STPG1,down,,0,,2,endocardial cells;endothelial cells,0,,False,False,,,,,False
+RPL13,up,,0,,2,endocardial cells;macrophages,0,,False,False,,,,,False
+RITA1,down,,0,,2,endocardial cells;fibroblasts,0,,False,False,,,,,False
+PRDX5,up,,0,,2,endocardial cells;macrophages,0,,False,False,,,,,False
+ECI1,up,,0,,2,endocardial cells;endothelial cells,0,,False,False,,,,,False
+ADAT1,down,,0,,2,endothelial cells;fibroblasts,0,,False,False,,,,,False
+ZNF835,down,,0,,2,endothelial cells;macrophages,0,,False,False,,,,,False
+PPIL1,up,,0,,2,endothelial cells;fibroblasts,0,,False,False,,,,,False
+SSC5D,down,,0,,2,endothelial cells;fibroblasts,0,,False,False,,,,,False
+MMACHC,down,,0,,2,endothelial cells;fibroblasts,0,,False,False,,,,,False
+MARVELD1,down,,0,,2,endothelial cells;fibroblasts,0,,False,False,,,,,False
+CLCN2,down,,0,,2,endothelial cells;fibroblasts,0,,False,False,,,,,False
+ASTN2,up,,0,,2,endothelial cells;fibroblasts,0,,False,False,,,,,False
+COQ7,down,,0,,2,endothelial cells;macrophages,0,,False,False,,,,,False
+XG,up,,0,,2,endothelial cells;fibroblasts,0,,False,False,,,,,False
+LINC00680,down,,0,,2,endothelial cells;pericytes,0,,False,False,,,,,False
+ZNF649,down,,0,,2,endothelial cells;macrophages,0,,False,False,,,,,False
+CEP85,down,,0,,2,endothelial cells;fibroblasts,0,,False,False,,,,,False
+MT-ND3,down,metabolism/OXPHOS,0,,2,endothelial cells;fibroblasts,0,,False,False,,,,,False
+ZNF132,down,,0,,2,endothelial cells;fibroblasts,0,,False,False,,,,,False
+HSPB1,up,proteostasis/chaperone,0,,2,endothelial cells;macrophages,0,,False,False,,,,,False
+GRM7-AS3,up,,0,,2,endothelial cells;macrophages,0,,False,False,,,,,False
+KIF4A,down,,0,,2,endothelial cells;macrophages,0,,False,False,,,,,False
+ZNF525,down,,0,,2,endothelial cells;fibroblasts,0,,False,False,,,,,False
+ANKS3,down,,0,,2,endothelial cells;pericytes,0,,False,False,,,,,False
+ENSG00000288283,down,,0,,2,endothelial cells;neurons,0,,False,False,,,,,True
+PAX8,down,,0,,2,fibroblasts;macrophages,0,,False,False,,,,,False
+XPA,down,,0,,2,fibroblasts;pericytes,0,,False,False,,,,,False
+CHPT1,up,,0,,2,fibroblasts;neurons,0,,False,False,,,,,False
+PDE4B,up,,0,,2,fibroblasts;pericytes,0,,False,False,,,,,False
+GALNT15,up,,0,,2,fibroblasts;neurons,0,,False,False,,,,,False
+PDLIM1,up,,0,,2,fibroblasts;macrophages,0,,False,False,,,,,False
+ENSG00000274679,down,,0,,2,fibroblasts;macrophages,0,,False,False,,,,,True
+GTF3A,down,,0,,2,fibroblasts;macrophages,0,,False,False,,,,,False
+POPDC2,up,,0,,2,fibroblasts;macrophages,0,,False,False,,,,,False
+LPL,up,,0,,2,fibroblasts;neurons,0,,False,False,,,,,False
+KLHL2,up,,0,,2,fibroblasts;pericytes,0,,False,False,,,,,False
+MT-CO3,down,metabolism/OXPHOS,0,,2,fibroblasts;neurons,0,,False,False,,,,,False
+NOX4,up,,0,,2,fibroblasts;macrophages,0,,False,False,,,,,False
+ENSG00000274145,up,,0,,2,fibroblasts;pericytes,0,,False,False,,,,,True
+ENSG00000276191,down,,0,,2,fibroblasts;pericytes,0,,False,False,,,,,True
+ZC3H7B,down,,0,,2,macrophages;pericytes,0,,False,False,,,,,False
+COX19,down,metabolism/OXPHOS,0,,2,macrophages;pericytes,0,,False,False,,,,,False
+CRYAB,up,proteostasis/chaperone,0,,2,macrophages;pericytes,0,,False,False,,,,,False
+LAPTM4B,up,,0,,2,macrophages;pericytes,0,,False,False,,,,,False
+CMC1,up,,0,,2,neurons;pericytes,0,,False,False,,,,,False
+KLHDC1,down,,0,,2,neurons;pericytes,0,,False,False,,,,,False
+IFI16,up,inflammation/SASP,0,,1,cardiomyocytes,0,,False,False,,,,,False
+NDUFB2,up,metabolism/OXPHOS,0,,1,cardiomyocytes,0,,False,False,,,,,False
+IL33,up,inflammation/SASP,0,,1,cardiomyocytes,0,,False,False,,,,,False
+NFKBIZ,up,inflammation/SASP,0,,1,cardiomyocytes,0,,False,False,,,,,False
+C1QTNF1,up,inflammation/SASP,0,,1,cardiomyocytes,0,,False,False,,,,,False
+MT-ATP8,up,metabolism/OXPHOS,0,,1,cardiomyocytes,0,,False,False,,,,,False
+CCL21,up,inflammation/SASP,0,,1,cardiomyocytes,0,,False,False,,,,,False
+CXCL12,up,inflammation/SASP,0,,1,cardiomyocytes,0,,False,False,,,,,False
+COX7B,up,metabolism/OXPHOS,0,,1,endocardial cells,0,,False,False,,,,,False
+CIITA,down,inflammation/SASP,0,,1,endocardial cells,0,,False,False,,,,,False
+NDUFS7,up,metabolism/OXPHOS,0,,1,endocardial cells,0,,False,False,,,,,False
+PSMB6,up,proteostasis/chaperone,0,,1,endocardial cells,0,,False,False,,,,,False
+UQCR11,up,metabolism/OXPHOS,0,,1,endocardial cells,0,,False,False,,,,,False
+NDUFB9,up,metabolism/OXPHOS,0,,1,endocardial cells,0,,False,False,,,,,False
+PSMD8,up,proteostasis/chaperone,0,,1,endocardial cells,0,,False,False,,,,,False
+PSMB4,up,proteostasis/chaperone,0,,1,endocardial cells,0,,False,False,,,,,False
+CDKN1A,up,senescence,0,,1,endothelial cells,0,,False,False,,,,,False
+C1QTNF1-AS1,down,inflammation/SASP,0,,1,endothelial cells,0,,False,False,,,,,False
+UBA7,down,proteostasis/chaperone,0,,1,endothelial cells,0,,False,False,,,,,False
+UBE2L6,down,proteostasis/chaperone,0,,1,endothelial cells,0,,False,False,,,,,False
+MT-CO1,down,metabolism/OXPHOS,0,,1,fibroblasts,0,,False,False,,,,,False
+CPT1C,down,metabolism/OXPHOS,0,,1,fibroblasts,0,,False,False,,,,,False
+TNFAIP3,up,inflammation/SASP,0,,1,fibroblasts,0,,False,False,,,,,False
+IGFBP5,down,senescence,0,,1,fibroblasts,0,,False,False,,,,,False
+MT-ND6,down,metabolism/OXPHOS,0,,1,fibroblasts,0,,False,False,,,,,False
+TNFRSF10A,up,inflammation/SASP,0,,1,macrophages,0,,False,False,,,,,False
+TNFRSF11A,down,inflammation/SASP,0,,1,macrophages,0,,False,False,,,,,False
+COX8A,up,metabolism/OXPHOS,0,,1,macrophages,0,,False,False,,,,,False
+TOMM7,up,metabolism/OXPHOS,0,,1,macrophages,0,,False,False,,,,,False
+HSPA4L,up,proteostasis/chaperone,0,,1,macrophages,0,,False,False,,,,,False
+KLF2,up,stress,0,,1,macrophages,0,,False,False,,,,,False
+NDUFS6,up,metabolism/OXPHOS,0,,1,macrophages,0,,False,False,,,,,False
+ATG3,down,proteostasis/chaperone,0,,1,neurons,0,,False,False,,,,,False
+NDUFB6,up,metabolism/OXPHOS,0,,1,neurons,0,,False,False,,,,,False
+ATG4C,down,proteostasis/chaperone,0,,1,neurons,0,,False,False,,,,,False
+HERPUD2,up,proteostasis/chaperone,0,,1,neurons,0,,False,False,,,,,False
+ATG16L2,down,proteostasis/chaperone,0,,1,neurons,0,,False,False,,,,,False
+NDUFS5,up,metabolism/OXPHOS,0,,1,neurons,0,,False,False,,,,,False
+LAMP2,up,proteostasis/chaperone,0,,1,neurons,0,,False,False,,,,,False
+HSPB6,up,proteostasis/chaperone,0,,1,neurons,0,,False,False,,,,,False
+NDUFB10,up,metabolism/OXPHOS,0,,1,neurons,0,,False,False,,,,,False
+ATG14,down,proteostasis/chaperone,0,,1,neurons,0,,False,False,,,,,False
+CCT3,down,proteostasis/chaperone,0,,1,neurons,0,,False,False,,,,,False
+LGALS8,up,inflammation/SASP,0,,1,pericytes,0,,False,False,,,,,False
+TIMM44,down,metabolism/OXPHOS,0,,1,pericytes,0,,False,False,,,,,False
+IL17RE,down,inflammation/SASP,0,,1,pericytes,0,,False,False,,,,,False
+DNAJC27-AS1,down,proteostasis/chaperone,0,,1,pericytes,0,,False,False,,,,,False

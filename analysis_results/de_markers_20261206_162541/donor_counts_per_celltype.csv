@@ -1,0 +1,15 @@
+cell_type,old,young,old_healthy,young_healthy,all_donors_test,healthy_test
+NK cells,3,2,1,2,True,False
+T cells,3,3,2,1,True,False
+adipocytes,3,1,1,1,False,False
+cardiomyocytes,7,6,3,3,True,True
+endocardial cells,7,6,3,3,True,True
+endothelial cells,7,6,3,3,True,True
+fibroblasts,7,6,3,3,True,True
+lymphatic cells,4,3,2,1,True,False
+macrophages,7,6,3,3,True,True
+mast cells,3,3,1,2,True,False
+monocytes,1,2,0,1,False,False
+neurons,5,5,3,3,True,True
+pericytes,7,6,3,3,True,True
+smooth muscle cells,3,2,3,1,True,False

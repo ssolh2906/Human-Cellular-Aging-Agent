@@ -1,0 +1,14 @@
+# DE markers (heart) – decision log
+Run dir (trees): analysis/bubbletree_20261206_162410. Heart only (13 donors); 7 brain samples skipped. No heart tree/processed file was missing.
+
+**Labeling.** 178 bubbles. Marker-set z-scores over pooled heart bubbles (same data as `bt.find_profile`; cross-checked for cardiomyocytes: identical bubbles). Rules: score >= 1, margin >= 0.3 over an unrelated cell type, >= 2 markers expressed (or one >= 1.0). Endocardial vs endothelial (NPR3+SMOC1), pericyte vs SMC (ACTA2/TAGLN), macrophage vs monocyte and T vs NK use sub-rules. **7 bubbles `unknown`** (3 high-count with no markers, possible doublets/ambient); **17 flagged** in total (7 unknown, 2 "close second", 8 tiny <20 cells). B cells are in the metadata but no B-cell marker is detected, so none were called. "endothelial cells" is not in the metadata list; it was added next to "endocardial cells". Neuron bubbles look glia/Schwann-like and are small (median ~29 cells). `obs['cell_type']` was written into all 13 processed files.
+
+**Pseudobulk.** Summed raw counts per sample x cell type; 7 of 137 units dropped (<20 cells); `unknown` not tested. Young/old follows `age_group` (young: 9,27,39,40,44,53; old: 58-75), so the 53-year-old diabetic donor is "young".
+
+**Comparisons run (young vs old donors; all / healthy-only):** cardiomyocytes, endocardial, endothelial, fibroblasts, macrophages, pericytes 6v7 / 3v3; neurons 5v5 / 3v3. All-donor only (healthy group <2 donors): T cells 3v3, mast 3v3, lymphatic 3v4, NK 2v3, smooth muscle 2v3. Skipped: adipocytes (1 young donor), monocytes (1 old donor).
+
+**Method.** PyDESeq2 not installed -> CPM, log2(x+1), pooled-variance t-test across donors, Benjamini-Hochberg per comparison. Also Spearman vs age (continuous) per gene. Gene filter: CPM>=1 in >=2 donors per group and in >=50% of donors. Hit = p<0.05, |log2FC|>=0.5, Spearman sign agrees. "Robust" = hit in all-donor AND healthy-only, same direction; "shared" = robust in >=2 cell types. Robust hits also checked by leave-one-donor-out, dropping DCM donors, dropping diabetic donors (`robust_hit_checks.csv`).
+
+**Re-runs and why.** (1) Welch t-test was too conservative at n=3 (only ~3% p<0.05) -> pooled-variance t-test. (2) First gene filter let through genes detected in only one group; neurons-healthy gave 77 "FDR hits" with log2FC ~4.5 from near-zero counts -> required detection in >=2 donors per group; hits vanished. (3) Labeling first called B cells from absent genes and mislabeled bubbles when a marker gene was missing from a sample -> missing genes set to 0, B cells dropped.
+
+**Caveat.** Almost nothing passes FDR (1 gene, fibroblasts, padj<0.05 in all donors; nominal p<0.05 ~3-4% of genes). In 20 label permutations (fibroblasts) the same "hit in both comparisons" rule gave 21-98 genes (mean 55) vs 74 observed. So the robust list is a candidate list, not established age genes.
