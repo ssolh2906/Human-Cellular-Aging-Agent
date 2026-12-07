@@ -1,5 +1,5 @@
 # HH
-Order the cells of each **heart** cell type along a continuous axis with Palantir, and test whether that axis follows donor age. Then stop.
+Order the cells of each **heart** cell type along a continuous axis with Palantir for downstream perturbation, and report how the resulting coordinate relates to donor age. Then stop.
 
 Heart only: skip every brain sample (tissue = brain).
 
@@ -8,20 +8,19 @@ Heart only: skip every brain sample (tissue = brain).
 - GRN results: the newest `analysis_results/grn_<YYYYMMDD_HHMMSS>/` that has `hub_tfs.csv`. Print the folder you use. Read its `grn_decision_log.md` first. It has, per cell type: `aucell_<cell_type_tag>.parquet` (cells × regulons, only the cells sampled for SCENIC), `regulons_<cell_type_tag>.csv`, `regulon_age_tests.csv`, and `hub_tfs.csv`. Check the AUCell index format (it should be `<sample>_<barcode>`) before joining. If no GRN folder has `hub_tfs.csv`, report it and stop.
 - Age markers: the `de_markers` folder named in the GRN decision log, so both stages use the same markers. If that folder does not exist, use the newest `analysis_results/de_markers_<YYYYMMDD_HHMMSS>/` that has `age_markers.csv`, and say clearly that it differs from the one GRN used. Print the folder you use and read its `de_markers_decision_log.md`: no gene passed FDR, so the markers are exploratory candidates.
 - `data/broad/metadata.json` for age, tissue, sex and disease status.
-- Palantir runs through the fixed, tested script `src/05_pseudotime/run_palantir.py` (main env). Do not import palantir in `run_python`, edit the script, or write your own replacement.
+- Palantir runs through the tested script `src/05_pseudotime/run_palantir.py` (main env), which supports `--root-sample`. Use that option for the age-anchored root. Do not import Palantir directly or change the runner for this stage.
 
 ## Design
-Use the same young/old split as the GRN run (read it from its decision log) and say what it is, so the two stages agree. Same donor logic as the DE and GRN stages: one sample per donor, so every cell of a donor has the same age, and the unit for any age test is the donor, not the cell. Age overlaps with disease; the healthy/normal contrast is 39, 40, 44 vs 68, 71, 75. Report every age test on all donors and on healthy/normal donors only.
+Use the same young/old split as the GRN run (read it from its decision log) and say what it is, so the two stages agree. Exclude Sample_1941 (age 9, dilated cardiomyopathy) from every pseudotime input and donor-level test. Among the remaining heart donors, Sample_1939 (age 27, diabetes) is the youngest; verify this against metadata before running. Use a representative cell from this donor as the root in each cell type. Same donor logic as the DE and GRN stages: one sample per donor, so every cell of a donor has the same age, and the unit for any age test is the donor, not the cell. Age overlaps with disease; the healthy/normal contrast is 39, 40, 44 vs 68, 71, 75. Report every age test on all included donors and on healthy/normal donors only.
 
-Pseudotime tools were built for differentiation, where early and late cells sit in the same sample. Here they do not, so the axis Palantir finds may reflect cell state, stress or donor identity instead of aging. Treat "pseudotime follows age" as a hypothesis to test, not a given.
+Pseudotime tools were built for differentiation, where early and late cells sit in the same sample. Here they do not, so the axis Palantir finds may reflect cell state, stress or donor identity instead of aging. Because the root is selected from the youngest donor by design, age associations are descriptive checks, not independent validation.
 
-To keep that test fair:
-- Build the axis without using age: genes come from highly variable genes, not from the age markers, and the root cell is chosen without looking at donor age.
-- Use age for one thing only before testing: if old donors come out earlier than young ones, reverse the axis (`1 - pseudotime`), and say that you did.
+- This is an age-anchored coordinate for perturbation, not an age-blind discovery or independent test of aging. Build the cell-state space without age-selected genes: use highly variable genes, not age markers. Use `--root-sample Sample_1939`; the runner selects the cell from that donor nearest its centroid in multiscale diffusion space. Use alternative roots from the same donor to assess root stability.
+- Do not reverse or otherwise reorient the axis after looking at ages. Store raw root-defined Palantir and DPT values as `pseudotime_age` and `dpt_pseudotime_age`. A young root does not guarantee older donors will have larger pseudotime; age associations are descriptive diagnostics and must not be used to tune the axis.
 - Do not batch-correct by donor (Harmony, BBKNN, ComBat, scVI with donor as batch). Each donor has exactly one age, so removing donor differences also removes age. All heart samples are 10x 5' v1, so there is no chemistry batch to correct.
 
 ## Steps
-1. **Choose cell types.** Use the same separate cell type tags as the GRN run: `cardiomyocytes`, `endocardial_cells`, `endothelial_cells`, `fibroblasts`, `macrophages`, and `pericytes`. Do not merge endocardial/endothelial or macrophage/monocyte labels unless the GRN decision log explicitly says to do so. Read the latest GRN decision log and print the exact mapping from each GRN tag to `obs['cell_type']` labels you use. Keep only groups with at least 2 healthy donors per age group and ≥20 cells per donor. Exclude `unknown` and flagged cells. Say which groups you run and which you skip.
+1. **Choose cell types.** Use the same separate cell type tags as the GRN run: `cardiomyocytes`, `endocardial_cells`, `endothelial_cells`, `fibroblasts`, `macrophages`, and `pericytes`. Do not merge endocardial/endothelial or macrophage/monocyte labels unless the GRN decision log explicitly says to do so. Read the latest GRN decision log and print the exact mapping from each GRN tag to `obs['cell_type']` labels you use. Exclude Sample_1941 before pooling. Keep only groups with at least 2 healthy donors per age group and ≥20 cells per donor. Exclude `unknown` and flagged cells. Say which groups you run and which you skip.
 2. **Pooled matrix per cell type** (in your kernel).
    - Concatenate that cell type's cells from all heart donors. Make the cell index `<sample>_<barcode>` so it matches the GRN AUCell files, and keep `sample`, `age`, `sex`, `disease_status`, `healthy` in `obs`.
    - Cap cells per donor with a fixed seed, as in the GRN stage, so the largest donors do not define the axis. Report the cap and the largest/smallest donor ratio.
@@ -30,26 +29,26 @@ To keep that test fair:
    - Run a new PCA on the pooled cells. Pick the number of components from the explained variance and report it.
 3. **Check how much donors separate before running Palantir.** Compute the neighbor graph and a UMAP on the new PCA. Plot the UMAP coloured by donor, by age and by disease, and view them. Also measure, for each cell, the share of its ~30 nearest neighbors from the same donor, and report the median per donor. If cells cluster almost purely by donor, say so clearly: then any pseudotime mostly orders donors, and the result needs to be read as a donor-level ordering.
    - Save the pooled object (log-normalized `X` restricted to the HVGs, the new `obsm['X_pca']`, and `obs` with `sample`, `age`, `sex`, `disease_status`, `healthy`, `total_counts`, `pct_counts_mt`) to `{results_dir}/palantir_input/<cell_type_tag>.h5ad`.
-4. **Run `run_palantir.py`** for each cell type, one at a time:
+4. **Run `run_palantir.py`** for each cell type, one at a time, with the youngest included donor as the age-anchored root:
 
 ```
-python src/05_pseudotime/run_palantir.py --in {results_dir}/palantir_input/<cell_type_tag>.h5ad --name <cell_type_tag> --out {results_dir} --seed 0
+python src/05_pseudotime/run_palantir.py --in {results_dir}/palantir_input/<cell_type_tag>.h5ad --name <cell_type_tag> --out {results_dir} --seed 0 --root-sample Sample_1939
 ```
 
-   It runs diffusion maps → multiscale space → a root cell chosen from the diffusion space only (never from age) → Palantir, re-runs from 4 other roots at the same end, and runs scanpy DPT from the same root as a cross-check. It writes to `--out`:
+   It runs diffusion maps → multiscale space → the cell from Sample_1939 nearest its multiscale-space centroid → Palantir, re-runs from 4 other cells from Sample_1939, and runs scanpy DPT from the same root as a cross-check. It logs the root cell, donor, age, and disease. It writes to `--out`:
    - `pseudotime_<name>.h5ad` (the input plus diffusion components and `obs['palantir_pseudotime']`, `obs['palantir_entropy']`, `obs['dpt_pseudotime']`, `obs['is_root']`)
    - `pseudotime_cells_<name>.csv` (cell, sample, the three values, is_root)
    - `root_stability_<name>.csv` (alternative root, donor, Spearman vs the main root)
 
    Use your kernel's own Python (`sys.executable`), start it in the background with `subprocess.Popen`, and send stdout and stderr to `{results_dir}/palantir_<cell_type_tag>.log`. Check the log with short `run_python` calls (`time.sleep` of at most ~120 s per call). The log lines are timestamped and the last one is `done`. Move on to the next cell type only after `done`. If the script fails, report the error from its log and stop.
-5. **Orient and check each axis** (in your kernel), from the script's outputs.
-   - Orientation: compute mean `palantir_pseudotime` per donor. If it decreases with age, reverse it (`1 - pseudotime`) and say so. Store the result as `obs['pseudotime_age']` in `pseudotime_<name>.h5ad` and as a column in `pseudotime_cells_<name>.csv`; do the same for DPT.
+5. **Check each axis** (in your kernel), from the script's outputs.
+   - Do not orient or flip based on donor ages. Store raw root-defined values as `obs['pseudotime_age']` in `pseudotime_<name>.h5ad` and as a column in `pseudotime_cells_<name>.csv`; do the same for DPT as `dpt_pseudotime_age`.
    - Report the root stability table (a good axis gives Spearman near 1 for every alternative root) and the Palantir vs DPT Spearman from the log.
    - Report the Spearman of pseudotime with `total_counts` and `pct_counts_mt` per cell. A strong correlation means the axis may be technical.
    - Plot the UMAP coloured by `pseudotime_age` and the diffusion components, and view them.
 6. **Test against age at the donor level.**
    - Per donor, take the mean and median pseudotime.
-   - Spearman of donor mean pseudotime vs age, on all donors and on healthy donors only. Use an exact or permutation p-value (with 6 healthy donors, the smallest possible two-sided p is about 0.003).
+   - Spearman of donor mean pseudotime vs age, on all included donors and on healthy donors only. Use an exact or permutation p-value (with 6 healthy donors, the smallest possible two-sided p is about 0.003). These are descriptive checks only: because the root donor was selected using age, they are not independent validation of an aging trajectory.
    - Leave-one-donor-out: drop each donor in turn and recompute; report the range of rho.
    - Young vs old on donor means (Mann-Whitney), all and healthy only.
    - Plot donor mean pseudotime by age, one point per donor, colour = disease, shape = sex, and view it. Also plot the per-donor pseudotime distributions (violin or box, ordered by age).
@@ -64,7 +63,7 @@ python src/05_pseudotime/run_palantir.py --in {results_dir}/palantir_input/<cell
 - Run one cell type at a time and save its outputs before moving on, so a crash does not lose earlier ones.
 - A single `run_python` call is limited to 600 seconds. Load one sample at a time when pooling, and keep only the cells of the current cell type.
 - Report seeds for cell sampling and Palantir. Palantir's fate probabilities and entropy assume branching differentiation: keep them, do not interpret them as aging fates.
-- Use gene symbols in all tables. Do not change the processed files, trees, cell type labels, GRN outputs or `run_palantir.py`.
+- Use gene symbols in all tables. Do not change the processed files, trees, cell type labels or GRN outputs. Keep the runner's default age-blind root behavior intact; use its explicit `--root-sample` option for this age-anchored run.
 - Reprogramming trajectories (Yamanaka factor data) are part of Step 3 in `docs/TASKS.md`, but this data set has no such samples. Do not look for or download any; note it in the log.
 - If the axis does not follow age, that is a valid result. Report it plainly; do not tune genes, roots or the cell cap until it does.
 
@@ -76,19 +75,19 @@ Once the work is final, call `save_pipeline_script` with one standalone script t
 
 Under `{results_dir}/`, save per cell type:
 Next to `run_palantir.py`'s outputs, which you only add columns to:
-- `pseudotime_<cell_type_tag>.h5ad` with `obs['pseudotime_age']` added (oriented young → old) plus the UMAP. This is the input for the perturbation step (CellOracle reads a pseudotime column from `obs`).
+- `pseudotime_<cell_type_tag>.h5ad` with `obs['pseudotime_age']` added (raw Palantir values rooted in the youngest included donor) plus the UMAP. This is the input for the perturbation step (CellOracle reads a pseudotime column from `obs`); do not claim that rooting at the youngest donor proves older cells lie later.
 - `pseudotime_cells_<cell_type_tag>.csv` with age, healthy and the oriented columns added
 
 And across cell types:
 - `pseudotime_donor_check.csv`: per cell type × donor, age, healthy, sex, disease, n_cells, mean and median pseudotime
-- `pseudotime_age_tests.csv`: per cell type, Spearman (all and healthy) with p-values, leave-one-donor-out rho range, Mann-Whitney young vs old, whether the axis was reversed, root stability, Palantir vs DPT rho, correlation with counts and percent mito
+- `pseudotime_age_tests.csv`: per cell type, Spearman (all and healthy) with p-values, leave-one-donor-out rho range, Mann-Whitney young vs old, no post-hoc reversal, root stability, Palantir vs DPT rho, correlation with counts and percent mito
 - `pseudotime_genes.csv`: per cell type × gene, median within-donor rho, donors with the same sign, whether it is an age marker and whether its direction matches
 - `pseudotime_regulons.csv`: the same per regulon, with a hub TF flag
 - `pseudotime_hub_tfs.csv`: per cell type × hub TF, direction along pseudotime, `direction_activity`, `activity_change_all`, agreement with the GRN age direction, and derived `found_in_seed1` (`True`, `False`, or `not_tested`). This is, with the pseudotime column, the input for the perturbation step.
 
 Write `{results_dir}/pseudotime_decision_log.md`, keeping it very short:
-- which de_markers and grn folders were used (and whether the de_markers folder matches the one GRN used), the young/old split, the GRN tag → cell type mapping, which groups were run or skipped, cells × genes and the per-donor cap
-- HVG count, PCs, diffusion components, root cells, whether the axis was reversed
+- which de_markers and grn folders were used (and whether the de_markers folder matches the one GRN used), the young/old split, the exclusion of Sample_1941, the root donor and its age/disease, the GRN tag → cell type mapping, which groups were run or skipped, cells × genes and the per-donor cap
+- HVG count, PCs, diffusion components, root cells, and that no post-hoc reversal was applied
 - how strongly cells grouped by donor
 - what you re-ran and why
 

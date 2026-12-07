@@ -108,7 +108,7 @@ python src/agent/run.py --stage pseudotime --max-iterations 80
 | `bubbletree` | Leiden clustering, young/old grouping, one tree per sample | processed h5ad | `obs['leiden']` and `obs['age_group']` in processed h5ad, `analysis/bubbletree_<time>/` |
 | `de_markers` | Cell-type labels, young vs old DE per cell type (heart only), age markers | trees + processed h5ad | results folder (below) |
 | `grn` | SCENIC per cell type (GRNBoost2 → cisTarget → AUCell), regulon activity vs age, hub TFs | processed h5ad, `age_markers.csv`, `data/scenic/` | results folder (below) |
-| `pseudotime` | Palantir and DPT trajectories per heart cell type, donor-level age tests, and gene/regulon trends | processed h5ad, GRN results, age markers | `pseudotime_<cell_type>.h5ad`, pseudotime tables and decision log |
+| `pseudotime` | Age-anchored Palantir and DPT coordinates for perturbation; excludes Sample_1941 and roots at the youngest remaining donor (Sample_1939). Age associations are descriptive, not independent validation. | processed h5ad, GRN results, age markers | pseudotime h5ad files, age tests, gene/regulon tables and decision log |
 
 Every agent stage run leaves three things with the **same timestamp**:
 

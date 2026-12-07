@@ -14,7 +14,8 @@ Writes to --out:
   pseudotime_cells_<name>.csv   one row per cell: sample, palantir_pseudotime, palantir_entropy, dpt_pseudotime, is_root
   root_stability_<name>.csv     how much the order changes when Palantir starts from a different cell
 
-This script never sees donor age, so it cannot tell which end is "young". The agent flips the axis afterwards if needed.
+By default, the root is selected without donor metadata. Optionally, --root-sample selects the
+diffusion-space medoid from one specified donor; this is appropriate for an explicitly age-anchored axis.
 """
 
 # IMPORTS
@@ -34,20 +35,26 @@ def log(msg):
     print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
 
 
-def pick_roots(ad, n_roots, seed):
-    """Choose the start cell (root) and a few alternative start cells, using only the diffusion map, never age.
+def pick_roots(ad, n_roots, seed, root_sample=None):
+    """Choose a root and alternative starts from the same donor or diffusion-space end."""
+    coordinates = np.asarray(ad.obsm[MS_KEY])
+    if root_sample is not None:
+        if "sample" not in ad.obs:
+            raise SystemExit("--root-sample requires obs['sample']")
+        candidates = np.flatnonzero(ad.obs["sample"].astype(str).to_numpy() == root_sample)
+        if len(candidates) == 0:
+            raise SystemExit(f"--root-sample {root_sample!r} has no cells in the input")
+        center = coordinates[candidates].mean(axis=0)
+        distances = np.sum((coordinates[candidates] - center) ** 2, axis=1)
+        root_position = candidates[np.argmin(distances)]
+        end_cells = candidates[candidates != root_position]
+    else:
+        order = np.argsort(coordinates[:, 0])
+        root_position = order[0]
+        n_end = max(int(0.02 * ad.n_obs), n_roots + 1)
+        end_cells = order[1:n_end]
 
-    Main root: the cell with the lowest value on the first multiscale diffusion component, i.e. one end of the
-    strongest gradient in the data.
-    Alternatives: random cells from that same end (the lowest 2% of cells), used later to check that the result
-    does not depend on which exact cell we started from.
-    """
-    first_component = np.asarray(ad.obsm[MS_KEY])[:, 0]
-    order = np.argsort(first_component)                 # cell positions, from lowest to highest value
-    main_root = ad.obs_names[order[0]]
-
-    n_end = max(int(0.02 * ad.n_obs), n_roots + 1)      # size of "the same end": 2% of cells, at least a few
-    end_cells = order[1:n_end]
+    main_root = ad.obs_names[root_position]
     rng = np.random.default_rng(seed)                   # fixed seed: the same alternatives on every run
     picked = rng.choice(end_cells, size=min(n_roots - 1, len(end_cells)), replace=False)
     return main_root, list(ad.obs_names[picked])
@@ -65,6 +72,7 @@ def main():
     p.add_argument("--knn", type=int, default=30, help="number of nearest neighbours per cell")
     p.add_argument("--waypoints", type=int, default=500, help="number of waypoint cells Palantir uses")
     p.add_argument("--n-roots", type=int, default=5, help="main root plus (this number - 1) alternative roots")
+    p.add_argument("--root-sample", help="choose the diffusion-space medoid among cells from this sample")
     args = p.parse_args()
 
     # Slow imports come after argparse, so that --help answers quickly
@@ -92,8 +100,13 @@ def main():
     log(f"diffusion maps: {ad.obsm[MS_KEY].shape[1]} multiscale components in {time.time() - t:.0f}s")
 
     # ---- Step 4: choose the root cell ---------------------------------------------------------------------------
-    root, alt_roots = pick_roots(ad, args.n_roots, args.seed)
-    log(f"root {root} (donor {ad.obs.loc[root, 'sample']}); {len(alt_roots)} alternative roots")
+    root, alt_roots = pick_roots(ad, args.n_roots, args.seed, args.root_sample)
+    root_details = [f"donor {ad.obs.loc[root, 'sample']}"]
+    for column in ("age", "disease_status"):
+        if column in ad.obs:
+            root_details.append(f"{column} {ad.obs.loc[root, column]}")
+    strategy = f"medoid from {args.root_sample}" if args.root_sample else "lowest first diffusion component"
+    log(f"root {root} ({', '.join(root_details)}; {strategy}); {len(alt_roots)} alternative roots")
 
     # ---- Step 5: run Palantir from the root ---------------------------------------------------------------------
     # No terminal_states: unlike the tutorial, aging has no known end states
