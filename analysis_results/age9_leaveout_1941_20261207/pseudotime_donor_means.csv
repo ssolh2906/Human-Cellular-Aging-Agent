@@ -1,0 +1,151 @@
+cohort,sample,age,age_group,healthy,disease_status,n_cells,palantir_mean,dpt_mean,cell_type
+full_13,Sample_1931,68.0,old,True,normal,548,0.7399875525422704,0.697897340205029,cardiomyocytes
+full_13,Sample_1932,58.0,old,False,dilated cardiomyopathy,548,0.056669361851064845,0.23139637535995375,cardiomyocytes
+full_13,Sample_1933,53.0,young,False,diabetes,195,0.04121161354010191,0.21127286771169076,cardiomyocytes
+full_13,Sample_1934,62.0,old,False,diabetes,548,0.056339138056210214,0.28140848755401415,cardiomyocytes
+full_13,Sample_1935,61.0,old,False,"dilated cardiomyopathy, diabetes",354,0.0448533360752175,0.19352869699461817,cardiomyocytes
+full_13,Sample_1936,60.0,old,False,diabetes,548,0.04139551162383798,0.2701362638741079,cardiomyocytes
+full_13,Sample_1939,27.0,young,False,diabetes,548,0.06240296186122373,0.26968253148298194,cardiomyocytes
+full_13,Sample_1940,44.0,young,True,normal,548,0.05336308119609807,0.2935905659938381,cardiomyocytes
+full_13,Sample_1941,9.0,young,False,dilated cardiomyopathy,548,0.7339239923635098,0.5091475218425702,cardiomyocytes
+full_13,Sample_1943,75.0,old,True,normal,548,0.033414744760630916,0.19405715835423473,cardiomyocytes
+full_13,Sample_1945,39.0,young,True,normal,548,0.03628702044781888,0.2406962324124183,cardiomyocytes
+full_13,Sample_1946,71.0,old,True,normal,548,0.05455580314570153,0.3046697035540629,cardiomyocytes
+full_13,Sample_1950,40.0,young,True,normal,340,0.017129143879126004,0.0994873359128285,cardiomyocytes
+without_1941_12,Sample_1931,68.0,old,True,normal,548,0.8271904933067581,0.6977111472319948,cardiomyocytes
+without_1941_12,Sample_1932,58.0,old,False,dilated cardiomyopathy,548,0.5428169032128456,0.2303486137929624,cardiomyocytes
+without_1941_12,Sample_1933,53.0,young,False,diabetes,195,0.45387936113218075,0.20556223226281312,cardiomyocytes
+without_1941_12,Sample_1934,62.0,old,False,diabetes,548,0.6716983308366267,0.2953526884942812,cardiomyocytes
+without_1941_12,Sample_1935,61.0,old,False,"dilated cardiomyopathy, diabetes",354,0.4401706843459855,0.19124563001517186,cardiomyocytes
+without_1941_12,Sample_1936,60.0,old,False,diabetes,548,0.6301921949413025,0.2805863777923323,cardiomyocytes
+without_1941_12,Sample_1939,27.0,young,False,diabetes,548,0.6087033821930674,0.2667087063220513,cardiomyocytes
+without_1941_12,Sample_1940,44.0,young,True,normal,548,0.7120914250401649,0.29832907146128423,cardiomyocytes
+without_1941_12,Sample_1943,75.0,old,True,normal,548,0.40997403151192296,0.19306118842078387,cardiomyocytes
+without_1941_12,Sample_1945,39.0,young,True,normal,548,0.5266051819830998,0.24671612467861523,cardiomyocytes
+without_1941_12,Sample_1946,71.0,old,True,normal,548,0.6389390889130036,0.32656187501593226,cardiomyocytes
+without_1941_12,Sample_1950,40.0,young,True,normal,340,0.20186259391510197,0.09480644530130496,cardiomyocytes
+full_13,Sample_1931,68.0,old,True,normal,200,0.5051585219046251,0.5080100014060736,endocardial_cells
+full_13,Sample_1932,58.0,old,False,dilated cardiomyopathy,200,0.6630092567893549,0.7402785958349705,endocardial_cells
+full_13,Sample_1933,53.0,young,False,diabetes,200,0.6115722689907771,0.5692233663424849,endocardial_cells
+full_13,Sample_1934,62.0,old,False,diabetes,200,0.360463481983935,0.4072990394756198,endocardial_cells
+full_13,Sample_1935,61.0,old,False,"dilated cardiomyopathy, diabetes",200,0.7497859857808397,0.7689449632167816,endocardial_cells
+full_13,Sample_1936,60.0,old,False,diabetes,185,0.3405669495059292,0.40481929831408164,endocardial_cells
+full_13,Sample_1939,27.0,young,False,diabetes,200,0.4253361546789267,0.4513618803024292,endocardial_cells
+full_13,Sample_1940,44.0,young,True,normal,56,0.2912862443183532,0.3360241338211511,endocardial_cells
+full_13,Sample_1941,9.0,young,False,dilated cardiomyopathy,200,0.7429752146842319,0.7035962450504303,endocardial_cells
+full_13,Sample_1943,75.0,old,True,normal,186,0.4276631080472626,0.44633247254676717,endocardial_cells
+full_13,Sample_1945,39.0,young,True,normal,200,0.3153781043089398,0.36294585856609046,endocardial_cells
+full_13,Sample_1946,71.0,old,True,normal,200,0.3865400143406588,0.4070487818866968,endocardial_cells
+full_13,Sample_1950,40.0,young,True,normal,139,0.8259270072636413,0.7796970815967312,endocardial_cells
+without_1941_12,Sample_1931,68.0,old,True,normal,200,0.5714844477496065,0.4213036392442882,endocardial_cells
+without_1941_12,Sample_1932,58.0,old,False,dilated cardiomyopathy,200,0.7311928373734513,0.7344829231500626,endocardial_cells
+without_1941_12,Sample_1933,53.0,young,False,diabetes,200,0.5738021457645237,0.479833885319531,endocardial_cells
+without_1941_12,Sample_1934,62.0,old,False,diabetes,200,0.4012151085175769,0.3397738923691213,endocardial_cells
+without_1941_12,Sample_1935,61.0,old,False,"dilated cardiomyopathy, diabetes",200,0.7594745831634804,0.6762003798782825,endocardial_cells
+without_1941_12,Sample_1936,60.0,old,False,diabetes,185,0.3977166819384174,0.3403311420131374,endocardial_cells
+without_1941_12,Sample_1939,27.0,young,False,diabetes,200,0.49061622158554924,0.3733958588540554,endocardial_cells
+without_1941_12,Sample_1940,44.0,young,True,normal,56,0.3327802011710124,0.2844114948197135,endocardial_cells
+without_1941_12,Sample_1943,75.0,old,True,normal,186,0.4537654682946354,0.3732942654200459,endocardial_cells
+without_1941_12,Sample_1945,39.0,young,True,normal,200,0.34848916135538466,0.3000599525030702,endocardial_cells
+without_1941_12,Sample_1946,71.0,old,True,normal,200,0.44515051718780024,0.33473836941178886,endocardial_cells
+without_1941_12,Sample_1950,40.0,young,True,normal,139,0.8255507913921443,0.7098203213523617,endocardial_cells
+full_13,Sample_1931,68.0,old,True,normal,585,0.44388346363253034,0.2775723938599356,endothelial_cells
+full_13,Sample_1932,58.0,old,False,dilated cardiomyopathy,585,0.534650235717385,0.3023360084901508,endothelial_cells
+full_13,Sample_1933,53.0,young,False,diabetes,195,0.5412792258040688,0.28855611462241565,endothelial_cells
+full_13,Sample_1934,62.0,old,False,diabetes,585,0.4980875468149764,0.2808247441903521,endothelial_cells
+full_13,Sample_1935,61.0,old,False,"dilated cardiomyopathy, diabetes",585,0.6295971879493977,0.3110504461213564,endothelial_cells
+full_13,Sample_1936,60.0,old,False,diabetes,222,0.4455661900468926,0.23184115799596985,endothelial_cells
+full_13,Sample_1939,27.0,young,False,diabetes,585,0.5421365163181402,0.2859411811726725,endothelial_cells
+full_13,Sample_1940,44.0,young,True,normal,585,0.49293373843661087,0.2671791339914004,endothelial_cells
+full_13,Sample_1941,9.0,young,False,dilated cardiomyopathy,585,0.6067391519550845,0.30682618595723415,endothelial_cells
+full_13,Sample_1943,75.0,old,True,normal,585,0.5306718602987347,0.2961678424070024,endothelial_cells
+full_13,Sample_1945,39.0,young,True,normal,585,0.4501747606904556,0.2396155467384264,endothelial_cells
+full_13,Sample_1946,71.0,old,True,normal,585,0.5704705406107493,0.30159333316434145,endothelial_cells
+full_13,Sample_1950,40.0,young,True,normal,428,0.5411569160522826,0.3040156789193644,endothelial_cells
+without_1941_12,Sample_1931,68.0,old,True,normal,585,0.4559988807392102,0.32458401653501723,endothelial_cells
+without_1941_12,Sample_1932,58.0,old,False,dilated cardiomyopathy,585,0.4975831144952458,0.3269132470536945,endothelial_cells
+without_1941_12,Sample_1933,53.0,young,False,diabetes,195,0.5148117534986794,0.3213515061789598,endothelial_cells
+without_1941_12,Sample_1934,62.0,old,False,diabetes,585,0.4885856199639247,0.3225088992052608,endothelial_cells
+without_1941_12,Sample_1935,61.0,old,False,"dilated cardiomyopathy, diabetes",585,0.581119983142493,0.31711250123464396,endothelial_cells
+without_1941_12,Sample_1936,60.0,old,False,diabetes,222,0.4343005638668047,0.27660703685906557,endothelial_cells
+without_1941_12,Sample_1939,27.0,young,False,diabetes,585,0.5370030420632133,0.32871507995913174,endothelial_cells
+without_1941_12,Sample_1940,44.0,young,True,normal,585,0.530476553216589,0.3178432013234522,endothelial_cells
+without_1941_12,Sample_1943,75.0,old,True,normal,585,0.5081603768815799,0.33253461166452136,endothelial_cells
+without_1941_12,Sample_1945,39.0,young,True,normal,585,0.47770310845147984,0.2919735761789175,endothelial_cells
+without_1941_12,Sample_1946,71.0,old,True,normal,585,0.562406016365857,0.34167126478293003,endothelial_cells
+without_1941_12,Sample_1950,40.0,young,True,normal,428,0.49985796877179745,0.329436857440448,endothelial_cells
+full_13,Sample_1931,68.0,old,True,normal,653,0.6842995992505186,0.8367920758439424,fibroblasts
+full_13,Sample_1932,58.0,old,False,dilated cardiomyopathy,635,0.5611936102451222,0.8091094342742379,fibroblasts
+full_13,Sample_1933,53.0,young,False,diabetes,653,0.5684169112370863,0.7867847503965884,fibroblasts
+full_13,Sample_1934,62.0,old,False,diabetes,544,0.5651337624219719,0.810981619226582,fibroblasts
+full_13,Sample_1935,61.0,old,False,"dilated cardiomyopathy, diabetes",633,0.7288127860293795,0.8225137902097115,fibroblasts
+full_13,Sample_1936,60.0,old,False,diabetes,653,0.5799262923143536,0.8154819024010785,fibroblasts
+full_13,Sample_1939,27.0,young,False,diabetes,653,0.5784090421652222,0.8206110635906412,fibroblasts
+full_13,Sample_1940,44.0,young,True,normal,653,0.6119156890629827,0.8251185429954236,fibroblasts
+full_13,Sample_1941,9.0,young,False,dilated cardiomyopathy,653,0.3683237371573151,0.5341305880954241,fibroblasts
+full_13,Sample_1943,75.0,old,True,normal,653,0.6173846111576764,0.8245489433248047,fibroblasts
+full_13,Sample_1945,39.0,young,True,normal,521,0.576893885666989,0.8123699131487885,fibroblasts
+full_13,Sample_1946,71.0,old,True,normal,653,0.6103131514195589,0.8235556198480849,fibroblasts
+full_13,Sample_1950,40.0,young,True,normal,574,0.5642086487177597,0.8096243646709761,fibroblasts
+without_1941_12,Sample_1931,68.0,old,True,normal,653,0.6276889647213338,0.5404582041419849,fibroblasts
+without_1941_12,Sample_1932,58.0,old,False,dilated cardiomyopathy,635,0.385938541530644,0.42013631291746156,fibroblasts
+without_1941_12,Sample_1933,53.0,young,False,diabetes,653,0.405000985208098,0.43143933313181354,fibroblasts
+without_1941_12,Sample_1934,62.0,old,False,diabetes,544,0.43198148139619397,0.45104050285675945,fibroblasts
+without_1941_12,Sample_1935,61.0,old,False,"dilated cardiomyopathy, diabetes",633,0.12375806607368779,0.16251824485023297,fibroblasts
+without_1941_12,Sample_1936,60.0,old,False,diabetes,653,0.44183775656634977,0.4610487715117234,fibroblasts
+without_1941_12,Sample_1939,27.0,young,False,diabetes,653,0.45045277142596735,0.4735274618380285,fibroblasts
+without_1941_12,Sample_1940,44.0,young,True,normal,653,0.44586935341491835,0.4672968685512886,fibroblasts
+without_1941_12,Sample_1943,75.0,old,True,normal,653,0.549587432809104,0.5321435573272647,fibroblasts
+without_1941_12,Sample_1945,39.0,young,True,normal,521,0.4413396061084589,0.46027752293734997,fibroblasts
+without_1941_12,Sample_1946,71.0,old,True,normal,653,0.6041590628897421,0.5301538273167281,fibroblasts
+without_1941_12,Sample_1950,40.0,young,True,normal,574,0.40463026563291116,0.4347311529665147,fibroblasts
+full_13,Sample_1931,68.0,old,True,normal,484,0.5781071661406139,0.5315834108416823,macrophages
+full_13,Sample_1932,58.0,old,False,dilated cardiomyopathy,484,0.6866565694790377,0.5575842665246695,macrophages
+full_13,Sample_1933,53.0,young,False,diabetes,347,0.6638034846852874,0.5402978267420019,macrophages
+full_13,Sample_1934,62.0,old,False,diabetes,391,0.6529864088129561,0.5621444240707876,macrophages
+full_13,Sample_1935,61.0,old,False,"dilated cardiomyopathy, diabetes",484,0.6560124141252344,0.523219695245493,macrophages
+full_13,Sample_1936,60.0,old,False,diabetes,484,0.6587063821098632,0.5682773917975011,macrophages
+full_13,Sample_1939,27.0,young,False,diabetes,484,0.56799985516389,0.5261725492175083,macrophages
+full_13,Sample_1940,44.0,young,True,normal,484,0.6177645118415306,0.5489315306450325,macrophages
+full_13,Sample_1941,9.0,young,False,dilated cardiomyopathy,365,0.7999492904951121,0.5608136627772083,macrophages
+full_13,Sample_1943,75.0,old,True,normal,484,0.6449997346271246,0.5467518730597063,macrophages
+full_13,Sample_1945,39.0,young,True,normal,484,0.620923528156382,0.5456784295749443,macrophages
+full_13,Sample_1946,71.0,old,True,normal,484,0.6080507294149189,0.5443966259548733,macrophages
+full_13,Sample_1950,40.0,young,True,normal,484,0.6456691660175548,0.5506319681967585,macrophages
+without_1941_12,Sample_1931,68.0,old,True,normal,484,0.5786342012052632,0.5024198095760624,macrophages
+without_1941_12,Sample_1932,58.0,old,False,dilated cardiomyopathy,484,0.6294801528914877,0.5288257076104811,macrophages
+without_1941_12,Sample_1933,53.0,young,False,diabetes,347,0.6170737346777199,0.5123811753705595,macrophages
+without_1941_12,Sample_1934,62.0,old,False,diabetes,391,0.6243677917234184,0.5337425459681264,macrophages
+without_1941_12,Sample_1935,61.0,old,False,"dilated cardiomyopathy, diabetes",484,0.6427991531473818,0.49558251781373724,macrophages
+without_1941_12,Sample_1936,60.0,old,False,diabetes,484,0.6301468244375346,0.5401459032407969,macrophages
+without_1941_12,Sample_1939,27.0,young,False,diabetes,484,0.5723191319307384,0.4966369244647174,macrophages
+without_1941_12,Sample_1940,44.0,young,True,normal,484,0.6048439670282042,0.5197796196415096,macrophages
+without_1941_12,Sample_1943,75.0,old,True,normal,484,0.6096897211045791,0.5177155764973607,macrophages
+without_1941_12,Sample_1945,39.0,young,True,normal,484,0.5998434715087632,0.518139036705194,macrophages
+without_1941_12,Sample_1946,71.0,old,True,normal,484,0.6014491630492467,0.514985802290915,macrophages
+without_1941_12,Sample_1950,40.0,young,True,normal,484,0.6092779971779684,0.5216614671728828,macrophages
+full_13,Sample_1931,68.0,old,True,normal,209,0.5065851607024915,0.42094012859620544,pericytes
+full_13,Sample_1932,58.0,old,False,dilated cardiomyopathy,209,0.650268185765121,0.5468011686676427,pericytes
+full_13,Sample_1933,53.0,young,False,diabetes,91,0.5517121290103142,0.44598846481396603,pericytes
+full_13,Sample_1934,62.0,old,False,diabetes,209,0.5523946509698394,0.47006280684585205,pericytes
+full_13,Sample_1935,61.0,old,False,"dilated cardiomyopathy, diabetes",177,0.6574462517730935,0.5595461485412835,pericytes
+full_13,Sample_1936,60.0,old,False,diabetes,209,0.43988564797790675,0.38705212506577014,pericytes
+full_13,Sample_1939,27.0,young,False,diabetes,209,0.4889456107254642,0.40975121440784784,pericytes
+full_13,Sample_1940,44.0,young,True,normal,209,0.5084485488090905,0.42899733549206737,pericytes
+full_13,Sample_1941,9.0,young,False,dilated cardiomyopathy,209,0.5870053921071975,0.4778295601383921,pericytes
+full_13,Sample_1943,75.0,old,True,normal,209,0.538563746061529,0.44586830311699915,pericytes
+full_13,Sample_1945,39.0,young,True,normal,209,0.5052663654457364,0.4183391081659417,pericytes
+full_13,Sample_1946,71.0,old,True,normal,209,0.46665103284474085,0.39335766748378154,pericytes
+full_13,Sample_1950,40.0,young,True,normal,204,0.6516083436569472,0.5525126040858381,pericytes
+without_1941_12,Sample_1931,68.0,old,True,normal,209,0.5087910346903336,0.411975989144955,pericytes
+without_1941_12,Sample_1932,58.0,old,False,dilated cardiomyopathy,209,0.6463342271886243,0.5415939463382703,pericytes
+without_1941_12,Sample_1933,53.0,young,False,diabetes,91,0.5490358133237303,0.43768363896307055,pericytes
+without_1941_12,Sample_1934,62.0,old,False,diabetes,209,0.5600117918783737,0.46353876704804636,pericytes
+without_1941_12,Sample_1935,61.0,old,False,"dilated cardiomyopathy, diabetes",177,0.6560518850441164,0.5513672032261973,pericytes
+without_1941_12,Sample_1936,60.0,old,False,diabetes,209,0.44668984603289014,0.3818357968168182,pericytes
+without_1941_12,Sample_1939,27.0,young,False,diabetes,209,0.4916037778011928,0.402338726169755,pericytes
+without_1941_12,Sample_1940,44.0,young,True,normal,209,0.5137313324023028,0.4238294068474376,pericytes
+without_1941_12,Sample_1943,75.0,old,True,normal,209,0.5386571642099728,0.4386458214390221,pericytes
+without_1941_12,Sample_1945,39.0,young,True,normal,209,0.5071649913395416,0.41081721717090697,pericytes
+without_1941_12,Sample_1946,71.0,old,True,normal,209,0.4703293491922739,0.38667341593528193,pericytes
+without_1941_12,Sample_1950,40.0,young,True,normal,204,0.6533095943003868,0.5499670190700129,pericytes

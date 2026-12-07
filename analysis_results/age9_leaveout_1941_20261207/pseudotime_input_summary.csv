@@ -1,0 +1,7 @@
+cell_type,n_cells,n_donors,n_hvg,n_pcs,fixed_cell_cap
+cardiomyocytes,5821,12,2000,11,548
+endocardial_cells,2166,12,2000,10,200
+endothelial_cells,6110,12,2000,10,585
+fibroblasts,7478,12,2000,13,653
+macrophages,5578,12,2000,12,484
+pericytes,2353,12,2000,10,209
