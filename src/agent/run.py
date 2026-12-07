@@ -40,8 +40,8 @@ from loop import PROJECT_ROOT, PROMPT_DIR, load_prompt, run_agent
 
 RESULTS_ROOT = PROJECT_ROOT / "analysis_results"
 
-# Temporarily keep pseudotime out of both `--stage all` and direct stage selection.
-DISABLED_STAGES = {"pseudotime"}
+# Stages that are temporarily unavailable for selection.
+DISABLED_STAGES = set()
 
 # Full pipeline in run order (docs/TASKS.md). An agent stage is "built" once prompts/<stage>.md exists.
 PIPELINE = [
