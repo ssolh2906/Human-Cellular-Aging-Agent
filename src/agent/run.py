@@ -18,9 +18,9 @@ already exist, so re-running them is cheap.
   python src/agent/run.py --stage download
   python src/agent/run.py --stage preprocess
 
-All stages: runs every stage of PIPELINE in order (download -> preprocess -> qc -> bubbletree -> ...), up to
-the first one that is not built yet, and prints which stages are not built. Extra text is added to every agent
-stage. Stops early if a stage does not finish.
+All stages: runs enabled stages of PIPELINE in order (download -> preprocess -> qc -> bubbletree -> ...), up to
+the first stage that is not built or is disabled, and prints which stages are not run. Extra text is added to
+every agent stage. Stops early if a stage does not finish.
   python src/agent/run.py --stage all --max-iterations 60
 
 Pre-checks (PRE_CHECKS) run on the terminal before any stage starts, e.g. qc asks y/N to download the gene
@@ -39,6 +39,9 @@ from dotenv import load_dotenv
 from loop import PROJECT_ROOT, PROMPT_DIR, load_prompt, run_agent
 
 RESULTS_ROOT = PROJECT_ROOT / "analysis_results"
+
+# Temporarily keep pseudotime out of both `--stage all` and direct stage selection.
+DISABLED_STAGES = {"pseudotime"}
 
 # Full pipeline in run order (docs/TASKS.md). An agent stage is "built" once prompts/<stage>.md exists.
 PIPELINE = [
@@ -130,10 +133,11 @@ def built_stages():
 
 
 def plan_all(built):
-    """Splits PIPELINE into (stages to run, stages not run). Runs up to the first stage without a prompt:
-    later stages need its output, so they are not run even if their prompt exists."""
+    """Splits PIPELINE into (stages to run, stages not run). Runs up to the first stage without a prompt
+    or the first disabled stage: later stages need its output, so they are not run even if built."""
     names = [name for name, _ in PIPELINE]
-    stop = next((i for i, name in enumerate(names) if name not in built), len(names))
+    stop = next((i for i, name in enumerate(names)
+                 if name not in built or name in DISABLED_STAGES), len(names))
     return PIPELINE[:stop], PIPELINE[stop:]
 
 
@@ -141,10 +145,12 @@ def print_not_built(skipped, built, not_ready=()):
     if not skipped:
         print("\n[all] every pipeline stage is built.")
         return
-    print("\n[all] not run (no src/agent/prompts/<stage>.md, or not ready):")
+    print("\n[all] not run (disabled, missing prompt, or not ready):")
     for name, desc in skipped:
         if name in not_ready:
             note = "pre-check failed (see above)"
+        elif name in DISABLED_STAGES:
+            note = "temporarily disabled"
         elif name in built:
             note = "prompt exists, but an earlier stage is missing or not ready"
         else:
@@ -182,7 +188,8 @@ def main():
 
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("task", nargs="?", help="what the agent should do (with --stage: extra instructions)")
-    parser.add_argument("--stage", choices=built + ["all"], help="take the task from prompts/<stage>.md; 'all' = every built stage in order")
+    available_stages = [stage for stage in built if stage not in DISABLED_STAGES]
+    parser.add_argument("--stage", choices=available_stages + ["all"], help="take the task from prompts/<stage>.md; 'all' = every enabled built stage in order")
     parser.add_argument("--sample", help="sample id, only used to name the log file")
     parser.add_argument("--max-iterations", type=int, default=20, help="hard stop on loop steps, per stage (default 20)")
     parser.add_argument("--confirm", action="store_true", help="show each run_python code and ask before running it")
