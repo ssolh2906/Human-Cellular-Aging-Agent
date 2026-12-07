@@ -1,9 +1,9 @@
-#ST
+#HH
 # Agent-generated final script for stage 'pseudotime', run 20261207_113513.
 # Results: analysis_results/pseudotime_20261207_113513
 # Run from the project root: python src/05_pseudotime/pipeline/pseudotime_20261207_113513.py
 
-#ST
+#HH
 # Final script, stage 'pseudotime', run 20261207_113513. Run from project root with the main env:
 #   python src/05_pseudotime/pipeline/pseudotime_20261207_113513.py
 """Heart pseudotime: pooled matrices per cell type -> run_pseudotime.py (Palantir, unchanged, via subprocess) -> orientation,

@@ -1,8 +1,8 @@
-#ST
+#HH
 # Age-anchored pseudotime pipeline excluding the 9-year-old DCM donor.
 # Run from the project root: python src/05_pseudotime/pipeline/pseudotime_age_rooted_1941_excluded.py
 
-#ST
+#HH
 """Build an age-anchored heart pseudotime coordinate and its donor/gene/regulon summaries."""
 import itertools, json, os, subprocess, sys, warnings
 import numpy as np, pandas as pd, scipy.sparse as sp, scanpy as sc, anndata as an

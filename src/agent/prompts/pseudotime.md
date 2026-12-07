@@ -1,4 +1,4 @@
-# HH
+#HH
 Order the cells of each **heart** cell type along a continuous axis with Palantir for downstream perturbation, and report how the resulting coordinate relates to donor age. Then stop.
 
 Heart only: skip every brain sample (tissue = brain).
