@@ -17,7 +17,17 @@ There is one sample per donor and every sample has a single age, so young vs old
 ## Steps
 1. **Label bubbles with cell types.** For each tree, score its bubbles with marker genes for the cell types listed in the metadata (`bt.find_profile`, `bt.plot_bubbletree(tree, color_by=<gene>)`). Store a `cell_type` per bubble and copy it to `obs['cell_type']` in the processed data. Use the same names across samples so the same cell type can be matched between donors. Leave a bubble `unknown` if no marker set fits, and flag bubbles that look like low-quality or ambient groups (low counts, no clear markers).
 2. **Pseudobulk.** For each sample × cell type, sum `layers['counts']` over its cells. Drop a sample × cell type with fewer than ~20 cells and say how many you dropped. Keep a cell type only if each age group has at least 2 donors left.
-3. **Test young vs old** on the pseudobulk, within each cell type. Use a count-based donor-level method (PyDESeq2 if it is importable, otherwise normalize to CPM, log1p, and use a t-test or Mann-Whitney across donors with Benjamini-Hochberg correction). Say which method you used. Keep the log fold change, p-value, adjusted p-value and the number of donors per group.
+3. **Test young vs old** on the pseudobulk, within each cell type, with PyDESeq2 (installed in your env). Pass the raw summed counts (donors × genes, integers, not CPM or log), one row per donor:
+   ```python
+   from pydeseq2.dds import DeseqDataSet
+   from pydeseq2.ds import DeseqStats
+   dds = DeseqDataSet(counts=counts, metadata=meta, design="~age_group", quiet=True)
+   dds.deseq2()
+   stats = DeseqStats(dds, contrast=["age_group", "old", "young"], quiet=True)
+   stats.summary()
+   res = stats.results_df  # baseMean, log2FoldChange, lfcSE, stat, pvalue, padj (BH)
+   ```
+   Fit the healthy-only comparison as a separate model on the healthy donors only. Before fitting, drop genes with very low counts (e.g. fewer than 10 counts in total). If PyDESeq2 fails to import or fit, report the error and stop; do not fall back to another test. Keep the log fold change, p-value, adjusted p-value and the number of donors per group.
 4. **Age-associated markers.** From the results, list:
    - up with age: look in particular for senescence (e.g. CDKN1A, CDKN2A), inflammation/SASP (e.g. IL6, CXCL8, B2M, HLA genes) and stress/dysfunction genes
    - down with age: look in particular for metabolism (oxidative phosphorylation, mitochondrial genes) and proteostasis (chaperones, proteasome, autophagy)

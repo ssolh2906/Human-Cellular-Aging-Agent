@@ -12,6 +12,7 @@ Take every sample from its raw `.h5ad` to a quality-controlled, normalized `.h5a
    - Compute QC metrics: mitochondrial (`var['is_mt']`), ribosomal (`RPS`/`RPL` symbols) and hemoglobin (`HBA`/`HBB` symbols) genes.
    - Filter low-quality cells and rarely detected genes (e.g. genes in fewer than 3 cells). Choose the thresholds (genes per cell, counts per cell, mito fraction) from the distributions, not from a fixed rule. They may differ by tissue or format; heart cardiomyocytes, for example, carry much more mitochondrial RNA than most cells.
    - Plot the QC distributions with your chosen cut-offs and view them for at least one sample per tissue before you settle.
+   - **Doublets:** after the cell filter, run Scrublet through scanpy on each sample's raw integer counts, before normalizing: `sc.pp.scrublet(adata, random_state=0)`. It adds `obs['doublet_score']` and `obs['predicted_doublet']`. Remove the predicted doublets and keep both columns. Run it on samples that came already filtered too. If a sample gets an implausible doublet rate (e.g. above ~20%), look at its score histogram before removing cells and report it. Do not use another doublet tool.
 4. **Normalize:** copy the raw counts to `layers['counts']`, then normalize total counts per cell to 10,000 and log1p.
 5. **Reduce:** highly variable genes, PCA on them (`random_state=0`), neighbor graph, UMAP (`random_state=0`). You choose the number of PCs and neighbors from what the data shows (e.g. the PCA variance ratio plot); they may differ by sample.
 6. **Save** to `output/processed_h5ad/Sample_<id>_processed.h5ad` with `compression="gzip"`. Never modify the input file.
@@ -30,7 +31,7 @@ This stage ends once every processed file is saved. Do not cluster (the bubbletr
 Once the work is final, call `save_pipeline_script` with one standalone script that reproduces this run's outputs (the parameters you settled on, not your earlier attempts). Do not call it before the analysis is complete.
 
 Write `{results_dir}/qc_decision_log.md`, keeping it very short:
-- one table row per sample: age, tissue, format, cells before and after QC, genes kept, QC thresholds, PCs, status
+- one table row per sample: age, tissue, format, cells before and after QC, doublets removed, genes kept, QC thresholds, PCs, status
 - steps you skipped and why (e.g. a sample was already normalized)
 - what you re-ran and why
 
