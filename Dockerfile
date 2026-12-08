@@ -36,7 +36,8 @@ RUN uv venv .venv-scenic --python 3.10 \
 # CellOracle env (order-sensitive build, see the script)
 COPY requirements-celloracle-build.txt requirements-celloracle.txt ./
 COPY scripts/install_celloracle_env.sh scripts/
-RUN bash scripts/install_celloracle_env.sh
+# Strip CR first: a Windows checkout without .gitattributes gives the script CRLF endings, which bash rejects
+RUN sed -i 's/\r$//' scripts/install_celloracle_env.sh && bash scripts/install_celloracle_env.sh
 
 # The main env first on PATH: `python` in the container and in the agent's commands means .venv
 ENV PATH=/app/.venv/bin:$PATH
