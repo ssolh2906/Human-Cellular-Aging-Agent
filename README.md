@@ -1,6 +1,43 @@
 # Human-Cellular-Aging-Agent
 
-## Setup: Python environments
+There are two ways to run the pipeline. Both need the Claude API key and the data setup below.
+
+- **Option A: Docker (recommended, reproducible).** One image holds all three Python environments, so it runs the same on Windows, macOS and Linux, including CellOracle.
+- **Option B: without Docker.** You build the three environments yourself (Windows or macOS).
+
+## Option A: Docker
+
+**Once**
+
+1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) (Windows/macOS) or Docker Engine (Linux), and start it.
+2. Clone the repo and create `.env` (see *Setup: Claude API key*).
+3. Put the data in place (see *Data* below).
+4. Build the image from the project root. The first build takes a while (it compiles velocyto for CellOracle).
+   ```
+   docker compose build
+   ```
+
+**Run**
+
+```
+docker compose run --rm agent --stage all --max-iterations 60
+docker compose run --rm agent --stage pseudotime --max-iterations 80
+```
+
+Everything after `agent` is passed to `src/agent/run.py`, so all of *Running the analysis* below applies; replace `python src/agent/run.py` with `docker compose run --rm agent`.
+
+- Code, data and results stay on your machine: `src/`, `data/`, `output/`, `analysis/`, `analysis_results/`, `logs/` and `config/` are mounted into the container. Results appear in `analysis_results/` as usual, and pipeline scripts the agent saves appear in `src/*/pipeline/`.
+- The image contains only the environments (`/app/.venv`, `/app/.venv-scenic`, `/app/.venv-celloracle`). Rebuild it (`docker compose build`) only when a `requirements*.txt` file or `scripts/install_celloracle_env.sh` changes.
+- The pre-checks' `[y/N]` questions work as usual (the container is interactive). Downloaded resources go to `data/` on the host, so they are downloaded once.
+- The `download` stage signs in to Google in a browser, which the container cannot open. Run `download` once without Docker (Option B), or copy a teammate's `data/broad/` folder; all later stages run in Docker.
+- To reproduce a finished run exactly without the agent, run its saved script in the container:
+  ```
+  docker compose run --rm --entrypoint python agent src/03_bubbletree/pipeline/de_markers_<timestamp>.py
+  ```
+
+## Option B: without Docker
+
+### Setup: Python environments
 
 The project uses separate environments so incompatible scientific packages do not affect the main agent environment:
 
@@ -49,6 +86,12 @@ source .venv/bin/activate # Activate the environment
 ```
 
 To start over, delete the specific environment folder you want to rebuild and run its setup commands again. If `.venv-scenic` or `.venv-celloracle` is missing or broken, the matching `grn` or `perturbation` stage pre-check reports the issue and stops before the analysis starts.
+
+**Which shell runs which stage on Windows:** stages up to `pseudotime`, and `validation`, run from PowerShell with `.venv`. `perturbation` must run from WSL with a Linux `.venv` and `.venv-celloracle` built there (the macOS/Linux commands above, inside WSL). To avoid switching, run every stage from WSL, or use Docker.
+
+## Data
+
+Either run the `download` and `preprocess` stages (needs the Google Drive credentials below), or copy a teammate's `data/broad/` and `data/converted_h5ad_data/` folders into the project. Both Docker and non-Docker runs read the same `data/` folder.
 
 ## Setup: Google Drive credentials
 
@@ -165,6 +208,9 @@ Human-Cellular-Aging-Agent/
 ├── notebooks/
 ├── docs/
 ├── logs/
+├── scripts/                   # install_celloracle_env.sh
+├── Dockerfile                 # one image with .venv, .venv-scenic, .venv-celloracle
+├── docker-compose.yml         # mounts code/data/results, passes .env
 ├── requirements.txt
 ├── requirements-scenic.txt
 └── requirements-celloracle.txt

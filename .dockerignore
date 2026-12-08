@@ -1,0 +1,16 @@
+#ST
+# The image needs only the requirements files and the CellOracle install script; everything else is bind-mounted.
+.git
+.env
+.idea
+.venv
+.venv-scenic
+.venv-celloracle
+config
+data
+output
+analysis
+analysis_results
+logs
+notebooks
+**/__pycache__
