@@ -1,0 +1,22 @@
+#ST
+# Runs the agent in the image from Dockerfile. Code, data and results stay on the host (bind mounts);
+# only the Python environments live in the image.
+#   docker compose build
+#   docker compose run --rm agent --stage pseudotime --max-iterations 60
+services:
+  agent:
+    build: .
+    image: human-cellular-aging-agent:latest
+    env_file: .env            # ANTHROPIC_API_KEY
+    stdin_open: true          # pre-checks ask [y/N] on the terminal
+    tty: true
+    volumes:
+      - ./src:/app/src                        # agent saves pipeline scripts under src/*/pipeline
+      - ./docs:/app/docs
+      - ./config:/app/config
+      - ./data:/app/data
+      - ./output:/app/output
+      - ./analysis:/app/analysis
+      - ./analysis_results:/app/analysis_results
+      - ./logs:/app/logs
+      - ./notebooks:/app/notebooks

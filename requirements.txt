@@ -9,6 +9,11 @@ google-auth-oauthlib
 scanpy
 igraph
 leidenalg
+# sc.pp.scrublet needs scikit-image to pick its doublet threshold automatically
+scikit-image
+
+# 03 de_markers: donor-level pseudobulk DE
+pydeseq2
 
 # 04_grn: pySCENIC does not run on this Python/numpy; it has its own env (requirements-scenic.txt, .venv-scenic)
 pyarrow
