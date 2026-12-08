@@ -2,14 +2,15 @@
 
 ## Setup: Python environments
 
-The project uses two environments, made with [uv](https://docs.astral.sh/uv/) (it downloads the right Python if needed). Run from the project root:
+The project uses separate environments so incompatible scientific packages do not affect the main agent environment:
 
 | Env | Python | Used for |
 |---|---|---|
 | `.venv` | 3.14 | everything: the agent, preprocessing, scBubbleTree, DE |
 | `.venv-scenic` | 3.10 | only pySCENIC in the `grn` stage (`src/04_grn/run_scenic.py`); the agent calls it for you |
+| `.venv-celloracle` | 3.10 | only CellOracle in the `perturbation` stage |
 
-pySCENIC needs old numpy, pandas and dask that do not run on the main Python, so it has its own env (`requirements-scenic.txt`).
+pySCENIC and CellOracle have separate dependency sets and run in isolated environments (`requirements-scenic.txt` and `requirements-celloracle.txt`). CellOracle officially supports Linux/macOS and recommends an independent Python 3.10 environment; it is not supported on Windows.
 
 If you don't have uv: `winget install astral-sh.uv` (Windows) or `brew install uv` (macOS).
 
@@ -23,6 +24,18 @@ uv pip install --python .venv-scenic/Scripts/python.exe -r requirements-scenic.t
 .venv\Scripts\Activate.ps1 # Activate the environment
 ```
 
+**Windows (WSL2, for CellOracle)**
+
+CellOracle does not support native Windows. From a WSL2 shell, install `uv` in WSL, go to the project root, then create the isolated environment:
+
+```bash
+uv venv .venv-celloracle --python 3.10
+uv pip install --python .venv-celloracle/bin/python "numpy<2" "cython<3" "setuptools<81"
+uv pip install --python .venv-celloracle/bin/python --no-build-isolation -r requirements-celloracle.txt
+```
+
+Run both the agent and the `perturbation` stage from WSL, not PowerShell. The native Windows runner cannot use this environment.
+
 **macOS / Linux**
 
 ```bash
@@ -30,10 +43,14 @@ uv venv .venv --python 3.14
 uv pip install --python .venv/bin/python -r requirements.txt
 uv venv .venv-scenic --python 3.10
 uv pip install --python .venv-scenic/bin/python -r requirements-scenic.txt
+# CellOracle is separate because its dependencies do not support the main Python 3.14 environment.
+uv venv .venv-celloracle --python 3.10
+uv pip install --python .venv-celloracle/bin/python "numpy<2" "cython<3" "setuptools<81"
+uv pip install --python .venv-celloracle/bin/python --no-build-isolation -r requirements-celloracle.txt
 source .venv/bin/activate # Activate the environment
 ```
 
-To start over, delete the folder (`Remove-Item -Recurse -Force .venv` in PowerShell, `rm -rf .venv` on macOS/Linux) and run the commands again. If `.venv-scenic` is missing or broken, the `grn` stage says so and stops before it starts.
+To start over, delete the specific environment folder you want to rebuild and run its setup commands again. If `.venv-scenic` or `.venv-celloracle` is missing or broken, the matching `grn` or `perturbation` stage pre-check reports the issue and stops before the analysis starts.
 
 ## Setup: Google Drive credentials
 
@@ -73,7 +90,7 @@ Every new Python run configuration inherits these.
 
 ## Running the analysis
 
-The analysis is run by an agent (Claude) in **stages**. Each stage is one instruction file in `src/agent/prompts/<stage>.md`; the agent reads it, writes and runs the analysis code itself, and stops when the stage is done.
+The analysis is run by an agent (Claude) in **stages**. Each stage is one instruction file in `src/agent/prompts/<stage>.md`; the agent reads it, runs stage-specific code (writing a dated pipeline script when applicable), and stops when the stage is done.
 
 Run everything that is built so far, in order (use this when you take over the project):
 
@@ -81,9 +98,9 @@ Run everything that is built so far, in order (use this when you take over the p
 python src/agent/run.py --stage all --max-iterations 60
 ```
 
-- Stages run one after another: `download` → `preprocess` → `qc` → `bubbletree` → `de_markers` → `grn` → `pseudotime`.
+- Stages run one after another: `download` → `preprocess` → `qc` → `bubbletree` → `de_markers` → `grn` → `pseudotime` → `perturbation`.
 - `download` and `preprocess` are plain scripts (no agent, no API cost). Both skip files that already exist, so a re-run only fetches or converts what is missing. The first `download` opens a browser for Google sign-in (see the credentials setup above).
-- Before anything runs, the pre-checks ask their questions up front: `download` needs `config/credentials.json`; `qc` asks `[y/N]` to download the gene map (~47 MB, once) if `data/broad/gene_map.tsv` is missing; `grn` checks `.venv-scenic` and asks `[y/N]` to download the SCENIC resources to `data/scenic/` (~720 MB, once). Answer `N` and the run stops before that stage; you can download them later with `python src/01_preprocess/gene_map.py` or `python src/04_grn/scenic_resources.py`.
+- Before anything runs, the pre-checks ask their questions up front: `download` needs `config/credentials.json`; `qc` asks `[y/N]` to download the gene map (~47 MB, once) if `data/broad/gene_map.tsv` is missing; `grn` checks `.venv-scenic` and asks `[y/N]` to download the SCENIC resources to `data/scenic/` (~720 MB, once); `perturbation` checks the dedicated `.venv-celloracle` environment. Answer `N` to a download prompt and the run stops before that stage; you can download those resources later with `python src/01_preprocess/gene_map.py` or `python src/04_grn/scenic_resources.py`.
 - Stages that are disabled or not built are listed in the terminal at the start and at the end.
 - If a stage does not finish (it hits `--max-iterations` or stops on an error), the run stops there so later stages never read half-finished results. Fix it, then re-run that stage alone.
 - Text in quotes is added to every stage, e.g. `--stage all "Only process heart samples."`
@@ -98,6 +115,7 @@ python src/agent/run.py --stage bubbletree --max-iterations 60
 python src/agent/run.py --stage de_markers --max-iterations 60
 python src/agent/run.py --stage grn --max-iterations 80
 python src/agent/run.py --stage pseudotime --max-iterations 80
+python src/agent/run.py --stage perturbation --max-iterations 80
 ```
 
 | Stage | What it does | Reads | Writes |
@@ -109,13 +127,14 @@ python src/agent/run.py --stage pseudotime --max-iterations 80
 | `de_markers` | Cell-type labels, young vs old DE per cell type (heart only), age markers | trees + processed h5ad | results folder (below) |
 | `grn` | SCENIC per cell type (GRNBoost2 → cisTarget → AUCell), regulon activity vs age, hub TFs | processed h5ad, `age_markers.csv`, `data/scenic/` | results folder (below) |
 | `pseudotime` | Age-anchored Palantir and DPT coordinates for perturbation; excludes Sample_1941 and roots at the youngest remaining donor (Sample_1939). Age associations are descriptive, not independent validation. | processed h5ad, GRN results, age markers | pseudotime h5ad files, age tests, gene/regulon tables and decision log |
+| `perturbation` | CellOracle TF over-expression and knockout simulations, scored against donor-level young-vs-old expression contrasts | age-anchored pseudotime h5ad, GRN hub TFs, CellOracle human promoter base GRN | perturbation scores, simulated gene effects and decision log |
 
 Every agent stage run leaves three things with the **same timestamp**:
 
 | What | Where | In git? |
 |---|---|---|
 | Results (reports, decision log, tables) | `analysis_results/<stage>_<YYYYMMDD_HHMMSS>/` | yes, except full DE tables (`de_*.csv`) and GRNBoost2 tables (`grn_adjacencies_*.csv`) |
-| Final script that reproduces the results without the agent | `src/<NN_step>/pipeline/<stage>_<YYYYMMDD_HHMMSS>.py` | yes |
+| Final script that reproduces the results | `src/<NN_step>/pipeline/<stage>_<YYYYMMDD_HHMMSS>.py`, or the existing fixed stage runner for perturbation | yes |
 | Full conversation log, for debugging | `logs/<stage>_run_<YYYYMMDD_HHMMSS>.json` | no |
 
 Add a new stage by writing `src/agent/prompts/<stage>.md`; `--stage <stage>` works without code changes. To include it in `--stage all`, its name must also be in `PIPELINE` in `src/agent/run.py`.
@@ -139,12 +158,14 @@ Human-Cellular-Aging-Agent/
 │   ├── 02_scRNA_analysis/     # pipeline/ (final qc scripts)
 │   ├── 03_bubbletree/         # bubbletree.py + pipeline/ (final scripts)
 │   ├── 04_grn/                # run_scenic.py (pySCENIC, .venv-scenic), scenic_resources.py, pipeline/
-│   ├── 05_perturbation/
-│   ├── 06_pseudotime/
+│   ├── 05_pseudotime/
+│   ├── 06_perturbation/
 │   ├── 07_validation/
 │   └── agent/                 # run.py, loop.py, tools.py, kernel.py, prompts/
 ├── notebooks/
 ├── docs/
 ├── logs/
-└── requirements.txt
+├── requirements.txt
+├── requirements-scenic.txt
+└── requirements-celloracle.txt
 ```

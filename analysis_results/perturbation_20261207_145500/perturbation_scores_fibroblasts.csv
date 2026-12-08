@@ -1,0 +1,7 @@
+cell_type,TF,perturbation,target_expression,activity_change_all,direction_activity,holds_healthy_only,n_old_donors,n_healthy_old_donors,all_donor_reversal_cosine,all_donor_reversal_spearman,healthy_donor_reversal_cosine,healthy_donor_reversal_spearman,n_genes_scored
+fibroblasts,NFIL3,knockout,0.0,True,up_with_age,True,7,3,0.14996959068714535,0.08383026351097275,0.1594888218672833,0.1395415701374453,1929
+fibroblasts,NFIL3,overexpression,0.7817199214812252,True,up_with_age,True,7,3,-0.1498269293604833,-0.08646759576782913,-0.15848555557386373,-0.1431838053348474,1929
+fibroblasts,SREBF1,knockout,0.0,False,up_with_age,False,7,3,-0.20804725254038625,-0.006468243087132542,-0.0226920590764834,0.2074942694865704,1929
+fibroblasts,SREBF1,overexpression,0.5734975284145726,False,up_with_age,False,7,3,0.04081545152374128,-0.05016139140416533,-0.1130517857728872,-0.23366219174739727,1929
+fibroblasts,FOXO3,knockout,0.0,False,up_with_age,False,7,3,0.017539945463554665,0.04626017112450802,0.18025333355296067,0.20573216567677938,1929
+fibroblasts,FOXO3,overexpression,1.9201522765621066,False,up_with_age,False,7,3,-0.025771430704458687,-0.043211321243373076,-0.1853867910933891,-0.1974488789787259,1929

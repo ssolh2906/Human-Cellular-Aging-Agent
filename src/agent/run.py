@@ -32,6 +32,7 @@ map and grn asks y/N to download the SCENIC resources if they are missing. A sta
 import argparse
 import datetime
 import os
+import subprocess
 import sys
 
 from dotenv import load_dotenv
@@ -114,9 +115,39 @@ def _grn_ready():
     return scenic_resources.env_ready() and scenic_resources.ensure()
 
 
+def _celloracle_ready():
+    """CellOracle is isolated because the main Python 3.14 environment is unsupported."""
+    python = PROJECT_ROOT / ".venv-celloracle" / "bin" / "python"
+    if not python.is_file():
+        print("\n[perturbation] CellOracle environment missing. On Linux/macOS, create it with:")
+        print("  uv venv .venv-celloracle --python 3.10")
+        print('  uv pip install --python .venv-celloracle/bin/python "numpy<2" "cython<3" "setuptools<81"')
+        print("  uv pip install --python .venv-celloracle/bin/python --no-build-isolation -r requirements-celloracle.txt")
+        return False
+    result = subprocess.run(
+        [str(python), "-c",
+         "import sys, celloracle as co; "
+         "assert sys.version_info[:2] == (3, 10); "
+         "print(f'Python {sys.version_info.major}.{sys.version_info.minor}; CellOracle {co.__version__}')"],
+        capture_output=True, text=True, check=False,
+    )
+    if result.returncode:
+        detail = result.stderr.strip() or result.stdout.strip()
+        print(f"\n[perturbation] CellOracle environment check failed:\n{detail}")
+        print("Repair it with the CellOracle setup commands in README.md -> Setup: Python environments.")
+        return False
+    print(f"\n[perturbation] {result.stdout.strip()}")
+    return True
+
+
 # Terminal checks before a stage starts, so a missing input is handled by a person, not by the agent mid-run.
 # Each returns True when the stage can run.
-PRE_CHECKS = {"download": _credentials_ready, "qc": _gene_map_ready, "grn": _grn_ready}
+PRE_CHECKS = {
+    "download": _credentials_ready,
+    "qc": _gene_map_ready,
+    "grn": _grn_ready,
+    "perturbation": _celloracle_ready,
+}
 
 
 def _scenic_python():

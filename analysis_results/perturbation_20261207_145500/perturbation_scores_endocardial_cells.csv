@@ -1,0 +1,5 @@
+cell_type,TF,perturbation,target_expression,activity_change_all,direction_activity,holds_healthy_only,n_old_donors,n_healthy_old_donors,all_donor_reversal_cosine,all_donor_reversal_spearman,healthy_donor_reversal_cosine,healthy_donor_reversal_spearman,n_genes_scored
+endocardial cells,EGR1,knockout,0.0,False,up_with_age,False,7,3,0.36062327209380124,0.16514055338118686,-0.08567677439627425,-0.05179644659802282,1932
+endocardial cells,EGR1,overexpression,0.8129835059565885,False,up_with_age,False,7,3,-0.3694296500265023,-0.161709390307293,0.15822378138322968,0.11511405333994938,1932
+endocardial cells,KLF2,knockout,0.0,False,up_with_age,False,7,3,0.09403235766469044,-0.011198551886414347,0.29692704998040437,0.13861863450731826,1932
+endocardial cells,KLF2,overexpression,1.007615850817773,False,up_with_age,False,7,3,-0.11471468582273991,0.006432282458378668,-0.2671679190890548,-0.10766917326513667,1932

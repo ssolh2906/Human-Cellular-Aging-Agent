@@ -1,0 +1,5 @@
+# CellOracle 0.18.0's pandas/velocyto stack needs NumPy 1.x and Cython 0.x at build time.
+numpy<2
+cython<3
+setuptools<81
+celloracle==0.18.0

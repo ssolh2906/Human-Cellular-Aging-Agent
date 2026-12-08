@@ -13,6 +13,7 @@ build/
 .envrc
 .venv/
 .venv-scenic/
+.venv-celloracle/
 venv/
 env/
 

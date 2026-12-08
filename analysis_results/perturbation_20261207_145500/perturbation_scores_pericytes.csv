@@ -1,0 +1,5 @@
+cell_type,TF,perturbation,target_expression,activity_change_all,direction_activity,holds_healthy_only,n_old_donors,n_healthy_old_donors,all_donor_reversal_cosine,all_donor_reversal_spearman,healthy_donor_reversal_cosine,healthy_donor_reversal_spearman,n_genes_scored
+pericytes,NFIL3,knockout,0.0,False,up_with_age,False,7,3,0.021613946927627557,0.13254655331485146,0.013159276163556399,-0.1835998571764868,1910
+pericytes,NFIL3,overexpression,0.11276965295114827,False,up_with_age,False,7,3,-0.02436929751032011,-0.1353077069163522,-0.010097371440753363,0.1751273583351099,1910
+pericytes,JUNB,knockout,0.0,True,up_with_age,False,7,3,0.1820651401113025,0.01198302438980914,0.1073612349614167,0.1208573816166681,1910
+pericytes,JUNB,overexpression,1.136438473578423,True,up_with_age,False,7,3,-0.24289494501480616,-0.04742958584343058,-0.05707401240194894,-0.05618639947192707,1910

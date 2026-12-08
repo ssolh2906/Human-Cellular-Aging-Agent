@@ -79,9 +79,8 @@ Stages for this step (`python src/agent/run.py --stage <name>`; `--stage all` ru
 
 **Goal:** Computationally predict which TF perturbations reverse aging.
 
-- **CellOracle**: simulate TF over-expression or knockout; predict network-wide gene expression shifts
-- **Foundation models**: use scGPT or GEARS to predict transcriptomic outcomes of gene perturbations
-- **Reversal scoring**: rank perturbations by how closely the predicted old-cell profile matches an actual young-cell profile
+- **CellOracle**: simulate knockout and moderate over-expression of GRN hub TFs with a human promoter base network. The current runner uses age-group-specific links and scores donor-equal-weighted predicted old-cell shifts against all-donor and healthy-donor young-minus-old expression signatures. The healthy-only score uses shifts from healthy old donors, but its fitted network still includes all donors. Scores are exploratory direction metrics, not significance tests or experimental evidence.
+- **Foundation models**: scGPT and GEARS are not part of the current implemented perturbation stage.
 
 ---
 
@@ -129,12 +128,12 @@ Stages for this step (`python src/agent/run.py --stage <name>`; `--stage all` ru
 | `src/02_scRNA_analysis/` | Final scripts of the `qc` stage (`pipeline/`): QC → filtering → normalization → PCA (Step 1) |
 | `src/03_bubbletree/` | scBubbleTree (`bubbletree.py`): tree construction, A*, cross-tree search |
 | `src/04_grn/` | SCENIC GRN inference (Step 2) |
-| `src/05_perturbation/` | CellOracle, scGPT, GEARS perturbation scripts (Step 4) |
-| `src/06_pseudotime/` | Monocle3 / Palantir trajectory analysis (Step 3) |
+| `src/05_pseudotime/` | Age-anchored Palantir trajectory analysis (Step 3) |
+| `src/06_perturbation/` | CellOracle perturbation runner (Step 4) |
 | `src/07_validation/` | Candidate prioritization and DGIdb lookup (Step 5) |
 | `src/agent/` | Shared ReAct agent; one stage prompt per task in `src/agent/prompts/` |
 | `notebooks/` | Exploratory Jupyter notebooks |
 
-Folder numbers do not follow the Step numbers: pseudotime (Step 3) is `06`, perturbation (Step 4) is `05`.
+Folder numbers do not follow the Step numbers: pseudotime (Step 3) is `05`, perturbation (Step 4) is `06`.
 
 Every source file starts with its author's initials on the first line (e.g. `#ST`, `# HH`).

@@ -1,0 +1,2 @@
+cell_type,input,n_cells,n_genes,n_young_donors,n_old_donors,n_healthy_young_donors,n_healthy_old_donors,n_hub_candidates,n_simulated_candidates,n_perturbations,n_skipped_candidates,n_pcs,knn_k,knn_b_sight,knn_b_maxl,n_jobs,grn_alpha,bagging_number,n_propagation,base_grn,celloracle_version,network_fitted
+macrophages,analysis_results/pseudotime_age_anchored_1941_excluded_20261207/pseudotime_macrophages.h5ad,5578,1907,5,7,3,3,1,0,0,1,,,,,8,10,20,3,hg19_gimmemotifsv5_fpr2 human promoter GRN,0.18.0,False
