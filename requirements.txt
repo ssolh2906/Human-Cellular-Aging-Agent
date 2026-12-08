@@ -16,6 +16,9 @@ pyarrow
 # 05_pseudotime: Palantir (pulls in mellon/JAX); runs in the main .venv
 palantir
 
+# 06_perturbation: CellOracle (pulls in tensorflow); runs in the main .venv
+celloracle
+
 # agent (src/agent)
 anthropic
 python-dotenv
