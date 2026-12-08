@@ -96,5 +96,4 @@ analysis_results/*/grn_adjacencies_*.csv
 analysis_results/*/scenic_input/
 analysis_results/*/aucell_*.parquet
 
-# Ignore this grn analysis result
-/analysis_results/grn_20261203_103711
+
