@@ -1,0 +1,7 @@
+cell_type,TF,perturbation,target_expression,activity_change_all,direction_activity,holds_healthy_only,n_old_donors,n_healthy_old_donors,all_donor_reversal_cosine,all_donor_reversal_spearman,healthy_donor_reversal_cosine,healthy_donor_reversal_spearman,n_genes_scored,tf_in_hvg_input,tf_mean_old_expression,tf_n_old_links
+endocardial cells,ZNF76,knockout,0.0,False,up_with_age,False,7,3,0.009533514604116456,-0.021414916533078414,-0.017192000124017195,-0.02435565053510279,2165,False,0.07285625426753158,45
+endocardial cells,ZNF76,overexpression,0.32392148663920745,False,up_with_age,False,7,3,-0.00793800474930717,0.017795540598097126,0.021910972228520245,0.03344955958851497,2165,False,0.07285625426753158,45
+endocardial cells,EGR1,knockout,0.0,False,up_with_age,False,7,3,0.3817944405351886,0.17065596174711675,-0.06647782480831407,-0.0804242305206937,2165,True,0.0811366767609098,305
+endocardial cells,EGR1,overexpression,0.7494049433738956,False,up_with_age,False,7,3,-0.38412567919763396,-0.17290333031390007,0.10855725178647159,0.10937534873565653,2165,True,0.0811366767609098,305
+endocardial cells,KLF2,knockout,0.0,False,up_with_age,False,7,3,0.06986103818113813,-0.038810087265411346,0.2081581115973843,0.1185089081336622,2165,True,0.214402554627068,346
+endocardial cells,KLF2,overexpression,0.9338292152650897,False,up_with_age,False,7,3,-0.10567088459119169,0.03860427752700514,-0.17752515146303224,-0.08908942571926516,2165,True,0.214402554627068,346

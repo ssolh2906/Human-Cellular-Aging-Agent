@@ -1,0 +1,3 @@
+cell_type,TF,perturbation,target_expression,activity_change_all,direction_activity,holds_healthy_only,n_old_donors,n_healthy_old_donors,all_donor_reversal_cosine,all_donor_reversal_spearman,healthy_donor_reversal_cosine,healthy_donor_reversal_spearman,n_genes_scored,tf_in_hvg_input,tf_mean_old_expression,tf_n_old_links
+macrophages,ELF2,knockout,0.0,False,up_with_age,False,7,3,0.03096413532624341,-0.03709410057837452,0.11103802271419899,0.07686750018563791,2072,False,0.6446502307419607,121
+macrophages,ELF2,overexpression,2.121561871036407,False,up_with_age,False,7,3,-0.03507291818818202,0.041516026757051926,-0.11711162435801509,-0.06853196105111375,2072,False,0.6446502307419607,121

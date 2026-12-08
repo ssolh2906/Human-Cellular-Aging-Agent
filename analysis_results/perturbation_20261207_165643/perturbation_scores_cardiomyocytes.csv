@@ -1,0 +1,3 @@
+cell_type,TF,perturbation,target_expression,activity_change_all,direction_activity,holds_healthy_only,n_old_donors,n_healthy_old_donors,all_donor_reversal_cosine,all_donor_reversal_spearman,healthy_donor_reversal_cosine,healthy_donor_reversal_spearman,n_genes_scored,tf_in_hvg_input,tf_mean_old_expression,tf_n_old_links
+cardiomyocytes,FOSL2,knockout,0.0,True,up_with_age,True,7,3,-0.03604778914616662,-0.10146013743439869,-0.02600121755238153,-0.02607108871645071,2128,False,0.12774148626544263,105
+cardiomyocytes,FOSL2,overexpression,0.6376349003084245,True,up_with_age,True,7,3,0.002444113328169513,0.08798103905608799,-0.0003986624215626845,0.02256819507551209,2128,False,0.12774148626544263,105

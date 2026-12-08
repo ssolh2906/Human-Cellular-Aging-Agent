@@ -1,0 +1,6 @@
+cardiomyocytes	0	437s
+endocardial_cells	0	318s
+endothelial_cells	0	534s
+fibroblasts	0	927s
+macrophages	0	440s
+pericytes	0	336s
