@@ -16,8 +16,11 @@ pyarrow
 # 05_pseudotime: Palantir (pulls in mellon/JAX); runs in the main .venv
 palantir
 
-# 06_perturbation: CellOracle (pulls in tensorflow); runs in the main .venv
-celloracle
+# 06_perturbation: CellOracle does not run on this Python/numpy; it has its own env (requirements-celloracle.txt, .venv-celloracle)
+
+
+# 07_validation: DGIdb GraphQL lookup (requests only; DGIdb's own client dgipy pins pandas 2.x)
+requests
 
 # agent (src/agent)
 anthropic

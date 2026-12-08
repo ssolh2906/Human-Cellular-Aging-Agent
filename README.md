@@ -29,9 +29,8 @@ uv pip install --python .venv-scenic/Scripts/python.exe -r requirements-scenic.t
 CellOracle does not support native Windows. From a WSL2 shell, install `uv` in WSL, go to the project root, then create the isolated environment:
 
 ```bash
-uv venv .venv-celloracle --python 3.10
-uv pip install --python .venv-celloracle/bin/python "numpy<2" "cython<3" "setuptools<81"
-uv pip install --python .venv-celloracle/bin/python --no-build-isolation -r requirements-celloracle.txt
+# Build deps first, then velocyto 0.17.17 from patched source, then CellOracle (see the script's comments)
+bash scripts/install_celloracle_env.sh
 ```
 
 Run both the agent and the `perturbation` stage from WSL, not PowerShell. The native Windows runner cannot use this environment.
@@ -44,9 +43,8 @@ uv pip install --python .venv/bin/python -r requirements.txt
 uv venv .venv-scenic --python 3.10
 uv pip install --python .venv-scenic/bin/python -r requirements-scenic.txt
 # CellOracle is separate because its dependencies do not support the main Python 3.14 environment.
-uv venv .venv-celloracle --python 3.10
-uv pip install --python .venv-celloracle/bin/python "numpy<2" "cython<3" "setuptools<81"
-uv pip install --python .venv-celloracle/bin/python --no-build-isolation -r requirements-celloracle.txt
+# Build deps first, then velocyto 0.17.17 from patched source, then CellOracle (see the script's comments)
+bash scripts/install_celloracle_env.sh
 source .venv/bin/activate # Activate the environment
 ```
 
@@ -98,9 +96,9 @@ Run everything that is built so far, in order (use this when you take over the p
 python src/agent/run.py --stage all --max-iterations 60
 ```
 
-- Stages run one after another: `download` → `preprocess` → `qc` → `bubbletree` → `de_markers` → `grn` → `pseudotime` → `perturbation`.
+- Stages run one after another: `download` → `preprocess` → `qc` → `bubbletree` → `de_markers` → `grn` → `pseudotime` → `perturbation` → `validation`.
 - `download` and `preprocess` are plain scripts (no agent, no API cost). Both skip files that already exist, so a re-run only fetches or converts what is missing. The first `download` opens a browser for Google sign-in (see the credentials setup above).
-- Before anything runs, the pre-checks ask their questions up front: `download` needs `config/credentials.json`; `qc` asks `[y/N]` to download the gene map (~47 MB, once) if `data/broad/gene_map.tsv` is missing; `grn` checks `.venv-scenic` and asks `[y/N]` to download the SCENIC resources to `data/scenic/` (~720 MB, once); `perturbation` checks the dedicated `.venv-celloracle` environment. Answer `N` to a download prompt and the run stops before that stage; you can download those resources later with `python src/01_preprocess/gene_map.py` or `python src/04_grn/scenic_resources.py`.
+- Before anything runs, the pre-checks ask their questions up front: `download` needs `config/credentials.json`; `qc` asks `[y/N]` to download the gene map (~47 MB, once) if `data/broad/gene_map.tsv` is missing; `grn` checks `.venv-scenic` and asks `[y/N]` to download the SCENIC resources to `data/scenic/` (~720 MB, once); `perturbation` checks the dedicated `.venv-celloracle` environment. `validation` has no pre-check, but its DGIdb lookup needs internet the first time; afterwards `analysis_results/validation_cache/dgidb_cache.json` is reused. Answer `N` to a download prompt and the run stops before that stage; you can download those resources later with `python src/01_preprocess/gene_map.py` or `python src/04_grn/scenic_resources.py`.
 - Stages that are disabled or not built are listed in the terminal at the start and at the end.
 - If a stage does not finish (it hits `--max-iterations` or stops on an error), the run stops there so later stages never read half-finished results. Fix it, then re-run that stage alone.
 - Text in quotes is added to every stage, e.g. `--stage all "Only process heart samples."`
@@ -116,6 +114,7 @@ python src/agent/run.py --stage de_markers --max-iterations 60
 python src/agent/run.py --stage grn --max-iterations 80
 python src/agent/run.py --stage pseudotime --max-iterations 80
 python src/agent/run.py --stage perturbation --max-iterations 80
+python src/agent/run.py --stage validation --max-iterations 40
 ```
 
 | Stage | What it does | Reads | Writes |
@@ -128,13 +127,14 @@ python src/agent/run.py --stage perturbation --max-iterations 80
 | `grn` | SCENIC per cell type (GRNBoost2 → cisTarget → AUCell), regulon activity vs age, hub TFs | processed h5ad, `age_markers.csv`, `data/scenic/` | results folder (below) |
 | `pseudotime` | Age-anchored Palantir and DPT coordinates for perturbation; excludes Sample_1941 and roots at the youngest remaining donor (Sample_1939). Age associations are descriptive, not independent validation. | processed h5ad, GRN results, age markers | pseudotime h5ad files, age tests, gene/regulon tables and decision log |
 | `perturbation` | CellOracle TF over-expression and knockout simulations, scored against donor-level young-vs-old expression contrasts | age-anchored pseudotime h5ad, GRN hub TFs, CellOracle human promoter base GRN | perturbation scores, simulated gene effects and decision log |
+| `validation` | Step 5: ranks the perturbation candidates, looks up drug-gene interactions in DGIdb (internet, cached), and writes a proposed laboratory validation plan. No new simulation, no wet-lab work; nothing in it is tested. | `perturbation_summary.csv` of a perturbation run (read-only) | candidate table, DGIdb tables, `validation_plan.md` and decision log |
 
 Every agent stage run leaves three things with the **same timestamp**:
 
 | What | Where | In git? |
 |---|---|---|
 | Results (reports, decision log, tables) | `analysis_results/<stage>_<YYYYMMDD_HHMMSS>/` | yes, except full DE tables (`de_*.csv`) and GRNBoost2 tables (`grn_adjacencies_*.csv`) |
-| Final script that reproduces the results | `src/<NN_step>/pipeline/<stage>_<YYYYMMDD_HHMMSS>.py`, or the existing fixed stage runner for perturbation | yes |
+| Final script that reproduces the results | `src/<NN_step>/pipeline/<stage>_<YYYYMMDD_HHMMSS>.py`, or the existing fixed stage runners for perturbation and validation | yes |
 | Full conversation log, for debugging | `logs/<stage>_run_<YYYYMMDD_HHMMSS>.json` | no |
 
 Add a new stage by writing `src/agent/prompts/<stage>.md`; `--stage <stage>` works without code changes. To include it in `--stage all`, its name must also be in `PIPELINE` in `src/agent/run.py`.
@@ -160,7 +160,7 @@ Human-Cellular-Aging-Agent/
 │   ├── 04_grn/                # run_scenic.py (pySCENIC, .venv-scenic), scenic_resources.py, pipeline/
 │   ├── 05_pseudotime/
 │   ├── 06_perturbation/
-│   ├── 07_validation/
+│   ├── 07_validation/        # prioritize_candidates.py, query_dgidb.py (DGIdb GraphQL)
 │   └── agent/                 # run.py, loop.py, tools.py, kernel.py, prompts/
 ├── notebooks/
 ├── docs/

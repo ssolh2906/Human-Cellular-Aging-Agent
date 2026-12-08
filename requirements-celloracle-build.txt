@@ -1,0 +1,7 @@
+# Build-time packages for the CellOracle env (.venv-celloracle, Python 3.10).
+# Install these FIRST; velocyto and CellOracle are then built with --no-build-isolation so they use them.
+# Use scripts/install_celloracle_env.sh rather than installing this file by hand.
+numpy<2
+cython<3
+setuptools<81
+wheel

@@ -88,8 +88,9 @@ Stages for this step (`python src/agent/run.py --stage <name>`; `--stage all` ru
 
 **Goal:** Filter computational hits to a shortlist for wet-lab follow-up.
 
-- **Druggability check**: cross-reference candidates with DGIdb to find targetable proteins
-- **Experimental validation plan**: CRISPRa, RNAi, or small molecules in aged cell cultures; measure rejuvenation using epigenetic or transcriptomic aging clocks
+- **Candidate prioritization**: `src/07_validation/prioritize_candidates.py` reads a perturbation run's `perturbation_summary.csv` (read-only) and writes a ranked `candidate_table.csv`: pre-specified mode only, each TF counted once, with the all-donor and healthy-only cosine, empirical p and BH q, a `beats_null_both` flag, a `near_miss` flag, and a `stress_gene` flag for immediate-early / dissociation-stress TFs (FOS/FOSL/JUN/EGR/ATF/NR4A/KLF2/4/6/IER2/NFIL3). Nothing in the current run passes BH correction, so every candidate is exploratory.
+- **Druggability check**: `src/07_validation/query_dgidb.py` queries DGIdb's GraphQL API (`https://dgidb.org/api/graphql`) for the shortlist and caches the raw responses in `analysis_results/validation_cache/dgidb_cache.json`, so a re-run needs no internet. Most TFs have no direct small-molecule drug; an empty result is the expected answer for a TF, not a failed query.
+- **Experimental validation plan**: the agent writes `validation_plan.md`, one section per shortlisted candidate: CRISPRi/RNAi for a predicted knockout or CRISPRa/mRNA for a predicted over-expression, a matched aged primary cell model, and readouts (transcriptomic and epigenetic aging clocks, senescence markers, recovery of the predicted gene shift). It is a proposal for laboratory work and is labelled as untested; this stage runs no experiment.
 
 ---
 
@@ -130,7 +131,7 @@ Stages for this step (`python src/agent/run.py --stage <name>`; `--stage all` ru
 | `src/04_grn/` | SCENIC GRN inference (Step 2) |
 | `src/05_pseudotime/` | Age-anchored Palantir trajectory analysis (Step 3) |
 | `src/06_perturbation/` | CellOracle perturbation runner (Step 4) |
-| `src/07_validation/` | Candidate prioritization and DGIdb lookup (Step 5) |
+| `src/07_validation/` | Candidate prioritization, DGIdb druggability lookup and the proposed validation plan (Step 5) |
 | `src/agent/` | Shared ReAct agent; one stage prompt per task in `src/agent/prompts/` |
 | `notebooks/` | Exploratory Jupyter notebooks |
 

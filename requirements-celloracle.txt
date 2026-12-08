@@ -1,5 +1,10 @@
-# CellOracle 0.18.0's pandas/velocyto stack needs NumPy 1.x and Cython 0.x at build time.
+# CellOracle env (.venv-celloracle, Python 3.10). Install with: bash scripts/install_celloracle_env.sh
+# Order matters and a requirements file cannot enforce it:
+#   1. requirements-celloracle-build.txt (NumPy 1.x, Cython 0.x, setuptools, wheel)
+#   2. velocyto 0.17.17 from source, with the stale pre-generated speedboosted.c removed so Cython regenerates it
+#      (the shipped .c was generated in 2019 and fails to compile on Python 3.10: "command '/usr/bin/cc' failed")
+#   3. this file, with --no-build-isolation
+# The velocyto pin below is already satisfied by step 2; installing it straight from PyPI fails on Python 3.10.
 numpy<2
-cython<3
-setuptools<81
+velocyto==0.17.17
 celloracle==0.18.0

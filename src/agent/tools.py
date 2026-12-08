@@ -243,7 +243,7 @@ TOOLS += [
 # Which src/<NN_step>/ folder each stage's final script belongs to (see docs/TASKS.md)
 PIPELINE_DIRS = {"qc": "02_scRNA_analysis", "bubbletree": "03_bubbletree",
                  "de_markers": "03_bubbletree", "grn": "04_grn",
-                 "pseudotime": "05_pseudotime"}
+                 "pseudotime": "05_pseudotime", "validation": "07_validation"}
 
 
 def save_pipeline_script(code, run_ctx):
