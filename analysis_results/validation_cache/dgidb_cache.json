@@ -1,0 +1,657 @@
+{
+  "BACH2": {
+    "gene": "BACH2",
+    "queried_at": "2026-12-07T19:28:06-0800",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "BACH2",
+      "longName": "BACH transcriptional regulator 2",
+      "conceptId": "hgnc:14078",
+      "interactions": [
+        {
+          "interactionScore": 7.803789089809055,
+          "interactionTypes": [],
+          "drug": {
+            "name": "OCTENIDINE",
+            "conceptId": "rxcui:2119240",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "BACH2",
+      "conceptId": "hgnc:14078",
+      "longName": "BACH transcriptional regulator 2",
+      "geneCategoriesWithSources": []
+    }
+  },
+  "FOSL2": {
+    "gene": "FOSL2",
+    "queried_at": "2026-12-07T19:28:06-0800",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "FOSL2",
+      "longName": "FOS like 2, AP-1 transcription factor subunit",
+      "conceptId": "hgnc:3798",
+      "interactions": []
+    },
+    "categories_node": {
+      "name": "FOSL2",
+      "conceptId": "hgnc:3798",
+      "longName": "FOS like 2, AP-1 transcription factor subunit",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "FOXN3": {
+    "gene": "FOXN3",
+    "queried_at": "2026-12-07T19:28:06-0800",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "FOXN3",
+      "longName": "forkhead box N3",
+      "conceptId": "hgnc:1928",
+      "interactions": []
+    },
+    "categories_node": {
+      "name": "FOXN3",
+      "conceptId": "hgnc:1928",
+      "longName": "forkhead box N3",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "FOXO1": {
+    "gene": "FOXO1",
+    "queried_at": "2026-12-07T19:28:06-0800",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "FOXO1",
+      "longName": "forkhead box O1",
+      "conceptId": "hgnc:3819",
+      "interactions": [
+        {
+          "interactionScore": 0.1357180711271139,
+          "interactionTypes": [],
+          "drug": {
+            "name": "FLUOROURACIL",
+            "conceptId": "rxcui:4492",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 29593529
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1702644892321975,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CEDIRANIB",
+            "conceptId": "ncit:C80867",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.5202526059872703,
+          "interactionTypes": [],
+          "drug": {
+            "name": "EPIRUBICIN",
+            "conceptId": "rxcui:3995",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 29593529
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 1.248606254369448,
+          "interactionTypes": [],
+          "drug": {
+            "name": "RECOMBINANT FAS LIGAND",
+            "conceptId": "ncit:C1538",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 12172378
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2058142177532058,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CYCLOPHOSPHAMIDE ANHYDROUS",
+            "conceptId": "rxcui:1545988",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 29593529
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "FOXO1",
+      "conceptId": "hgnc:3819",
+      "longName": "forkhead box O1",
+      "geneCategoriesWithSources": [
+        {
+          "name": "CLINICALLY ACTIONABLE",
+          "sourceNames": [
+            "CarisMolecularIntelligence",
+            "FoundationOneGenes",
+            "Tempus"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "FOXO3": {
+    "gene": "FOXO3",
+    "queried_at": "2026-12-07T19:28:06-0800",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "FOXO3",
+      "longName": "forkhead box O3",
+      "conceptId": "hgnc:3821",
+      "interactions": [
+        {
+          "interactionScore": 0.1300631514968175,
+          "interactionTypes": [],
+          "drug": {
+            "name": "LITRONESIB",
+            "conceptId": "ncit:C88328",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1114827012829865,
+          "interactionTypes": [],
+          "drug": {
+            "name": "RESVERATROL",
+            "conceptId": "rxcui:1000492",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": [
+                {
+                  "pmid": 17513867
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.08670876766454505,
+          "interactionTypes": [],
+          "drug": {
+            "name": "BUPARLISIB",
+            "conceptId": "ncit:C90565",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.7803789089809055,
+          "interactionTypes": [],
+          "drug": {
+            "name": "TILMICOSIN",
+            "conceptId": "rxcui:38278",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2128306115402469,
+          "interactionTypes": [],
+          "drug": {
+            "name": "BITOPERTIN",
+            "conceptId": "ncit:C174879",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1800874405340551,
+          "interactionTypes": [],
+          "drug": {
+            "name": "IDASANUTLIN",
+            "conceptId": "ncit:C99131",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2601263029936351,
+          "interactionTypes": [],
+          "drug": {
+            "name": "INDIBULIN",
+            "conceptId": "ncit:C2049",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 4.682273453885433,
+          "interactionTypes": [],
+          "drug": {
+            "name": "SYRINGARESINOL",
+            "conceptId": "chembl:CHEMBL361362",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": [
+                {
+                  "pmid": 25479772
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03658026135847994,
+          "interactionTypes": [],
+          "drug": {
+            "name": "VINBLASTINE",
+            "conceptId": "rxcui:11198",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.0383792906056183,
+          "interactionTypes": [],
+          "drug": {
+            "name": "MERCAPTOPURINE",
+            "conceptId": "rxcui:103",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.3901894544904527,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PALOMID-529",
+            "conceptId": "chembl:CHEMBL2141712",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.08670876766454505,
+          "interactionTypes": [],
+          "drug": {
+            "name": "AFURESERTIB",
+            "conceptId": "ncit:C82390",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.01888013489469932,
+          "interactionTypes": [],
+          "drug": {
+            "name": "VINCRISTINE",
+            "conceptId": "rxcui:11202",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2128306115402469,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PARBENDAZOLE",
+            "conceptId": "ncit:C96752",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2128306115402469,
+          "interactionTypes": [],
+          "drug": {
+            "name": "AZ960",
+            "conceptId": "iuphar.ligand:8476",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2128306115402469,
+          "interactionTypes": [],
+          "drug": {
+            "name": "MOZAVAPTAN",
+            "conceptId": "ncit:C77018",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.09004372026702756,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PODOFILOX",
+            "conceptId": "rxcui:8463",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1232177224706692,
+          "interactionTypes": [],
+          "drug": {
+            "name": "2-METHOXYESTRADIOL",
+            "conceptId": "ncit:C965",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2601263029936351,
+          "interactionTypes": [],
+          "drug": {
+            "name": "SU-14813",
+            "conceptId": "iuphar.ligand:5712",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1017885533453355,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PHA-793887",
+            "conceptId": "drugbank:DB12686",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "FOXO3",
+      "conceptId": "hgnc:3821",
+      "longName": "forkhead box O3",
+      "geneCategoriesWithSources": [
+        {
+          "name": "CLINICALLY ACTIONABLE",
+          "sourceNames": [
+            "CarisMolecularIntelligence",
+            "FoundationOneGenes",
+            "Tempus"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  }
+}
