@@ -124,6 +124,30 @@ def _check_source(source, path):
         raise ValueError(f"Input includes excluded 9-year-old donor(s): {sorted(excluded)}")
 
 
+def _read_processed(path):
+    """Read only obs, var, X and layers['counts'] from a processed h5ad.
+
+    The files were written by the main environment's newer anndata, whose uns (e.g. uns['log1p']['base'] = None,
+    stored as encoding 'null') the older anndata in .venv-celloracle cannot read. uns, obsm and obsp are not needed
+    here, so they are skipped. The file is opened read-only and never modified.
+    """
+    import h5py
+    try:
+        from anndata.io import read_elem
+    except ImportError:
+        from anndata.experimental import read_elem
+    with h5py.File(path, "r") as handle:
+        if "layers" not in handle or "counts" not in handle["layers"]:
+            raise ValueError(f"{path} has no layers['counts']")
+        obs = read_elem(handle["obs"])
+        var = read_elem(handle["var"])
+        X = read_elem(handle["X"])
+        counts = read_elem(handle["layers"]["counts"])
+    ad = anndata.AnnData(X=X, obs=obs, var=var)
+    ad.layers["counts"] = counts
+    return ad
+
+
 def processed_expression(source, processed_dir, extra_symbols):
     """Rebuild counts and log-normalized values for the input cells from the all-gene processed files.
 
@@ -145,7 +169,7 @@ def processed_expression(source, processed_dir, extra_symbols):
         rows = np.flatnonzero(samples == sample)
         prefix = f"{sid}_"
         barcodes = [name[len(prefix):] if name.startswith(prefix) else name for name in obs_names[rows]]
-        ad = anndata.read_h5ad(path)
+        ad = _read_processed(path)
         index = pd.Index(ad.obs_names.astype(str))
         loc = index.get_indexer(barcodes)
         if (loc < 0).any():
