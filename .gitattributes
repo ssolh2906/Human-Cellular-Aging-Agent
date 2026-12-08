@@ -1,0 +1,4 @@
+#ST
+# Shell scripts and Docker files run inside Linux: keep LF even on a Windows checkout (CRLF breaks bash).
+*.sh text eol=lf
+Dockerfile text eol=lf
