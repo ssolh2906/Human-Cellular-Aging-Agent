@@ -653,5 +653,396 @@
         }
       ]
     }
+  },
+  "NFIA": {
+    "gene": "NFIA",
+    "queried_at": "2026-12-09T06:28:31+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "NFIA",
+      "longName": "nuclear factor I A",
+      "conceptId": "hgnc:7784",
+      "interactions": []
+    },
+    "categories_node": {
+      "name": "NFIA",
+      "conceptId": "hgnc:7784",
+      "longName": "nuclear factor I A",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "WT1": {
+    "gene": "WT1",
+    "queried_at": "2026-12-09T06:28:31+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "WT1",
+      "longName": "WT1 transcription factor",
+      "conceptId": "hgnc:12796",
+      "interactions": [
+        {
+          "interactionScore": 0.0891861610263892,
+          "interactionTypes": [],
+          "drug": {
+            "name": "SIROLIMUS",
+            "conceptId": "rxcui:35302",
+            "approved": true,
+            "immunotherapy": true,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 15782132
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 1.672240519244797,
+          "interactionTypes": [],
+          "drug": {
+            "name": "RECOMBINANT ACTIVIN",
+            "conceptId": "ncit:C989",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 11018519
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 3.344481038489594,
+          "interactionTypes": [
+            {
+              "type": "vaccine",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "OMBIPEPIMUT-S",
+            "conceptId": "chembl:CHEMBL4297235",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ChEMBL"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4459308051319459,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DEFEROXAMINE",
+            "conceptId": "rxcui:3131",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 12738801
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2572677721915073,
+          "interactionTypes": [],
+          "drug": {
+            "name": "GANETESPIB",
+            "conceptId": "ncit:C77872",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "Drug Repurposing Hub"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.06756527350484029,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DAUNORUBICIN LIPOSOMAL",
+            "conceptId": "rxcui:214468",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "CIViC"
+              },
+              "publications": [
+                {
+                  "pmid": 18591546
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2572677721915073,
+          "interactionTypes": [],
+          "drug": {
+            "name": "THERAPEUTIC CYTOKINE",
+            "conceptId": "ncit:C1283",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 16828156
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.8361202596223987,
+          "interactionTypes": [],
+          "drug": {
+            "name": "HALOFUGINONE",
+            "conceptId": "ncit:C1120",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 16148645
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 3.344481038489594,
+          "interactionTypes": [],
+          "drug": {
+            "name": "INNO-305",
+            "conceptId": "drugbank:DB06025",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "TTD"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 3.344481038489594,
+          "interactionTypes": [
+            {
+              "type": "vaccine",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "GALINPEPIMUT-S",
+            "conceptId": "chembl:CHEMBL3833386",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ChEMBL"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.5574135064149325,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CURCUMIN",
+            "conceptId": "ncit:C401",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 16490174
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.07350507776900207,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CYTARABINE",
+            "conceptId": "rxcui:3041",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "CIViC"
+              },
+              "publications": [
+                {
+                  "pmid": 18591546
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1102576166535031,
+          "interactionTypes": [],
+          "drug": {
+            "name": "TRETINOIN",
+            "conceptId": "rxcui:10753",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9040935
+                },
+                {
+                  "pmid": 11018519
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4180601298111993,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DIMETHYL SULFOXIDE",
+            "conceptId": "rxcui:3455",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9040935
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "WT1",
+      "conceptId": "hgnc:12796",
+      "longName": "WT1 transcription factor",
+      "geneCategoriesWithSources": [
+        {
+          "name": "CLINICALLY ACTIONABLE",
+          "sourceNames": [
+            "CarisMolecularIntelligence",
+            "FoundationOneGenes",
+            "MskImpact",
+            "Tempus"
+          ]
+        },
+        {
+          "name": "DRUG RESISTANCE",
+          "sourceNames": [
+            "CIViC"
+          ]
+        },
+        {
+          "name": "DRUGGABLE GENOME",
+          "sourceNames": [
+            "HingoraniCasas"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
   }
 }

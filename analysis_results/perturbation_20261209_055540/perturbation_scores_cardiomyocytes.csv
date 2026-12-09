@@ -1,0 +1,7 @@
+cell_type,TF,perturbation,target_expression,activity_change_all,direction_activity,holds_healthy_only,n_old_donors,n_healthy_old_donors,all_donor_reversal_cosine,all_donor_reversal_spearman,healthy_donor_reversal_cosine,healthy_donor_reversal_spearman,n_genes_scored,tf_in_hvg_input,tf_mean_old_expression,tf_n_old_links
+cardiomyocytes,FOSL2,knockout,0.0,True,up_with_age,False,7,3,-0.1401348492437592,-0.24438369782127575,-0.17463660636872094,-0.33351818100197567,2586,False,0.12020342466515961,60
+cardiomyocytes,FOSL2,overexpression,0.6701484434066284,True,up_with_age,False,7,3,0.11916903630686755,0.2085977668489227,0.17124286404192351,0.2835012204381745,2586,False,0.12020342466515961,60
+cardiomyocytes,HLTF,knockout,0.0,False,down_with_age,False,7,3,-0.02011768416313993,0.0780121034983358,0.014191668866304854,0.145162095572295,2586,False,0.11001921844947768,5
+cardiomyocytes,HLTF,overexpression,0.4696454832630774,False,down_with_age,False,7,3,0.01861332725550651,-0.07840655729265296,-0.015016723948302326,-0.14547613199389464,2586,False,0.11001921844947768,5
+cardiomyocytes,NFIA,knockout,0.0,True,down_with_age,False,7,3,-0.21677714460651581,-0.24392162717953603,-0.3411149790023016,-0.28355022644101685,2586,False,1.1199036198362378,79
+cardiomyocytes,NFIA,overexpression,2.7069429412964854,True,down_with_age,False,7,3,0.20999570933198403,0.24201184753699523,0.3316460550801577,0.28356199202715193,2586,False,1.1199036198362378,79

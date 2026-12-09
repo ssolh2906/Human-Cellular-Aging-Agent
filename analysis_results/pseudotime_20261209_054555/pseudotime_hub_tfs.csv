@@ -1,0 +1,20 @@
+cell_type,TF,regulon,direction_activity,activity_change_all,diff_old_minus_young_all,spearman_rho_age_all_grn,holds_healthy_only,hub_reason,axis_follows_age,label,median_rho_pseudotime,n_donors,n_same_sign,consistent,direction_along_pseudotime,agrees_with_direction_activity,agrees_with_activity_change_all_sign,found_in_seed1
+cardiomyocytes,FOSL2,FOSL2(+),up_with_age,True,0.002992069950906291,0.4945054945054945,False,age-marker overlap,False,axis does not follow age,-0.02620804081655662,11,8,False,falls,False,False,True
+cardiomyocytes,HLTF,HLTF(+),down_with_age,False,-0.00048056817335131227,-0.15934065934065936,False,age-marker overlap,False,axis does not follow age,-0.08562948520835513,11,8,False,falls,True,True,True
+cardiomyocytes,NFIA,NFIA(+),down_with_age,True,-0.003491231153645122,-0.5659340659340659,False,many targets + activity change,False,axis does not follow age,-0.0760909570978221,11,7,False,falls,True,True,True
+endothelial_cells,ATF3,ATF3(+),up_with_age,False,0.002510866445564459,-0.19230769230769232,False,age-marker overlap,False,axis does not follow age,0.1453797632050861,12,11,True,rises,True,True,not_tested
+fibroblasts,MEIS1,MEIS1(+),up_with_age,True,0.003723623614792001,0.4945054945054945,False,age-marker overlap,False,axis does not follow age,-0.12516891050861548,12,11,True,falls,False,False,not_tested
+fibroblasts,FOSL2,FOSL2(+),up_with_age,True,0.010756101921312714,0.7637362637362637,True,age-marker overlap,False,axis does not follow age,-0.018937838479733238,12,7,False,falls,False,False,not_tested
+fibroblasts,WT1,WT1(+),up_with_age,True,0.008394352850945318,0.7802197802197801,False,age-marker overlap,False,axis does not follow age,-0.016458879370214174,12,7,False,falls,False,False,not_tested
+fibroblasts,NFIL3,NFIL3(+),up_with_age,True,0.01007349074555914,0.6373626373626374,False,age-marker overlap,False,axis does not follow age,0.039104030531266085,12,10,True,rises,True,True,not_tested
+fibroblasts,EGR1,EGR1(+),up_with_age,False,0.005251768198834921,-0.09890109890109891,False,age-marker overlap,False,axis does not follow age,0.10464679919741911,12,11,True,rises,True,True,not_tested
+fibroblasts,SMAD3,SMAD3(+),up_with_age,True,0.010775566275131168,0.5824175824175823,True,age-marker overlap,False,axis does not follow age,-0.07352082868640468,12,7,False,falls,False,False,not_tested
+fibroblasts,ARNT,ARNT(+),up_with_age,False,0.003041205317690549,0.39010989010989006,False,age-marker overlap,False,axis does not follow age,-0.025932838398507456,12,8,False,falls,False,False,not_tested
+fibroblasts,FOS,FOS(+),up_with_age,False,0.002301411791974097,0.3021978021978022,False,age-marker overlap,False,axis does not follow age,0.10600829059656366,12,11,True,rises,True,True,not_tested
+fibroblasts,KLF3,KLF3(+),up_with_age,False,0.002254481912045962,0.4725274725274725,False,age-marker overlap,False,axis does not follow age,0.3071480341665583,12,11,True,rises,True,True,not_tested
+fibroblasts,CHD1,CHD1(+),up_with_age,False,0.005055119677011341,0.48901098901098894,False,age-marker overlap,False,axis does not follow age,-0.028797767473689277,12,8,False,falls,False,False,not_tested
+pericytes,FOSL2,FOSL2(+),up_with_age,True,0.006230938481673139,0.40659340659340654,False,age-marker overlap,False,axis does not follow age,0.0386037661569328,12,8,False,rises,True,True,not_tested
+pericytes,JUNB,JUNB(+),up_with_age,True,0.009470506006112444,0.6648351648351648,False,age-marker overlap,False,axis does not follow age,0.13786129488924712,12,10,True,rises,True,True,not_tested
+pericytes,ARID5B,ARID5B(+),up_with_age,False,0.003152040524016679,0.1868131868131868,False,age-marker overlap,False,axis does not follow age,0.004040893078006729,12,7,False,rises,True,True,not_tested
+pericytes,CHD1,CHD1(+),up_with_age,False,0.011367100390982232,0.39010989010989006,False,age-marker overlap,False,axis does not follow age,0.057947095069567155,12,7,False,rises,True,True,not_tested
+pericytes,CEBPD,CEBPD(+),up_with_age,False,0.003061873640528529,0.054945054945054944,False,age-marker overlap,False,axis does not follow age,0.5755059805373376,12,12,True,rises,True,True,not_tested
