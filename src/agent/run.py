@@ -21,7 +21,11 @@ already exist, so re-running them is cheap.
 All stages: runs enabled stages of PIPELINE in order (download -> preprocess -> qc -> bubbletree -> ...), up to
 the first stage that is not built or is disabled, and prints which stages are not run. Extra text is added to
 every agent stage. Stops early if a stage does not finish.
-  python src/agent/run.py --stage all --max-iterations 60
+  python src/agent/run.py --stage all --max-iterations 60            # fresh run from the first stage (default)
+  python src/agent/run.py --stage all --max-iterations 60 --resume   # skip finished stages of the last run
+Each all-run records its stages in logs/pipeline_state.json. Every agent stage is told the exact results folders
+of the earlier stages of the same run, so it never picks up an older run's output. --resume continues the last
+recorded run from the first stage that did not finish (a stage restarts from its beginning).
 
 Pre-checks (PRE_CHECKS) run on the terminal before any stage starts, e.g. qc asks y/N to download the gene
 map and grn asks y/N to download the SCENIC resources if they are missing. A stage whose check fails is not run
@@ -31,6 +35,7 @@ map and grn asks y/N to download the SCENIC resources if they are missing. A sta
 # IMPORTS
 import argparse
 import datetime
+import json
 import os
 import subprocess
 import sys
@@ -40,6 +45,8 @@ from dotenv import load_dotenv
 from loop import PROJECT_ROOT, PROMPT_DIR, load_prompt, run_agent
 
 RESULTS_ROOT = PROJECT_ROOT / "analysis_results"
+# Progress of the last --stage all run, read by --resume
+STATE_PATH = PROJECT_ROOT / "logs" / "pipeline_state.json"
 
 # Stages that are temporarily unavailable for selection.
 DISABLED_STAGES = set()
@@ -189,8 +196,35 @@ def print_not_built(skipped, built, not_ready=()):
         print(f"  - {name:<13} {desc}  [{note}]")
 
 
-def run_stage(stage, extra, args):
-    """One stage run: dated results folder, prompt with {results_dir} filled in. Returns True if it finished."""
+def load_state():
+    if not STATE_PATH.exists():
+        return None
+    return json.loads(STATE_PATH.read_text(encoding="utf-8"))
+
+
+def save_state(state):
+    STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    STATE_PATH.write_text(json.dumps(state, indent=2), encoding="utf-8")
+
+
+def upstream_note(state):
+    """Pins the earlier stages' folders of this run. Prompts say 'newest folder' (or name one), which in a
+    shared results tree can be another run's output; this overrides that."""
+    done = {name: info["results_dir"] for name, info in state["stages"].items()
+            if info.get("status") == "done" and info.get("results_dir")}
+    if not done:
+        return None
+    lines = [f"- {name}: `{path}`" for name, path in done.items()]
+    return ("## Inputs from this pipeline run\n"
+            f"This stage is part of pipeline run {state['run_id']}. Use ONLY these results folders from the earlier "
+            "stages of this run, instead of the newest folder or any folder named elsewhere in this task. Ignore every "
+            "other folder under `analysis_results/`; they belong to older runs. For the bubbletree trees, use the tree "
+            "folder named in this run's bubbletree decision log.\n" + "\n".join(lines))
+
+
+def run_stage(stage, extra, args, results=None):
+    """One stage run: dated results folder, prompt with {results_dir} filled in. Returns True if it finished.
+    `results`, if given, is a dict that receives the stage's results folder."""
     if stage in SCRIPT_STAGES:
         return SCRIPT_STAGES[stage]()
     ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
@@ -205,6 +239,8 @@ def run_stage(stage, extra, args):
         stage_prompt = (load_prompt(stage).replace("{results_dir}", run_ctx["results_dir"])
                         .replace("{scenic_python}", _scenic_python()))
         print(f"[results] {run_ctx['results_dir']}")
+        if results is not None:
+            results["results_dir"] = run_ctx["results_dir"]
     task = "\n\n".join(part for part in (stage_prompt, extra) if part)
     label = f"Sample_{args.sample}" if args.sample else stage or "run"
     _, completed = run_agent(task, label=label, max_iterations=args.max_iterations,
@@ -224,9 +260,12 @@ def main():
     parser.add_argument("--sample", help="sample id, only used to name the log file")
     parser.add_argument("--max-iterations", type=int, default=20, help="hard stop on loop steps, per stage (default 20)")
     parser.add_argument("--confirm", action="store_true", help="show each run_python code and ask before running it")
+    parser.add_argument("--resume", action="store_true", help="with --stage all: skip the stages the last all-run finished (default: fresh run)")
     args = parser.parse_args()
     if not (args.task or args.stage):
         parser.error("give a task, a --stage, or both")
+    if args.resume and args.stage != "all":
+        parser.error("--resume only works with --stage all")
 
     load_dotenv(PROJECT_ROOT / ".env")
     # Script stages make no API calls, so they run without a key
@@ -241,6 +280,26 @@ def main():
         return
 
     to_run, skipped = plan_all(built)
+    if args.resume:
+        state = load_state()
+        if state is None:
+            sys.exit(f"[all] nothing to resume: {STATE_PATH.relative_to(PROJECT_ROOT).as_posix()} not found. "
+                     "Run without --resume for a fresh run.")
+        finished = [name for name, _ in to_run if state["stages"].get(name, {}).get("status") == "done"]
+        # Resume after the last unbroken finished stage; a later 'done' after a gap would rest on a stale input
+        n_done = next((i for i, (name, _) in enumerate(to_run) if name not in finished), len(to_run))
+        print(f"[all] resuming run {state['run_id']}; already finished: "
+              + (", ".join(name for name, _ in to_run[:n_done]) or "none"))
+        to_run = to_run[n_done:]
+        for name, _ in to_run:
+            state["stages"].pop(name, None)
+    else:
+        run_id = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
+        state = {"run_id": run_id, "stages": {}}
+        print(f"[all] fresh run {run_id} (use --resume to continue the last run instead)")
+    if not to_run:
+        print("[all] every stage of this run already finished.")
+        return
     # All checks up front, so questions come now and not after hours of earlier stages
     not_ready = set()
     for i, (name, _) in enumerate(to_run):
@@ -251,12 +310,20 @@ def main():
             break
     print("[all] will run: " + (" -> ".join(name for name, _ in to_run) or "nothing"))
     print_not_built(skipped, built, not_ready)
+    save_state(state)
     for n, (name, desc) in enumerate(to_run, 1):
         print(f"\n{'=' * 60}\n[all] stage {n}/{len(to_run)}: {name} ({desc})\n{'=' * 60}")
-        if not run_stage(name, args.task, args):
+        info = {"status": "running"}
+        extra = "\n\n".join(part for part in (upstream_note(state), args.task) if part)
+        state["stages"][name] = info
+        save_state(state)
+        ok = run_stage(name, extra, args, results=info)
+        info["status"] = "done" if ok else "failed"
+        save_state(state)
+        if not ok:
             # Later stages read this stage's output, so running them on a half-finished result would mislead
             print(f"\n[all] stopped: '{name}' did not finish (max iterations or an error). "
-                  f"Check its log, then re-run from it with --stage {name}.")
+                  "Check its log, then continue with --stage all --resume.")
             return
     print(f"\n[all] done: {len(to_run)} stage(s) finished.")
     print_not_built(skipped, built, not_ready)
