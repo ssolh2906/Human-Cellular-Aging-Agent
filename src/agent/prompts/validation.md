@@ -45,11 +45,17 @@ Most transcription factors have no direct small-molecule drug. An empty DGIdb re
    - the cell model, with the donor age range and passage, e.g. primary aged human cardiac fibroblasts for a fibroblast candidate and primary aged human cardiac microvascular endothelial cells for an endothelial one, and say that the simulation was fitted on heart tissue from this project's donors;
    - readouts: a transcriptomic aging clock and/or an epigenetic (methylation) clock, senescence markers (CDKN1A/CDKN2A, SA-beta-gal, SASP cytokines), and whether the predicted young-minus-old gene shift from `perturbation_gene_effects_<tag>.csv` is recovered;
    - a feasibility note: delivery, expected effect size given the weak computational signal, and what result would make the candidate worth pursuing or dropping. Name the clocks you propose and say whether each has been validated in the cell type you are proposing, or that you could not confirm it.
-5. Write `{results_dir}/validation_decision_log.md`: the perturbation run used, the thresholds, how many candidates were shortlisted and why, the DGIdb endpoint, query date and cache path, per-gene drug counts, which candidates carry the stress-gene flag, and the limitations carried over from the perturbation stage.
+5. Draw the report figure of how many candidates survive each step, and view it. `hub_tfs.csv` comes from the GRN folder named in the perturbation decision log:
+   ```python
+   rf.fig_candidate_funnel(pd.read_csv("<grn folder>/hub_tfs.csv"),
+                           pd.read_csv("<perturbation folder>/perturbation_summary.csv"),
+                           pd.read_csv("{results_dir}/candidate_table.csv"), "{results_dir}/fig9_funnel.png")
+   ```
+6. Write `{results_dir}/validation_decision_log.md`: the perturbation run used, the thresholds, how many candidates were shortlisted and why, the DGIdb endpoint, query date and cache path, per-gene drug counts, which candidates carry the stress-gene flag, and the limitations carried over from the perturbation stage.
 
 ## Outputs
 
-In `{results_dir}`: `candidate_table.csv`, `candidate_genes.txt`, `dgidb_summary.csv`, `dgidb_interactions.csv`, `dgidb_gene_categories.csv`, `validation_plan.md`, `validation_decision_log.md`. The raw DGIdb responses are cached outside the run folder, in `analysis_results/validation_cache/dgidb_cache.json`.
+In `{results_dir}`: `candidate_table.csv`, `candidate_genes.txt`, `dgidb_summary.csv`, `dgidb_interactions.csv`, `dgidb_gene_categories.csv`, `fig9_funnel.png`, `validation_plan.md`, `validation_decision_log.md`. The raw DGIdb responses are cached outside the run folder, in `analysis_results/validation_cache/dgidb_cache.json`.
 
 No pipeline script needs to be saved: `prioritize_candidates.py` and `query_dgidb.py` are the fixed reproducible scripts for this stage.
 

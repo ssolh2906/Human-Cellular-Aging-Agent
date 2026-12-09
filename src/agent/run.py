@@ -13,10 +13,12 @@ stage prompt is replaced with that path. The same timestamp names the run's pipe
   python src/agent/run.py --stage bubbletree --max-iterations 60
   python src/agent/run.py --stage bubbletree "Only process samples 3444 and 1931 for now."
 
-Script stages (SCRIPT_STAGES: download, preprocess) are plain code, no agent and no API calls. Both skip files that
-already exist, so re-running them is cheap.
+Script stages (SCRIPT_STAGES: download, preprocess, report) are plain code, no agent and no API calls. download and
+preprocess skip files that already exist, so re-running them is cheap. report collects the last all-run's figures and
+decision logs into analysis_results/report_<run_id>/report.md (src/08_report/build_report.py).
   python src/agent/run.py --stage download
   python src/agent/run.py --stage preprocess
+  python src/agent/run.py --stage report
 
 All stages: runs enabled stages of PIPELINE in order (download -> preprocess -> qc -> bubbletree -> ...), up to
 the first stage that is not built or is disabled, and prints which stages are not run. Extra text is added to
@@ -62,6 +64,7 @@ PIPELINE = [
     ("pseudotime", "Step 3: pseudotime trajectories"),
     ("perturbation", "Step 4: in silico TF perturbation"),
     ("validation", "Step 5: candidate prioritization"),
+    ("report", "Report: every stage's figures and decision log in one report.md (script)"),
 ]
 
 
@@ -86,8 +89,15 @@ def _preprocess():
     return len(convert_to_h5ad.convert()) > 0
 
 
+def _report():
+    _src("08_report")
+    import build_report
+    # Reads STATE_PATH, so in an all-run it sees the folders this run's stages just wrote
+    return build_report.build(STATE_PATH).exists()
+
+
 # Plain-code stages: no agent, no results folder. Each returns True when it finished.
-SCRIPT_STAGES = {"download": _download, "preprocess": _preprocess}
+SCRIPT_STAGES = {"download": _download, "preprocess": _preprocess, "report": _report}
 
 
 def _credentials_ready():

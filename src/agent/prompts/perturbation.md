@@ -49,7 +49,12 @@ Do not use the Palantir coordinate as an aging score: the existing age-rooted ps
 
    Repeat with the matching tags: `endocardial_cells`, `endothelial_cells`, `fibroblasts`, `macrophages`, and `pericytes`. Do not start the next cell type until the current process finishes. If no candidates are supported, the runner records skip reasons and exits successfully; continue with the next type. For other errors, preserve the log, report the error, and stop rather than writing a replacement CellOracle implementation or silently substituting data.
 3. Check all outputs and report candidates skipped for missing expression, base-GRN support, or old-group model links. A failed or unsupported simulation is not a negative biological result.
-4. After all six cell types finish, run `python src/06_perturbation/summarize_perturbation.py --results-dir {results_dir}`. It writes `perturbation_summary.csv` (one row per cell type × hub TF, BH-adjusted across all hubs) and three plots.
+4. After all six cell types finish, run `python src/06_perturbation/summarize_perturbation.py --results-dir {results_dir}`. It writes `perturbation_summary.csv` (one row per cell type × hub TF, BH-adjusted across all hubs) and three plots. Then draw one report figure per cell type that has a `perturbation_vs_null_<tag>.csv`, in your kernel, and view them:
+   ```python
+   rf.fig_perturbation_null(pd.read_csv("{results_dir}/perturbation_vs_null_<tag>.csv"),
+                            pd.read_csv("{results_dir}/perturbation_null_scores_<tag>.csv"),
+                            "<tag>", "{results_dir}/fig8_null_<tag>.png")
+   ```
 5. Compare null percentiles across all-donor and healthy-donor scoring and across cell types. Do not claim robustness from a positive score alone, and do not count KO and OE as separate evidence. An empirical p is relative to random TFs in the same model, not evidence of a biological effect.
 
 ## Outputs

@@ -21,6 +21,7 @@ There are two ways to run the pipeline. Both need the Claude API key and the dat
 
 ```
 docker compose run --rm agent --stage all --max-iterations 60
+docker compose run --rm agent --stage all --max-iterations 60 --resume
 docker compose run --rm agent --stage pseudotime --max-iterations 80
 ```
 
@@ -139,11 +140,16 @@ Run everything that is built so far, in order (use this when you take over the p
 python src/agent/run.py --stage all --max-iterations 60
 ```
 
-- Stages run one after another: `download` → `preprocess` → `qc` → `bubbletree` → `de_markers` → `grn` → `pseudotime` → `perturbation` → `validation`.
+- Stages run one after another: `download` → `preprocess` → `qc` → `bubbletree` → `de_markers` → `grn` → `pseudotime` → `perturbation` → `validation` → `report`.
+- `report` is a plain script too: it collects the run's report figures and decision logs into one `analysis_results/report_<run_id>/report.md` (see *Report* below).
 - `download` and `preprocess` are plain scripts (no agent, no API cost). Both skip files that already exist, so a re-run only fetches or converts what is missing. The first `download` opens a browser for Google sign-in (see the credentials setup above).
 - Before anything runs, the pre-checks ask their questions up front: `download` needs `config/credentials.json`; `qc` asks `[y/N]` to download the gene map (~47 MB, once) if `data/broad/gene_map.tsv` is missing; `grn` checks `.venv-scenic` and asks `[y/N]` to download the SCENIC resources to `data/scenic/` (~720 MB, once); `perturbation` checks the dedicated `.venv-celloracle` environment. `validation` has no pre-check, but its DGIdb lookup needs internet the first time; afterwards `analysis_results/validation_cache/dgidb_cache.json` is reused. Answer `N` to a download prompt and the run stops before that stage; you can download those resources later with `python src/01_preprocess/gene_map.py` or `python src/04_grn/scenic_resources.py`.
 - Stages that are disabled or not built are listed in the terminal at the start and at the end.
-- If a stage does not finish (it hits `--max-iterations` or stops on an error), the run stops there so later stages never read half-finished results. Fix it, then re-run that stage alone.
+- `--stage all` is a **fresh run** by default: every stage runs again from `download`. Each agent stage is told the exact results folders the earlier stages of the same run wrote, so it never reads an older run's output. Progress is recorded in `logs/pipeline_state.json`.
+- If a stage does not finish (it hits `--max-iterations` or stops on an error), the run stops there so later stages never read half-finished results. Fix the cause, then continue the same run with `--resume`: finished stages are skipped and the stopped stage restarts from its beginning.
+  ```
+  python src/agent/run.py --stage all --max-iterations 60 --resume
+  ```
 - Text in quotes is added to every stage, e.g. `--stage all "Only process heart samples."`
 
 Run one stage (use this while you are developing or checking a stage):
@@ -158,6 +164,7 @@ python src/agent/run.py --stage grn --max-iterations 80
 python src/agent/run.py --stage pseudotime --max-iterations 80
 python src/agent/run.py --stage perturbation --max-iterations 80
 python src/agent/run.py --stage validation --max-iterations 40
+python src/agent/run.py --stage report
 ```
 
 | Stage | What it does | Reads | Writes |
@@ -171,6 +178,25 @@ python src/agent/run.py --stage validation --max-iterations 40
 | `pseudotime` | Age-anchored Palantir and DPT coordinates for perturbation; excludes Sample_1941 and roots at the youngest remaining donor (Sample_1939). Age associations are descriptive, not independent validation. | processed h5ad, GRN results, age markers | pseudotime h5ad files, age tests, gene/regulon tables and decision log |
 | `perturbation` | CellOracle TF over-expression and knockout simulations, scored against donor-level young-vs-old expression contrasts | age-anchored pseudotime h5ad, GRN hub TFs, CellOracle human promoter base GRN | perturbation scores, simulated gene effects and decision log |
 | `validation` | Step 5: ranks the perturbation candidates, looks up drug-gene interactions in DGIdb (internet, cached), and writes a proposed laboratory validation plan. No new simulation, no wet-lab work; nothing in it is tested. | `perturbation_summary.csv` of a perturbation run (read-only) | candidate table, DGIdb tables, `validation_plan.md` and decision log |
+| `report` | Script: copies every stage's `fig*.png` and decision log into one report | `logs/pipeline_state.json`, the run's results folders | `analysis_results/report_<run_id>/report.md` + `figures/` |
+
+### Report
+
+Report figures have one fixed style, defined in `src/08_report/figures.py`. Each agent stage calls its functions at the end and saves them as `fig<N>_*.png` in its results folder:
+
+| Figure | Stage | Shows |
+|---|---|---|
+| fig2 | `qc` | cells kept, doublets and other QC removals per sample (from `qc_summary.csv`) |
+| fig1 | `bubbletree` | heart donors by age and disease, with the young/old split |
+| fig3, fig4, fig5 | `de_markers` | cell type composition per donor; volcano per cell type; top genes, one point per donor |
+| fig6 | `grn` | hub TF regulon activity vs age (all donors and healthy only) |
+| fig7 | `pseudotime` | donor mean pseudotime vs age per cell type (descriptive) |
+| fig8 | `perturbation` | hub TFs vs random-TF null per cell type, pre-specified mode only |
+| fig9 | `validation` | candidates left after each step, from hub TFs to BH |
+
+The young/old split is chosen by the agent in the `bubbletree` stage and saved as `age_groups.csv` in its results folder; the figures read it from there (and the pseudotime figure from the `age_group` column of `pseudotime_donor_check.csv`), so the dashed young/old line always matches the run. Nothing about the split is hard-coded in `figures.py`.
+
+The `report` stage then builds `report.md` from the folders recorded for the last `--stage all` run. A stage that is not in that record falls back to its newest results folder, and the report marks it as not from this run. To rebuild a report by hand: `python src/08_report/build_report.py`.
 
 Every agent stage run leaves three things with the **same timestamp**:
 

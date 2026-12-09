@@ -71,7 +71,14 @@ Once the work is final, call `save_pipeline_script` with one standalone script t
 Under `{results_dir}/`, next to `run_scenic.py`'s outputs, save:
 - `regulon_activity_donor.csv`: mean AUCell per donor × cell type × regulon, with age and disease status
 - `regulon_age_tests.csv`: per cell type × regulon, young vs old (all donors and healthy only) and Spearman with age
-- `hub_tfs.csv`: TF, cell types, n_targets, up/down age markers among targets, overlap p-value, activity change with age, and whether it holds on healthy donors only. This is the input for the perturbation step.
+- `hub_tfs.csv`: TF, cell types, n_targets, up/down age markers among targets, overlap p-value, activity change with age, and whether it holds on healthy donors only. This is the input for the perturbation step. One row per (TF, cell type): `cell_types` holds that row's single cell type label (e.g. `endocardial cells`), `all_hub_cell_types` the `;`-joined list of every cell type where the TF is a hub.
+- `regulon_age_tests.csv` must have the columns `cell_type` (label, as in `hub_tfs.csv`), `tf`, `spearman_rho_all`, `spearman_p_all`, `spearman_rho_healthy`.
+
+Draw the report figure and view it:
+```python
+rf.fig_regulon_heatmap(pd.read_csv("{results_dir}/hub_tfs.csv"), pd.read_csv("{results_dir}/regulon_age_tests.csv"),
+                       "{results_dir}/fig6_regulon_heatmap.png")
+```
 
 Write `{results_dir}/grn_decision_log.md`, keeping it very short:
 - which de_markers folder and cell types were used, cells × genes per cell type, the cells per donor cap and the largest/smallest donor ratio

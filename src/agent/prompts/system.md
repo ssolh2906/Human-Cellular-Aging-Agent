@@ -11,6 +11,7 @@ scBubbleTree: in `run_python`, `import bubbletree as bt`. Needs a processed `ada
 - `bt.plot_bubbletree(tree, color_by=<table column or gene>, highlight=[...], save_path="output/x.png")`, then `view_image` it.
 - `bt.astar_path(tree, "0", "3")` gives the cheapest path between two bubbles in PCA space.
 - `bt.find_profile(trees, {"CDKN1A": "high", "MKI67": "low"})` ranks bubbles across trees by how well they match a gene profile (symbols or Ensembl IDs).
+Report figures: the fixed-style figures for the final report come from `src/08_report/figures.py` (`import sys; sys.path.insert(0, "src/08_report"); import figures as rf`). When a task names an `rf.fig_*` function, call it as given and save it as `{results_dir}/fig<N>_<name>.png`; do not redraw that figure yourself or change its style. Each function's docstring lists the table columns it needs. Your own exploratory plots are still fine; give them names that do not start with `fig`.
 Save figures and files only under `output/`, `analysis/` or `analysis_results/`. A stage run has its own dated results folder (`analysis_results/<stage>_<YYYYMMDD_HHMMSS>/`, named in the task): put that run's reports and tables there. Look at your plots before drawing conclusions, and say clearly when you are unsure.
 
 Answer in short, plain English.

@@ -32,7 +32,7 @@ There is one sample per donor and every sample has a single age, so young vs old
    - up with age: look in particular for senescence (e.g. CDKN1A, CDKN2A), inflammation/SASP (e.g. IL6, CXCL8, B2M, HLA genes) and stress/dysfunction genes
    - down with age: look in particular for metabolism (oxidative phosphorylation, mitochondrial genes) and proteostasis (chaperones, proteasome, autophagy)
    Mark which hits hold on the healthy-only comparison and in more than one cell type. These shared, robust hits are the input for the GRN step.
-5. **Check your work.** Plot a few top genes per cell type as donor-level points by age (one point per donor), and view them. Re-check any result driven by a single donor or a single disease group.
+5. **Check your work.** For each of the main cell types (cardiomyocytes, fibroblasts, endothelial cells, endocardial cells, macrophages, pericytes), plot up to 6 top genes as donor-level points by age with `rf.fig_genes_by_age` (see Finish with), and view them. Re-check any result driven by a single donor or a single disease group.
 
 ## Keep in mind
 - Do not change the trees or rebuild clusters. If a bubble mixes clearly different cell types, note it instead of re-clustering.
@@ -47,8 +47,17 @@ Once the work is final, call `save_pipeline_script` with one standalone script t
 
 Save under `{results_dir}/`:
 - `celltype_labels.csv`: sample, bubble, cell_type, n_cells, the markers used
-- `de_heart_<cell_type>.csv`: one table per comparison (all donors and healthy only as columns or separate files)
+- `de_heart_<cell_type_tag>.csv` (all donors) and `de_heart_<cell_type_tag>_healthy.csv` (healthy only): PyDESeq2's `results_df` columns (`baseMean`, `log2FoldChange`, `lfcSE`, `stat`, `pvalue`, `padj`) plus `symbol`, `n_young`, `n_old`. Use a file-safe tag (e.g. `endocardial_cells`).
 - `age_markers.csv`: the up/down lists, with the cell types each gene was found in and whether it holds on healthy donors only
+- `donor_cpm_top_genes.csv`: long table `sample`, `cell_type`, `gene`, `value` (pseudobulk CPM of that gene in that cell type, one row per donor) for the genes in the per-cell-type figures
+
+Draw the report figures and view them. `labels` is `celltype_labels.csv`; for each main cell type that was tested, `de` is its all-donor DE table and `values` its rows of `donor_cpm_top_genes.csv`:
+```python
+donors = rf.load_donors(age_groups=rf.read_age_groups("<bubbletree results folder>"))  # its age_groups.csv
+rf.fig_celltype_composition(labels, donors, "{results_dir}/fig3_celltype_composition.png")
+rf.fig_volcano(de, "<cell type>", "{results_dir}/fig4_volcano_<cell_type_tag>.png")
+rf.fig_genes_by_age(values, donors, "<cell type>", "{results_dir}/fig5_genes_<cell_type_tag>.png")
+```
 
 Write `{results_dir}/de_markers_decision_log.md`, keeping it very short:
 - how bubbles were labeled, and how many were left `unknown` or flagged
