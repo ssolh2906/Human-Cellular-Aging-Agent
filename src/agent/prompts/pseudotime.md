@@ -28,7 +28,7 @@ Pseudotime tools were built for differentiation, where early and late cells sit 
    - Select highly variable genes on the pooled cells (e.g. 1,500–3,000). Remove sex-linked genes (XIST, TSIX and chrY genes, using `var['chrom']` from `add_gene_info`) before selecting, since sex differs between donors. Say whether any age markers ended up in the HVG set, but do not add them on purpose.
    - Run a new PCA on the pooled cells. Pick the number of components from the explained variance and report it.
 3. **Check how much donors separate before running Palantir.** Compute the neighbor graph and a UMAP on the new PCA. Plot the UMAP coloured by donor, by age and by disease, and view them. Also measure, for each cell, the share of its ~30 nearest neighbors from the same donor, and report the median per donor. If cells cluster almost purely by donor, say so clearly: then any pseudotime mostly orders donors, and the result needs to be read as a donor-level ordering.
-   - Save the pooled object (log-normalized `X` restricted to the HVGs, the new `obsm['X_pca']`, and `obs` with `sample`, `age`, `sex`, `disease_status`, `healthy`, `total_counts`, `pct_counts_mt`) to `{results_dir}/palantir_input/<cell_type_tag>.h5ad`.
+   - Save the pooled object to `{results_dir}/palantir_input/<cell_type_tag>.h5ad`: log-normalized `X` restricted to the HVGs, the raw counts of the same cells and HVGs in `layers['counts']` (subset the processed files' `layers['counts']`; never rebuild them from `X`), `var['symbol']`, the new `obsm['X_pca']`, the UMAP in `obsm['X_umap']`, and `obs` with `sample`, `age`, `age_group`, `sex`, `disease_status`, `healthy`, `total_counts`, `pct_counts_mt`. `run_palantir.py` keeps all of these in `pseudotime_<name>.h5ad`, which the perturbation stage needs (see Outputs).
 4. **Run `run_palantir.py`** for each cell type, one at a time, with the youngest included donor as the age-anchored root:
 
 ```
@@ -75,7 +75,16 @@ Once the work is final, call `save_pipeline_script` with one standalone script t
 
 Under `{results_dir}/`, save per cell type:
 Next to `run_palantir.py`'s outputs, which you only add columns to:
-- `pseudotime_<cell_type_tag>.h5ad` with `obs['pseudotime_age']` added (raw Palantir values rooted in the youngest included donor) plus the UMAP. This is the input for the perturbation step (CellOracle reads a pseudotime column from `obs`); do not claim that rooting at the youngest donor proves older cells lie later.
+- `pseudotime_<cell_type_tag>.h5ad` with `obs['pseudotime_age']` added (raw Palantir values rooted in the youngest included donor). Do not claim that rooting at the youngest donor proves older cells lie later. The next stage feeds this file to CellOracle (`src/06_perturbation/run_celloracle.py`), which stops if any of these is missing:
+
+  | where | what |
+  |---|---|
+  | `X` | log-normalized values, HVGs only |
+  | `layers['counts']` | raw counts of the same cells and HVGs, taken from the processed files. CellOracle rebuilds all-gene counts from the processed files and checks them against this layer to confirm the cells were matched |
+  | `var['symbol']` | gene symbols (`var_names` stay Ensembl IDs) |
+  | `obs_names` | `<sample id>_<barcode>`, e.g. `1931_<barcode>`, so each cell can be found again in `Sample_1931_processed.h5ad` |
+  | `obs` | `sample` (`Sample_<id>`), `age`, `age_group` (`young`/`old`), `healthy`, `pseudotime_age` |
+  | `obsm['X_umap']` | the UMAP from step 3 |
 - `pseudotime_cells_<cell_type_tag>.csv` with age, healthy and the oriented columns added
 
 And across cell types:

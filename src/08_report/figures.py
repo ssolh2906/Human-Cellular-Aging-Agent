@@ -16,6 +16,8 @@ and write one PNG each.
   rf.fig_regulon_heatmap(hub_tfs, regulon_age_tests, "<results_dir>/fig6_regulon_heatmap.png")
   rf.fig_pseudotime_by_age(donor_check, "<results_dir>/fig7_pseudotime_by_age.png")
   rf.fig_perturbation_null(vs_null, null_scores, "fibroblasts", "<results_dir>/fig8_null_fibroblasts.png")
+  # F9: dot grid up to GRID_MAX_CANDIDATES (cell type, hub TF) pairs, bar funnel above that
+  rf.fig_candidate_grid(hub_tfs, candidate_table, "<results_dir>/fig9_candidates.png")
   rf.fig_candidate_funnel(hub_tfs, perturbation_summary, candidate_table, "<results_dir>/fig9_funnel.png")
 """
 
@@ -44,6 +46,8 @@ COLORS = {"healthy": "#257de0", "diseased": "#f47230", "kept": "#257de0",
           "doublets": "#888780", "qc_removed": "#d3d1c7", "other": "#b4b2a9",
           "fdr": "#ec4647", "nominal": "#257de0", "ns": "#c9c7bf", "null": "#c9c7bf", "hub": "#ec4647"}
 ALPHA = 0.05  # p / padj cut used in every figure
+NEAR_MISS = 0.10  # shortlist cut, same as the --near-miss default in prioritize_candidates.py
+GRID_MAX_CANDIDATES = 32  # above this many hub pairs the F9 dot grid gets too wide; use the bar funnel
 LFC_CUT = 0.5  # |log2FC| for a nominal DE hit, as in the de_markers stage
 EXPECTED_MODE = {"up_with_age": "knockout", "down_with_age": "overexpression"}
 MARKERS = {"healthy": "o", "diseased": "^"}
@@ -413,7 +417,7 @@ def fig_candidate_funnel(hub_tfs, perturbation_summary, candidate_table, out_pat
         ("GRN hub TFs", n_hubs),
         ("simulated (CellOracle)", len(perturbation_summary)),
         (f"beat random TFs, p<{ALPHA} (all donors)", int((candidate_table["all_expected_empirical_p"] < ALPHA).sum())),
-        ("shortlisted (both scorings)", int(candidate_table["shortlist"].astype(bool).sum())),
+        (f"shortlisted, p<{NEAR_MISS:.2f} (both scorings)", int(candidate_table["shortlist"].astype(bool).sum())),
         (f"pass BH q<{ALPHA}", int(candidate_table["passes_bh"].astype(bool).sum())),
     ]
     labels, counts = zip(*steps)
@@ -428,4 +432,57 @@ def fig_candidate_funnel(hub_tfs, perturbation_summary, candidate_table, out_pat
     ax.set_xlabel("(cell type, TF) candidates")
     ax.set_title("From hub TFs to bench candidates")
     ax.grid(axis="y", visible=False)
+    return _save(fig, out_path)
+
+
+def fig_candidate_grid(hub_tfs, candidate_table, out_path):
+    """F9 (dot grid): one column per (cell type, hub TF), one row per step. A filled dot means the candidate
+    passed that step, so the filled area narrows like a funnel. Steps are nested, unlike the bar funnel's
+    all-donor bar. Only for up to GRID_MAX_CANDIDATES hub pairs; use fig_candidate_funnel above that."""
+    pairs = _hub_pairs(hub_tfs)
+    if len(pairs) > GRID_MAX_CANDIDATES:
+        raise ValueError(f"{len(pairs)} hub pairs > {GRID_MAX_CANDIDATES}: use fig_candidate_funnel instead")
+    _setup()
+    d = pairs.merge(candidate_table, on=["cell_type", "TF"], how="left")
+    simulated = d["all_expected_empirical_p"].notna()
+    steps = [
+        ("GRN hub TFs", pd.Series(True, index=d.index)),
+        ("simulated (CellOracle)", simulated),
+        (f"p<{NEAR_MISS:.2f}, both scorings", simulated & d["shortlist"].fillna(False).astype(bool)),
+        (f"p<{ALPHA}, both scorings", simulated & d["beats_null_both"].fillna(False).astype(bool)),
+        (f"BH q<{ALPHA}, both scorings", simulated & d["passes_bh"].fillna(False).astype(bool)),
+    ]
+    # Survivors first, then the worse of the two p values, so the filled dots stay on the left
+    depth = sum(mask.astype(int) for _, mask in steps)
+    worst = np.fmax(d["all_expected_empirical_p"], d["healthy_expected_empirical_p"]).fillna(np.inf)
+    order = np.lexsort((d["TF"].values, worst.values, -depth.values))
+    d = d.iloc[order].reset_index(drop=True)
+    steps = [(label, mask.iloc[order].reset_index(drop=True)) for label, mask in steps]
+    color = d["cell_type"].map(CELL_TYPE_COLORS).fillna(COLORS["other"])
+
+    n = len(d)
+    named = steps[2][1]  # label the shortlist columns
+    fig, ax = plt.subplots(figsize=(max(5.0, 0.28 * n + 3.0), 3.4))
+    for row, (label, mask) in enumerate(steps):
+        y = len(steps) - 1 - row
+        ax.scatter(np.flatnonzero(mask), [y] * int(mask.sum()), s=60, c=color[mask], zorder=3)
+        ax.scatter(np.flatnonzero(~mask), [y] * int((~mask).sum()), s=60, facecolor="none",
+                   edgecolor=COLORS["qc_removed"], linewidth=0.8, zorder=2)
+        ax.text(n + 0.1, y, str(int(mask.sum())), va="center", fontsize=10)
+    mode = {"knockout": "KO", "overexpression": "OE"}
+    for x in np.flatnonzero(named):
+        ax.text(x, -0.7, f"{d.at[x, 'TF']} ({mode.get(d.at[x, 'expected_mode'], '')})", rotation=90,
+                ha="center", va="top", fontsize=8.5)
+    ax.set_yticks(range(len(steps)), [label for label, _ in steps][::-1])
+    ax.set_xticks([])
+    ax.set_xlim(-0.8, n + 1.0)
+    ax.set_ylim(-0.5 - (2.0 if named.any() else 0), len(steps) - 0.5)
+    ax.grid(False)
+    for side in ["bottom", "left"]:
+        ax.spines[side].set_visible(False)
+    shown = [c for c in dict.fromkeys([*CELL_TYPE_COLORS, *sorted(d["cell_type"].unique())]) if c in set(d["cell_type"])]
+    handles = [plt.Line2D([], [], marker="o", linestyle="", color=CELL_TYPE_COLORS.get(c, COLORS["other"]), label=c)
+               for c in shown]
+    ax.legend(handles=handles, loc="upper left", bbox_to_anchor=(1.01, 1), frameon=False, fontsize=8.5)
+    ax.set_title("From hub TFs to bench candidates (one dot per cell type, TF)")
     return _save(fig, out_path)

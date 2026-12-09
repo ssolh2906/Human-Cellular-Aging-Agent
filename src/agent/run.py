@@ -247,6 +247,48 @@ def upstream_note(state):
             "folder named in this run's bubbletree decision log.\n" + "\n".join(lines))
 
 
+# Files an agent stage must leave in its results folder (and columns a file must have) to count as done.
+# The agent can end normally after deciding to stop; without this the next stage would run on nothing.
+REQUIRED_OUTPUTS = {
+    "qc": ["qc_summary.csv", "qc_decision_log.md"],
+    "bubbletree": ["age_groups.csv", "bubbletree_decision_log.md"],
+    "de_markers": ["celltype_labels.csv", "age_markers.csv", "de_markers_decision_log.md"],
+    "grn": ["hub_tfs.csv", "regulon_age_tests.csv", "grn_decision_log.md"],
+    "pseudotime": ["pseudotime_donor_check.csv", "pseudotime_decision_log.md"],
+    "perturbation": ["perturbation_summary.csv", "perturbation_decision_log.md"],
+    "validation": ["candidate_table.csv", "validation_plan.md", "validation_decision_log.md"],
+}
+REQUIRED_COLUMNS = {
+    # run_celloracle.py stops without these
+    ("grn", "hub_tfs.csv"): ["TF", "cell_types", "direction_activity", "activity_change_all", "holds_healthy_only"],
+}
+# h5ad files (glob) that must exist and carry a layer; run_celloracle.py needs raw counts in the pseudotime h5ad
+REQUIRED_H5AD_LAYERS = {
+    "pseudotime": ("pseudotime_*.h5ad", "counts"),
+}
+
+
+def missing_outputs(stage, results_dir):
+    """What a finished agent stage failed to leave behind: missing files, or 'file: column' entries."""
+    folder = PROJECT_ROOT / results_dir
+    missing = [name for name in REQUIRED_OUTPUTS.get(stage, []) if not (folder / name).exists()]
+    for (s, name), cols in REQUIRED_COLUMNS.items():
+        if s == stage and (folder / name).exists():
+            header = (folder / name).read_text(encoding="utf-8").splitlines()[0].split(",")
+            missing += [f"{name}: {c}" for c in cols if c not in header]
+    if stage in REQUIRED_H5AD_LAYERS:
+        import h5py
+        pattern, layer = REQUIRED_H5AD_LAYERS[stage]
+        files = sorted(folder.glob(pattern))
+        if not files:
+            missing.append(pattern)
+        for path in files:
+            with h5py.File(path, "r") as handle:
+                if layer not in handle.get("layers", {}):
+                    missing.append(f"{path.name}: layers['{layer}']")
+    return missing
+
+
 def run_stage(stage, extra, args, results=None):
     """One stage run: dated results folder, prompt with {results_dir} filled in. Returns True if it finished.
     `results`, if given, is a dict that receives the stage's results folder."""
@@ -270,6 +312,12 @@ def run_stage(stage, extra, args, results=None):
     label = f"Sample_{args.sample}" if args.sample else stage or "run"
     _, completed = run_agent(task, label=label, max_iterations=args.max_iterations,
                              confirm=args.confirm, run_ctx=run_ctx)
+    if completed and stage:
+        missing = missing_outputs(stage, run_ctx["results_dir"])
+        if missing:
+            print(f"\n[{stage}] the agent ended, but these outputs are missing: {', '.join(missing)}. "
+                  "Treating the stage as not finished; see its decision log.")
+            return False
     return completed
 
 

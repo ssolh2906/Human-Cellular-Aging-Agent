@@ -71,7 +71,22 @@ Once the work is final, call `save_pipeline_script` with one standalone script t
 Under `{results_dir}/`, next to `run_scenic.py`'s outputs, save:
 - `regulon_activity_donor.csv`: mean AUCell per donor × cell type × regulon, with age and disease status
 - `regulon_age_tests.csv`: per cell type × regulon, young vs old (all donors and healthy only) and Spearman with age
-- `hub_tfs.csv`: TF, cell types, n_targets, up/down age markers among targets, overlap p-value, activity change with age, and whether it holds on healthy donors only. This is the input for the perturbation step. One row per (TF, cell type): `cell_types` holds that row's single cell type label (e.g. `endocardial cells`), `all_hub_cell_types` the `;`-joined list of every cell type where the TF is a hub.
+- `hub_tfs.csv`: one row per (TF, cell type) hub. The next stage feeds it to CellOracle (`src/06_perturbation/run_celloracle.py`), which stops if any of the required columns below is missing, so use these exact names and values. You may add more columns after them.
+
+  | column | content |
+  |---|---|
+  | `TF` | gene symbol |
+  | `cell_types` | that row's single cell type label, e.g. `endocardial cells` (space, not underscore) |
+  | `all_hub_cell_types` | `;`-joined labels of every cell type where this TF is a hub |
+  | `n_targets`, `n_up_markers`, `n_down_markers` | regulon size and age markers among its targets |
+  | `p_overlap`, `padj_overlap` | Fisher overlap p and BH-adjusted p |
+  | `diff_old_minus_young_all`, `t_p_all`, `spearman_rho_all`, `spearman_p_all` | regulon activity vs age, all donors |
+  | `diff_old_minus_young_healthy`, `t_p_healthy`, `spearman_rho_healthy`, `spearman_p_healthy` | the same, healthy donors only |
+  | `direction_activity` | `up_with_age` if `diff_old_minus_young_all > 0`, else `down_with_age`. CellOracle uses it to pick the pre-specified mode (knockout for up, over-expression for down) |
+  | `activity_change_all` | `True` if `t_p_all < 0.05` or `spearman_p_all < 0.05` |
+  | `holds_healthy_only` | `True` if `activity_change_all`, the healthy-only difference has the same sign as the all-donor one, and `t_p_healthy < 0.05` or `spearman_p_healthy < 0.05` |
+
+  Check before you finish: `pd.read_csv("{results_dir}/hub_tfs.csv")` has every column above, and `direction_activity` holds only `up_with_age` / `down_with_age`.
 - `regulon_age_tests.csv` must have the columns `cell_type` (label, as in `hub_tfs.csv`), `tf`, `spearman_rho_all`, `spearman_p_all`, `spearman_rho_healthy`.
 
 Draw the report figure and view it:

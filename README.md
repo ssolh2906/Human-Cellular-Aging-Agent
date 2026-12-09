@@ -192,7 +192,7 @@ Report figures have one fixed style, defined in `src/08_report/figures.py`. Each
 | fig6 | `grn` | hub TF regulon activity vs age (all donors and healthy only) |
 | fig7 | `pseudotime` | donor mean pseudotime vs age per cell type (descriptive) |
 | fig8 | `perturbation` | hub TFs vs random-TF null per cell type, pre-specified mode only |
-| fig9 | `validation` | candidates left after each step, from hub TFs to BH |
+| fig9 | `validation` | candidates left after each step, from hub TFs to BH: a dot per (cell type, TF) with the shortlist named, or a bar funnel above 32 hub pairs |
 
 The young/old split is chosen by the agent in the `bubbletree` stage and saved as `age_groups.csv` in its results folder; the figures read it from there (and the pseudotime figure from the `age_group` column of `pseudotime_donor_check.csv`), so the dashed young/old line always matches the run. Nothing about the split is hard-coded in `figures.py`.
 
