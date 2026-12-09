@@ -75,9 +75,24 @@ def _src(folder):
         sys.path.insert(0, path)
 
 
+def _data_present():
+    """True when metadata.json and one Sample_<id>.tar.gz per donor in it are already in data/broad."""
+    _src("00_download")
+    import download_data
+    meta = download_data.OUTPUT_DIR / "metadata.json"
+    if not meta.exists():
+        return False
+    rows = json.loads(meta.read_text(encoding="utf-8"))
+    return all((download_data.OUTPUT_DIR / f"Sample_{r['sample_id']}.tar.gz").exists() for r in rows)
+
+
 def _download():
     _src("00_download")
     import download_data
+    # The archives are large and never change, so without credentials we reuse what is on disk
+    if not download_data.CREDENTIALS_PATH.exists() and _data_present():
+        print("[download] skipped: no credentials, but metadata.json and every sample archive are already in data/broad.")
+        return True
     download_data.main()
     # Every later stage needs the donor table, so its absence means the download did not work
     return (download_data.OUTPUT_DIR / "metadata.json").exists()
@@ -103,7 +118,7 @@ SCRIPT_STAGES = {"download": _download, "preprocess": _preprocess, "report": _re
 def _credentials_ready():
     _src("00_download")
     import download_data
-    if download_data.CREDENTIALS_PATH.exists():
+    if download_data.CREDENTIALS_PATH.exists() or _data_present():
         return True
     print(f"\n[download] {download_data.CREDENTIALS_PATH.relative_to(PROJECT_ROOT).as_posix()} not found. "
           "See README.md -> Setup: Google Drive credentials.")
