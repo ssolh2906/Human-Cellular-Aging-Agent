@@ -95,5 +95,11 @@ analysis_results/*/de_*.csv
 analysis_results/*/grn_adjacencies_*.csv
 analysis_results/*/scenic_input/
 analysis_results/*/aucell_*.parquet
+# Per-cell and per-gene tables (MBs per run, rebuilt by re-running the stage)
+analysis_results/*/pseudotime_cells_*.csv
+analysis_results/*/perturbation_gene_effects_*.csv
+# Status files the agent leaves behind (exit codes, done markers)
+analysis_results/*/rc_*.txt
+analysis_results/*/ALLDONE*
 
 
