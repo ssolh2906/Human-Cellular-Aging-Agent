@@ -1,0 +1,160 @@
+sample,bubble,cell_type,n_cells,markers,best,score,margin,flag,mean_counts,mean_genes
+Sample_1931,0,endocardial cells,1628,"NPR3,SMOC1,PCDH15,NRG1",endocardial cells,2.699,1.267,,1853.024,1186.618
+Sample_1931,1,endothelial cells,1282,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.994,1.893,,1282.735,901.254
+Sample_1931,2,endothelial cells,147,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.959,1.83,,2033.109,1272.463
+Sample_1931,3,fibroblasts,1784,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,2.275,1.662,,1840.624,1131.396
+Sample_1931,4,macrophages,1139,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,3.054,2.55,,1744.34,1140.579
+Sample_1931,5,t/nk cells,54,"CD3D,CD3E,IL7R,CD2,NKG7,GNLY,KLRD1,PRF1",t/nk cells,5.038,4.818,,1115.481,835.519
+Sample_1931,6,pericytes,693,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,3.277,2.999,,1224.876,797.007
+Sample_1931,7,smooth muscle cells,147,"MYH11,CNN1,TAGLN,LMOD1,MYLK",smooth muscle cells,4.062,3.256,,1739.871,999.714
+Sample_1931,8,cardiomyocytes,1765,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,2.55,0.95,,4202.117,1415.245
+Sample_1931,9,lymphatic cells,23,"PROX1,LYVE1,CCL21,MMRN1",lymphatic cells,4.023,3.362,,1742.391,1140.913
+Sample_1931,10,neurons,21,"PLP1,S100B,NRXN1,SOX10,CDH19,XKR4",neurons,3.256,2.891,,1359.143,920.429
+Sample_1932,0,endocardial cells,276,"NPR3,SMOC1,PCDH15,NRG1",endocardial cells,3.487,2.447,,1915.616,1156.946
+Sample_1932,1,endothelial cells,189,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.14,1.298,weak markers,1353.651,941.963
+Sample_1932,2,endothelial cells,430,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.436,1.446,weak markers,1335.7,904.163
+Sample_1932,3,macrophages,879,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,2.243,1.64,,1620.164,1073.273
+Sample_1932,4,unknown,186,,macrophages,0.667,0.775,no clear markers,1664.075,1085.409
+Sample_1932,5,t/nk cells,59,"CD3D,CD3E,IL7R,CD2,NKG7,GNLY,KLRD1,PRF1",t/nk cells,3.656,3.691,,1073.644,789.305
+Sample_1932,6,pericytes,277,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,2.685,2.422,,1190.866,803.531
+Sample_1932,7,fibroblasts,1741,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,2.189,2.127,,1889.922,1171.796
+Sample_1932,8,fibroblasts,47,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,1.374,0.801,weak markers,1492.021,1023.404
+Sample_1932,9,smooth muscle cells,126,"MYH11,CNN1,TAGLN,LMOD1,MYLK",smooth muscle cells,2.8,1.831,,1494.905,937.762
+Sample_1932,10,cardiomyocytes,940,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,2.589,2.201,,4829.57,1810.298
+Sample_1932,11,lymphatic cells,89,"PROX1,LYVE1,CCL21,MMRN1",lymphatic cells,2.736,2.199,,1785.18,1168.685
+Sample_1932,12,macrophages,33,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,1.204,0.839,weak markers,1386.636,957.242
+Sample_1932,13,neurons,49,"PLP1,S100B,NRXN1,SOX10,CDH19,XKR4",neurons,2.721,2.892,,1248.878,824.939
+Sample_1932,14,adipocytes,50,"ADIPOQ,PLIN1,CIDEA,LEP",adipocytes,6.436,5.276,,4138.32,1945.4
+Sample_1933,0,endocardial cells,206,"NPR3,SMOC1,PCDH15,NRG1",endocardial cells,3.616,2.769,,2222.529,1354.286
+Sample_1933,1,macrophages,330,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,2.744,2.573,,1837.518,1174.679
+Sample_1933,2,macrophages,17,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,1.709,1.748,,1716.706,1137.294
+Sample_1933,3,t/nk cells,18,"CD3D,CD3E,IL7R,CD2,NKG7,GNLY,KLRD1,PRF1",t/nk cells,3.188,2.586,,1045.167,783.056
+Sample_1933,4,pericytes,91,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,2.827,2.38,,1235.615,797.747
+Sample_1933,5,cardiomyocytes,183,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,2.404,2.255,,5126.983,1930.639
+Sample_1933,6,fibroblasts,573,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,2.862,2.562,,1780.155,1157.674
+Sample_1933,7,fibroblasts,78,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,1.479,1.238,weak markers,1890.897,1218.231
+Sample_1933,8,smooth muscle cells,17,"MYH11,CNN1,TAGLN,LMOD1,MYLK",smooth muscle cells,2.954,2.303,,1428.471,872.706
+Sample_1933,9,endothelial cells,151,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,2.171,1.903,,1313.245,903.219
+Sample_1933,10,unknown,56,,endothelial cells,0.987,0.42,no clear markers,1465.446,995.107
+Sample_1933,11,neurons,10,"PLP1,S100B,NRXN1,SOX10,CDH19,XKR4",neurons,4.102,4.094,,1571.1,1007.4
+Sample_1934,0,endocardial cells,479,"NPR3,SMOC1,PCDH15,NRG1",endocardial cells,2.535,1.426,,2559.791,1460.426
+Sample_1934,1,endothelial cells,423,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,2.101,1.603,,1697.038,1052.513
+Sample_1934,2,macrophages,409,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,2.529,2.0,,2260.738,1329.068
+Sample_1934,3,pericytes,869,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,2.56,2.328,,1573.676,916.041
+Sample_1934,4,smooth muscle cells,58,"MYH11,CNN1,TAGLN,LMOD1,MYLK",smooth muscle cells,1.923,1.606,,1953.655,1077.466
+Sample_1934,5,cardiomyocytes,668,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,2.838,2.723,,5578.325,2075.157
+Sample_1934,6,fibroblasts,539,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,2.133,1.782,,1936.373,1169.863
+Sample_1934,7,t/nk cells,111,"CD3D,CD3E,IL7R,CD2,NKG7,GNLY,KLRD1,PRF1",t/nk cells,4.392,3.102,,1241.793,891.441
+Sample_1934,8,endothelial cells,191,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.373,1.519,weak markers,1832.66,1140.099
+Sample_1934,9,neurons,28,"PLP1,S100B,NRXN1,SOX10,CDH19,XKR4",neurons,3.167,3.247,,1500.25,941.25
+Sample_1934,10,mast cells,41,"KIT,TPSAB1,CPA3,MS4A2",mast cells,5.041,5.016,,1427.976,915.293
+Sample_1935,0,endocardial cells,200,"NPR3,SMOC1,PCDH15,NRG1",endocardial cells,3.492,2.216,,1685.28,1116.965
+Sample_1935,1,macrophages,283,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,2.944,2.533,,1473.088,1002.996
+Sample_1935,2,macrophages,310,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,1.867,1.999,,1655.29,1112.958
+Sample_1935,3,macrophages,30,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,1.592,1.267,,1234.267,884.8
+Sample_1935,4,t/nk cells,75,"CD3D,CD3E,IL7R,CD2,NKG7,GNLY,KLRD1,PRF1",t/nk cells,4.82,3.886,,1232.387,865.147
+Sample_1935,5,endothelial cells,405,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.628,1.712,,1308.765,917.096
+Sample_1935,6,endothelial cells,182,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.022,1.193,weak markers,1368.764,946.764
+Sample_1935,7,fibroblasts,656,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,1.987,1.94,,1613.355,1059.561
+Sample_1935,8,pericytes,177,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,1.524,0.368,"low genes, weak markers",1222.571,823.469
+Sample_1935,9,cardiomyocytes,337,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,2.662,1.991,,4204.19,1706.312
+Sample_1935,10,unknown,56,,fibroblasts,0.897,0.631,no clear markers,1454.446,1011.071
+Sample_1935,11,lymphatic cells,54,"PROX1,LYVE1,CCL21,MMRN1",lymphatic cells,2.003,1.468,,1814.296,1179.296
+Sample_1935,12,neurons,16,"PLP1,S100B,NRXN1,SOX10,CDH19,XKR4",neurons,2.904,2.918,,1203.438,836.438
+Sample_1936,0,endocardial cells,247,"NPR3,SMOC1,PCDH15,NRG1",endocardial cells,2.939,2.223,,1920.611,1144.109
+Sample_1936,1,macrophages,603,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,2.789,2.199,,1520.974,1028.265
+Sample_1936,2,pericytes,214,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,2.853,2.089,,1200.135,777.682
+Sample_1936,3,cardiomyocytes,396,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,3.068,2.655,,4092.419,1582.894
+Sample_1936,4,cardiomyocytes,1415,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,2.917,2.876,,3735.614,1553.925
+Sample_1936,5,mast cells,30,"KIT,TPSAB1,CPA3,MS4A2",mast cells,1.431,0.766,"low genes, weak markers",1112.733,788.967
+Sample_1936,6,fibroblasts,727,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,1.598,1.569,,1304.083,878.827
+Sample_1936,7,endothelial cells,225,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.538,1.64,"low genes, weak markers",1180.804,817.462
+Sample_1936,8,adipocytes,79,"ADIPOQ,PLIN1,CIDEA,LEP",adipocytes,5.718,4.827,,2737.215,1420.278
+Sample_1939,0,endocardial cells,637,"NPR3,SMOC1,PCDH15,NRG1",endocardial cells,2.6,1.384,,3006.433,1687.163
+Sample_1939,1,macrophages,1609,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,3.391,2.775,,2349.08,1460.262
+Sample_1939,2,fibroblasts,2350,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,3.247,2.696,,2890.049,1625.0
+Sample_1939,3,lymphatic cells,109,"PROX1,LYVE1,CCL21,MMRN1",lymphatic cells,3.176,2.347,,2560.541,1538.596
+Sample_1939,4,pericytes,1031,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,2.786,1.987,,1786.301,1107.358
+Sample_1939,5,smooth muscle cells,230,"MYH11,CNN1,TAGLN,LMOD1,MYLK",smooth muscle cells,3.384,2.69,,1968.517,1112.939
+Sample_1939,6,cardiomyocytes,3448,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,2.53,2.471,,5555.023,2123.589
+Sample_1939,7,mast cells,101,"KIT,TPSAB1,CPA3,MS4A2",mast cells,3.293,2.641,,1396.554,971.287
+Sample_1939,8,endothelial cells,1954,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.752,1.308,,1821.691,1176.535
+Sample_1939,9,t/nk cells,71,"CD3D,CD3E,IL7R,CD2,NKG7,GNLY,KLRD1,PRF1",t/nk cells,3.969,2.346,,1260.197,937.352
+Sample_1939,10,neurons,101,"PLP1,S100B,NRXN1,SOX10,CDH19,XKR4",neurons,3.084,2.584,,1666.337,1067.059
+Sample_1939,11,unknown,50,,cardiomyocytes,0.158,0.082,no clear markers,4680.2,1877.32
+Sample_1940,0,endocardial cells,56,"NPR3,SMOC1,PCDH15,NRG1",endocardial cells,2.014,0.86,,2408.161,1392.321
+Sample_1940,1,macrophages,506,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,3.872,3.143,,2192.356,1342.848
+Sample_1940,2,adipocytes,18,"ADIPOQ,PLIN1,CIDEA,LEP",adipocytes,7.474,6.821,,4995.056,2335.111
+Sample_1940,3,pericytes,733,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,2.745,2.563,,1261.594,801.132
+Sample_1940,4,pericytes,125,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,4.069,2.981,,1794.296,1131.856
+Sample_1940,5,smooth muscle cells,87,"MYH11,CNN1,TAGLN,LMOD1,MYLK",smooth muscle cells,2.887,2.211,,1633.839,930.862
+Sample_1940,6,cardiomyocytes,840,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,2.497,2.487,,5556.01,1982.756
+Sample_1940,7,fibroblasts,765,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,2.387,2.146,,2160.771,1278.982
+Sample_1940,8,t/nk cells,28,"CD3D,CD3E,IL7R,CD2,NKG7,GNLY,KLRD1,PRF1",t/nk cells,4.576,4.649,,1192.393,858.929
+Sample_1940,9,endothelial cells,588,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.551,1.406,,1437.741,961.153
+Sample_1940,10,lymphatic cells,12,"PROX1,LYVE1,CCL21,MMRN1",lymphatic cells,3.21,1.826,,1641.167,1052.167
+Sample_1940,11,neurons,18,"PLP1,S100B,NRXN1,SOX10,CDH19,XKR4",neurons,4.299,3.938,,1284.722,870.556
+Sample_1940,12,mast cells,28,"KIT,TPSAB1,CPA3,MS4A2",mast cells,4.891,4.668,,1579.964,1007.571
+Sample_1940,13,b cells,124,"MS4A1,CD79A,CD79B,BANK1,CD19",b cells,1.642,1.791,,3813.758,1671.548
+Sample_1941,0,endothelial cells,254,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.871,0.863,,2588.217,1479.465
+Sample_1941,1,endocardial cells,1407,"NPR3,SMOC1,PCDH15,NRG1",endocardial cells,3.937,2.709,,2624.729,1450.071
+Sample_1941,2,fibroblasts,439,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,2.85,2.457,,1950.49,1197.813
+Sample_1941,3,fibroblasts,729,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,3.411,3.312,,1982.42,1206.288
+Sample_1941,4,endothelial cells,838,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,2.56,2.63,,1556.702,996.594
+Sample_1941,5,macrophages,407,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,2.647,2.384,,1535.671,1005.504
+Sample_1941,6,t/nk cells,251,"CD3D,CD3E,IL7R,CD2,NKG7,GNLY,KLRD1,PRF1",t/nk cells,3.144,2.64,,1168.43,824.271
+Sample_1941,7,pericytes,329,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,1.391,0.487,weak markers,1334.429,858.997
+Sample_1941,8,cardiomyocytes,569,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,2.551,2.54,,4578.51,1703.548
+Sample_1941,9,lymphatic cells,36,"PROX1,LYVE1,CCL21,MMRN1",lymphatic cells,3.375,1.415,,2209.194,1335.639
+Sample_1941,10,neurons,31,"PLP1,S100B,NRXN1,SOX10,CDH19,XKR4",neurons,2.383,2.2,,1241.968,818.323
+Sample_1943,0,endocardial cells,188,"NPR3,SMOC1,PCDH15,NRG1",endocardial cells,3.119,2.053,,3569.963,1839.527
+Sample_1943,1,mast cells,12,"KIT,TPSAB1,CPA3,MS4A2",mast cells,3.738,3.1,,1830.833,1104.083
+Sample_1943,2,macrophages,841,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,2.623,1.991,,2715.371,1515.925
+Sample_1943,3,smooth muscle cells,127,"MYH11,CNN1,TAGLN,LMOD1,MYLK",smooth muscle cells,3.808,3.242,,3034.764,1489.614
+Sample_1943,4,pericytes,603,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,2.74,2.194,,2349.093,1306.206
+Sample_1943,5,cardiomyocytes,527,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,2.405,2.381,,4756.372,1784.509
+Sample_1943,6,fibroblasts,775,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,2.07,1.871,,3060.777,1618.572
+Sample_1943,7,fibroblasts,371,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,2.322,1.983,,3366.186,1817.102
+Sample_1943,8,fibroblasts,161,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,1.275,0.952,weak markers,3909.155,1822.453
+Sample_1943,9,lymphatic cells,195,"PROX1,LYVE1,CCL21,MMRN1",lymphatic cells,3.354,2.178,,3203.349,1716.477
+Sample_1943,10,t/nk cells,185,"CD3D,CD3E,IL7R,CD2,NKG7,GNLY,KLRD1,PRF1",t/nk cells,3.788,2.633,,1693.297,1136.022
+Sample_1943,11,endothelial cells,314,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.346,1.102,weak markers,2657.838,1514.873
+Sample_1943,12,endothelial cells,913,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.731,1.412,,2427.641,1372.057
+Sample_1943,13,endothelial cells,80,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.643,1.511,,3455.962,1771.3
+Sample_1943,14,neurons,58,"PLP1,S100B,NRXN1,SOX10,CDH19,XKR4",neurons,3.098,2.875,,2081.552,1195.948
+Sample_1943,15,adipocytes,46,"ADIPOQ,PLIN1,CIDEA,LEP",adipocytes,4.43,3.377,,4918.13,2254.13
+Sample_1943,16,unknown,91,,t/nk cells,0.03,0.031,no clear markers,3803.539,1808.121
+Sample_1945,0,endocardial cells,800,"NPR3,SMOC1,PCDH15,NRG1",endocardial cells,2.187,0.938,,2630.894,1570.552
+Sample_1945,1,macrophages,482,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,3.11,1.515,,2366.384,1449.633
+Sample_1945,2,pericytes,745,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,3.047,2.632,,1591.659,966.052
+Sample_1945,3,smooth muscle cells,120,"MYH11,CNN1,TAGLN,LMOD1,MYLK",smooth muscle cells,3.51,2.956,,1787.567,1011.142
+Sample_1945,4,fibroblasts,520,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,2.535,2.339,,2309.802,1388.046
+Sample_1945,5,cardiomyocytes,1691,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,2.752,2.658,,5795.439,2218.602
+Sample_1945,6,t/nk cells,97,"CD3D,CD3E,IL7R,CD2,NKG7,GNLY,KLRD1,PRF1",t/nk cells,3.891,4.002,,1348.35,977.505
+Sample_1945,7,endothelial cells,905,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.689,1.605,,1558.231,1035.188
+Sample_1945,8,endothelial cells,423,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.238,1.307,weak markers,1756.423,1172.875
+Sample_1945,9,neurons,29,"PLP1,S100B,NRXN1,SOX10,CDH19,XKR4",neurons,3.209,3.197,,1602.448,1043.276
+Sample_1945,10,mast cells,30,"KIT,TPSAB1,CPA3,MS4A2",mast cells,6.188,6.359,,1568.1,1040.133
+Sample_1946,0,endocardial cells,1287,"NPR3,SMOC1,PCDH15,NRG1",endocardial cells,2.494,1.253,,3064.02,1712.644
+Sample_1946,1,endothelial cells,911,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.696,0.922,,1998.044,1243.248
+Sample_1946,2,macrophages,954,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,3.568,2.966,,2808.992,1624.3
+Sample_1946,3,t/nk cells,254,"CD3D,CD3E,IL7R,CD2,NKG7,GNLY,KLRD1,PRF1",t/nk cells,4.059,2.483,,1601.535,1116.311
+Sample_1946,4,pericytes,926,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,2.505,1.25,,2005.506,1204.558
+Sample_1946,5,cardiomyocytes,3095,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,2.632,2.378,,5291.889,2043.139
+Sample_1946,6,fibroblasts,1156,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,2.449,1.319,,2727.471,1522.902
+Sample_1946,7,lymphatic cells,61,"PROX1,LYVE1,CCL21,MMRN1",lymphatic cells,4.001,2.508,,2941.459,1688.328
+Sample_1946,8,neurons,79,"PLP1,S100B,NRXN1,SOX10,CDH19,XKR4",neurons,2.513,1.787,,2011.481,1169.367
+Sample_1946,9,mast cells,55,"KIT,TPSAB1,CPA3,MS4A2",mast cells,5.532,4.804,,2346.545,1401.545
+Sample_1950,0,endocardial cells,138,"NPR3,SMOC1,PCDH15,NRG1",endocardial cells,4.08,3.062,,2747.558,1516.5
+Sample_1950,1,macrophages,543,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,3.222,2.872,,2167.131,1302.82
+Sample_1950,2,macrophages,144,"CD68,CD163,C1QA,C1QB,MRC1,F13A1,S100A8,S100A9,FCN1,VCAN",macrophages,2.34,2.415,,1544.91,1019.403
+Sample_1950,3,t/nk cells,147,"CD3D,CD3E,IL7R,CD2,NKG7,GNLY,KLRD1,PRF1",t/nk cells,3.759,3.069,,1274.653,896.762
+Sample_1950,4,pericytes,139,"PDGFRB,KCNJ8,ABCC9,NOTCH3,STEAP4",pericytes,2.451,1.912,,1438.511,926.18
+Sample_1950,5,cardiomyocytes,325,"TNNT2,MYH7,ACTC1,MYBPC3,TTN,RYR2",cardiomyocytes,2.672,2.503,,5761.268,2092.892
+Sample_1950,6,fibroblasts,753,"DCN,LUM,COL1A1,COL1A2,PDGFRA",fibroblasts,2.101,1.86,,2409.222,1425.311
+Sample_1950,7,unknown,80,,fibroblasts,0.84,0.232,no clear markers,2167.938,1341.162
+Sample_1950,8,smooth muscle cells,67,"MYH11,CNN1,TAGLN,LMOD1,MYLK",smooth muscle cells,2.78,2.37,,1769.015,1076.269
+Sample_1950,9,endothelial cells,394,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.437,1.588,weak markers,1535.327,1008.338
+Sample_1950,10,endothelial cells,32,"VWF,PECAM1,CDH5,EGFL7,CLDN5",endothelial cells,1.706,1.526,,2391.125,1378.812
+Sample_1950,11,lymphatic cells,78,"PROX1,LYVE1,CCL21,MMRN1",lymphatic cells,2.965,2.169,,2119.231,1305.808
+Sample_1950,12,neurons,30,"PLP1,S100B,NRXN1,SOX10,CDH19,XKR4",neurons,2.996,3.111,,1511.267,951.4

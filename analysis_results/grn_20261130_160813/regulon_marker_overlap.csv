@@ -1,0 +1,1208 @@
+cell_type,regulon,tf,n_targets,n_up_markers,n_down_markers,up_markers,down_markers,fisher_p,n_markers_in_matrix,n_genes_matrix,fisher_fdr
+cardiomyocytes,FOXO3(+),FOXO3,539,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,FOXP1(+),FOXP1,437,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZBTB20(+),ZBTB20,348,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NFIA(+),NFIA,343,0,1,,PER3,0.5341513742758857,12,5567,1.0
+cardiomyocytes,BACH2(+),BACH2,229,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,TFDP2(+),TFDP2,217,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,SOX6(+),SOX6,208,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF704(+),ZNF704,205,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF407(+),ZNF407,178,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ELF1(+),ELF1,173,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,FOXO1(+),FOXO1,148,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,RARB(+),RARB,138,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NR3C1(+),NR3C1,131,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,IKZF2(+),IKZF2,114,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,RORA(+),RORA,110,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,BACH1(+),BACH1,110,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,GATA6(+),GATA6,102,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,PRDM5(+),PRDM5,99,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZBTB16(+),ZBTB16,97,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,JUN(+),JUN,96,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NFIB(+),NFIB,90,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NFE2L1(+),NFE2L1,86,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,GABPB1(+),GABPB1,82,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,MEIS1(+),MEIS1,82,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NFE2L2(+),NFE2L2,80,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ATF3(+),ATF3,80,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,SMAD2(+),SMAD2,79,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,HMBOX1(+),HMBOX1,79,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZXDC(+),ZXDC,73,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,KLF9(+),KLF9,71,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,TCF12(+),TCF12,71,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,UBE2K(+),UBE2K,70,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,BPTF(+),BPTF,70,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,MLX(+),MLX,69,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,SP4(+),SP4,67,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,TEAD1(+),TEAD1,65,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ETV1(+),ETV1,64,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NRF1(+),NRF1,64,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,BHLHE40(+),BHLHE40,63,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,POU2F1(+),POU2F1,63,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ELF2(+),ELF2,59,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,KLF7(+),KLF7,56,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,MXI1(+),MXI1,54,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ETV6(+),ETV6,48,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,TAF1(+),TAF1,46,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,HAND2(+),HAND2,45,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,OTUD4(+),OTUD4,44,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,THRB(+),THRB,44,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,PPARG(+),PPARG,43,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,MAX(+),MAX,42,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,JUNB(+),JUNB,40,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,EP300(+),EP300,39,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,SMAD1(+),SMAD1,38,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,SMARCC2(+),SMARCC2,38,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF76(+),ZNF76,37,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,BCLAF1(+),BCLAF1,37,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,IRF3(+),IRF3,36,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,RFX2(+),RFX2,36,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,TBP(+),TBP,36,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NR1D2(+),NR1D2,34,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,SKI(+),SKI,34,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ETS2(+),ETS2,34,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,MAFK(+),MAFK,33,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,SP3(+),SP3,32,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NFYA(+),NFYA,32,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ATF2(+),ATF2,31,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF429(+),ZNF429,31,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF148(+),ZNF148,29,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NR4A3(+),NR4A3,29,1,0,MXRA7,,0.06080934656381654,12,5567,1.0
+cardiomyocytes,YY1(+),YY1,29,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,CLOCK(+),CLOCK,28,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,TCF4(+),TCF4,28,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,RXRA(+),RXRA,28,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NFIC(+),NFIC,26,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,USF2(+),USF2,26,1,0,MXRA7,,0.05467976753363797,12,5567,1.0
+cardiomyocytes,YBX1(+),YBX1,25,1,0,GPX3,,0.05262843972358439,12,5567,1.0
+cardiomyocytes,ZNF778(+),ZNF778,24,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF41(+),ZNF41,24,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZBTB7A(+),ZBTB7A,24,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,STAT2(+),STAT2,23,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,STAT1(+),STAT1,23,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,XBP1(+),XBP1,23,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,TBX5(+),TBX5,22,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,KLF15(+),KLF15,22,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF235(+),ZNF235,22,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,MZF1(+),MZF1,21,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NKX2-5(+),NKX2-5,21,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF692(+),ZNF692,21,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,E2F3(+),E2F3,20,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ATF7(+),ATF7,20,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ETS1(+),ETS1,20,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF639(+),ZNF639,20,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF655(+),ZNF655,19,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,FOXK2(+),FOXK2,19,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,THRA(+),THRA,19,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,TCF7L2(+),TCF7L2,19,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZBTB5(+),ZBTB5,18,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF329(+),ZNF329,18,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NFATC3(+),NFATC3,18,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF143(+),ZNF143,18,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,HMG20B(+),HMG20B,18,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,STAT5B(+),STAT5B,17,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,MBNL2(+),MBNL2,17,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF783(+),ZNF783,17,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,HLTF(+),HLTF,16,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,SP1(+),SP1,16,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF208(+),ZNF208,16,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ESRRA(+),ESRRA,15,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,HEY2(+),HEY2,15,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NFATC1(+),NFATC1,15,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,CREB1(+),CREB1,15,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,MBD2(+),MBD2,15,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,RFX3(+),RFX3,14,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,BCL11A(+),BCL11A,14,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,MEF2A(+),MEF2A,14,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,CERS4(+),CERS4,14,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,KLF6(+),KLF6,14,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,GBX1(+),GBX1,14,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,HCFC1(+),HCFC1,14,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,GABPA(+),GABPA,14,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,FOXN2(+),FOXN2,13,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,TEAD3(+),TEAD3,13,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,SMAD3(+),SMAD3,13,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ING4(+),ING4,13,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,MECP2(+),MECP2,13,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,FOXK1(+),FOXK1,13,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ESRRG(+),ESRRG,13,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,MITF(+),MITF,12,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZBTB41(+),ZBTB41,12,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,CEBPD(+),CEBPD,12,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,PURA(+),PURA,11,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,NFIX(+),NFIX,11,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ELK4(+),ELK4,11,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,SOX9(+),SOX9,11,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,PBX1(+),PBX1,11,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,PBX3(+),PBX3,11,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,TCF7L1(+),TCF7L1,11,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZBTB49(+),ZBTB49,10,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZEB1(+),ZEB1,10,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF354A(+),ZNF354A,10,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZNF69(+),ZNF69,10,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZKSCAN1(+),ZKSCAN1,10,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ZBTB43(+),ZBTB43,10,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ATF1(+),ATF1,10,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,SP2(+),SP2,10,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,ATF4(+),ATF4,10,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,BANP(+),BANP,10,0,0,,,1.0,12,5567,1.0
+cardiomyocytes,IRX4(+),IRX4,10,0,0,,,1.0,12,5567,1.0
+endocardial cells,KLF12(+),KLF12,237,0,0,,,1.0,12,4544,1.0
+endocardial cells,FOXO3(+),FOXO3,226,0,0,,,1.0,12,4544,1.0
+endocardial cells,ELK3(+),ELK3,177,0,0,,,1.0,12,4544,1.0
+endocardial cells,KLF2(+),KLF2,161,0,0,,,1.0,12,4544,1.0
+endocardial cells,ETS1(+),ETS1,161,0,0,,,1.0,12,4544,1.0
+endocardial cells,EBF1(+),EBF1,160,0,0,,,1.0,12,4544,1.0
+endocardial cells,NR3C1(+),NR3C1,150,0,0,,,1.0,12,4544,1.0
+endocardial cells,NFIB(+),NFIB,145,0,0,,,1.0,12,4544,1.0
+endocardial cells,NFIA(+),NFIA,138,0,0,,,1.0,12,4544,1.0
+endocardial cells,ERG(+),ERG,131,0,0,,,1.0,12,4544,1.0
+endocardial cells,PBX1(+),PBX1,130,0,0,,,1.0,12,4544,1.0
+endocardial cells,KLF6(+),KLF6,116,0,0,,,1.0,12,4544,1.0
+endocardial cells,STAT1(+),STAT1,116,0,0,,,1.0,12,4544,1.0
+endocardial cells,KLF7(+),KLF7,114,0,0,,,1.0,12,4544,1.0
+endocardial cells,FOSB(+),FOSB,114,0,0,,,1.0,12,4544,1.0
+endocardial cells,NFKB1(+),NFKB1,113,0,0,,,1.0,12,4544,1.0
+endocardial cells,ELF1(+),ELF1,112,0,0,,,1.0,12,4544,1.0
+endocardial cells,BPTF(+),BPTF,111,0,0,,,1.0,12,4544,1.0
+endocardial cells,ELF2(+),ELF2,106,0,0,,,1.0,12,4544,1.0
+endocardial cells,THRB(+),THRB,105,0,0,,,1.0,12,4544,1.0
+endocardial cells,NFE2L2(+),NFE2L2,105,0,0,,,1.0,12,4544,1.0
+endocardial cells,FLI1(+),FLI1,102,0,0,,,1.0,12,4544,1.0
+endocardial cells,KLF4(+),KLF4,94,0,0,,,1.0,12,4544,1.0
+endocardial cells,SREBF2(+),SREBF2,82,0,0,,,1.0,12,4544,1.0
+endocardial cells,ETS2(+),ETS2,81,0,0,,,1.0,12,4544,1.0
+endocardial cells,STAT2(+),STAT2,81,0,0,,,1.0,12,4544,1.0
+endocardial cells,MEF2C(+),MEF2C,81,0,0,,,1.0,12,4544,1.0
+endocardial cells,RELB(+),RELB,80,0,0,,,1.0,12,4544,1.0
+endocardial cells,SMAD3(+),SMAD3,79,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZEB1(+),ZEB1,79,0,0,,,1.0,12,4544,1.0
+endocardial cells,IRF1(+),IRF1,73,0,0,,,1.0,12,4544,1.0
+endocardial cells,MZF1(+),MZF1,72,0,0,,,1.0,12,4544,1.0
+endocardial cells,MAX(+),MAX,69,0,0,,,1.0,12,4544,1.0
+endocardial cells,TAF1(+),TAF1,68,0,0,,,1.0,12,4544,1.0
+endocardial cells,E2F3(+),E2F3,65,0,0,,,1.0,12,4544,1.0
+endocardial cells,ELK4(+),ELK4,64,0,0,,,1.0,12,4544,1.0
+endocardial cells,ATF4(+),ATF4,64,0,1,,ZFC3H1,0.15669237293547733,12,4544,1.0
+endocardial cells,TCF7L1(+),TCF7L1,64,0,0,,,1.0,12,4544,1.0
+endocardial cells,RREB1(+),RREB1,63,0,0,,,1.0,12,4544,1.0
+endocardial cells,ETV3(+),ETV3,62,0,0,,,1.0,12,4544,1.0
+endocardial cells,SETDB1(+),SETDB1,61,0,0,,,1.0,12,4544,1.0
+endocardial cells,EGR1(+),EGR1,60,0,0,,,1.0,12,4544,1.0
+endocardial cells,TFDP2(+),TFDP2,59,0,0,,,1.0,12,4544,1.0
+endocardial cells,HAND2(+),HAND2,58,0,0,,,1.0,12,4544,1.0
+endocardial cells,TBP(+),TBP,58,0,0,,,1.0,12,4544,1.0
+endocardial cells,FOS(+),FOS,57,0,0,,,1.0,12,4544,1.0
+endocardial cells,IRF2(+),IRF2,57,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF407(+),ZNF407,54,0,0,,,1.0,12,4544,1.0
+endocardial cells,JUN(+),JUN,53,0,0,,,1.0,12,4544,1.0
+endocardial cells,TEAD1(+),TEAD1,52,0,0,,,1.0,12,4544,1.0
+endocardial cells,NFATC3(+),NFATC3,51,0,0,,,1.0,12,4544,1.0
+endocardial cells,FOXP2(+),FOXP2,51,0,0,,,1.0,12,4544,1.0
+endocardial cells,POU2F1(+),POU2F1,51,0,0,,,1.0,12,4544,1.0
+endocardial cells,GABPB1(+),GABPB1,49,0,0,,,1.0,12,4544,1.0
+endocardial cells,SP1(+),SP1,49,0,0,,,1.0,12,4544,1.0
+endocardial cells,CEBPG(+),CEBPG,49,0,0,,,1.0,12,4544,1.0
+endocardial cells,JUNB(+),JUNB,49,0,0,,,1.0,12,4544,1.0
+endocardial cells,PURA(+),PURA,48,0,0,,,1.0,12,4544,1.0
+endocardial cells,EGR3(+),EGR3,47,0,0,,,1.0,12,4544,1.0
+endocardial cells,TFE3(+),TFE3,46,0,0,,,1.0,12,4544,1.0
+endocardial cells,AHDC1(+),AHDC1,46,0,0,,,1.0,12,4544,1.0
+endocardial cells,CLOCK(+),CLOCK,46,0,0,,,1.0,12,4544,1.0
+endocardial cells,CEBPD(+),CEBPD,46,0,0,,,1.0,12,4544,1.0
+endocardial cells,RXRA(+),RXRA,45,0,0,,,1.0,12,4544,1.0
+endocardial cells,NR2C2(+),NR2C2,44,0,0,,,1.0,12,4544,1.0
+endocardial cells,KLF8(+),KLF8,43,0,0,,,1.0,12,4544,1.0
+endocardial cells,REL(+),REL,42,0,0,,,1.0,12,4544,1.0
+endocardial cells,ETV6(+),ETV6,42,0,0,,,1.0,12,4544,1.0
+endocardial cells,FOXO1(+),FOXO1,42,0,0,,,1.0,12,4544,1.0
+endocardial cells,E2F6(+),E2F6,41,0,0,,,1.0,12,4544,1.0
+endocardial cells,EP300(+),EP300,40,0,0,,,1.0,12,4544,1.0
+endocardial cells,GABPA(+),GABPA,40,0,0,,,1.0,12,4544,1.0
+endocardial cells,IKZF2(+),IKZF2,39,0,0,,,1.0,12,4544,1.0
+endocardial cells,CHD1(+),CHD1,39,0,0,,,1.0,12,4544,1.0
+endocardial cells,SP2(+),SP2,39,0,0,,,1.0,12,4544,1.0
+endocardial cells,STAT6(+),STAT6,39,0,0,,,1.0,12,4544,1.0
+endocardial cells,CUX1(+),CUX1,37,0,0,,,1.0,12,4544,1.0
+endocardial cells,NFE2L1(+),NFE2L1,37,0,0,,,1.0,12,4544,1.0
+endocardial cells,BCLAF1(+),BCLAF1,37,0,0,,,1.0,12,4544,1.0
+endocardial cells,BCL6B(+),BCL6B,37,0,0,,,1.0,12,4544,1.0
+endocardial cells,E2F4(+),E2F4,37,0,0,,,1.0,12,4544,1.0
+endocardial cells,MTF1(+),MTF1,37,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF431(+),ZNF431,36,0,0,,,1.0,12,4544,1.0
+endocardial cells,NFIC(+),NFIC,36,1,0,MTA1,,0.09114090764314017,12,4544,1.0
+endocardial cells,PROX1(+),PROX1,36,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF25(+),ZNF25,36,0,0,,,1.0,12,4544,1.0
+endocardial cells,YY1(+),YY1,34,0,0,,,1.0,12,4544,1.0
+endocardial cells,JUND(+),JUND,33,0,0,,,1.0,12,4544,1.0
+endocardial cells,GATAD1(+),GATAD1,32,0,0,,,1.0,12,4544,1.0
+endocardial cells,NFKB2(+),NFKB2,31,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF264(+),ZNF264,31,0,0,,,1.0,12,4544,1.0
+endocardial cells,GATA5(+),GATA5,30,0,0,,,1.0,12,4544,1.0
+endocardial cells,SREBF1(+),SREBF1,30,0,0,,,1.0,12,4544,1.0
+endocardial cells,STAT5A(+),STAT5A,28,0,0,,,1.0,12,4544,1.0
+endocardial cells,KLF3(+),KLF3,27,0,0,,,1.0,12,4544,1.0
+endocardial cells,TCF7L2(+),TCF7L2,27,0,0,,,1.0,12,4544,1.0
+endocardial cells,PGR(+),PGR,27,0,0,,,1.0,12,4544,1.0
+endocardial cells,WT1(+),WT1,26,0,0,,,1.0,12,4544,1.0
+endocardial cells,BACH2(+),BACH2,26,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF143(+),ZNF143,26,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF69(+),ZNF69,25,0,0,,,1.0,12,4544,1.0
+endocardial cells,TCF3(+),TCF3,25,0,0,,,1.0,12,4544,1.0
+endocardial cells,NR1H3(+),NR1H3,25,0,0,,,1.0,12,4544,1.0
+endocardial cells,GATA2(+),GATA2,25,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZFY(+),ZFY,25,0,0,,,1.0,12,4544,1.0
+endocardial cells,TBX20(+),TBX20,24,0,0,,,1.0,12,4544,1.0
+endocardial cells,BACH1(+),BACH1,24,0,0,,,1.0,12,4544,1.0
+endocardial cells,CERS5(+),CERS5,24,0,0,,,1.0,12,4544,1.0
+endocardial cells,MTF2(+),MTF2,23,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF518A(+),ZNF518A,23,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF467(+),ZNF467,23,0,0,,,1.0,12,4544,1.0
+endocardial cells,ATF1(+),ATF1,23,0,0,,,1.0,12,4544,1.0
+endocardial cells,RARB(+),RARB,23,0,0,,,1.0,12,4544,1.0
+endocardial cells,MITF(+),MITF,22,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZBTB11(+),ZBTB11,22,0,0,,,1.0,12,4544,1.0
+endocardial cells,VEZF1(+),VEZF1,22,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZBTB40(+),ZBTB40,22,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZSCAN31(+),ZSCAN31,21,0,0,,,1.0,12,4544,1.0
+endocardial cells,GATA6(+),GATA6,21,0,0,,,1.0,12,4544,1.0
+endocardial cells,ING4(+),ING4,20,0,0,,,1.0,12,4544,1.0
+endocardial cells,PPARG(+),PPARG,20,0,0,,,1.0,12,4544,1.0
+endocardial cells,TEAD4(+),TEAD4,20,0,0,,,1.0,12,4544,1.0
+endocardial cells,SMAD4(+),SMAD4,20,0,0,,,1.0,12,4544,1.0
+endocardial cells,AR(+),AR,20,1,0,THSD4-AS1,,0.05161789946049082,12,4544,1.0
+endocardial cells,ZNF611(+),ZNF611,19,0,0,,,1.0,12,4544,1.0
+endocardial cells,KMT2B(+),KMT2B,19,0,0,,,1.0,12,4544,1.0
+endocardial cells,CREM(+),CREM,19,0,0,,,1.0,12,4544,1.0
+endocardial cells,FOSL2(+),FOSL2,19,0,0,,,1.0,12,4544,1.0
+endocardial cells,NR2F1(+),NR2F1,18,0,0,,,1.0,12,4544,1.0
+endocardial cells,SMAD1(+),SMAD1,18,0,0,,,1.0,12,4544,1.0
+endocardial cells,MEIS1(+),MEIS1,18,0,0,,,1.0,12,4544,1.0
+endocardial cells,GTF2IRD1(+),GTF2IRD1,18,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF398(+),ZNF398,18,0,0,,,1.0,12,4544,1.0
+endocardial cells,MAZ(+),MAZ,17,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZBTB37(+),ZBTB37,17,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZFHX3(+),ZFHX3,16,0,0,,,1.0,12,4544,1.0
+endocardial cells,NR2F2(+),NR2F2,16,0,0,,,1.0,12,4544,1.0
+endocardial cells,CERS6(+),CERS6,16,0,0,,,1.0,12,4544,1.0
+endocardial cells,MBD2(+),MBD2,16,0,0,,,1.0,12,4544,1.0
+endocardial cells,THRA(+),THRA,16,0,0,,,1.0,12,4544,1.0
+endocardial cells,XBP1(+),XBP1,15,0,0,,,1.0,12,4544,1.0
+endocardial cells,FOXJ2(+),FOXJ2,15,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF333(+),ZNF333,15,0,0,,,1.0,12,4544,1.0
+endocardial cells,MXI1(+),MXI1,15,0,0,,,1.0,12,4544,1.0
+endocardial cells,NFYB(+),NFYB,15,0,0,,,1.0,12,4544,1.0
+endocardial cells,HINFP(+),HINFP,14,0,0,,,1.0,12,4544,1.0
+endocardial cells,SOX13(+),SOX13,14,0,0,,,1.0,12,4544,1.0
+endocardial cells,FOXK1(+),FOXK1,14,0,0,,,1.0,12,4544,1.0
+endocardial cells,RARG(+),RARG,14,0,0,,,1.0,12,4544,1.0
+endocardial cells,USF2(+),USF2,14,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF471(+),ZNF471,13,0,0,,,1.0,12,4544,1.0
+endocardial cells,SP3(+),SP3,13,0,0,,,1.0,12,4544,1.0
+endocardial cells,RFX3(+),RFX3,13,0,0,,,1.0,12,4544,1.0
+endocardial cells,NFATC1(+),NFATC1,13,0,0,,,1.0,12,4544,1.0
+endocardial cells,TP53(+),TP53,12,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF790(+),ZNF790,12,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF133(+),ZNF133,12,1,0,LARP4B,,0.03127120059907248,12,4544,1.0
+endocardial cells,HDAC2(+),HDAC2,12,0,0,,,1.0,12,4544,1.0
+endocardial cells,CREBZF(+),CREBZF,11,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZBED5(+),ZBED5,11,0,0,,,1.0,12,4544,1.0
+endocardial cells,SKI(+),SKI,11,0,0,,,1.0,12,4544,1.0
+endocardial cells,SMAD5(+),SMAD5,11,0,0,,,1.0,12,4544,1.0
+endocardial cells,BHLHE40(+),BHLHE40,11,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF808(+),ZNF808,11,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF350(+),ZNF350,11,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF154(+),ZNF154,10,0,0,,,1.0,12,4544,1.0
+endocardial cells,HLTF(+),HLTF,10,0,0,,,1.0,12,4544,1.0
+endocardial cells,POU6F1(+),POU6F1,10,0,0,,,1.0,12,4544,1.0
+endocardial cells,ZNF282(+),ZNF282,10,0,0,,,1.0,12,4544,1.0
+endothelial cells,KLF12(+),KLF12,185,0,0,,,1.0,22,3380,1.0
+endothelial cells,ERG(+),ERG,161,1,0,NEK7,,0.6594325936614607,22,3380,1.0
+endothelial cells,FOXP1(+),FOXP1,161,0,0,,,1.0,22,3380,1.0
+endothelial cells,THRB(+),THRB,160,1,0,LARP4B,,0.6570897284521275,22,3380,1.0
+endothelial cells,FLI1(+),FLI1,114,0,0,,,1.0,22,3380,1.0
+endothelial cells,ELK3(+),ELK3,109,0,0,,,1.0,22,3380,1.0
+endothelial cells,ZBTB7C(+),ZBTB7C,107,0,0,,,1.0,22,3380,1.0
+endothelial cells,NFIB(+),NFIB,106,0,0,,,1.0,22,3380,1.0
+endothelial cells,NFIA(+),NFIA,103,0,0,,,1.0,22,3380,1.0
+endothelial cells,EBF1(+),EBF1,103,0,0,,,1.0,22,3380,1.0
+endothelial cells,ELF2(+),ELF2,101,0,0,,,1.0,22,3380,1.0
+endothelial cells,ZNF423(+),ZNF423,89,0,0,,,1.0,22,3380,1.0
+endothelial cells,STAT1(+),STAT1,87,0,1,,PER3,0.43757693925889457,22,3380,1.0
+endothelial cells,FOXO1(+),FOXO1,81,0,0,,,1.0,22,3380,1.0
+endothelial cells,NFATC2(+),NFATC2,80,0,0,,,1.0,22,3380,1.0
+endothelial cells,PPARG(+),PPARG,79,0,0,,,1.0,22,3380,1.0
+endothelial cells,KLF4(+),KLF4,78,0,0,,,1.0,22,3380,1.0
+endothelial cells,KLF3(+),KLF3,78,0,0,,,1.0,22,3380,1.0
+endothelial cells,JUNB(+),JUNB,74,0,0,,,1.0,22,3380,1.0
+endothelial cells,STAT2(+),STAT2,74,0,0,,,1.0,22,3380,1.0
+endothelial cells,RB1(+),RB1,73,0,0,,,1.0,22,3380,1.0
+endothelial cells,TCF7L1(+),TCF7L1,73,1,0,NEK7,,0.38237215446063916,22,3380,1.0
+endothelial cells,SOX13(+),SOX13,73,0,0,,,1.0,22,3380,1.0
+endothelial cells,ETS1(+),ETS1,71,0,0,,,1.0,22,3380,1.0
+endothelial cells,FOXO3(+),FOXO3,68,0,0,,,1.0,22,3380,1.0
+endothelial cells,SMAD1(+),SMAD1,66,0,0,,,1.0,22,3380,1.0
+endothelial cells,FOS(+),FOS,65,0,0,,,1.0,22,3380,1.0
+endothelial cells,RELB(+),RELB,63,0,0,,,1.0,22,3380,1.0
+endothelial cells,NR2F2(+),NR2F2,63,0,0,,,1.0,22,3380,1.0
+endothelial cells,ZBTB20(+),ZBTB20,61,0,0,,,1.0,22,3380,1.0
+endothelial cells,KLF8(+),KLF8,59,0,0,,,1.0,22,3380,1.0
+endothelial cells,GATA6(+),GATA6,56,1,0,NEK7,,0.30837173164258763,22,3380,1.0
+endothelial cells,SP3(+),SP3,53,0,0,,,1.0,22,3380,1.0
+endothelial cells,SOX6(+),SOX6,52,0,0,,,1.0,22,3380,1.0
+endothelial cells,NR3C1(+),NR3C1,52,1,0,NEK7,,0.2897686749277117,22,3380,1.0
+endothelial cells,GATA2(+),GATA2,50,0,0,,,1.0,22,3380,1.0
+endothelial cells,TFDP2(+),TFDP2,50,0,0,,,1.0,22,3380,1.0
+endothelial cells,MAX(+),MAX,50,0,0,,,1.0,22,3380,1.0
+endothelial cells,ELF1(+),ELF1,50,1,0,NEK7,,0.2802889742251325,22,3380,1.0
+endothelial cells,RFX3(+),RFX3,49,0,0,,,1.0,22,3380,1.0
+endothelial cells,BCLAF1(+),BCLAF1,49,0,0,,,1.0,22,3380,1.0
+endothelial cells,ZBTB16(+),ZBTB16,48,0,0,,,1.0,22,3380,1.0
+endothelial cells,SMAD9(+),SMAD9,47,1,0,NEK7,,0.2658426460595796,22,3380,1.0
+endothelial cells,UBE2K(+),UBE2K,47,0,0,,,1.0,22,3380,1.0
+endothelial cells,BACH2(+),BACH2,44,0,0,,,1.0,22,3380,1.0
+endothelial cells,RARB(+),RARB,44,0,0,,,1.0,22,3380,1.0
+endothelial cells,TCF7L2(+),TCF7L2,43,1,0,NEK7,,0.24614983373222324,22,3380,1.0
+endothelial cells,NFE2L2(+),NFE2L2,43,0,0,,,1.0,22,3380,1.0
+endothelial cells,MEOX1(+),MEOX1,42,0,0,,,1.0,22,3380,1.0
+endothelial cells,NFATC1(+),NFATC1,42,0,0,,,1.0,22,3380,1.0
+endothelial cells,ETS2(+),ETS2,41,0,0,,,1.0,22,3380,1.0
+endothelial cells,CHD2(+),CHD2,41,0,0,,,1.0,22,3380,1.0
+endothelial cells,TCF12(+),TCF12,40,0,0,,,1.0,22,3380,1.0
+endothelial cells,CHD1(+),CHD1,39,0,0,,,1.0,22,3380,1.0
+endothelial cells,PBX1(+),PBX1,39,0,0,,,1.0,22,3380,1.0
+endothelial cells,POU2F1(+),POU2F1,37,0,0,,,1.0,22,3380,1.0
+endothelial cells,ZEB1(+),ZEB1,37,0,0,,,1.0,22,3380,1.0
+endothelial cells,BPTF(+),BPTF,36,0,1,,CDK12,0.21046823996530445,22,3380,1.0
+endothelial cells,JUN(+),JUN,34,0,0,,,1.0,22,3380,1.0
+endothelial cells,FOSL2(+),FOSL2,33,0,0,,,1.0,22,3380,1.0
+endothelial cells,CEBPD(+),CEBPD,32,0,0,,,1.0,22,3380,1.0
+endothelial cells,TEAD1(+),TEAD1,31,0,0,,,1.0,22,3380,1.0
+endothelial cells,HES1(+),HES1,31,0,0,,,1.0,22,3380,1.0
+endothelial cells,STAT6(+),STAT6,29,0,0,,,1.0,22,3380,1.0
+endothelial cells,SIN3A(+),SIN3A,27,0,0,,,1.0,22,3380,1.0
+endothelial cells,CEBPG(+),CEBPG,27,1,0,NEK7,,0.16221854962240642,22,3380,1.0
+endothelial cells,STAT3(+),STAT3,26,0,1,,PER3,0.15668697942183413,22,3380,1.0
+endothelial cells,BACH1(+),BACH1,26,0,0,,,1.0,22,3380,1.0
+endothelial cells,SMAD3(+),SMAD3,25,0,0,,,1.0,22,3380,1.0
+endothelial cells,PLAGL1(+),PLAGL1,23,0,0,,,1.0,22,3380,1.0
+endothelial cells,CUX1(+),CUX1,23,0,0,,,1.0,22,3380,1.0
+endothelial cells,NFKB2(+),NFKB2,23,0,0,,,1.0,22,3380,1.0
+endothelial cells,NRF1(+),NRF1,22,0,0,,,1.0,22,3380,1.0
+endothelial cells,HEY1(+),HEY1,22,0,0,,,1.0,22,3380,1.0
+endothelial cells,PURA(+),PURA,21,0,0,,,1.0,22,3380,1.0
+endothelial cells,ATF2(+),ATF2,21,0,0,,,1.0,22,3380,1.0
+endothelial cells,YY1(+),YY1,21,0,0,,,1.0,22,3380,1.0
+endothelial cells,SP1(+),SP1,21,0,0,,,1.0,22,3380,1.0
+endothelial cells,STAT5B(+),STAT5B,21,0,0,,,1.0,22,3380,1.0
+endothelial cells,SOX17(+),SOX17,20,0,0,,,1.0,22,3380,1.0
+endothelial cells,SP4(+),SP4,20,0,0,,,1.0,22,3380,1.0
+endothelial cells,NR2C1(+),NR2C1,20,0,0,,,1.0,22,3380,1.0
+endothelial cells,HIF1A(+),HIF1A,20,0,0,,,1.0,22,3380,1.0
+endothelial cells,TBP(+),TBP,20,0,0,,,1.0,22,3380,1.0
+endothelial cells,TEAD4(+),TEAD4,20,0,0,,,1.0,22,3380,1.0
+endothelial cells,RFX2(+),RFX2,19,0,0,,,1.0,22,3380,1.0
+endothelial cells,ZNF148(+),ZNF148,19,0,0,,,1.0,22,3380,1.0
+endothelial cells,NFKB1(+),NFKB1,19,0,0,,,1.0,22,3380,1.0
+endothelial cells,NFATC3(+),NFATC3,18,0,0,,,1.0,22,3380,1.0
+endothelial cells,KLF7(+),KLF7,17,0,0,,,1.0,22,3380,1.0
+endothelial cells,WT1(+),WT1,17,0,0,,,1.0,22,3380,1.0
+endothelial cells,ZFX(+),ZFX,17,0,0,,,1.0,22,3380,1.0
+endothelial cells,RAD21(+),RAD21,16,0,0,,,1.0,22,3380,1.0
+endothelial cells,PML(+),PML,16,0,0,,,1.0,22,3380,1.0
+endothelial cells,PDLIM5(+),PDLIM5,16,0,0,,,1.0,22,3380,1.0
+endothelial cells,FOXJ3(+),FOXJ3,16,0,0,,,1.0,22,3380,1.0
+endothelial cells,ZNF91(+),ZNF91,16,0,0,,,1.0,22,3380,1.0
+endothelial cells,ELK4(+),ELK4,16,0,0,,,1.0,22,3380,1.0
+endothelial cells,ZNF518A(+),ZNF518A,15,0,0,,,1.0,22,3380,1.0
+endothelial cells,IRF1(+),IRF1,15,0,0,,,1.0,22,3380,1.0
+endothelial cells,FOXK1(+),FOXK1,15,0,0,,,1.0,22,3380,1.0
+endothelial cells,EBF3(+),EBF3,14,0,0,,,1.0,22,3380,1.0
+endothelial cells,JUND(+),JUND,14,0,0,,,1.0,22,3380,1.0
+endothelial cells,TAF1(+),TAF1,14,0,0,,,1.0,22,3380,1.0
+endothelial cells,THRA(+),THRA,13,0,0,,,1.0,22,3380,1.0
+endothelial cells,ARID5B(+),ARID5B,13,0,0,,,1.0,22,3380,1.0
+endothelial cells,GABPA(+),GABPA,13,0,0,,,1.0,22,3380,1.0
+endothelial cells,SREBF2(+),SREBF2,12,0,0,,,1.0,22,3380,1.0
+endothelial cells,REST(+),REST,12,0,0,,,1.0,22,3380,1.0
+endothelial cells,RARA(+),RARA,11,0,0,,,1.0,22,3380,1.0
+endothelial cells,FOXN2(+),FOXN2,11,0,0,,,1.0,22,3380,1.0
+endothelial cells,CTCF(+),CTCF,11,0,0,,,1.0,22,3380,1.0
+endothelial cells,ZBTB7A(+),ZBTB7A,10,0,0,,,1.0,22,3380,1.0
+fibroblasts,KLF12(+),KLF12,439,0,0,,,1.0,30,4227,1.0
+fibroblasts,FOXO3(+),FOXO3,390,0,0,,,1.0,30,4227,1.0
+fibroblasts,FOXP1(+),FOXP1,321,0,0,,,1.0,30,4227,1.0
+fibroblasts,BACH2(+),BACH2,311,1,0,MXRA7,,0.8998279961007428,30,4227,1.0
+fibroblasts,FOXP2(+),FOXP2,258,0,0,,,1.0,30,4227,1.0
+fibroblasts,ARID5B(+),ARID5B,253,0,0,,,1.0,30,4227,1.0
+fibroblasts,NFIA(+),NFIA,244,1,0,ZFAND6,,0.8330483802423125,30,4227,1.0
+fibroblasts,SOX6(+),SOX6,208,0,0,,,1.0,30,4227,1.0
+fibroblasts,ELF2(+),ELF2,180,1,0,ZFAND6,,0.730206578820543,30,4227,1.0
+fibroblasts,ELF1(+),ELF1,172,0,0,,,1.0,30,4227,1.0
+fibroblasts,XBP1(+),XBP1,172,0,0,,,1.0,30,4227,1.0
+fibroblasts,ZEB1(+),ZEB1,171,1,0,ZFAND6,,0.7115452459031577,30,4227,1.0
+fibroblasts,JUN(+),JUN,151,0,1,,HNRNPU,0.6655014591012915,30,4227,1.0
+fibroblasts,NFIB(+),NFIB,144,0,0,,,1.0,30,4227,1.0
+fibroblasts,ZNF704(+),ZNF704,144,0,0,,,1.0,30,4227,1.0
+fibroblasts,TCF7L2(+),TCF7L2,142,0,0,,,1.0,30,4227,1.0
+fibroblasts,KLF4(+),KLF4,130,0,0,,,1.0,30,4227,1.0
+fibroblasts,FOXO1(+),FOXO1,130,1,0,RAB1A,,0.6095309584346055,30,4227,1.0
+fibroblasts,BPTF(+),BPTF,129,0,0,,,1.0,30,4227,1.0
+fibroblasts,ZBTB16(+),ZBTB16,125,0,0,,,1.0,30,4227,1.0
+fibroblasts,SMAD3(+),SMAD3,117,0,0,,,1.0,30,4227,1.0
+fibroblasts,NR3C1(+),NR3C1,114,0,0,,,1.0,30,4227,1.0
+fibroblasts,FOXN3(+),FOXN3,100,0,0,,,1.0,30,4227,1.0
+fibroblasts,THRB(+),THRB,100,0,0,,,1.0,30,4227,1.0
+fibroblasts,RFX3(+),RFX3,95,0,0,,,1.0,30,4227,1.0
+fibroblasts,TCF7L1(+),TCF7L1,92,0,0,,,1.0,30,4227,1.0
+fibroblasts,GATA6(+),GATA6,89,0,0,,,1.0,30,4227,1.0
+fibroblasts,FHL2(+),FHL2,89,0,0,,,1.0,30,4227,1.0
+fibroblasts,UBE2K(+),UBE2K,85,0,0,,,1.0,30,4227,1.0
+fibroblasts,POU2F1(+),POU2F1,77,0,0,,,1.0,30,4227,1.0
+fibroblasts,FOSL2(+),FOSL2,76,0,0,,,1.0,30,4227,1.0
+fibroblasts,STAT3(+),STAT3,76,0,0,,,1.0,30,4227,1.0
+fibroblasts,FOS(+),FOS,72,0,0,,,1.0,30,4227,1.0
+fibroblasts,BCL6(+),BCL6,69,0,0,,,1.0,30,4227,1.0
+fibroblasts,CHD1(+),CHD1,69,1,0,ZFAND6,,0.39071293902875565,30,4227,1.0
+fibroblasts,STAT1(+),STAT1,68,0,0,,,1.0,30,4227,1.0
+fibroblasts,ZBTB20(+),ZBTB20,67,0,0,,,1.0,30,4227,1.0
+fibroblasts,KLF2(+),KLF2,66,0,0,,,1.0,30,4227,1.0
+fibroblasts,ZNF407(+),ZNF407,64,0,0,,,1.0,30,4227,1.0
+fibroblasts,ZNF280D(+),ZNF280D,64,0,0,,,1.0,30,4227,1.0
+fibroblasts,TFDP2(+),TFDP2,63,0,0,,,1.0,30,4227,1.0
+fibroblasts,EP300(+),EP300,62,0,0,,,1.0,30,4227,1.0
+fibroblasts,GLI3(+),GLI3,58,0,0,,,1.0,30,4227,1.0
+fibroblasts,JUND(+),JUND,56,0,0,,,1.0,30,4227,1.0
+fibroblasts,RFX2(+),RFX2,56,1,0,FAM107B,,0.3306775644966142,30,4227,1.0
+fibroblasts,STAT2(+),STAT2,55,0,0,,,1.0,30,4227,1.0
+fibroblasts,KLF7(+),KLF7,53,0,0,,,1.0,30,4227,1.0
+fibroblasts,FLI1(+),FLI1,52,0,0,,,1.0,30,4227,1.0
+fibroblasts,ZBTB7C(+),ZBTB7C,50,0,0,,,1.0,30,4227,1.0
+fibroblasts,GABPB1(+),GABPB1,49,0,0,,,1.0,30,4227,1.0
+fibroblasts,BACH1(+),BACH1,48,0,0,,,1.0,30,4227,1.0
+fibroblasts,SMAD1(+),SMAD1,46,0,0,,,1.0,30,4227,1.0
+fibroblasts,E2F3(+),E2F3,44,0,0,,,1.0,30,4227,1.0
+fibroblasts,NR2C2(+),NR2C2,42,0,0,,,1.0,30,4227,1.0
+fibroblasts,SP3(+),SP3,41,0,0,,,1.0,30,4227,1.0
+fibroblasts,MBD2(+),MBD2,39,0,0,,,1.0,30,4227,1.0
+fibroblasts,ZNF207(+),ZNF207,39,0,0,,,1.0,30,4227,1.0
+fibroblasts,SREBF2(+),SREBF2,38,0,1,,PER3,0.2380332115622751,30,4227,1.0
+fibroblasts,ETV6(+),ETV6,36,0,0,,,1.0,30,4227,1.0
+fibroblasts,MAFK(+),MAFK,35,0,0,,,1.0,30,4227,1.0
+fibroblasts,EGR1(+),EGR1,35,0,0,,,1.0,30,4227,1.0
+fibroblasts,IKZF2(+),IKZF2,35,0,0,,,1.0,30,4227,1.0
+fibroblasts,PURA(+),PURA,34,0,0,,,1.0,30,4227,1.0
+fibroblasts,GLIS1(+),GLIS1,33,0,0,,,1.0,30,4227,1.0
+fibroblasts,TAF1(+),TAF1,33,0,0,,,1.0,30,4227,1.0
+fibroblasts,NFIC(+),NFIC,33,0,0,,,1.0,30,4227,1.0
+fibroblasts,HMBOX1(+),HMBOX1,33,0,0,,,1.0,30,4227,1.0
+fibroblasts,TCF4(+),TCF4,33,0,0,,,1.0,30,4227,1.0
+fibroblasts,ZNF518A(+),ZNF518A,33,0,0,,,1.0,30,4227,1.0
+fibroblasts,REL(+),REL,32,0,0,,,1.0,30,4227,1.0
+fibroblasts,ZNF148(+),ZNF148,32,0,0,,,1.0,30,4227,1.0
+fibroblasts,PIR(+),PIR,32,0,0,,,1.0,30,4227,1.0
+fibroblasts,ZFY(+),ZFY,31,0,0,,,1.0,30,4227,1.0
+fibroblasts,PBX1(+),PBX1,30,0,0,,,1.0,30,4227,1.0
+fibroblasts,MXD4(+),MXD4,30,0,0,,,1.0,30,4227,1.0
+fibroblasts,NFATC3(+),NFATC3,28,0,0,,,1.0,30,4227,1.0
+fibroblasts,CUX1(+),CUX1,28,0,0,,,1.0,30,4227,1.0
+fibroblasts,MAX(+),MAX,27,0,0,,,1.0,30,4227,1.0
+fibroblasts,ATF2(+),ATF2,27,0,1,,HNRNPU,0.17543933064655481,30,4227,1.0
+fibroblasts,KLF3(+),KLF3,26,0,0,,,1.0,30,4227,1.0
+fibroblasts,EBF3(+),EBF3,26,0,0,,,1.0,30,4227,1.0
+fibroblasts,CEBPD(+),CEBPD,26,0,0,,,1.0,30,4227,1.0
+fibroblasts,ETS1(+),ETS1,25,0,0,,,1.0,30,4227,1.0
+fibroblasts,MXI1(+),MXI1,25,0,0,,,1.0,30,4227,1.0
+fibroblasts,JUNB(+),JUNB,25,0,0,,,1.0,30,4227,1.0
+fibroblasts,PPARA(+),PPARA,25,0,0,,,1.0,30,4227,1.0
+fibroblasts,TBX18(+),TBX18,25,0,0,,,1.0,30,4227,1.0
+fibroblasts,BCLAF1(+),BCLAF1,24,0,0,,,1.0,30,4227,1.0
+fibroblasts,PBX3(+),PBX3,23,0,0,,,1.0,30,4227,1.0
+fibroblasts,YY1(+),YY1,23,0,0,,,1.0,30,4227,1.0
+fibroblasts,MECP2(+),MECP2,23,0,0,,,1.0,30,4227,1.0
+fibroblasts,SMAD4(+),SMAD4,23,0,0,,,1.0,30,4227,1.0
+fibroblasts,KLF8(+),KLF8,23,0,0,,,1.0,30,4227,1.0
+fibroblasts,TBX15(+),TBX15,23,0,0,,,1.0,30,4227,1.0
+fibroblasts,ETV1(+),ETV1,23,0,0,,,1.0,30,4227,1.0
+fibroblasts,SOX4(+),SOX4,22,0,0,,,1.0,30,4227,1.0
+fibroblasts,ZFX(+),ZFX,22,0,0,,,1.0,30,4227,1.0
+fibroblasts,SFPQ(+),SFPQ,22,0,0,,,1.0,30,4227,1.0
+fibroblasts,RXRA(+),RXRA,22,0,0,,,1.0,30,4227,1.0
+fibroblasts,HIF1A(+),HIF1A,21,0,0,,,1.0,30,4227,1.0
+fibroblasts,JDP2(+),JDP2,20,0,0,,,1.0,30,4227,1.0
+fibroblasts,SP1(+),SP1,19,0,0,,,1.0,30,4227,1.0
+fibroblasts,AHR(+),AHR,19,0,0,,,1.0,30,4227,1.0
+fibroblasts,MEIS1(+),MEIS1,19,0,0,,,1.0,30,4227,1.0
+fibroblasts,EBF1(+),EBF1,19,0,0,,,1.0,30,4227,1.0
+fibroblasts,RARB(+),RARB,18,0,0,,,1.0,30,4227,1.0
+fibroblasts,PDLIM5(+),PDLIM5,17,0,0,,,1.0,30,4227,1.0
+fibroblasts,NR2C1(+),NR2C1,17,0,0,,,1.0,30,4227,1.0
+fibroblasts,ELK3(+),ELK3,16,0,0,,,1.0,30,4227,1.0
+fibroblasts,ZNF782(+),ZNF782,16,0,0,,,1.0,30,4227,1.0
+fibroblasts,TEAD1(+),TEAD1,16,1,0,MXRA7,,0.10788837843841063,30,4227,1.0
+fibroblasts,MZF1(+),MZF1,16,0,0,,,1.0,30,4227,1.0
+fibroblasts,NFE2L1(+),NFE2L1,15,0,0,,,1.0,30,4227,1.0
+fibroblasts,ARNT(+),ARNT,15,0,0,,,1.0,30,4227,1.0
+fibroblasts,HES1(+),HES1,15,0,0,,,1.0,30,4227,1.0
+fibroblasts,NFE2L2(+),NFE2L2,14,0,0,,,1.0,30,4227,1.0
+fibroblasts,PGR(+),PGR,13,0,0,,,1.0,30,4227,1.0
+fibroblasts,CLOCK(+),CLOCK,12,0,0,,,1.0,30,4227,1.0
+fibroblasts,IRF2(+),IRF2,12,0,0,,,1.0,30,4227,1.0
+fibroblasts,KLF9(+),KLF9,11,0,0,,,1.0,30,4227,1.0
+fibroblasts,RUNX2(+),RUNX2,11,0,0,,,1.0,30,4227,1.0
+fibroblasts,HEYL(+),HEYL,11,0,0,,,1.0,30,4227,1.0
+fibroblasts,CREB1(+),CREB1,11,0,0,,,1.0,30,4227,1.0
+fibroblasts,GABPA(+),GABPA,10,0,0,,,1.0,30,4227,1.0
+fibroblasts,TBP(+),TBP,10,0,0,,,1.0,30,4227,1.0
+macrophages,FLI1(+),FLI1,255,2,0,RICTOR;STAG2,,0.2922593970414527,17,4036,1.0
+macrophages,THRB(+),THRB,232,0,0,,,1.0,17,4036,1.0
+macrophages,MAF(+),MAF,210,0,0,,,1.0,17,4036,1.0
+macrophages,FOXP1(+),FOXP1,206,0,0,,,1.0,17,4036,1.0
+macrophages,ETS2(+),ETS2,168,0,0,,,1.0,17,4036,1.0
+macrophages,IKZF1(+),IKZF1,165,0,0,,,1.0,17,4036,1.0
+macrophages,POU2F1(+),POU2F1,158,1,0,RICTOR,,0.493516737105872,17,4036,1.0
+macrophages,FOXO3(+),FOXO3,144,1,0,STAG2,,0.46145066170638294,17,4036,1.0
+macrophages,POU2F2(+),POU2F2,132,0,0,,,1.0,17,4036,1.0
+macrophages,ETV6(+),ETV6,128,0,0,,,1.0,17,4036,1.0
+macrophages,NR3C1(+),NR3C1,128,1,0,RICTOR,,0.42246660309880246,17,4036,1.0
+macrophages,ELF2(+),ELF2,125,1,0,USP9X,,0.4148675759366707,17,4036,1.0
+macrophages,BACH1(+),BACH1,124,0,0,,,1.0,17,4036,1.0
+macrophages,ELF1(+),ELF1,121,0,0,,,1.0,17,4036,1.0
+macrophages,RXRA(+),RXRA,120,0,0,,,1.0,17,4036,1.0
+macrophages,KLF7(+),KLF7,117,0,0,,,1.0,17,4036,1.0
+macrophages,ZNF407(+),ZNF407,109,1,0,RICTOR,,0.37272450883472746,17,4036,1.0
+macrophages,ELK3(+),ELK3,105,0,0,,,1.0,17,4036,1.0
+macrophages,STAT1(+),STAT1,101,0,0,,,1.0,17,4036,1.0
+macrophages,SP3(+),SP3,100,0,0,,,1.0,17,4036,1.0
+macrophages,STAT6(+),STAT6,99,1,0,ADARB1,,0.34495164678713053,17,4036,1.0
+macrophages,KLF6(+),KLF6,89,0,0,,,1.0,17,4036,1.0
+macrophages,STAT2(+),STAT2,85,0,0,,,1.0,17,4036,1.0
+macrophages,RARA(+),RARA,84,0,0,,,1.0,17,4036,1.0
+macrophages,ZNF280D(+),ZNF280D,83,0,0,,,1.0,17,4036,1.0
+macrophages,NFKB1(+),NFKB1,82,0,0,,,1.0,17,4036,1.0
+macrophages,E2F3(+),E2F3,80,2,0,STAG2;USP9X,,0.04353293480688598,17,4036,1.0
+macrophages,ARID5B(+),ARID5B,78,0,0,,,1.0,17,4036,1.0
+macrophages,FOXO1(+),FOXO1,78,1,0,STAG2,,0.2828177112195495,17,4036,1.0
+macrophages,ZNF148(+),ZNF148,77,0,0,,,1.0,17,4036,1.0
+macrophages,FOSL2(+),FOSL2,77,0,0,,,1.0,17,4036,1.0
+macrophages,CHD1(+),CHD1,68,0,0,,,1.0,17,4036,1.0
+macrophages,KLF3(+),KLF3,64,0,0,,,1.0,17,4036,1.0
+macrophages,ZNF518A(+),ZNF518A,63,0,0,,,1.0,17,4036,1.0
+macrophages,MAX(+),MAX,61,0,0,,,1.0,17,4036,1.0
+macrophages,EP300(+),EP300,61,0,0,,,1.0,17,4036,1.0
+macrophages,ZBTB16(+),ZBTB16,59,0,0,,,1.0,17,4036,1.0
+macrophages,IKZF2(+),IKZF2,59,0,0,,,1.0,17,4036,1.0
+macrophages,BPTF(+),BPTF,58,0,0,,,1.0,17,4036,1.0
+macrophages,KLF10(+),KLF10,57,0,0,,,1.0,17,4036,1.0
+macrophages,NFATC2(+),NFATC2,56,0,1,,PER3,0.21180065441250429,17,4036,1.0
+macrophages,NFIC(+),NFIC,55,0,0,,,1.0,17,4036,1.0
+macrophages,ATF2(+),ATF2,55,0,0,,,1.0,17,4036,1.0
+macrophages,BACH2(+),BACH2,53,0,0,,,1.0,17,4036,1.0
+macrophages,KLF4(+),KLF4,49,0,0,,,1.0,17,4036,1.0
+macrophages,YY1(+),YY1,46,0,0,,,1.0,17,4036,1.0
+macrophages,ARNT(+),ARNT,45,0,0,,,1.0,17,4036,1.0
+macrophages,IRF1(+),IRF1,45,0,0,,,1.0,17,4036,1.0
+macrophages,JUNB(+),JUNB,44,0,0,,,1.0,17,4036,1.0
+macrophages,STAT3(+),STAT3,44,0,0,,,1.0,17,4036,1.0
+macrophages,KLF12(+),KLF12,41,0,0,,,1.0,17,4036,1.0
+macrophages,SPI1(+),SPI1,41,0,0,,,1.0,17,4036,1.0
+macrophages,HSF4(+),HSF4,41,0,0,,,1.0,17,4036,1.0
+macrophages,FOS(+),FOS,41,0,0,,,1.0,17,4036,1.0
+macrophages,IRF2(+),IRF2,40,0,0,,,1.0,17,4036,1.0
+macrophages,TFDP2(+),TFDP2,39,0,0,,,1.0,17,4036,1.0
+macrophages,FOXJ3(+),FOXJ3,38,0,0,,,1.0,17,4036,1.0
+macrophages,TFDP1(+),TFDP1,37,0,0,,,1.0,17,4036,1.0
+macrophages,ARID3A(+),ARID3A,37,0,0,,,1.0,17,4036,1.0
+macrophages,GABPB1(+),GABPB1,37,0,0,,,1.0,17,4036,1.0
+macrophages,CUX1(+),CUX1,37,0,0,,,1.0,17,4036,1.0
+macrophages,CLOCK(+),CLOCK,37,0,0,,,1.0,17,4036,1.0
+macrophages,MZF1(+),MZF1,36,0,0,,,1.0,17,4036,1.0
+macrophages,PPARG(+),PPARG,36,0,0,,,1.0,17,4036,1.0
+macrophages,KLF9(+),KLF9,36,0,0,,,1.0,17,4036,1.0
+macrophages,MAFB(+),MAFB,36,0,0,,,1.0,17,4036,1.0
+macrophages,CREM(+),CREM,35,0,0,,,1.0,17,4036,1.0
+macrophages,SMAD3(+),SMAD3,33,0,0,,,1.0,17,4036,1.0
+macrophages,CHD2(+),CHD2,32,0,0,,,1.0,17,4036,1.0
+macrophages,CREB1(+),CREB1,31,0,0,,,1.0,17,4036,1.0
+macrophages,MXI1(+),MXI1,31,0,0,,,1.0,17,4036,1.0
+macrophages,TBP(+),TBP,30,0,0,,,1.0,17,4036,1.0
+macrophages,ETV5(+),ETV5,30,0,0,,,1.0,17,4036,1.0
+macrophages,NFKB2(+),NFKB2,29,0,0,,,1.0,17,4036,1.0
+macrophages,HMBOX1(+),HMBOX1,29,0,0,,,1.0,17,4036,1.0
+macrophages,NCOA1(+),NCOA1,29,0,0,,,1.0,17,4036,1.0
+macrophages,RELB(+),RELB,28,0,0,,,1.0,17,4036,1.0
+macrophages,SREBF2(+),SREBF2,27,0,0,,,1.0,17,4036,1.0
+macrophages,JUN(+),JUN,27,0,0,,,1.0,17,4036,1.0
+macrophages,ARNTL(+),ARNTL,26,0,0,,,1.0,17,4036,1.0
+macrophages,NFIA(+),NFIA,26,0,0,,,1.0,17,4036,1.0
+macrophages,GATAD1(+),GATAD1,25,0,0,,,1.0,17,4036,1.0
+macrophages,SMAD5(+),SMAD5,25,0,0,,,1.0,17,4036,1.0
+macrophages,ELF4(+),ELF4,24,1,0,STAG2,,0.09660381530026704,17,4036,1.0
+macrophages,SP1(+),SP1,24,0,0,,,1.0,17,4036,1.0
+macrophages,REL(+),REL,24,0,0,,,1.0,17,4036,1.0
+macrophages,SP4(+),SP4,24,0,0,,,1.0,17,4036,1.0
+macrophages,ZNF217(+),ZNF217,23,0,0,,,1.0,17,4036,1.0
+macrophages,RUNX2(+),RUNX2,23,0,0,,,1.0,17,4036,1.0
+macrophages,SKI(+),SKI,22,0,0,,,1.0,17,4036,1.0
+macrophages,IRF5(+),IRF5,21,0,0,,,1.0,17,4036,1.0
+macrophages,NFATC1(+),NFATC1,20,0,0,,,1.0,17,4036,1.0
+macrophages,RFX3(+),RFX3,20,0,0,,,1.0,17,4036,1.0
+macrophages,BCLAF1(+),BCLAF1,20,0,0,,,1.0,17,4036,1.0
+macrophages,ZBTB7A(+),ZBTB7A,19,0,0,,,1.0,17,4036,1.0
+macrophages,CEBPB(+),CEBPB,18,0,0,,,1.0,17,4036,1.0
+macrophages,TRMT1(+),TRMT1,18,0,0,,,1.0,17,4036,1.0
+macrophages,ELK4(+),ELK4,17,0,0,,,1.0,17,4036,1.0
+macrophages,ING4(+),ING4,17,0,0,,,1.0,17,4036,1.0
+macrophages,NR2C1(+),NR2C1,17,1,0,USP9X,,0.06937577095318131,17,4036,1.0
+macrophages,NFYA(+),NFYA,17,0,0,,,1.0,17,4036,1.0
+macrophages,ZNF516(+),ZNF516,17,0,0,,,1.0,17,4036,1.0
+macrophages,TCF7L2(+),TCF7L2,17,0,0,,,1.0,17,4036,1.0
+macrophages,MXD1(+),MXD1,16,0,0,,,1.0,17,4036,1.0
+macrophages,STAT5B(+),STAT5B,16,0,0,,,1.0,17,4036,1.0
+macrophages,ZBTB25(+),ZBTB25,16,0,0,,,1.0,17,4036,1.0
+macrophages,ZNF675(+),ZNF675,16,0,0,,,1.0,17,4036,1.0
+macrophages,ZNF704(+),ZNF704,15,0,0,,,1.0,17,4036,1.0
+macrophages,ZBTB17(+),ZBTB17,15,0,0,,,1.0,17,4036,1.0
+macrophages,ZXDC(+),ZXDC,15,0,0,,,1.0,17,4036,1.0
+macrophages,RREB1(+),RREB1,15,0,0,,,1.0,17,4036,1.0
+macrophages,PLAGL1(+),PLAGL1,15,0,0,,,1.0,17,4036,1.0
+macrophages,NFE2L1(+),NFE2L1,14,0,0,,,1.0,17,4036,1.0
+macrophages,GABPA(+),GABPA,14,0,0,,,1.0,17,4036,1.0
+macrophages,NR2C2(+),NR2C2,14,0,0,,,1.0,17,4036,1.0
+macrophages,MLX(+),MLX,14,0,0,,,1.0,17,4036,1.0
+macrophages,NR1D2(+),NR1D2,13,0,0,,,1.0,17,4036,1.0
+macrophages,ZBTB11(+),ZBTB11,13,0,0,,,1.0,17,4036,1.0
+macrophages,UBE2K(+),UBE2K,13,1,0,USP9X,,0.0534720210462904,17,4036,1.0
+macrophages,KLF2(+),KLF2,13,0,0,,,1.0,17,4036,1.0
+macrophages,MTF1(+),MTF1,13,0,0,,,1.0,17,4036,1.0
+macrophages,DNMT1(+),DNMT1,12,0,0,,,1.0,17,4036,1.0
+macrophages,ZNF394(+),ZNF394,12,0,0,,,1.0,17,4036,1.0
+macrophages,JDP2(+),JDP2,12,0,0,,,1.0,17,4036,1.0
+macrophages,ZFY(+),ZFY,11,0,0,,,1.0,17,4036,1.0
+macrophages,THRA(+),THRA,11,0,0,,,1.0,17,4036,1.0
+macrophages,CREB3L2(+),CREB3L2,11,0,0,,,1.0,17,4036,1.0
+macrophages,SIN3A(+),SIN3A,11,0,0,,,1.0,17,4036,1.0
+macrophages,NFE2L2(+),NFE2L2,11,0,0,,,1.0,17,4036,1.0
+macrophages,IRF3(+),IRF3,10,0,0,,,1.0,17,4036,1.0
+macrophages,PRDM4(+),PRDM4,10,0,0,,,1.0,17,4036,1.0
+macrophages,ZBTB44(+),ZBTB44,10,0,0,,,1.0,17,4036,1.0
+macrophages,ZBTB40(+),ZBTB40,10,0,0,,,1.0,17,4036,1.0
+neurons,FOXP1(+),FOXP1,241,0,0,,,1.0,5,3225,1.0
+neurons,FOXO1(+),FOXO1,221,0,0,,,1.0,5,3225,1.0
+neurons,ELF1(+),ELF1,190,0,0,,,1.0,5,3225,1.0
+neurons,KLF9(+),KLF9,180,0,0,,,1.0,5,3225,1.0
+neurons,YY1(+),YY1,165,0,0,,,1.0,5,3225,1.0
+neurons,ZBTB20(+),ZBTB20,149,0,0,,,1.0,5,3225,1.0
+neurons,NFIB(+),NFIB,144,0,0,,,1.0,5,3225,1.0
+neurons,ETS1(+),ETS1,135,0,0,,,1.0,5,3225,1.0
+neurons,NFIA(+),NFIA,125,0,0,,,1.0,5,3225,1.0
+neurons,MAX(+),MAX,120,0,0,,,1.0,5,3225,1.0
+neurons,EBF1(+),EBF1,120,0,0,,,1.0,5,3225,1.0
+neurons,KLF12(+),KLF12,105,0,0,,,1.0,5,3225,1.0
+neurons,ELF2(+),ELF2,105,0,0,,,1.0,5,3225,1.0
+neurons,TAF1(+),TAF1,104,0,0,,,1.0,5,3225,1.0
+neurons,VEZF1(+),VEZF1,103,0,0,,,1.0,5,3225,1.0
+neurons,SOX6(+),SOX6,102,0,0,,,1.0,5,3225,1.0
+neurons,KLF15(+),KLF15,101,0,0,,,1.0,5,3225,1.0
+neurons,SP4(+),SP4,100,0,0,,,1.0,5,3225,1.0
+neurons,SREBF1(+),SREBF1,97,0,0,,,1.0,5,3225,1.0
+neurons,KLF7(+),KLF7,97,0,0,,,1.0,5,3225,1.0
+neurons,RB1(+),RB1,95,0,0,,,1.0,5,3225,1.0
+neurons,STAT1(+),STAT1,93,0,0,,,1.0,5,3225,1.0
+neurons,MZF1(+),MZF1,92,0,0,,,1.0,5,3225,1.0
+neurons,ZNF148(+),ZNF148,91,0,0,,,1.0,5,3225,1.0
+neurons,ZNF407(+),ZNF407,87,0,0,,,1.0,5,3225,1.0
+neurons,IKZF2(+),IKZF2,87,0,0,,,1.0,5,3225,1.0
+neurons,NFE2L1(+),NFE2L1,84,0,0,,,1.0,5,3225,1.0
+neurons,PURA(+),PURA,84,0,0,,,1.0,5,3225,1.0
+neurons,BACH1(+),BACH1,84,0,0,,,1.0,5,3225,1.0
+neurons,SREBF2(+),SREBF2,82,0,0,,,1.0,5,3225,1.0
+neurons,BACH2(+),BACH2,80,0,0,,,1.0,5,3225,1.0
+neurons,TCF7L1(+),TCF7L1,78,0,0,,,1.0,5,3225,1.0
+neurons,THRA(+),THRA,78,0,0,,,1.0,5,3225,1.0
+neurons,NR3C1(+),NR3C1,75,0,0,,,1.0,5,3225,1.0
+neurons,CEBPD(+),CEBPD,75,0,0,,,1.0,5,3225,1.0
+neurons,FOXO3(+),FOXO3,74,0,0,,,1.0,5,3225,1.0
+neurons,NFE2L2(+),NFE2L2,72,0,0,,,1.0,5,3225,1.0
+neurons,CREB1(+),CREB1,71,0,0,,,1.0,5,3225,1.0
+neurons,NR2F2(+),NR2F2,70,0,0,,,1.0,5,3225,1.0
+neurons,RARG(+),RARG,69,0,0,,,1.0,5,3225,1.0
+neurons,TFDP2(+),TFDP2,68,0,0,,,1.0,5,3225,1.0
+neurons,MECP2(+),MECP2,67,0,0,,,1.0,5,3225,1.0
+neurons,PBX1(+),PBX1,66,0,0,,,1.0,5,3225,1.0
+neurons,TBP(+),TBP,63,0,0,,,1.0,5,3225,1.0
+neurons,NR2C2(+),NR2C2,60,0,0,,,1.0,5,3225,1.0
+neurons,BHLHE40(+),BHLHE40,60,0,0,,,1.0,5,3225,1.0
+neurons,GABPB1(+),GABPB1,60,0,0,,,1.0,5,3225,1.0
+neurons,ZXDC(+),ZXDC,59,0,0,,,1.0,5,3225,1.0
+neurons,TEAD1(+),TEAD1,59,0,0,,,1.0,5,3225,1.0
+neurons,PRDM5(+),PRDM5,59,0,0,,,1.0,5,3225,1.0
+neurons,RARA(+),RARA,58,0,0,,,1.0,5,3225,1.0
+neurons,HES1(+),HES1,58,0,0,,,1.0,5,3225,1.0
+neurons,ZBTB43(+),ZBTB43,56,0,0,,,1.0,5,3225,1.0
+neurons,JUN(+),JUN,56,0,0,,,1.0,5,3225,1.0
+neurons,PPARA(+),PPARA,55,0,0,,,1.0,5,3225,1.0
+neurons,SMAD5(+),SMAD5,55,0,0,,,1.0,5,3225,1.0
+neurons,KLF6(+),KLF6,54,0,0,,,1.0,5,3225,1.0
+neurons,RXRA(+),RXRA,54,0,0,,,1.0,5,3225,1.0
+neurons,MAFK(+),MAFK,52,0,0,,,1.0,5,3225,1.0
+neurons,ZBTB40(+),ZBTB40,51,0,0,,,1.0,5,3225,1.0
+neurons,IRF3(+),IRF3,50,0,0,,,1.0,5,3225,1.0
+neurons,GATAD1(+),GATAD1,50,0,0,,,1.0,5,3225,1.0
+neurons,MEIS1(+),MEIS1,49,0,0,,,1.0,5,3225,1.0
+neurons,ZNF431(+),ZNF431,49,0,0,,,1.0,5,3225,1.0
+neurons,STAT6(+),STAT6,48,0,0,,,1.0,5,3225,1.0
+neurons,ING4(+),ING4,48,0,0,,,1.0,5,3225,1.0
+neurons,RXRG(+),RXRG,45,0,0,,,1.0,5,3225,1.0
+neurons,ELK3(+),ELK3,42,0,0,,,1.0,5,3225,1.0
+neurons,TCF4(+),TCF4,42,0,0,,,1.0,5,3225,1.0
+neurons,HMGXB4(+),HMGXB4,42,0,0,,,1.0,5,3225,1.0
+neurons,RARB(+),RARB,39,0,0,,,1.0,5,3225,1.0
+neurons,ZNF704(+),ZNF704,39,0,0,,,1.0,5,3225,1.0
+neurons,ZSCAN30(+),ZSCAN30,39,0,0,,,1.0,5,3225,1.0
+neurons,GTF2B(+),GTF2B,38,0,0,,,1.0,5,3225,1.0
+neurons,TCF7L2(+),TCF7L2,37,0,0,,,1.0,5,3225,1.0
+neurons,ATF1(+),ATF1,37,0,0,,,1.0,5,3225,1.0
+neurons,PKNOX1(+),PKNOX1,37,0,0,,,1.0,5,3225,1.0
+neurons,GABPA(+),GABPA,37,0,0,,,1.0,5,3225,1.0
+neurons,SP3(+),SP3,36,0,0,,,1.0,5,3225,1.0
+neurons,POU2F1(+),POU2F1,36,0,0,,,1.0,5,3225,1.0
+neurons,RFX3(+),RFX3,36,0,0,,,1.0,5,3225,1.0
+neurons,SMAD3(+),SMAD3,33,0,0,,,1.0,5,3225,1.0
+neurons,SIN3A(+),SIN3A,33,0,0,,,1.0,5,3225,1.0
+neurons,CHD1(+),CHD1,31,0,0,,,1.0,5,3225,1.0
+neurons,FOS(+),FOS,31,0,0,,,1.0,5,3225,1.0
+neurons,RFX2(+),RFX2,30,0,0,,,1.0,5,3225,1.0
+neurons,ZNF207(+),ZNF207,30,0,0,,,1.0,5,3225,1.0
+neurons,ZNF44(+),ZNF44,30,0,0,,,1.0,5,3225,1.0
+neurons,ZFP14(+),ZFP14,29,0,0,,,1.0,5,3225,1.0
+neurons,ZFX(+),ZFX,29,0,0,,,1.0,5,3225,1.0
+neurons,SMC3(+),SMC3,29,0,0,,,1.0,5,3225,1.0
+neurons,SP1(+),SP1,29,0,0,,,1.0,5,3225,1.0
+neurons,ATF4(+),ATF4,28,0,0,,,1.0,5,3225,1.0
+neurons,NFIC(+),NFIC,27,0,0,,,1.0,5,3225,1.0
+neurons,NFIX(+),NFIX,27,0,0,,,1.0,5,3225,1.0
+neurons,RFX7(+),RFX7,27,0,0,,,1.0,5,3225,1.0
+neurons,SOX10(+),SOX10,26,0,0,,,1.0,5,3225,1.0
+neurons,ZBTB11(+),ZBTB11,26,0,0,,,1.0,5,3225,1.0
+neurons,NFATC2(+),NFATC2,26,0,0,,,1.0,5,3225,1.0
+neurons,ZNF235(+),ZNF235,25,0,0,,,1.0,5,3225,1.0
+neurons,HIF1A(+),HIF1A,25,0,0,,,1.0,5,3225,1.0
+neurons,BPTF(+),BPTF,24,0,0,,,1.0,5,3225,1.0
+neurons,SOX5(+),SOX5,23,0,0,,,1.0,5,3225,1.0
+neurons,NR4A2(+),NR4A2,23,0,0,,,1.0,5,3225,1.0
+neurons,PPARG(+),PPARG,23,0,0,,,1.0,5,3225,1.0
+neurons,SOX4(+),SOX4,22,0,0,,,1.0,5,3225,1.0
+neurons,SSBP3(+),SSBP3,21,0,0,,,1.0,5,3225,1.0
+neurons,ZBTB37(+),ZBTB37,20,0,0,,,1.0,5,3225,1.0
+neurons,HLTF(+),HLTF,20,0,0,,,1.0,5,3225,1.0
+neurons,TEAD3(+),TEAD3,20,0,0,,,1.0,5,3225,1.0
+neurons,ZNF133(+),ZNF133,19,0,0,,,1.0,5,3225,1.0
+neurons,KAT7(+),KAT7,19,0,0,,,1.0,5,3225,1.0
+neurons,CUX1(+),CUX1,18,0,0,,,1.0,5,3225,1.0
+neurons,OTUD4(+),OTUD4,18,0,0,,,1.0,5,3225,1.0
+neurons,TFAP2A(+),TFAP2A,18,0,0,,,1.0,5,3225,1.0
+neurons,PPARD(+),PPARD,17,0,0,,,1.0,5,3225,1.0
+neurons,YBX1(+),YBX1,17,0,0,,,1.0,5,3225,1.0
+neurons,MITF(+),MITF,17,0,0,,,1.0,5,3225,1.0
+neurons,PARP1(+),PARP1,16,0,0,,,1.0,5,3225,1.0
+neurons,BCL6(+),BCL6,16,0,0,,,1.0,5,3225,1.0
+neurons,GTF2IRD1(+),GTF2IRD1,16,0,0,,,1.0,5,3225,1.0
+neurons,ETV6(+),ETV6,16,0,0,,,1.0,5,3225,1.0
+neurons,ZNF274(+),ZNF274,15,0,0,,,1.0,5,3225,1.0
+neurons,ZNF227(+),ZNF227,15,0,0,,,1.0,5,3225,1.0
+neurons,TCF12(+),TCF12,15,0,0,,,1.0,5,3225,1.0
+neurons,IRF2(+),IRF2,13,0,0,,,1.0,5,3225,1.0
+neurons,ZNF611(+),ZNF611,13,0,0,,,1.0,5,3225,1.0
+neurons,FOSL2(+),FOSL2,13,0,0,,,1.0,5,3225,1.0
+neurons,NFATC3(+),NFATC3,12,0,0,,,1.0,5,3225,1.0
+neurons,STAT3(+),STAT3,12,0,0,,,1.0,5,3225,1.0
+neurons,ZKSCAN1(+),ZKSCAN1,11,0,0,,,1.0,5,3225,1.0
+neurons,ZNF324(+),ZNF324,11,0,0,,,1.0,5,3225,1.0
+neurons,SOX13(+),SOX13,10,0,0,,,1.0,5,3225,1.0
+neurons,JUNB(+),JUNB,10,0,0,,,1.0,5,3225,1.0
+neurons,ZNF254(+),ZNF254,10,0,0,,,1.0,5,3225,1.0
+neurons,MEF2D(+),MEF2D,10,0,0,,,1.0,5,3225,1.0
+pericytes,EBF1(+),EBF1,251,0,0,,,1.0,21,2910,1.0
+pericytes,KLF12(+),KLF12,245,1,0,NEK7,,0.8433273319523534,21,2910,1.0
+pericytes,ZBTB20(+),ZBTB20,209,2,0,NEK7;STAG2,,0.45178730440745085,21,2910,1.0
+pericytes,PPARG(+),PPARG,109,0,0,,,1.0,21,2910,1.0
+pericytes,ELF2(+),ELF2,100,0,0,,,1.0,21,2910,1.0
+pericytes,FOXO3(+),FOXO3,98,2,0,USP9X;ZFAND6,,0.15608694815767127,21,2910,1.0
+pericytes,THRB(+),THRB,97,0,1,,TARDBP,0.5105304299314496,21,2910,1.0
+pericytes,NFIA(+),NFIA,94,1,0,USP9X,,0.49941055259665196,21,2910,1.0
+pericytes,SP3(+),SP3,87,0,0,,,1.0,21,2910,1.0
+pericytes,NFIB(+),NFIB,86,0,0,,,1.0,21,2910,1.0
+pericytes,NR3C1(+),NR3C1,81,1,1,NEK7,CDK12,0.1143496855868723,21,2910,1.0
+pericytes,RB1(+),RB1,75,0,0,,,1.0,21,2910,1.0
+pericytes,KLF9(+),KLF9,74,0,0,,,1.0,21,2910,1.0
+pericytes,BACH2(+),BACH2,71,0,0,,,1.0,21,2910,1.0
+pericytes,ELF1(+),ELF1,71,0,0,,,1.0,21,2910,1.0
+pericytes,ZNF704(+),ZNF704,64,0,0,,,1.0,21,2910,1.0
+pericytes,ETS1(+),ETS1,63,0,0,,,1.0,21,2910,1.0
+pericytes,ZNF148(+),ZNF148,62,1,0,USP9X,,0.364813324046957,21,2910,1.0
+pericytes,CEBPD(+),CEBPD,62,0,0,,,1.0,21,2910,1.0
+pericytes,MAX(+),MAX,58,0,0,,,1.0,21,2910,1.0
+pericytes,SOX5(+),SOX5,58,0,0,,,1.0,21,2910,1.0
+pericytes,ETS2(+),ETS2,56,1,0,NEK7,,0.33600824494408604,21,2910,1.0
+pericytes,TCF7L1(+),TCF7L1,55,0,0,,,1.0,21,2910,1.0
+pericytes,GABPB1(+),GABPB1,54,1,1,NEK7,TARDBP,0.05668145281777268,21,2910,1.0
+pericytes,FLI1(+),FLI1,53,0,0,,,1.0,21,2910,1.0
+pericytes,BPTF(+),BPTF,53,1,0,NEK7,,0.3211433024434198,21,2910,1.0
+pericytes,STAT6(+),STAT6,53,1,0,USP9X,,0.3211433024434198,21,2910,1.0
+pericytes,EP300(+),EP300,52,1,1,STAG2,CAND1,0.052975629901950594,21,2910,1.0
+pericytes,SMAD3(+),SMAD3,51,1,0,ZFAND6,,0.3110578437378312,21,2910,1.0
+pericytes,TEAD1(+),TEAD1,50,0,0,,,1.0,21,2910,1.0
+pericytes,JUN(+),JUN,50,0,1,,SPECC1L,0.30596175874962916,21,2910,1.0
+pericytes,POU2F1(+),POU2F1,50,1,0,STAG2,,0.30596175874962916,21,2910,1.0
+pericytes,MZF1(+),MZF1,50,0,0,,,1.0,21,2910,1.0
+pericytes,SP1(+),SP1,49,0,0,,,1.0,21,2910,1.0
+pericytes,STAT1(+),STAT1,49,0,0,,,1.0,21,2910,1.0
+pericytes,RARB(+),RARB,48,2,0,STAG2;ZFAND6,,0.04584711021506914,21,2910,1.0
+pericytes,TCF12(+),TCF12,48,0,1,,UPF2,0.2956616849951239,21,2910,1.0
+pericytes,SP4(+),SP4,46,0,0,,,1.0,21,2910,1.0
+pericytes,HOXB2(+),HOXB2,46,1,0,USP9X,,0.2852161318551383,21,2910,1.0
+pericytes,ARNTL(+),ARNTL,45,0,0,,,1.0,21,2910,1.0
+pericytes,HLTF(+),HLTF,43,0,0,,,1.0,21,2910,1.0
+pericytes,RXRA(+),RXRA,42,0,0,,,1.0,21,2910,1.0
+pericytes,GLIS3(+),GLIS3,42,0,0,,,1.0,21,2910,1.0
+pericytes,BACH1(+),BACH1,41,0,0,,,1.0,21,2910,1.0
+pericytes,NR2C2(+),NR2C2,41,1,0,STAG2,,0.25845291452856506,21,2910,1.0
+pericytes,BHLHE40(+),BHLHE40,40,0,0,,,1.0,21,2910,1.0
+pericytes,FOS(+),FOS,39,0,0,,,1.0,21,2910,1.0
+pericytes,PLAGL1(+),PLAGL1,38,0,0,,,1.0,21,2910,1.0
+pericytes,ZXDC(+),ZXDC,38,0,0,,,1.0,21,2910,1.0
+pericytes,CHD1(+),CHD1,38,0,0,,,1.0,21,2910,1.0
+pericytes,FOXP1(+),FOXP1,37,0,0,,,1.0,21,2910,1.0
+pericytes,TAF1(+),TAF1,36,0,0,,,1.0,21,2910,1.0
+pericytes,GLI3(+),GLI3,36,0,0,,,1.0,21,2910,1.0
+pericytes,NFIC(+),NFIC,36,1,0,NEK7,,0.2307370296444445,21,2910,1.0
+pericytes,ZFX(+),ZFX,36,1,0,NEK7,,0.2307370296444445,21,2910,1.0
+pericytes,GPBP1L1(+),GPBP1L1,35,0,0,,,1.0,21,2910,1.0
+pericytes,FOSL2(+),FOSL2,35,0,0,,,1.0,21,2910,1.0
+pericytes,ZNF507(+),ZNF507,34,0,0,,,1.0,21,2910,1.0
+pericytes,YY1(+),YY1,34,0,0,,,1.0,21,2910,1.0
+pericytes,CLOCK(+),CLOCK,33,0,0,,,1.0,21,2910,1.0
+pericytes,MBD2(+),MBD2,32,0,0,,,1.0,21,2910,1.0
+pericytes,ZBTB43(+),ZBTB43,32,2,0,MXRA7;STAG2,,0.021600626743880268,21,2910,1.0
+pericytes,FOXO1(+),FOXO1,32,0,1,,HNRNPU,0.20785682471218417,21,2910,1.0
+pericytes,NFE2L2(+),NFE2L2,32,0,0,,,1.0,21,2910,1.0
+pericytes,FOXP2(+),FOXP2,31,0,0,,,1.0,21,2910,1.0
+pericytes,GATA6(+),GATA6,30,0,0,,,1.0,21,2910,1.0
+pericytes,DIDO1(+),DIDO1,29,1,0,USP9X,,0.19027288442297402,21,2910,1.0
+pericytes,ELK4(+),ELK4,29,0,0,,,1.0,21,2910,1.0
+pericytes,CREB3L2(+),CREB3L2,28,0,0,,,1.0,21,2910,1.0
+pericytes,ZNF518A(+),ZNF518A,27,0,0,,,1.0,21,2910,1.0
+pericytes,ATF6(+),ATF6,26,0,1,,LONP2,0.17231759588542536,21,2910,1.0
+pericytes,DDIT3(+),DDIT3,25,0,0,,,1.0,21,2910,1.0
+pericytes,ZBTB11(+),ZBTB11,25,0,0,,,1.0,21,2910,1.0
+pericytes,ZNF264(+),ZNF264,25,0,0,,,1.0,21,2910,1.0
+pericytes,ZNF407(+),ZNF407,25,0,0,,,1.0,21,2910,1.0
+pericytes,ZBTB40(+),ZBTB40,24,0,0,,,1.0,21,2910,1.0
+pericytes,ZNF280D(+),ZNF280D,24,0,0,,,1.0,21,2910,1.0
+pericytes,AHDC1(+),AHDC1,24,0,0,,,1.0,21,2910,1.0
+pericytes,CUX1(+),CUX1,24,0,0,,,1.0,21,2910,1.0
+pericytes,IRF3(+),IRF3,24,0,0,,,1.0,21,2910,1.0
+pericytes,PURA(+),PURA,23,0,0,,,1.0,21,2910,1.0
+pericytes,FOXK1(+),FOXK1,22,0,0,,,1.0,21,2910,1.0
+pericytes,NFE2L1(+),NFE2L1,21,0,0,,,1.0,21,2910,1.0
+pericytes,UBE2K(+),UBE2K,21,1,0,USP9X,,0.14154661892974552,21,2910,1.0
+pericytes,EBF4(+),EBF4,20,0,0,,,1.0,21,2910,1.0
+pericytes,THRA(+),THRA,20,0,0,,,1.0,21,2910,1.0
+pericytes,TCF7L2(+),TCF7L2,20,0,0,,,1.0,21,2910,1.0
+pericytes,SKI(+),SKI,20,0,0,,,1.0,21,2910,1.0
+pericytes,NFXL1(+),NFXL1,20,0,0,,,1.0,21,2910,1.0
+pericytes,ZNF846(+),ZNF846,19,0,0,,,1.0,21,2910,1.0
+pericytes,ATF2(+),ATF2,19,0,0,,,1.0,21,2910,1.0
+pericytes,BCL6(+),BCL6,19,0,0,,,1.0,21,2910,1.0
+pericytes,VEZF1(+),VEZF1,18,0,0,,,1.0,21,2910,1.0
+pericytes,TBP(+),TBP,18,0,0,,,1.0,21,2910,1.0
+pericytes,ZEB1(+),ZEB1,18,0,0,,,1.0,21,2910,1.0
+pericytes,ETV1(+),ETV1,18,0,0,,,1.0,21,2910,1.0
+pericytes,SOX13(+),SOX13,18,0,1,,XPA,0.12256429882898941,21,2910,1.0
+pericytes,HDX(+),HDX,18,0,0,,,1.0,21,2910,1.0
+pericytes,NR3C2(+),NR3C2,18,0,0,,,1.0,21,2910,1.0
+pericytes,ZBTB10(+),ZBTB10,17,1,0,USP9X,,0.11614850853491174,21,2910,1.0
+pericytes,MECP2(+),MECP2,17,0,0,,,1.0,21,2910,1.0
+pericytes,TBX3(+),TBX3,17,1,0,MXRA7,,0.11614850853491174,21,2910,1.0
+pericytes,EPAS1(+),EPAS1,16,0,0,,,1.0,21,2910,1.0
+pericytes,NR1D2(+),NR1D2,16,0,0,,,1.0,21,2910,1.0
+pericytes,NCALD(+),NCALD,15,0,0,,,1.0,21,2910,1.0
+pericytes,GABPA(+),GABPA,15,0,0,,,1.0,21,2910,1.0
+pericytes,RFX3(+),RFX3,15,0,0,,,1.0,21,2910,1.0
+pericytes,NR1H3(+),NR1H3,15,0,0,,,1.0,21,2910,1.0
+pericytes,BCLAF1(+),BCLAF1,14,0,0,,,1.0,21,2910,1.0
+pericytes,SREBF2(+),SREBF2,14,0,0,,,1.0,21,2910,1.0
+pericytes,MITF(+),MITF,14,0,0,,,1.0,21,2910,1.0
+pericytes,MEF2C(+),MEF2C,14,0,0,,,1.0,21,2910,1.0
+pericytes,JUNB(+),JUNB,13,0,0,,,1.0,21,2910,1.0
+pericytes,PKNOX1(+),PKNOX1,13,0,0,,,1.0,21,2910,1.0
+pericytes,HIVEP2(+),HIVEP2,13,0,0,,,1.0,21,2910,1.0
+pericytes,ZNF333(+),ZNF333,13,0,0,,,1.0,21,2910,1.0
+pericytes,MEIS1(+),MEIS1,13,0,0,,,1.0,21,2910,1.0
+pericytes,HIC1(+),HIC1,13,0,0,,,1.0,21,2910,1.0
+pericytes,ETV6(+),ETV6,13,0,0,,,1.0,21,2910,1.0
+pericytes,MGA(+),MGA,12,0,0,,,1.0,21,2910,1.0
+pericytes,NFKB1(+),NFKB1,12,0,0,,,1.0,21,2910,1.0
+pericytes,ARID5B(+),ARID5B,12,0,0,,,1.0,21,2910,1.0
+pericytes,HDAC2(+),HDAC2,12,0,0,,,1.0,21,2910,1.0
+pericytes,NR2C1(+),NR2C1,12,0,0,,,1.0,21,2910,1.0
+pericytes,RAD21(+),RAD21,11,0,0,,,1.0,21,2910,1.0
+pericytes,KLF8(+),KLF8,11,0,0,,,1.0,21,2910,1.0
+pericytes,NR2F2(+),NR2F2,10,0,0,,,1.0,21,2910,1.0
+pericytes,RARA(+),RARA,10,0,0,,,1.0,21,2910,1.0
+pericytes,CREBZF(+),CREBZF,10,0,0,,,1.0,21,2910,1.0
+smooth muscle cells,KLF12(+),KLF12,282,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,NFIA(+),NFIA,255,1,0,USP9X,,0.5741469356233699,11,3420,1.0
+smooth muscle cells,THRB(+),THRB,230,1,0,ADARB1,,0.5355855664793548,11,3420,1.0
+smooth muscle cells,TCF7L1(+),TCF7L1,160,1,0,NEK7,,0.410121010711466,11,3420,1.0
+smooth muscle cells,JUNB(+),JUNB,147,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,CREM(+),CREM,147,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,FOSL2(+),FOSL2,145,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,TAF1(+),TAF1,132,1,0,RICTOR,,0.3518407044674601,11,3420,1.0
+smooth muscle cells,NFIB(+),NFIB,123,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,TCF4(+),TCF4,122,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,GATA6(+),GATA6,117,1,0,NEK7,,0.3185104067288424,11,3420,1.0
+smooth muscle cells,ATF3(+),ATF3,115,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,KLF9(+),KLF9,115,1,0,RICTOR,,0.3139505741295794,11,3420,1.0
+smooth muscle cells,NR3C1(+),NR3C1,114,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ELF2(+),ELF2,111,1,0,NEK7,,0.30474759953337816,11,3420,1.0
+smooth muscle cells,YY1(+),YY1,110,1,0,NEK7,,0.30242938904379546,11,3420,1.0
+smooth muscle cells,CREB3L2(+),CREB3L2,105,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,NFIC(+),NFIC,105,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZBTB7C(+),ZBTB7C,104,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,RB1(+),RB1,101,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,POU2F1(+),POU2F1,101,1,0,NEK7,,0.28124706690057094,11,3420,1.0
+smooth muscle cells,SREBF2(+),SREBF2,98,1,0,USP9X,,0.2740574114557129,11,3420,1.0
+smooth muscle cells,KLF8(+),KLF8,94,1,0,NEK7,,0.26436950242985097,11,3420,1.0
+smooth muscle cells,ARID5B(+),ARID5B,93,1,0,NEK7,,0.26192923238362925,11,3420,1.0
+smooth muscle cells,ZEB1(+),ZEB1,92,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,STAT6(+),STAT6,92,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,BACH1(+),BACH1,90,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,STAT1(+),STAT1,87,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,RFX3(+),RFX3,86,1,0,NEK7,,0.24464022914498745,11,3420,1.0
+smooth muscle cells,KLF3(+),KLF3,80,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,SP4(+),SP4,79,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,GLIS3(+),GLIS3,74,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZXDC(+),ZXDC,72,1,0,NEK7,,0.20895304132761863,11,3420,1.0
+smooth muscle cells,BACH2(+),BACH2,72,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,SOX5(+),SOX5,69,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,JUN(+),JUN,69,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,STAT3(+),STAT3,68,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ELF1(+),ELF1,68,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ETV1(+),ETV1,67,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,TBP(+),TBP,66,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,PRRX1(+),PRRX1,66,1,0,NEK7,,0.1931946800485924,11,3420,1.0
+smooth muscle cells,FOXO3(+),FOXO3,65,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,CREB1(+),CREB1,64,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,BCLAF1(+),BCLAF1,62,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ELK4(+),ELK4,61,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,EBF1(+),EBF1,60,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,MXD4(+),MXD4,56,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF148(+),ZNF148,56,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,RARG(+),RARG,56,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,MZF1(+),MZF1,56,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ETS2(+),ETS2,55,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZBTB20(+),ZBTB20,55,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,HLTF(+),HLTF,53,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,STAT2(+),STAT2,52,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,GABPB1(+),GABPB1,52,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,VEZF1(+),VEZF1,52,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ETS1(+),ETS1,50,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF529(+),ZNF529,50,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,NFE2L2(+),NFE2L2,50,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,CHD1(+),CHD1,48,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,SP1(+),SP1,46,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,TFE3(+),TFE3,45,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,MAF(+),MAF,44,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF333(+),ZNF333,43,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,SMAD1(+),SMAD1,42,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,MLLT10(+),MLLT10,42,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,PURA(+),PURA,41,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF263(+),ZNF263,40,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,EP300(+),EP300,40,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,GLI3(+),GLI3,38,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,MECP2(+),MECP2,37,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,NFE2L1(+),NFE2L1,36,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,PPARG(+),PPARG,36,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF846(+),ZNF846,35,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,IRF2(+),IRF2,35,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF429(+),ZNF429,35,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,CEBPD(+),CEBPD,34,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,TBX18(+),TBX18,33,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,MBD2(+),MBD2,33,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,E2F3(+),E2F3,33,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,HES1(+),HES1,31,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,BHLHE40(+),BHLHE40,30,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,TBX2(+),TBX2,30,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,IRF3(+),IRF3,30,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZBTB25(+),ZBTB25,29,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,NR2F2(+),NR2F2,28,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,MBD1(+),MBD1,28,1,0,RICTOR,,0.08658247271273811,11,3420,1.0
+smooth muscle cells,MTF2(+),MTF2,27,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZFX(+),ZFX,27,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZFY(+),ZFY,27,0,1,,CAND1,0.08361157005154357,11,3420,1.0
+smooth muscle cells,ZNF611(+),ZNF611,26,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,MEIS1(+),MEIS1,26,1,0,RICTOR,,0.08063188553205405,11,3420,1.0
+smooth muscle cells,ETV6(+),ETV6,25,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,PPARA(+),PPARA,25,1,0,USP9X,,0.07764339579826347,11,3420,1.0
+smooth muscle cells,RXRA(+),RXRA,25,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZSCAN5A(+),ZSCAN5A,25,1,0,NEK7,,0.07764339579826347,11,3420,1.0
+smooth muscle cells,ZNF76(+),ZNF76,25,1,0,NEK7,,0.07764339579826347,11,3420,1.0
+smooth muscle cells,ATF4(+),ATF4,24,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ING4(+),ING4,24,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,RARB(+),RARB,23,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,MAFK(+),MAFK,23,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,SP3(+),SP3,22,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,PQBP1(+),PQBP1,22,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,FOS(+),FOS,21,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF83(+),ZNF83,20,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF568(+),ZNF568,20,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,IKZF2(+),IKZF2,19,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF91(+),ZNF91,19,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF25(+),ZNF25,18,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZFP64(+),ZFP64,18,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,CTCF(+),CTCF,18,1,0,USP9X,,0.056475448136231725,11,3420,1.0
+smooth muscle cells,MITF(+),MITF,18,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF704(+),ZNF704,18,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,TCF12(+),TCF12,17,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,HOXB2(+),HOXB2,17,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,MEF2A(+),MEF2A,17,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,TEAD1(+),TEAD1,17,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,MLX(+),MLX,17,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,CUX1(+),CUX1,17,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,TCF7L2(+),TCF7L2,16,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF441(+),ZNF441,15,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF484(+),ZNF484,15,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,SMAD3(+),SMAD3,15,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZBTB40(+),ZBTB40,14,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,FOXJ3(+),FOXJ3,14,1,0,NEK7,,0.04418212928185213,11,3420,1.0
+smooth muscle cells,EBF3(+),EBF3,14,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,THRA(+),THRA,14,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,FOXK2(+),FOXK2,14,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZBTB11(+),ZBTB11,13,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,MGA(+),MGA,13,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,BPTF(+),BPTF,13,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ARNTL(+),ARNTL,13,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,KLF6(+),KLF6,13,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,FOXN2(+),FOXN2,12,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,NR2C2(+),NR2C2,12,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF143(+),ZNF143,11,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF507(+),ZNF507,10,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF641(+),ZNF641,10,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,PBX1(+),PBX1,10,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,ZNF718(+),ZNF718,10,0,0,,,1.0,11,3420,1.0
+smooth muscle cells,BCL6(+),BCL6,10,0,0,,,1.0,11,3420,1.0
+t/nk cells,ETS1(+),ETS1,182,0,0,,,1.0,8,3000,1.0
+t/nk cells,NR3C1(+),NR3C1,163,0,0,,,1.0,8,3000,1.0
+t/nk cells,IKZF3(+),IKZF3,148,0,0,,,1.0,8,3000,1.0
+t/nk cells,CREM(+),CREM,114,0,0,,,1.0,8,3000,1.0
+t/nk cells,FLI1(+),FLI1,109,0,0,,,1.0,8,3000,1.0
+t/nk cells,POU2F1(+),POU2F1,99,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF143(+),ZNF143,93,0,0,,,1.0,8,3000,1.0
+t/nk cells,STAT1(+),STAT1,90,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF148(+),ZNF148,90,0,0,,,1.0,8,3000,1.0
+t/nk cells,SP3(+),SP3,87,0,0,,,1.0,8,3000,1.0
+t/nk cells,GABPA(+),GABPA,85,0,0,,,1.0,8,3000,1.0
+t/nk cells,ELF4(+),ELF4,83,0,0,,,1.0,8,3000,1.0
+t/nk cells,FOXO1(+),FOXO1,82,0,0,,,1.0,8,3000,1.0
+t/nk cells,TFDP2(+),TFDP2,82,0,0,,,1.0,8,3000,1.0
+t/nk cells,KLF6(+),KLF6,81,0,0,,,1.0,8,3000,1.0
+t/nk cells,E2F3(+),E2F3,79,0,0,,,1.0,8,3000,1.0
+t/nk cells,IKZF1(+),IKZF1,78,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZEB1(+),ZEB1,77,0,0,,,1.0,8,3000,1.0
+t/nk cells,BACH2(+),BACH2,77,1,0,STAG2,,0.18800468000686374,8,3000,1.0
+t/nk cells,SREBF2(+),SREBF2,76,1,0,FAM107B,,0.1857769836557166,8,3000,1.0
+t/nk cells,NFIA(+),NFIA,74,0,0,,,1.0,8,3000,1.0
+t/nk cells,HIVEP2(+),HIVEP2,73,1,0,FAM107B,,0.17906177545302948,8,3000,1.0
+t/nk cells,NFATC3(+),NFATC3,73,0,0,,,1.0,8,3000,1.0
+t/nk cells,NFATC2(+),NFATC2,67,0,0,,,1.0,8,3000,1.0
+t/nk cells,ELF1(+),ELF1,65,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF407(+),ZNF407,64,0,0,,,1.0,8,3000,1.0
+t/nk cells,BPTF(+),BPTF,63,1,0,FAM107B,,0.15632643775436672,8,3000,1.0
+t/nk cells,EP300(+),EP300,60,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF518A(+),ZNF518A,58,0,0,,,1.0,8,3000,1.0
+t/nk cells,IRF1(+),IRF1,58,1,0,STAG2,,0.14475358252946807,8,3000,1.0
+t/nk cells,STAT2(+),STAT2,56,0,0,,,1.0,8,3000,1.0
+t/nk cells,MZF1(+),MZF1,56,0,0,,,1.0,8,3000,1.0
+t/nk cells,TBX21(+),TBX21,54,0,0,,,1.0,8,3000,1.0
+t/nk cells,MAX(+),MAX,54,0,0,,,1.0,8,3000,1.0
+t/nk cells,KLF9(+),KLF9,53,0,0,,,1.0,8,3000,1.0
+t/nk cells,SP4(+),SP4,52,0,0,,,1.0,8,3000,1.0
+t/nk cells,RUNX3(+),RUNX3,51,0,0,,,1.0,8,3000,1.0
+t/nk cells,YY1(+),YY1,50,0,0,,,1.0,8,3000,1.0
+t/nk cells,KLF3(+),KLF3,50,0,0,,,1.0,8,3000,1.0
+t/nk cells,ETV3(+),ETV3,50,0,0,,,1.0,8,3000,1.0
+t/nk cells,MBD2(+),MBD2,49,0,0,,,1.0,8,3000,1.0
+t/nk cells,PHF20(+),PHF20,49,0,0,,,1.0,8,3000,1.0
+t/nk cells,TAF1(+),TAF1,47,1,0,FAM107B,,0.11880319233294989,8,3000,1.0
+t/nk cells,ZBTB7A(+),ZBTB7A,47,0,0,,,1.0,8,3000,1.0
+t/nk cells,RORA(+),RORA,47,1,0,FAM107B,,0.11880319233294989,8,3000,1.0
+t/nk cells,VEZF1(+),VEZF1,47,0,0,,,1.0,8,3000,1.0
+t/nk cells,MLX(+),MLX,47,0,0,,,1.0,8,3000,1.0
+t/nk cells,TCF12(+),TCF12,46,1,0,FAM107B,,0.1164102614227882,8,3000,1.0
+t/nk cells,FOXO3(+),FOXO3,46,0,0,,,1.0,8,3000,1.0
+t/nk cells,ELK4(+),ELK4,44,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZFX(+),ZFX,44,0,0,,,1.0,8,3000,1.0
+t/nk cells,ELF2(+),ELF2,43,1,0,STAG2,,0.10919731887083386,8,3000,1.0
+t/nk cells,IRF3(+),IRF3,42,0,0,,,1.0,8,3000,1.0
+t/nk cells,TBP(+),TBP,41,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZBTB25(+),ZBTB25,39,0,0,,,1.0,8,3000,1.0
+t/nk cells,NFIC(+),NFIC,39,1,0,STAG2,,0.09949994604971311,8,3000,1.0
+t/nk cells,ZNF263(+),ZNF263,39,0,0,,,1.0,8,3000,1.0
+t/nk cells,SIN3A(+),SIN3A,38,0,0,,,1.0,8,3000,1.0
+t/nk cells,ELK3(+),ELK3,38,0,0,,,1.0,8,3000,1.0
+t/nk cells,GATA3(+),GATA3,35,0,0,,,1.0,8,3000,1.0
+t/nk cells,CUX1(+),CUX1,35,0,0,,,1.0,8,3000,1.0
+t/nk cells,ACAA1(+),ACAA1,32,0,0,,,1.0,8,3000,1.0
+t/nk cells,GABPB1(+),GABPB1,31,0,0,,,1.0,8,3000,1.0
+t/nk cells,FOXN2(+),FOXN2,31,0,0,,,1.0,8,3000,1.0
+t/nk cells,PRDM1(+),PRDM1,31,0,0,,,1.0,8,3000,1.0
+t/nk cells,HLTF(+),HLTF,30,0,0,,,1.0,8,3000,1.0
+t/nk cells,CXXC1(+),CXXC1,30,0,0,,,1.0,8,3000,1.0
+t/nk cells,CBFB(+),CBFB,30,0,0,,,1.0,8,3000,1.0
+t/nk cells,MTF2(+),MTF2,29,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF675(+),ZNF675,29,0,0,,,1.0,8,3000,1.0
+t/nk cells,SETDB1(+),SETDB1,29,0,0,,,1.0,8,3000,1.0
+t/nk cells,STAT3(+),STAT3,28,0,0,,,1.0,8,3000,1.0
+t/nk cells,FOSL2(+),FOSL2,28,0,0,,,1.0,8,3000,1.0
+t/nk cells,CHD1(+),CHD1,28,0,0,,,1.0,8,3000,1.0
+t/nk cells,ATF1(+),ATF1,28,0,0,,,1.0,8,3000,1.0
+t/nk cells,USF2(+),USF2,26,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF566(+),ZNF566,26,0,0,,,1.0,8,3000,1.0
+t/nk cells,MXD4(+),MXD4,25,0,0,,,1.0,8,3000,1.0
+t/nk cells,NR2C2(+),NR2C2,24,0,0,,,1.0,8,3000,1.0
+t/nk cells,IKZF2(+),IKZF2,24,0,0,,,1.0,8,3000,1.0
+t/nk cells,IRF2(+),IRF2,23,0,0,,,1.0,8,3000,1.0
+t/nk cells,SMAD4(+),SMAD4,22,0,0,,,1.0,8,3000,1.0
+t/nk cells,JUNB(+),JUNB,21,0,0,,,1.0,8,3000,1.0
+t/nk cells,BHLHE40(+),BHLHE40,21,0,0,,,1.0,8,3000,1.0
+t/nk cells,MAF(+),MAF,21,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF678(+),ZNF678,20,0,0,,,1.0,8,3000,1.0
+t/nk cells,TCF7(+),TCF7,20,0,0,,,1.0,8,3000,1.0
+t/nk cells,PURA(+),PURA,19,0,0,,,1.0,8,3000,1.0
+t/nk cells,PBX4(+),PBX4,19,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF394(+),ZNF394,19,0,0,,,1.0,8,3000,1.0
+t/nk cells,TCF3(+),TCF3,19,0,0,,,1.0,8,3000,1.0
+t/nk cells,MEF2A(+),MEF2A,18,0,0,,,1.0,8,3000,1.0
+t/nk cells,UBP1(+),UBP1,17,0,0,,,1.0,8,3000,1.0
+t/nk cells,CLOCK(+),CLOCK,17,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF398(+),ZNF398,17,0,0,,,1.0,8,3000,1.0
+t/nk cells,BCL6(+),BCL6,17,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF384(+),ZNF384,16,0,0,,,1.0,8,3000,1.0
+t/nk cells,SMAD2(+),SMAD2,16,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZFP64(+),ZFP64,15,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF235(+),ZNF235,15,0,0,,,1.0,8,3000,1.0
+t/nk cells,LEF1(+),LEF1,14,0,0,,,1.0,8,3000,1.0
+t/nk cells,ETV6(+),ETV6,13,0,0,,,1.0,8,3000,1.0
+t/nk cells,BRF1(+),BRF1,12,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF91(+),ZNF91,12,0,0,,,1.0,8,3000,1.0
+t/nk cells,NR2C1(+),NR2C1,12,0,0,,,1.0,8,3000,1.0
+t/nk cells,ARID5B(+),ARID5B,12,0,0,,,1.0,8,3000,1.0
+t/nk cells,SMARCC2(+),SMARCC2,11,0,0,,,1.0,8,3000,1.0
+t/nk cells,NFATC1(+),NFATC1,11,0,0,,,1.0,8,3000,1.0
+t/nk cells,CTCF(+),CTCF,11,0,0,,,1.0,8,3000,1.0
+t/nk cells,NFE2L2(+),NFE2L2,11,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF721(+),ZNF721,10,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZNF264(+),ZNF264,10,0,0,,,1.0,8,3000,1.0
+t/nk cells,ZBTB16(+),ZBTB16,10,0,0,,,1.0,8,3000,1.0
