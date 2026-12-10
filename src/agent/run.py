@@ -254,7 +254,7 @@ REQUIRED_OUTPUTS = {
     "bubbletree": ["age_groups.csv", "bubbletree_decision_log.md"],
     "de_markers": ["celltype_labels.csv", "age_markers.csv", "de_markers_decision_log.md"],
     "grn": ["hub_tfs.csv", "regulon_age_tests.csv", "grn_decision_log.md"],
-    "pseudotime": ["pseudotime_donor_check.csv", "pseudotime_decision_log.md"],
+    "pseudotime": ["pseudotime_donor_check.csv", "excluded_samples.txt", "pseudotime_decision_log.md"],
     "perturbation": ["perturbation_summary.csv", "perturbation_decision_log.md"],
     "validation": ["candidate_table.csv", "validation_plan.md", "validation_decision_log.md"],
 }

@@ -26,7 +26,7 @@ It reuses an existing `grn_adjacencies_<name>.csv` in `--out` (GRNBoost2 is slow
 run.py has already checked that `.venv-scenic` and the resources are in place. If `run_scenic.py` still fails, report the error from its log and stop. Do not edit `run_scenic.py`, install packages, download files, or write your own replacement for GRNBoost2 or cisTarget.
 
 ## Design
-Same donor logic as the DE stage: one sample per donor, so any young vs old comparison is between donors, and the unit is the donor. Age overlaps with disease; the healthy/normal contrast is 39, 40, 44 vs 68, 71, 75. Report every age comparison on all donors and on healthy/normal donors only, plus Spearman against age as a continuous variable.
+Same donor logic as the DE stage: one sample per donor, so any young vs old comparison is between donors, and the unit is the donor. Age may overlap with disease; healthy donors are those with `disease_status` normal, in the age groups of `age_groups.csv`. Report every age comparison on all donors and on healthy/normal donors only, plus Spearman against age as a continuous variable.
 
 GRNs are built per cell type, pooling all heart donors of that cell type, so the network is not biased toward one age group.
 
@@ -34,7 +34,7 @@ GRNs are built per cell type, pooling all heart donors of that cell type, so the
 1. **Choose cell types.** Start with cell types that have enough cells in both age groups (at least ~2 donors per group with ≥20 cells each) and that carry age markers. Say which cell types you run and which you skip. Use a file-safe tag per cell type, as in the DE stage (e.g. `t/nk cells` → `t_nk_cells`).
 2. **Expression matrix per cell type** (in your kernel).
    - Take log-normalized `X`.
-   - Cap cells per donor. Normalization fixed depth per cell, not the number of cells per donor, which differs up to ~10x (e.g. cardiomyocytes 325 to 3,448). GRNBoost2 treats each cell as one observation, so without balancing the network mostly reflects the largest donors. Sample randomly with a fixed seed. Consider setting the cap near the smaller donors (e.g. the lower quartile of donor cell counts in that cell type, not below ~200), so the largest-to-smallest donor ratio stays small; weigh this against having too few cells overall. Report the cap and that ratio per cell type.
+   - Cap cells per donor. Normalization fixed depth per cell, not the number of cells per donor, which can differ ~10x between donors. GRNBoost2 treats each cell as one observation, so without balancing the network mostly reflects the largest donors. Sample randomly with a fixed seed. Consider setting the cap near the smaller donors (e.g. the lower quartile of donor cell counts in that cell type, not below ~200), so the largest-to-smallest donor ratio stays small; weigh this against having too few cells overall. Report the cap and that ratio per cell type.
    - Columns must be gene symbols: rename to `var['symbol']`, drop genes whose symbol is still an Ensembl ID (`ENSG...`), and sum genes that share a symbol. With Ensembl IDs no TF matches and `run_scenic.py` stops.
    - Keep genes expressed in a reasonable fraction of cells (e.g. ≥5–10%), and always keep the age markers and the TFs that pass the expression filter. Report the cells × genes you end up with.
    - Make the cell index unique across samples (e.g. `<sample>_<barcode>`) and keep a cell → sample table for step 4.

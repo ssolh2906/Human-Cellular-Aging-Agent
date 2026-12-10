@@ -4,7 +4,7 @@ Cluster each QC'd sample and build one scBubbleTree per sample, then stop.
 ## Input
 - `output/processed_h5ad/Sample_<id>_processed.h5ad`, one per sample, from the qc stage: `X` is log-normalized over all genes, raw counts are in `layers['counts']`, PCA in `obsm['X_pca']`, the neighbor graph and UMAP are computed, gene symbols in `var['symbol']`, donor metadata (age, tissue, sex, disease_status) in `obs`.
 - The newest `analysis_results/qc_<YYYYMMDD_HHMMSS>/qc_decision_log.md`: the QC choices and any excluded samples. Read it first and print the folder you use.
-- `data/broad/metadata.json` (20 donors: heart and brain, healthy and diseased).
+- `data/broad/metadata.json`: age, tissue, sex and disease status per donor.
 If a processed file is missing, report it and carry on with the others.
 
 ## Steps

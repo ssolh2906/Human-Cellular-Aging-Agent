@@ -2,11 +2,19 @@ Use CellOracle to run the in-silico perturbation stage for the human heart aging
 
 ## Required inputs and checks
 
-- Read the pseudotime decision log before starting. Use the pseudotime and GRN folders named in "Inputs from this pipeline run", and the `pseudotime_<tag>.h5ad` files in that pseudotime folder. Sample_1941 (the 9-year-old donor with DCM) must be absent; `run_celloracle.py` also checks this and stops if it is present.
-- Use the matching GRN run's `hub_tfs.csv`. Its actual columns include `TF`, `cell_types`, `activity_change_all`, `direction_activity`, and `holds_healthy_only`; do not assume columns that are not present. Cell-type tags map to labels as follows: `cardiomyocytes` → `cardiomyocytes`, `endocardial_cells` → `endocardial cells`, `endothelial_cells` → `endothelial cells`, `fibroblasts` → `fibroblasts`, `macrophages` → `macrophages`, `pericytes` → `pericytes`.
-- Confirm the input age groups are `young` and `old`, and use the exact sample-level grouping already recorded in the pseudotime output. Do not reassign the age groups or change the youngest-donor root.
+- Read the pseudotime decision log before starting. Use the pseudotime and GRN folders named in "Inputs from this pipeline run", and the `pseudotime_<tag>.h5ad` files in that pseudotime folder. The donors the pseudotime stage excluded are listed in its `excluded_samples.txt`; pass them to the runner with `--exclude-samples`, which stops if any of them is in an input.
+- Use the matching GRN run's `hub_tfs.csv`. Its actual columns include `TF`, `cell_types`, `activity_change_all`, `direction_activity`, and `holds_healthy_only`; do not assume columns that are not present. A file tag is its label with `_` for spaces (`smooth_muscle_cells` → `smooth muscle cells`).
+- Confirm the input age groups are `young` and `old`, and use the exact sample-level grouping already recorded in the pseudotime output. Do not reassign the age groups or change the pseudotime root.
 - CellOracle runs in `.venv-celloracle`, a separate Python 3.10 environment. Invoke the fixed runner with that interpreter; do not import CellOracle in the main agent kernel. `run.py` has already checked that the environment imports successfully.
-- Review the official CellOracle workflow: [network analysis](https://morris-lab.github.io/CellOracle.documentation/tutorials/network_analysis.html), [simulation](https://morris-lab.github.io/CellOracle.documentation/tutorials/simulation.html), [base GRN](https://morris-lab.github.io/CellOracle.documentation/tutorials/base_grn.html), and [installation](https://morris-lab.github.io/CellOracle.documentation/installation/index.html). Use the documented human promoter base GRN because no matched ATAC-seq base network is available.
+
+## CellOracle in brief
+
+What the runner does, so you can read its logs and skip reasons. Do not change these steps or settings.
+- **Base GRN**: possible TF → target links from TF motifs in gene promoters (the human promoter base GRN, hg19). It only says which links may exist. A TF missing from it cannot be simulated (skip reason: absent from base GRN). It is not cell-type specific; a better one needs matched ATAC-seq data, which this pipeline does not have.
+- **Imputation**: KNN smoothing on a PCA of the counts, so sparse single-cell values do not dominate. Everything after this uses the imputed values.
+- **Links**: within the allowed links, regularized regression (bagging ridge) fits each target gene on its TFs, separately for each `age_group`. Weak links are filtered out. A TF with no links left in the `old` model has nothing to push (skip reason: no old-group links).
+- **Simulation**: sets one TF's value in old cells (0 for knockout, a raised value for over-expression) and passes the change through the fitted network for a few steps. The predicted shift per cell is simulated minus imputed expression. The model is linear, so knockout and over-expression give mirror-image shifts, and a TF with few links gives a small shift whatever its biology.
+- **Not modeled**: feedback beyond the propagation steps, protein-level or signaling effects, and genes outside the model's gene set.
 
 ## Model and interpretation
 
@@ -23,13 +31,14 @@ Do not use the Palantir coordinate as an aging score: the existing age-rooted ps
 ## Execution
 
 1. Take the pseudotime and GRN folders named in "Inputs from this pipeline run" (when run alone, the newest completed `pseudotime_*` folder and the GRN folder its decision log names). Print both paths. Read the pseudotime decision log and GRN decision log first.
-2. Check which of the six cell types have a `pseudotime_<tag>.h5ad` and that Sample_1941 is excluded. A cell type the pseudotime stage skipped has no h5ad: record it as skipped with the reason from the pseudotime decision log, and run the others. Run the fixed script once per cell type, in sequence, using the corresponding h5ad and the matching `hub_tfs.csv`. Capture stdout/stderr in `{results_dir}/celloracle_<tag>.log` so errors and progress remain available. For example:
+2. Check which cell types have a `pseudotime_<tag>.h5ad`. A cell type the pseudotime stage skipped has no h5ad: record it as skipped with the reason from the pseudotime decision log, and run the others. Also skip a cell type with no rows in `hub_tfs.csv` (the runner stops on it) and record "no hub TFs". Run the fixed script once per cell type, in sequence, using the corresponding h5ad and the matching `hub_tfs.csv`. Capture stdout/stderr in `{results_dir}/celloracle_<tag>.log` so errors and progress remain available. For example:
 
    ```bash
    python - <<'PY'
    import subprocess
    from pathlib import Path
 
+   excluded = Path("analysis_results/pseudotime_YYYYMMDD_HHMMSS/excluded_samples.txt").read_text().split()
    command = [
        ".venv-celloracle/bin/python", "src/06_perturbation/run_celloracle.py",
        "--input", "analysis_results/pseudotime_YYYYMMDD_HHMMSS/pseudotime_cardiomyocytes.h5ad",
@@ -40,6 +49,7 @@ Do not use the Palantir coordinate as an aging score: the existing age-rooted ps
        "--processed-dir", "output/processed_h5ad",
        "--gene-set", "hubs_targets",
        "--n-null", "100",
+       "--exclude-samples", *excluded,
    ]
    log = Path("{results_dir}") / "celloracle_cardiomyocytes.log"
    with log.open("w") as stream:
@@ -47,7 +57,7 @@ Do not use the Palantir coordinate as an aging score: the existing age-rooted ps
    PY
    ```
 
-   Repeat with the matching tags: `endocardial_cells`, `endothelial_cells`, `fibroblasts`, `macrophages`, and `pericytes`. Do not start the next cell type until the current process finishes. If no candidates are supported, the runner records skip reasons and exits successfully; continue with the next type. For other errors, preserve the log, report the error, and stop rather than writing a replacement CellOracle implementation or silently substituting data.
+   Repeat for every other cell type that has a `pseudotime_<tag>.h5ad`. Do not start the next cell type until the current process finishes. If none of a cell type's hub TFs can be simulated, the runner records skip reasons and exits successfully; continue with the next type. For other errors, preserve the log, report the error, and stop rather than writing a replacement CellOracle implementation or silently substituting data.
 3. Check all outputs and report candidates skipped for missing expression, base-GRN support, or old-group model links. A failed or unsupported simulation is not a negative biological result.
 4. After every cell type that has an h5ad finishes, run `python src/06_perturbation/summarize_perturbation.py --results-dir {results_dir}`. It writes `perturbation_summary.csv` (one row per cell type × hub TF, BH-adjusted across all hubs) and three plots. Then draw one report figure per cell type that has a `perturbation_vs_null_<tag>.csv`, in your kernel, and view them:
    ```python

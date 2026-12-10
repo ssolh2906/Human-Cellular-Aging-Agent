@@ -10,7 +10,7 @@ Prioritize the perturbation candidates and write a proposed laboratory validatio
 
 ## Model and interpretation
 
-The perturbation scores are exploratory direction-of-change metrics from one linear simulation, with 5 young and 7 old donors (3 vs 3 healthy) and a generic hg19 promoter base GRN. In the current run no candidate passes BH correction, so every candidate in this stage is a hypothesis for the bench, not a result. Write it that way in every output, and never describe a candidate as validated, rejuvenating or a drug target.
+The perturbation scores are exploratory direction-of-change metrics from one linear simulation, with few donors (take the counts from the perturbation decision log) and a generic hg19 promoter base GRN. Even a candidate that passes BH correction is a hypothesis for the bench, not a result. Write it that way in every output, and never describe a candidate as validated, rejuvenating or a drug target.
 
 Count each TF once per cell type, in its pre-specified mode only (`expected_mode`). KO and OE are mirror images of the same linear model (`ko_oe_effect_correlation` is about -1), so never present them as two pieces of support. The all-donor and healthy-only scores come from one network fitted on all donors, so agreement between them is consistency, not replication.
 
@@ -30,7 +30,7 @@ Most transcription factors have no direct small-molecule drug. An empty DGIdb re
    ```
 
    It writes `candidate_table.csv` (every hub TF, ranked, with `beats_null_both`, `near_miss`, `passes_bh`, `stress_gene`, `shortlist`, `lab_direction`) and `candidate_genes.txt` (the shortlist's unique symbols). Read both. Do not change the thresholds unless the task text asks you to; if you do, record the change and the reason.
-3. Query DGIdb for the shortlist:
+3. Query DGIdb for the shortlist. If `candidate_genes.txt` is empty, skip this step: no DGIdb files are written, and the decision log says so.
 
    ```bash
    python src/07_validation/query_dgidb.py \
@@ -39,7 +39,7 @@ Most transcription factors have no direct small-molecule drug. An empty DGIdb re
    ```
 
    It writes `dgidb_summary.csv`, `dgidb_interactions.csv` and `dgidb_gene_categories.csv`, and caches the raw responses in `analysis_results/validation_cache/dgidb_cache.json` so a re-run needs no internet. Add `--refresh` only to deliberately re-query. Report per gene how many interactions and approved drugs were found, including the zeros.
-4. Write `{results_dir}/validation_plan.md`: a short shared preamble, then one section per shortlisted candidate (cell type × TF), in the table's rank order. Title the document as a proposal and repeat on each section that it is untested. Each section covers:
+4. Write `{results_dir}/validation_plan.md`: a short shared preamble, then one section per shortlisted candidate (cell type × TF), in the table's rank order. With an empty shortlist, write only the preamble and why nothing was shortlisted. Title the document as a proposal and repeat on each section that it is untested. Each section covers:
    - the computational evidence, with the numbers: pre-specified mode, both cosines, both empirical p values, both BH q values, and the stress-gene flag if set;
    - the perturbation to run, matched to the predicted direction (CRISPRi or RNAi for `loss_of_function`, CRISPRa or mRNA for `gain_of_function`), plus any DGIdb drug whose directionality matches, and the controls (non-targeting guide or scrambled siRNA, and a TF already known in the literature where one fits);
    - the cell model, with the donor age range and passage, e.g. primary aged human cardiac fibroblasts for a fibroblast candidate and primary aged human cardiac microvascular endothelial cells for an endothelial one, and say that the simulation was fitted on heart tissue from this project's donors;
@@ -61,7 +61,7 @@ Most transcription factors have no direct small-molecule drug. An empty DGIdb re
 
 ## Outputs
 
-In `{results_dir}`: `candidate_table.csv`, `candidate_genes.txt`, `dgidb_summary.csv`, `dgidb_interactions.csv`, `dgidb_gene_categories.csv`, `fig9_candidates.png` (or `fig9_funnel.png` above 32 hub pairs), `validation_plan.md`, `validation_decision_log.md`. The raw DGIdb responses are cached outside the run folder, in `analysis_results/validation_cache/dgidb_cache.json`.
+In `{results_dir}`: `candidate_table.csv`, `candidate_genes.txt`, `dgidb_summary.csv`, `dgidb_interactions.csv`, `dgidb_gene_categories.csv` (only with a non-empty shortlist), `fig9_candidates.png` (or `fig9_funnel.png` above 32 hub pairs), `validation_plan.md`, `validation_decision_log.md`. The raw DGIdb responses are cached outside the run folder, in `analysis_results/validation_cache/dgidb_cache.json`.
 
 No pipeline script needs to be saved: `prioritize_candidates.py` and `query_dgidb.py` are the fixed reproducible scripts for this stage.
 

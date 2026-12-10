@@ -11,7 +11,7 @@ If a heart tree or processed file is missing, report it and carry on with the ot
 
 ## Design
 There is one sample per donor and every sample has a single age, so young vs old is always a comparison between donors. Cells are not independent replicates: the unit is the donor.
-- Age overlaps with disease: diabetes and DCM appear at many ages, and every donor aged 53–62 is diseased. The healthy/normal contrast is 39, 40, 44 vs 68, 71, 75. Run each comparison on all donors and again on healthy/normal donors only, and report both.
+- Age may overlap with disease. Check in the metadata which diseases appear at which ages, and print the healthy donors (`disease_status` normal) in each age group. Run each comparison on all donors and again on healthy/normal donors only, and report both.
 - With only a handful of donors per group, also check that a gene's trend holds against age as a continuous variable, not only in the binary split.
 
 ## Steps

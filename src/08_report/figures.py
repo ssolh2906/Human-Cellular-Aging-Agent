@@ -168,7 +168,8 @@ def fig_qc_cells(qc_summary, donors, out_path):
     """F2: cells per sample before and after QC, split into kept, doublets and other QC removals.
     qc_summary: one row per sample with sample, cells_before, cells_after, doublets_removed."""
     _setup()
-    qc = qc_summary.assign(sample=qc_summary["sample"].map(_sample_key))
+    # qc_summary.csv carries its own age column; take age from donors so the merge does not clash
+    qc = qc_summary.drop(columns=["age"], errors="ignore").assign(sample=qc_summary["sample"].map(_sample_key))
     qc = donors[["sample", "age"]].merge(qc, on="sample", how="inner").sort_values("age")
     doublets = qc["doublets_removed"].fillna(0)
     other = (qc["cells_before"] - qc["cells_after"] - doublets).clip(lower=0)
