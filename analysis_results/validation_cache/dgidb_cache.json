@@ -1044,5 +1044,737 @@
         }
       ]
     }
+  },
+  "FOS": {
+    "gene": "FOS",
+    "queried_at": "2026-12-10T00:24:00+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "FOS",
+      "longName": "Fos proto-oncogene, AP-1 transcription factor subunit",
+      "conceptId": "hgnc:3796",
+      "interactions": [
+        {
+          "interactionScore": 0.2601263029936351,
+          "interactionTypes": [],
+          "drug": {
+            "name": "ANTIBIOTIC",
+            "conceptId": "ncit:C258",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 15773551
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.06785903556355699,
+          "interactionTypes": [],
+          "drug": {
+            "name": "TETRADECANOYLPHORBOL ACETATE",
+            "conceptId": "ncit:C866",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9242432
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 1.170568363471358,
+          "interactionTypes": [],
+          "drug": {
+            "name": "INTERFERON-BETA",
+            "conceptId": "rxcui:4381",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 2491749
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4682273453885432,
+          "interactionTypes": [],
+          "drug": {
+            "name": "BROMOCRIPTINE MESYLATE",
+            "conceptId": "rxcui:142426",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 11680511
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.9364546907770864,
+          "interactionTypes": [],
+          "drug": {
+            "name": "SAPONIN",
+            "conceptId": "ncit:C823",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 12451485
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4682273453885432,
+          "interactionTypes": [],
+          "drug": {
+            "name": "IMMUNOTHERAPEUTIC AGENT",
+            "conceptId": "ncit:C308",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 1517537
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.5852841817356791,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DAIDZEIN",
+            "conceptId": "ncit:C1060",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 8593857
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2601263029936351,
+          "interactionTypes": [],
+          "drug": {
+            "name": "URSODIOL",
+            "conceptId": "rxcui:11065",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 11033072
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 2.341136726942716,
+          "interactionTypes": [],
+          "drug": {
+            "name": "RECOMBINANT INTERLEUKIN-1-BETA",
+            "conceptId": "ncit:C585",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 8677009
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.3344481038489594,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PILOCARPINE HYDROCHLORIDE",
+            "conceptId": "rxcui:235426",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9661997
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03547176859004115,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PACLITAXEL PROTEIN-BOUND",
+            "conceptId": "rxcui:486610",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9588740
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1265479311860927,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PHENOBARBITAL",
+            "conceptId": "rxcui:8134",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9187311
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.222965402565973,
+          "interactionTypes": [],
+          "drug": {
+            "name": "THROMBIN ALFA",
+            "conceptId": "rxcui:1367075",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 2119237
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.06002914684468503,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DEHYDRATED ALCOHOL",
+            "conceptId": "rxcui:1310469",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 16750178
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.6688962076979189,
+          "interactionTypes": [],
+          "drug": {
+            "name": "MITOGEN-ACTIVATED PROTEIN KINASE INHIBITOR",
+            "conceptId": "ncit:C2149",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 14511403
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 4.682273453885433,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PROTEIN KINASE A INHIBITOR",
+            "conceptId": "ncit:C2148",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9093533
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2464354449413385,
+          "interactionTypes": [],
+          "drug": {
+            "name": "NIMODIPINE",
+            "conceptId": "rxcui:7426",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 8301097
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.3121515635923622,
+          "interactionTypes": [],
+          "drug": {
+            "name": "BACLOFEN",
+            "conceptId": "rxcui:1292",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 11301212
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.7803789089809055,
+          "interactionTypes": [],
+          "drug": {
+            "name": "TAK-071",
+            "conceptId": "drugbank:DB18954",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "Drug Repurposing Hub"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 1.170568363471358,
+          "interactionTypes": [],
+          "drug": {
+            "name": "MAGNESIUM SULFATE",
+            "conceptId": "ncit:C623",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 11336444
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "FOS",
+      "conceptId": "hgnc:3796",
+      "longName": "Fos proto-oncogene, AP-1 transcription factor subunit",
+      "geneCategoriesWithSources": [
+        {
+          "name": "DRUGGABLE GENOME",
+          "sourceNames": [
+            "HingoraniCasas"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR COMPLEX",
+          "sourceNames": [
+            "GO"
+          ]
+        }
+      ]
+    }
+  },
+  "FOXP1": {
+    "gene": "FOXP1",
+    "queried_at": "2026-12-10T00:24:00+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "FOXP1",
+      "longName": "forkhead box P1",
+      "conceptId": "hgnc:3823",
+      "interactions": [
+        {
+          "interactionScore": 1.114827012829865,
+          "interactionTypes": [],
+          "drug": {
+            "name": "POZIOTINIB",
+            "conceptId": "ncit:C98838",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 1.300631514968175,
+          "interactionTypes": [],
+          "drug": {
+            "name": "SAPITINIB",
+            "conceptId": "ncit:C77887",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "FOXP1",
+      "conceptId": "hgnc:3823",
+      "longName": "forkhead box P1",
+      "geneCategoriesWithSources": [
+        {
+          "name": "CLINICALLY ACTIONABLE",
+          "sourceNames": [
+            "CarisMolecularIntelligence",
+            "FoundationOneGenes",
+            "MskImpact",
+            "Tempus"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR COMPLEX",
+          "sourceNames": [
+            "GO"
+          ]
+        }
+      ]
+    }
+  },
+  "JUNB": {
+    "gene": "JUNB",
+    "queried_at": "2026-12-10T00:24:00+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "JUNB",
+      "longName": "JunB proto-oncogene, AP-1 transcription factor subunit",
+      "conceptId": "hgnc:6205",
+      "interactions": [
+        {
+          "interactionScore": 0.5320765288506173,
+          "interactionTypes": [],
+          "drug": {
+            "name": "BRIGATINIB",
+            "conceptId": "rxcui:1921217",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4502186013351378,
+          "interactionTypes": [],
+          "drug": {
+            "name": "INSULIN, REGULAR, HUMAN",
+            "conceptId": "rxcui:253182",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 8264634
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.9004372026702756,
+          "interactionTypes": [],
+          "drug": {
+            "name": "THERAPEUTIC CYTOKINE",
+            "conceptId": "ncit:C1283",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9591138
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.269096175510657,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DEXAMETHASONE",
+            "conceptId": "rxcui:3264",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9024781
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "JUNB",
+      "conceptId": "hgnc:6205",
+      "longName": "JunB proto-oncogene, AP-1 transcription factor subunit",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR COMPLEX",
+          "sourceNames": [
+            "GO"
+          ]
+        },
+        {
+          "name": "TUMOR SUPPRESSOR",
+          "sourceNames": [
+            "GO"
+          ]
+        }
+      ]
+    }
+  },
+  "POU2F1": {
+    "gene": "POU2F1",
+    "queried_at": "2026-12-10T00:24:00+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "POU2F1",
+      "longName": "POU class 2 homeobox 1",
+      "conceptId": "hgnc:9212",
+      "interactions": []
+    },
+    "categories_node": {
+      "name": "POU2F1",
+      "conceptId": "hgnc:9212",
+      "longName": "POU class 2 homeobox 1",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "KLF3": {
+    "gene": "KLF3",
+    "queried_at": "2026-12-10T00:24:00+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": false,
+    "interactions_node": null,
+    "categories_node": null
   }
 }

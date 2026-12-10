@@ -22,6 +22,7 @@ and write one PNG each.
 """
 
 # IMPORTS
+import itertools
 import json
 import math
 from pathlib import Path
@@ -33,7 +34,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import seaborn as sns
-from scipy.stats import spearmanr
+from scipy.stats import rankdata
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 METADATA_PATH = PROJECT_ROOT / "data" / "broad" / "metadata.json"
@@ -239,12 +240,31 @@ def _hub_pairs(hub_tfs):
     return hub_tfs[["TF", "cell_types"]].rename(columns={"cell_types": "cell_type"}).drop_duplicates()
 
 
+def _spearman_perm(x, y, max_exact=8, n_perm=100_000, seed=0):
+    """Spearman rho with a two-sided permutation p: exact up to max_exact donors, else n_perm random
+    permutations. Same rule as the pseudotime stage, so titles match its CSV; scipy's t-approximation is
+    off with 5-6 donors."""
+    rx, ry = rankdata(x), rankdata(y)
+    rx, ry = rx - rx.mean(), ry - ry.mean()
+    rho = rx @ ry / np.sqrt((rx @ rx) * (ry @ ry))
+    n = len(rx)
+    if n <= max_exact:
+        perms = np.array(list(itertools.permutations(range(n))))
+    else:
+        perms = np.random.default_rng(seed).random((n_perm, n)).argsort(axis=1)
+    null = ry[perms] @ rx / np.sqrt((rx @ rx) * (ry @ ry))
+    hits = (np.abs(null) >= abs(rho) - 1e-12).sum()
+    # Random permutations count the observed order once (+1), so p is never 0
+    p = hits / len(perms) if n <= max_exact else (hits + 1) / (n_perm + 1)
+    return rho, p
+
+
 def _rho_label(df, x, y):
     """Spearman over donors, for all and healthy-only; descriptive, printed in the panel title."""
     out = []
     for name, part in (("all", df), ("healthy", df[df["healthy"]])):
         if len(part) >= 3 and part[y].nunique() > 1:
-            rho, p = spearmanr(part[x], part[y])
+            rho, p = _spearman_perm(part[x].to_numpy(), part[y].to_numpy())
             out.append(f"{name} ρ={rho:.2f} ({_fmt_p(p)})")
     return ", ".join(out)
 
