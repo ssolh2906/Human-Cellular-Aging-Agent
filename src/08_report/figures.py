@@ -16,6 +16,7 @@ and write one PNG each.
   rf.fig_regulon_heatmap(hub_tfs, regulon_age_tests, "<results_dir>/fig6_regulon_heatmap.png")
   rf.fig_pseudotime_by_age(donor_check, "<results_dir>/fig7_pseudotime_by_age.png")
   rf.fig_perturbation_null(vs_null, null_scores, "fibroblasts", "<results_dir>/fig8_null_fibroblasts.png")
+  rf.fig_model_agreement(scgpt_vs_celloracle, "<results_dir>/fig8b_scgpt_vs_celloracle.png")  # scgpt stage
   # F9: dot grid up to GRID_MAX_CANDIDATES (cell type, hub TF) pairs, bar funnel above that
   rf.fig_candidate_grid(hub_tfs, candidate_table, "<results_dir>/fig9_candidates.png")
   rf.fig_candidate_funnel(hub_tfs, perturbation_summary, candidate_table, "<results_dir>/fig9_funnel.png")
@@ -527,4 +528,31 @@ def fig_candidate_grid(hub_tfs, candidate_table, out_path):
                for c in shown]
     ax.legend(handles=handles, loc="upper left", bbox_to_anchor=(1.01, 1), frameon=False, fontsize=8.5)
     ax.set_title("From hub TFs to bench candidates (one dot per cell type, TF)")
+    return _save(fig, out_path)
+
+
+def fig_model_agreement(both, out_path):
+    """F8b: each hub's null percentile (pre-specified mode, all donors) in CellOracle vs scGPT. both: the scgpt
+    stage's scgpt_vs_celloracle.csv. Top-right = beats most random TFs in both models; the two models share
+    hubs and donors, so agreement is consistency, not replication."""
+    _setup()
+    x, y = "all_expected_null_percentile_celloracle", "all_expected_null_percentile_scgpt"
+    d = both.dropna(subset=[x, y])
+    fig, ax = plt.subplots(figsize=(6.4, 5.4))
+    for ct, part in d.groupby("cell_type"):
+        ax.scatter(part[x], part[y], s=40, color=CELL_TYPE_COLORS.get(ct, COLORS["other"]), label=ct,
+                   edgecolor="white", linewidth=0.6, zorder=3)
+    # Name the hubs that beat 90% of random TFs in either model
+    for _, r in d[(d[x] >= 90) | (d[y] >= 90)].iterrows():
+        ax.annotate(r["TF"], (r[x], r[y]), fontsize=7, xytext=(3, 3), textcoords="offset points")
+    for v in (50, 90):
+        ax.axvline(v, color="0.6" if v == 50 else "0.35", linestyle=":" if v == 50 else "--", linewidth=0.8)
+        ax.axhline(v, color="0.6" if v == 50 else "0.35", linestyle=":" if v == 50 else "--", linewidth=0.8)
+    ax.set_xlim(-2, 102)
+    ax.set_ylim(-2, 102)
+    ax.set_xlabel("CellOracle: % of random TFs beaten")
+    ax.set_ylabel("scGPT: % of random TFs beaten")
+    rho = d[x].corr(d[y], method="spearman") if len(d) > 2 else float("nan")
+    ax.set_title(f"Hub TFs in two perturbation models (n = {len(d)}, Spearman ρ = {rho:.2f})", fontsize=10)
+    ax.legend(frameon=False, bbox_to_anchor=(1.01, 1), loc="upper left", fontsize=8)
     return _save(fig, out_path)

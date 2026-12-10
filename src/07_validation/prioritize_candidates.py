@@ -21,6 +21,8 @@ Flags added:
   shortlist        beats_null_both or near_miss
   lab_direction    loss_of_function for a knockout hit, gain_of_function for an over-expression hit
   evidence_tier    always "exploratory" in this design: nothing survives multiple-testing correction
+  scgpt_*          with --scgpt-dir: the same hub's scGPT scores (pre-specified mode) and scgpt_near
+                   (both scGPT p < --near-miss). Reported next to CellOracle; it does not change the shortlist.
 Sort: shortlist first, then the worse of the two empirical p values, then mean cosine descending.
 """
 
@@ -69,6 +71,16 @@ def build_table(summary, alpha=0.05, near_miss=0.10):
     return t
 
 
+def add_scgpt(t, scgpt, near_miss=0.10):
+    """Second-model view from the scgpt stage, matched on cell type, TF and the pre-specified mode."""
+    cols = {"all_expected_cosine": "scgpt_all_cosine", "all_expected_empirical_p": "scgpt_all_p",
+            "healthy_expected_cosine": "scgpt_healthy_cosine", "healthy_expected_empirical_p": "scgpt_healthy_p"}
+    s = scgpt[["cell_type", "TF", "expected_mode", *cols]].rename(columns=cols)
+    t = t.merge(s, on=["cell_type", "TF", "expected_mode"], how="left")
+    t["scgpt_near"] = (t["scgpt_all_p"] < near_miss) & (t["scgpt_healthy_p"] < near_miss)
+    return t
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -76,6 +88,8 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--alpha", type=float, default=0.05)
     parser.add_argument("--near-miss", type=float, default=0.10)
+    parser.add_argument("--scgpt-dir", type=Path, default=None,
+                        help="scgpt stage folder (scgpt_summary.csv); adds scgpt_* columns, shortlist unchanged")
     args = parser.parse_args()
 
     src = args.perturbation_dir / "perturbation_summary.csv"
@@ -86,6 +100,15 @@ def main():
     args.output.mkdir(parents=True, exist_ok=True)
 
     table = build_table(pd.read_csv(src), args.alpha, args.near_miss)
+    if args.scgpt_dir is not None:
+        scgpt_path = args.scgpt_dir / "scgpt_summary.csv"
+        scgpt = pd.read_csv(scgpt_path) if scgpt_path.is_file() else pd.DataFrame()
+        if scgpt.empty:
+            print(f"[scgpt] {scgpt_path} missing or empty; no scgpt columns added")
+        else:
+            table = add_scgpt(table, scgpt, args.near_miss)
+            print(f"[scgpt] {int(table['scgpt_near'].sum())} hubs with scGPT p < {args.near_miss} in both scorings; "
+                  f"{int((table['shortlist'] & table['scgpt_near']).sum())} of them shortlisted")
     table.to_csv(args.output / "candidate_table.csv", index=False)
     genes = list(dict.fromkeys(table.loc[table["shortlist"], "TF"]))
     (args.output / "candidate_genes.txt").write_text("\n".join(genes) + ("\n" if genes else ""),

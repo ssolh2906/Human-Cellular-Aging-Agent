@@ -13,12 +13,16 @@ stage prompt is replaced with that path. The same timestamp names the run's pipe
   python src/agent/run.py --stage bubbletree --max-iterations 60
   python src/agent/run.py --stage bubbletree "Only process samples 3444 and 1931 for now."
 
-Script stages (SCRIPT_STAGES: download, preprocess, report) are plain code, no agent and no API calls. download and
-preprocess skip files that already exist, so re-running them is cheap. report collects the last all-run's figures and
-decision logs into analysis_results/report_<run_id>/report.md (src/08_report/build_report.py).
+Script stages (SCRIPT_STAGES: download, preprocess, scgpt, report) are plain code, no agent and no API calls. download
+and preprocess skip files that already exist, so re-running them is cheap. scgpt runs src/06_perturbation/run_scgpt.py
+per cell type on the last all-run's folders (CPU unless SCGPT_DEVICE asks for the GPU, see docker-compose.gpu.yml).
+report collects the last all-run's figures and decision logs into analysis_results/report_<run_id>/report.md
+(src/08_report/build_report.py).
   python src/agent/run.py --stage download
   python src/agent/run.py --stage preprocess
+  python src/agent/run.py --stage scgpt
   python src/agent/run.py --stage report
+Optional stages (OPTIONAL_STAGES: scgpt): if their pre-check or run fails, an all-run skips them and goes on.
 
 All stages: runs enabled stages of PIPELINE in order (download -> preprocess -> qc -> bubbletree -> ...), up to
 the first stage that is not built or is disabled, and prints which stages are not run. Extra text is added to
@@ -63,6 +67,7 @@ PIPELINE = [
     ("grn", "Step 2: SCENIC gene regulatory networks"),
     ("pseudotime", "Step 3: pseudotime trajectories"),
     ("perturbation", "Step 4: in silico TF perturbation"),
+    ("scgpt", "Step 4: in silico TF perturbation with scGPT (script, optional)"),
     ("validation", "Step 5: candidate prioritization"),
     ("report", "Report: every stage's figures and decision log in one report.md (script)"),
 ]
@@ -86,7 +91,7 @@ def _data_present():
     return all((download_data.OUTPUT_DIR / f"Sample_{r['sample_id']}.tar.gz").exists() for r in rows)
 
 
-def _download():
+def _download(results=None):
     _src("00_download")
     import download_data
     # The archives are large and never change, so without credentials we reuse what is on disk
@@ -98,21 +103,62 @@ def _download():
     return (download_data.OUTPUT_DIR / "metadata.json").exists()
 
 
-def _preprocess():
+def _preprocess(results=None):
     _src("01_preprocess")
     import convert_to_h5ad
     return len(convert_to_h5ad.convert()) > 0
 
 
-def _report():
+def _report(results=None):
     _src("08_report")
     import build_report
     # Reads STATE_PATH, so in an all-run it sees the folders this run's stages just wrote
     return build_report.build(STATE_PATH).exists()
 
 
-# Plain-code stages: no agent, no results folder. Each returns True when it finished.
-SCRIPT_STAGES = {"download": _download, "preprocess": _preprocess, "report": _report}
+SCGPT_PY = PROJECT_ROOT / ".venv-scgpt" / "bin" / "python"
+
+
+def _scgpt(results=None):
+    """run_scgpt.py once per cell type with a pseudotime h5ad, then the summary. Inputs are this run's
+    grn, pseudotime and perturbation folders from the state file. A failed cell type is logged and skipped."""
+    _src("06_perturbation")
+    import summarize_scgpt
+    stages = (load_state() or {}).get("stages", {})
+    dirs = {s: stages.get(s, {}).get("results_dir") for s in ("grn", "pseudotime", "perturbation")}
+    if not (dirs["grn"] and dirs["pseudotime"]):
+        print("[scgpt] no finished grn/pseudotime folders in the last pipeline run; nothing to do.")
+        return False
+    out = RESULTS_ROOT / f"scgpt_{datetime.datetime.now():%Y%m%d_%H%M%S}"
+    out.mkdir(parents=True)
+    if results is not None:
+        results["results_dir"] = out.relative_to(PROJECT_ROOT).as_posix()
+    pseudo = PROJECT_ROOT / dirs["pseudotime"]
+    excluded_file = pseudo / "excluded_samples.txt"
+    excluded = excluded_file.read_text().split() if excluded_file.exists() else []
+    print(f"[scgpt] results {out.relative_to(PROJECT_ROOT).as_posix()}; device setting "
+          f"SCGPT_DEVICE={os.environ.get('SCGPT_DEVICE', 'cpu (default)')}")
+    failed = []
+    for h5ad in sorted(pseudo.glob("pseudotime_*.h5ad")):
+        tag = h5ad.stem.removeprefix("pseudotime_")
+        cmd = [str(SCGPT_PY), "src/06_perturbation/run_scgpt.py", "--input", str(h5ad), "--cell-type", tag,
+               "--grn-dir", str(PROJECT_ROOT / dirs["grn"]), "--output", str(out), "--exclude-samples", *excluded]
+        print(f"[scgpt] {tag} ...", flush=True)
+        with open(out / f"scgpt_{tag}.log", "w", encoding="utf-8") as log:
+            rc = subprocess.run(cmd, cwd=PROJECT_ROOT, stdout=log, stderr=subprocess.STDOUT, check=False).returncode
+        last = (out / f"scgpt_{tag}.log").read_text(encoding="utf-8").strip().splitlines()[-1:] or [""]
+        print(f"[scgpt] {tag}: {'ok' if rc == 0 else f'FAILED (exit {rc})'} | {last[0]}")
+        if rc:
+            failed.append(tag)
+    perturbation = PROJECT_ROOT / dirs["perturbation"] if dirs["perturbation"] else None
+    return summarize_scgpt.summarize(out, perturbation, failed).exists()
+
+
+# Plain-code stages: no agent. Each takes the stage's state entry (results) and returns True when it finished;
+# one that writes a results folder records it in results["results_dir"].
+SCRIPT_STAGES = {"download": _download, "preprocess": _preprocess, "scgpt": _scgpt, "report": _report}
+# Stages the pipeline can do without: a failed pre-check or run skips them and the run goes on
+OPTIONAL_STAGES = {"scgpt"}
 
 
 def _credentials_ready():
@@ -172,6 +218,32 @@ def _celloracle_ready():
     return True
 
 
+def _scgpt_ready():
+    """Env importable and model on disk (asks y/N to download it). Optional stage: False only skips scgpt."""
+    if not SCGPT_PY.is_file():
+        print("\n[scgpt] .venv-scgpt missing (it is built in the Docker image; scripts/install_scgpt_env.sh); "
+              "scgpt will be skipped.")
+        return False
+    check = subprocess.run([str(SCGPT_PY), "-c", "import scgpt, torch; print('torch', torch.__version__)"],
+                           capture_output=True, text=True, check=False)
+    if check.returncode:
+        print(f"\n[scgpt] environment check failed, scgpt will be skipped:\n{(check.stderr or check.stdout).strip()[-500:]}")
+        return False
+    _src("06_perturbation")
+    import scgpt_model
+    if not scgpt_model.model_ready():
+        print(f"\n[scgpt] model missing: {scgpt_model.MODEL_DIR.relative_to(PROJECT_ROOT).as_posix()}")
+        if input(f"Download {scgpt_model.DOWNLOAD_NOTE}?\n[y/N] ").strip().lower() != "y":
+            print("[scgpt] not downloaded; scgpt will be skipped.")
+            return False
+        if subprocess.run([str(SCGPT_PY), "src/06_perturbation/scgpt_model.py", "--yes"], cwd=PROJECT_ROOT).returncode:
+            print("[scgpt] download failed; scgpt will be skipped.")
+            return False
+    print(f"\n[scgpt] ready ({check.stdout.strip()}); device: SCGPT_DEVICE="
+          f"{os.environ.get('SCGPT_DEVICE', 'cpu (default)')}")
+    return True
+
+
 # Terminal checks before a stage starts, so a missing input is handled by a person, not by the agent mid-run.
 # Each returns True when the stage can run.
 PRE_CHECKS = {
@@ -179,6 +251,7 @@ PRE_CHECKS = {
     "qc": _gene_map_ready,
     "grn": _grn_ready,
     "perturbation": _celloracle_ready,
+    "scgpt": _scgpt_ready,
 }
 
 
@@ -293,7 +366,7 @@ def run_stage(stage, extra, args, results=None):
     """One stage run: dated results folder, prompt with {results_dir} filled in. Returns True if it finished.
     `results`, if given, is a dict that receives the stage's results folder."""
     if stage in SCRIPT_STAGES:
-        return SCRIPT_STAGES[stage]()
+        return SCRIPT_STAGES[stage](results)
     ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
     run_ctx = {"stage": stage, "timestamp": ts}
     stage_prompt = None
@@ -375,11 +448,17 @@ def main():
         return
     # All checks up front, so questions come now and not after hours of earlier stages
     not_ready = set()
-    for i, (name, _) in enumerate(to_run):
+    for i, (name, desc) in enumerate(list(to_run)):
         check = PRE_CHECKS.get(name)
         if check and not check():
             not_ready.add(name)
-            to_run, skipped = to_run[:i], to_run[i:] + skipped
+            if name in OPTIONAL_STAGES:
+                # Later stages do not need it, so only this stage drops out
+                to_run = [s for s in to_run if s[0] != name]
+                skipped = [(name, desc)] + skipped
+                continue
+            cut = next(j for j, s in enumerate(to_run) if s[0] == name)
+            to_run, skipped = to_run[:cut], to_run[cut:] + skipped
             break
     print("[all] will run: " + (" -> ".join(name for name, _ in to_run) or "nothing"))
     print_not_built(skipped, built, not_ready)
@@ -393,6 +472,9 @@ def main():
         ok = run_stage(name, extra, args, results=info)
         info["status"] = "done" if ok else "failed"
         save_state(state)
+        if not ok and name in OPTIONAL_STAGES:
+            print(f"\n[all] optional stage '{name}' did not finish; continuing without it.")
+            continue
         if not ok:
             # Later stages read this stage's output, so running them on a half-finished result would mislead
             print(f"\n[all] stopped: '{name}' did not finish (max iterations or an error). "

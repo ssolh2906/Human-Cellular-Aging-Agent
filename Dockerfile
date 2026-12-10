@@ -45,6 +45,9 @@ COPY requirements-scgpt.txt ./
 COPY scripts/install_scgpt_env.sh scripts/
 RUN sed -i 's/\r$//' scripts/install_scgpt_env.sh && bash scripts/install_scgpt_env.sh
 
+# Test runner (tests/), main env only. Kept out of requirements.txt so adding it does not rebuild every env.
+RUN uv pip install --python .venv/bin/python pytest==9.2.0
+
 # The main env first on PATH: `python` in the container and in the agent's commands means .venv
 ENV PATH=/app/.venv/bin:$PATH
 

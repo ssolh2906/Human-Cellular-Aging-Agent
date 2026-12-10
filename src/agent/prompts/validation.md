@@ -29,6 +29,8 @@ Most transcription factors have no direct small-molecule drug. An empty DGIdb re
      --output {results_dir}
    ```
 
+   If this pipeline run has a `scgpt` folder with `scgpt_summary.csv`, add `--scgpt-dir <scgpt folder>`, and read its `scgpt_decision_log.md` first. It adds the same hubs' scores from the scGPT foundation model (`scgpt_*` columns, `scgpt_near`). They do not change the shortlist: report them next to CellOracle as a second, differently built model view. Both models share the hubs, donors and selection, so agreement is consistency, not replication. Without a scgpt folder, say in the log that scGPT did not run.
+
    It writes `candidate_table.csv` (every hub TF, ranked, with `beats_null_both`, `near_miss`, `passes_bh`, `stress_gene`, `shortlist`, `lab_direction`) and `candidate_genes.txt` (the shortlist's unique symbols). Read both. Do not change the thresholds unless the task text asks you to; if you do, record the change and the reason.
 3. Query DGIdb for the shortlist. If `candidate_genes.txt` is empty, skip this step: no DGIdb files are written, and the decision log says so.
 
@@ -40,7 +42,7 @@ Most transcription factors have no direct small-molecule drug. An empty DGIdb re
 
    It writes `dgidb_summary.csv`, `dgidb_interactions.csv` and `dgidb_gene_categories.csv`, and caches the raw responses in `analysis_results/validation_cache/dgidb_cache.json` so a re-run needs no internet. Add `--refresh` only to deliberately re-query. Report per gene how many interactions and approved drugs were found, including the zeros.
 4. Write `{results_dir}/validation_plan.md`: a short shared preamble, then one section per shortlisted candidate (cell type × TF), in the table's rank order. With an empty shortlist, write only the preamble and why nothing was shortlisted. Title the document as a proposal and repeat on each section that it is untested. Each section covers:
-   - the computational evidence, with the numbers: pre-specified mode, both cosines, both empirical p values, both BH q values, and the stress-gene flag if set;
+   - the computational evidence, with the numbers: pre-specified mode, both cosines, both empirical p values, both BH q values, the stress-gene flag if set, and the scGPT p values if scGPT ran (agree or not);
    - the perturbation to run, matched to the predicted direction (CRISPRi or RNAi for `loss_of_function`, CRISPRa or mRNA for `gain_of_function`), plus any DGIdb drug whose directionality matches, and the controls (non-targeting guide or scrambled siRNA, and a TF already known in the literature where one fits);
    - the cell model, with the donor age range and passage, e.g. primary aged human cardiac fibroblasts for a fibroblast candidate and primary aged human cardiac microvascular endothelial cells for an endothelial one, and say that the simulation was fitted on heart tissue from this project's donors;
    - readouts: a transcriptomic aging clock and/or an epigenetic (methylation) clock, senescence markers (CDKN1A/CDKN2A, SA-beta-gal, SASP cytokines), and whether the predicted young-minus-old gene shift from `perturbation_gene_effects_<tag>.csv` is recovered;
@@ -57,7 +59,7 @@ Most transcription factors have no direct small-molecule drug. An empty DGIdb re
                              pd.read_csv("{results_dir}/candidate_table.csv"), "{results_dir}/fig9_funnel.png")
      ```
    Say in the decision log which of the two you drew and the pair count.
-6. Write `{results_dir}/validation_decision_log.md`: the perturbation run used, the thresholds, how many candidates were shortlisted and why, the DGIdb endpoint, query date and cache path, per-gene drug counts, which candidates carry the stress-gene flag, and the limitations carried over from the perturbation stage.
+6. Write `{results_dir}/validation_decision_log.md`: the perturbation run used, the scgpt folder used (or that scGPT did not run) and how many shortlisted candidates scGPT agrees with, the thresholds, how many candidates were shortlisted and why, the DGIdb endpoint, query date and cache path, per-gene drug counts, which candidates carry the stress-gene flag, and the limitations carried over from the perturbation stage.
 
 ## Outputs
 

@@ -30,6 +30,8 @@ STAGES = [
     ("grn", "Gene regulatory networks (SCENIC)", "Hub TF regulon activity vs age."),
     ("pseudotime", "Pseudotime (Palantir)", "Donor mean pseudotime vs age (descriptive)."),
     ("perturbation", "In silico TF perturbation (CellOracle)", "Hub TFs vs random TFs."),
+    ("scgpt", "In silico TF perturbation (scGPT foundation model)",
+     "The same hub TFs scored with scGPT, against CellOracle (optional stage)."),
     ("validation", "Candidate prioritization", "From hub TFs to bench candidates."),
 ]
 EXTRA_FILES = {"validation": ["validation_plan.md"]}

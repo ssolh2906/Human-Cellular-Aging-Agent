@@ -20,3 +20,4 @@ services:
       - ./analysis_results:/app/analysis_results
       - ./logs:/app/logs
       - ./notebooks:/app/notebooks
+      - ./tests:/app/tests                    # docker compose run --rm --entrypoint python agent -m pytest tests
