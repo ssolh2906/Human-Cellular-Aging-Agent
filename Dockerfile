@@ -3,6 +3,7 @@
 #   /app/.venv              Python 3.14  main env: agent, scanpy, Palantir      (requirements.txt)
 #   /app/.venv-scenic       Python 3.10  pySCENIC only, grn stage               (requirements-scenic.txt)
 #   /app/.venv-celloracle   Python 3.10  CellOracle only, perturbation stage    (scripts/install_celloracle_env.sh)
+#   /app/.venv-scgpt        Python 3.11  scGPT only, perturbation               (scripts/install_scgpt_env.sh)
 # The envs sit at the same project-relative paths the code already uses, so no code path changes in the container.
 # Code and data are bind-mounted by docker-compose.yml; the image holds only the environments.
 # Build: docker compose build
@@ -38,6 +39,14 @@ COPY requirements-celloracle-build.txt requirements-celloracle.txt ./
 COPY scripts/install_celloracle_env.sh scripts/
 # Strip CR first: a Windows checkout without .gitattributes gives the script CRLF endings, which bash rejects
 RUN sed -i 's/\r$//' scripts/install_celloracle_env.sh && bash scripts/install_celloracle_env.sh
+
+# scGPT env (torch build chosen by CPU architecture, see the script)
+COPY requirements-scgpt.txt ./
+COPY scripts/install_scgpt_env.sh scripts/
+RUN sed -i 's/\r$//' scripts/install_scgpt_env.sh && bash scripts/install_scgpt_env.sh
+
+# Test runner (tests/), main env only. Kept out of requirements.txt so adding it does not rebuild every env.
+RUN uv pip install --python .venv/bin/python pytest==9.2.0
 
 # The main env first on PATH: `python` in the container and in the agent's commands means .venv
 ENV PATH=/app/.venv/bin:$PATH

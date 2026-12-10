@@ -1,0 +1,60 @@
+sample,cell_type,age,sex,disease_status,healthy,age_group,n_cells,mean_pseudotime,median_pseudotime
+Sample_1931,cardiomyocytes,68.0,male,normal,True,old,619,0.7117556439096534,0.7255494559043972
+Sample_1932,cardiomyocytes,58.0,male,dilated cardiomyopathy,False,old,619,0.687693327723332,0.7000747932585812
+Sample_1933,cardiomyocytes,53.0,female,diabetes,False,young,195,0.5245521126912134,0.5286207879255332
+Sample_1934,cardiomyocytes,62.0,female,diabetes,False,old,619,0.5320532904462286,0.5122662615280419
+Sample_1935,cardiomyocytes,61.0,female,"dilated cardiomyopathy, diabetes",False,old,354,0.6167997583998558,0.6148579441226045
+Sample_1936,cardiomyocytes,60.0,male,diabetes,False,old,619,0.5420297803754516,0.5441240091883328
+Sample_1939,cardiomyocytes,27.0,male,diabetes,False,young,619,0.19933946485422563,0.16383687506568312
+Sample_1940,cardiomyocytes,44.0,male,normal,True,young,619,0.7329679284379741,0.7524026820772095
+Sample_1943,cardiomyocytes,75.0,female,normal,True,old,544,0.47957248768494265,0.49021374186424405
+Sample_1945,cardiomyocytes,39.0,female,normal,True,young,619,0.38852403600339325,0.39168282218426564
+Sample_1946,cardiomyocytes,71.0,female,normal,True,old,619,0.8201648766351434,0.8528303189459768
+Sample_1931,endocardial_cells,68.0,male,normal,True,old,200,0.2616899246684422,0.22302093734724873
+Sample_1932,endocardial_cells,58.0,male,dilated cardiomyopathy,False,old,200,0.6837800975104347,0.6967594416520311
+Sample_1933,endocardial_cells,53.0,female,diabetes,False,young,200,0.6279626395304203,0.6492702626675761
+Sample_1934,endocardial_cells,62.0,female,diabetes,False,old,200,0.4175716025129122,0.3873991068929854
+Sample_1935,endocardial_cells,61.0,female,"dilated cardiomyopathy, diabetes",False,old,199,0.7013605521159457,0.7095362469965477
+Sample_1936,endocardial_cells,60.0,male,diabetes,False,old,200,0.5379359374395897,0.4702443443096764
+Sample_1939,endocardial_cells,27.0,male,diabetes,False,young,200,0.2553357880332585,0.16233698244030223
+Sample_1940,endocardial_cells,44.0,male,normal,True,young,57,0.4925527549341879,0.5232530379493919
+Sample_1943,endocardial_cells,75.0,female,normal,True,old,187,0.42069393794907023,0.39780059151663727
+Sample_1945,endocardial_cells,39.0,female,normal,True,young,200,0.45034241470269487,0.4558588715424497
+Sample_1946,endocardial_cells,71.0,female,normal,True,old,200,0.3583869024786783,0.2974928529209418
+Sample_1950,endocardial_cells,40.0,male,normal,True,young,139,0.7031797041497898,0.7081791044818357
+Sample_1931,endothelial_cells,68.0,male,normal,True,old,547,0.19721975139561193,0.15442375840019446
+Sample_1932,endothelial_cells,58.0,male,dilated cardiomyopathy,False,old,547,0.2017677382217947,0.19377407045818704
+Sample_1933,endothelial_cells,53.0,female,diabetes,False,young,151,0.1362810390227802,0.11408722697138882
+Sample_1934,endothelial_cells,62.0,female,diabetes,False,old,547,0.1833639443703505,0.13254914967449738
+Sample_1935,endothelial_cells,61.0,female,"dilated cardiomyopathy, diabetes",False,old,547,0.2766420667210298,0.2819632956820497
+Sample_1936,endothelial_cells,60.0,male,diabetes,False,old,224,0.17047754854134461,0.12986814439441163
+Sample_1939,endothelial_cells,27.0,male,diabetes,False,young,547,0.10413638843884968,0.06019138497209364
+Sample_1940,endothelial_cells,44.0,male,normal,True,young,547,0.13202327207479067,0.08758344314487876
+Sample_1943,endothelial_cells,75.0,female,normal,True,old,547,0.15638825302991494,0.1050659388241987
+Sample_1945,endothelial_cells,39.0,female,normal,True,young,547,0.14961391307401722,0.10263071511319977
+Sample_1946,endothelial_cells,71.0,female,normal,True,old,547,0.10643969721582905,0.04607846154815397
+Sample_1950,endothelial_cells,40.0,male,normal,True,young,428,0.20997378358380547,0.1872866641571358
+Sample_1931,fibroblasts,68.0,male,normal,True,old,684,0.4355300562519069,0.4636870616497497
+Sample_1932,fibroblasts,58.0,male,dilated cardiomyopathy,False,old,684,0.16790317602579743,0.13471996158504423
+Sample_1933,fibroblasts,53.0,female,diabetes,False,young,653,0.30855446798208913,0.2623492312166304
+Sample_1934,fibroblasts,62.0,female,diabetes,False,old,540,0.15248187442330105,0.13089140704946509
+Sample_1935,fibroblasts,61.0,female,"dilated cardiomyopathy, diabetes",False,old,684,0.40631342625836014,0.402175898617103
+Sample_1936,fibroblasts,60.0,male,diabetes,False,old,684,0.10665906441945622,0.07704178438240343
+Sample_1939,fibroblasts,27.0,male,diabetes,False,young,684,0.17528124226811154,0.12418163660472774
+Sample_1940,fibroblasts,44.0,male,normal,True,young,684,0.19244248812986875,0.1214628230689179
+Sample_1943,fibroblasts,75.0,female,normal,True,old,684,0.3083173435912585,0.273244193605284
+Sample_1945,fibroblasts,39.0,female,normal,True,young,520,0.18051189653995234,0.13520050852792892
+Sample_1946,fibroblasts,71.0,female,normal,True,old,684,0.3259624697565148,0.3283352387955506
+Sample_1950,fibroblasts,40.0,male,normal,True,young,684,0.20286998504310783,0.11961443519245912
+Sample_1931,pericytes,68.0,male,normal,True,old,203,0.13401503392987546,0.08433376607543087
+Sample_1932,pericytes,58.0,male,dilated cardiomyopathy,False,old,203,0.08615404870213211,0.03754087840236641
+Sample_1933,pericytes,53.0,female,diabetes,False,young,107,0.1580265068992972,0.04633946105669571
+Sample_1934,pericytes,62.0,female,diabetes,False,old,203,0.16487381025018102,0.06571027662020142
+Sample_1935,pericytes,61.0,female,"dilated cardiomyopathy, diabetes",False,old,173,0.25651725884270404,0.07890744447056888
+Sample_1936,pericytes,60.0,male,diabetes,False,old,203,0.3965588208434197,0.270417399224755
+Sample_1939,pericytes,27.0,male,diabetes,False,young,203,0.1832026948934634,0.10489619347743367
+Sample_1940,pericytes,44.0,male,normal,True,young,203,0.16410178387691104,0.06425884270246426
+Sample_1943,pericytes,75.0,female,normal,True,old,203,0.2518744254959233,0.07180798054422617
+Sample_1945,pericytes,39.0,female,normal,True,young,203,0.10613142993314523,0.05837220968505994
+Sample_1946,pericytes,71.0,female,normal,True,old,203,0.2131270252275836,0.11962529071448842
+Sample_1950,pericytes,40.0,male,normal,True,young,138,0.08055325391134067,0.046490835335204844

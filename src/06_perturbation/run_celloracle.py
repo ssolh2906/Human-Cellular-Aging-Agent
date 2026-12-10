@@ -29,15 +29,6 @@ from scipy import sparse
 from scipy.stats import spearmanr
 
 
-CELL_TYPES = {
-    "cardiomyocytes": "cardiomyocytes",
-    "endocardial_cells": "endocardial cells",
-    "endothelial_cells": "endothelial cells",
-    "fibroblasts": "fibroblasts",
-    "macrophages": "macrophages",
-    "pericytes": "pericytes",
-}
-EXCLUDED_SAMPLES = {"Sample_1941"}
 EXPECTED_MODE = {"up_with_age": "knockout", "down_with_age": "overexpression"}
 SCORE_KEYS = ["all_donor_reversal_cosine", "healthy_donor_reversal_cosine"]
 OUTPUT_SCORE_COLUMNS = [
@@ -56,10 +47,15 @@ OUTPUT_NULL_COLUMNS = [
 OUTPUT_EFFECT_COLUMNS = ["cell_type", "TF", "perturbation", "signature_set", "gene", "mean_shift_old"]
 
 
+def tag_to_label(tag):
+    """GRN file tag -> obs['cell_type'] label (smooth_muscle_cells -> smooth muscle cells)."""
+    return tag.replace("_", " ")
+
+
 def parse_args():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--input", type=Path, required=True, help="Age-anchored pseudotime .h5ad for one cell type")
-    parser.add_argument("--cell-type", choices=CELL_TYPES, required=True, help="GRN cell-type tag")
+    parser.add_argument("--cell-type", required=True, help="GRN cell-type tag, e.g. smooth_muscle_cells")
     parser.add_argument("--grn-dir", type=Path, required=True,
                         help="Folder containing hub_tfs.csv and regulons_<tag>.csv")
     parser.add_argument("--output", type=Path, required=True, help="Output folder for this cell type")
@@ -73,6 +69,8 @@ def parse_args():
                         help="Cap on regulon targets added per hub TF, keeping the most-expressed (0 = no cap)")
     parser.add_argument("--n-null", type=int, default=100, help="Random non-hub TFs to simulate as the null (default 100)")
     parser.add_argument("--null-seed", type=int, default=0, help="Seed for choosing null TFs")
+    parser.add_argument("--exclude-samples", nargs="*", default=[],
+                        help="Sample_<id> donors the pseudotime stage excluded; the run stops if any is in the input")
     return parser.parse_args()
 
 
@@ -108,7 +106,7 @@ def _collapse(matrix, symbols, genes):
     return sparse.csr_matrix(sparse.csr_matrix(matrix)[:, np.flatnonzero(keep)] @ collapse)
 
 
-def _check_source(source, path):
+def _check_source(source, path, exclude_samples=()):
     required_obs = {"sample", "age", "age_group", "healthy"}
     missing_obs = required_obs - set(source.obs.columns)
     if missing_obs:
@@ -119,9 +117,10 @@ def _check_source(source, path):
         raise ValueError(f"{path} has no var['symbol'] gene-symbol column")
     if "X_umap" not in source.obsm:
         raise ValueError(f"{path} has no obsm['X_umap'] embedding for CellOracle")
-    excluded = set(source.obs["sample"].astype(str)) & EXCLUDED_SAMPLES
+    # Guards against a pseudotime input built before a donor was excluded
+    excluded = set(source.obs["sample"].astype(str)) & set(exclude_samples)
     if excluded:
-        raise ValueError(f"Input includes excluded 9-year-old donor(s): {sorted(excluded)}")
+        raise ValueError(f"Input includes excluded donor(s): {sorted(excluded)}")
 
 
 def _read_processed(path):
@@ -209,9 +208,9 @@ def processed_expression(source, processed_dir, extra_symbols):
     return genes, raw, normalized, len(set(extra_symbols) & found)
 
 
-def load_input(path, processed_dir=None, extra_symbols=()):
+def load_input(path, processed_dir=None, extra_symbols=(), exclude_samples=()):
     source = anndata.read_h5ad(path)
-    _check_source(source, path)
+    _check_source(source, path, exclude_samples)
 
     obs = source.obs.copy()
     obs["sample"] = source.obs["sample"].astype(str).to_numpy()
@@ -436,7 +435,7 @@ def main():
         raise ValueError("--n-jobs must be at least 1")
     args.output.mkdir(parents=True, exist_ok=True)
     tag = args.cell_type
-    cell_type = CELL_TYPES[tag]
+    cell_type = tag_to_label(tag)
     if args.input.name != f"pseudotime_{tag}.h5ad":
         print(f"[input] using {args.input} for requested tag {tag}")
 
@@ -455,7 +454,7 @@ def main():
     extra, n_targets_requested = hub_gene_request(
         candidates, args.grn_dir, tag, args.gene_set, args.max_targets_per_tf)
     adata, donors, donor_expression, hvg_genes = load_input(
-        args.input, None if args.gene_set == "hvg" else args.processed_dir, extra)
+        args.input, None if args.gene_set == "hvg" else args.processed_dir, extra, args.exclude_samples)
     young, old, all_signature, healthy_young, healthy_old, healthy_signature = donor_signatures(
         donors, donor_expression)
     genes = adata.var_names.astype(str).to_numpy()

@@ -1,0 +1,21 @@
+sample,age,tissue,format,cells_before,cells_after_cellfilter,doublets_removed,cells_after,genes_kept,status,thresholds,n_pcs,n_neighbors,doublet_rate
+1931,68.0,heart,10x 5' v1,8763,8763,18,8745,16288,ok,min_genes=0;max_mt=100%;min_cells_gene=3;cells pre-filtered; no cell filter,15,30,0.002
+1932,58.0,heart,10x 5' v1,5431,5431,18,5413,16617,ok,min_genes=0;max_mt=100%;min_cells_gene=3;cells pre-filtered; no cell filter,15,30,0.003
+1933,53.0,heart,10x 5' v1,1744,1744,3,1741,14868,ok,min_genes=0;max_mt=100%;min_cells_gene=3;cells pre-filtered; no cell filter,15,15,0.002
+1934,62.0,heart,10x 5' v1,3849,3849,2,3847,15685,ok,min_genes=0;max_mt=100%;min_cells_gene=3;cells pre-filtered; no cell filter,15,15,0.001
+1935,61.0,heart,10x 5' v1,2798,2798,1,2797,15156,ok,min_genes=0;max_mt=100%;min_cells_gene=3;cells pre-filtered; no cell filter,15,15,0.0
+1936,60.0,heart,10x 5' v1,3965,3965,5,3960,15449,ok,min_genes=0;max_mt=100%;min_cells_gene=3;cells pre-filtered; no cell filter,15,15,0.001
+1939,27.0,heart,10x 5' v1,11813,11813,19,11794,16751,ok,min_genes=0;max_mt=100%;min_cells_gene=3;cells pre-filtered; no cell filter,15,30,0.002
+1940,44.0,heart,10x 5' v1,3967,3967,2,3965,15651,ok,min_genes=0;max_mt=100%;min_cells_gene=3;cells pre-filtered; no cell filter,15,15,0.001
+1941,9.0,heart,10x 5' v1,5337,5337,3,5334,16339,ok,min_genes=0;max_mt=100%;min_cells_gene=3;cells pre-filtered; no cell filter,15,30,0.001
+1943,75.0,heart,10x 5' v1,5535,5535,5,5530,16449,ok,min_genes=0;max_mt=100%;min_cells_gene=3;cells pre-filtered; no cell filter,19,30,0.001
+1945,39.0,heart,10x 5' v1,5899,5899,4,5895,15955,ok,min_genes=0;max_mt=100%;min_cells_gene=3;cells pre-filtered; no cell filter,15,30,0.001
+1946,71.0,heart,10x 5' v1,8869,8869,10,8859,16595,ok,min_genes=0;max_mt=100%;min_cells_gene=3;cells pre-filtered; no cell filter,15,30,0.001
+1950,40.0,heart,10x 5' v1,2899,2899,4,2895,15417,ok,min_genes=0;max_mt=100%;min_cells_gene=3;cells pre-filtered; no cell filter,18,15,0.001
+3443,35.0,brain,10x 3' v2,24241,5879,2,5877,22283,ok,min_genes=300;max_mt=10%;min_cells_gene=3,15,30,0.0
+3444,50.0,brain,10x 3' v2,6618,2299,10,2289,21587,ok,min_genes=300;max_mt=10%;min_cells_gene=3,15,15,0.004
+3447,34.0,brain,10x 3' v2,80129,6878,1,6877,23530,ok,min_genes=400;max_mt=10%;min_cells_gene=3,15,30,0.0
+3450,68.0,brain,10x 3' v2,74513,3916,78,3838,23939,ok,min_genes=300;max_mt=10%;min_cells_gene=3,15,15,0.02
+3455,64.0,brain,10x 3' v2,35988,5578,132,5446,22822,ok,min_genes=300;max_mt=10%;min_cells_gene=3,15,30,0.024
+3458,34.0,brain,10x 3' v2,24185,3772,27,3745,23848,ok,min_genes=300;max_mt=10%;min_cells_gene=3,15,15,0.007
+3460,61.0,brain,10x 3' v2,47755,3964,1,3963,20740,ok,min_genes=300;max_mt=10%;min_cells_gene=3,15,15,0.0

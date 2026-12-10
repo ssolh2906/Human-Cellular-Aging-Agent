@@ -26,7 +26,7 @@ It reuses an existing `grn_adjacencies_<name>.csv` in `--out` (GRNBoost2 is slow
 run.py has already checked that `.venv-scenic` and the resources are in place. If `run_scenic.py` still fails, report the error from its log and stop. Do not edit `run_scenic.py`, install packages, download files, or write your own replacement for GRNBoost2 or cisTarget.
 
 ## Design
-Same donor logic as the DE stage: one sample per donor, so any young vs old comparison is between donors, and the unit is the donor. Age overlaps with disease; the healthy/normal contrast is 39, 40, 44 vs 68, 71, 75. Report every age comparison on all donors and on healthy/normal donors only, plus Spearman against age as a continuous variable.
+Same donor logic as the DE stage: one sample per donor, so any young vs old comparison is between donors, and the unit is the donor. Age may overlap with disease; healthy donors are those with `disease_status` normal, in the age groups of `age_groups.csv`. Report every age comparison on all donors and on healthy/normal donors only, plus Spearman against age as a continuous variable.
 
 GRNs are built per cell type, pooling all heart donors of that cell type, so the network is not biased toward one age group.
 
@@ -34,7 +34,7 @@ GRNs are built per cell type, pooling all heart donors of that cell type, so the
 1. **Choose cell types.** Start with cell types that have enough cells in both age groups (at least ~2 donors per group with ≥20 cells each) and that carry age markers. Say which cell types you run and which you skip. Use a file-safe tag per cell type, as in the DE stage (e.g. `t/nk cells` → `t_nk_cells`).
 2. **Expression matrix per cell type** (in your kernel).
    - Take log-normalized `X`.
-   - Cap cells per donor. Normalization fixed depth per cell, not the number of cells per donor, which differs up to ~10x (e.g. cardiomyocytes 325 to 3,448). GRNBoost2 treats each cell as one observation, so without balancing the network mostly reflects the largest donors. Sample randomly with a fixed seed. Consider setting the cap near the smaller donors (e.g. the lower quartile of donor cell counts in that cell type, not below ~200), so the largest-to-smallest donor ratio stays small; weigh this against having too few cells overall. Report the cap and that ratio per cell type.
+   - Cap cells per donor. Normalization fixed depth per cell, not the number of cells per donor, which can differ ~10x between donors. GRNBoost2 treats each cell as one observation, so without balancing the network mostly reflects the largest donors. Sample randomly with a fixed seed. Consider setting the cap near the smaller donors (e.g. the lower quartile of donor cell counts in that cell type, not below ~200), so the largest-to-smallest donor ratio stays small; weigh this against having too few cells overall. Report the cap and that ratio per cell type.
    - Columns must be gene symbols: rename to `var['symbol']`, drop genes whose symbol is still an Ensembl ID (`ENSG...`), and sum genes that share a symbol. With Ensembl IDs no TF matches and `run_scenic.py` stops.
    - Keep genes expressed in a reasonable fraction of cells (e.g. ≥5–10%), and always keep the age markers and the TFs that pass the expression filter. Report the cells × genes you end up with.
    - Make the cell index unique across samples (e.g. `<sample>_<barcode>`) and keep a cell → sample table for step 4.
@@ -71,7 +71,29 @@ Once the work is final, call `save_pipeline_script` with one standalone script t
 Under `{results_dir}/`, next to `run_scenic.py`'s outputs, save:
 - `regulon_activity_donor.csv`: mean AUCell per donor × cell type × regulon, with age and disease status
 - `regulon_age_tests.csv`: per cell type × regulon, young vs old (all donors and healthy only) and Spearman with age
-- `hub_tfs.csv`: TF, cell types, n_targets, up/down age markers among targets, overlap p-value, activity change with age, and whether it holds on healthy donors only. This is the input for the perturbation step.
+- `hub_tfs.csv`: one row per (TF, cell type) hub. The next stage feeds it to CellOracle (`src/06_perturbation/run_celloracle.py`), which stops if any of the required columns below is missing, so use these exact names and values. You may add more columns after them.
+
+  | column | content |
+  |---|---|
+  | `TF` | gene symbol |
+  | `cell_types` | that row's single cell type label, e.g. `endocardial cells` (space, not underscore) |
+  | `all_hub_cell_types` | `;`-joined labels of every cell type where this TF is a hub |
+  | `n_targets`, `n_up_markers`, `n_down_markers` | regulon size and age markers among its targets |
+  | `p_overlap`, `padj_overlap` | Fisher overlap p and BH-adjusted p |
+  | `diff_old_minus_young_all`, `t_p_all`, `spearman_rho_all`, `spearman_p_all` | regulon activity vs age, all donors |
+  | `diff_old_minus_young_healthy`, `t_p_healthy`, `spearman_rho_healthy`, `spearman_p_healthy` | the same, healthy donors only |
+  | `direction_activity` | `up_with_age` if `diff_old_minus_young_all > 0`, else `down_with_age`. CellOracle uses it to pick the pre-specified mode (knockout for up, over-expression for down) |
+  | `activity_change_all` | `True` if `t_p_all < 0.05` or `spearman_p_all < 0.05` |
+  | `holds_healthy_only` | `True` if `activity_change_all`, the healthy-only difference has the same sign as the all-donor one, and `t_p_healthy < 0.05` or `spearman_p_healthy < 0.05` |
+
+  Check before you finish: `pd.read_csv("{results_dir}/hub_tfs.csv")` has every column above, and `direction_activity` holds only `up_with_age` / `down_with_age`.
+- `regulon_age_tests.csv` must have the columns `cell_type` (label, as in `hub_tfs.csv`), `tf`, `spearman_rho_all`, `spearman_p_all`, `spearman_rho_healthy`.
+
+Draw the report figure and view it:
+```python
+rf.fig_regulon_heatmap(pd.read_csv("{results_dir}/hub_tfs.csv"), pd.read_csv("{results_dir}/regulon_age_tests.csv"),
+                       "{results_dir}/fig6_regulon_heatmap.png")
+```
 
 Write `{results_dir}/grn_decision_log.md`, keeping it very short:
 - which de_markers folder and cell types were used, cells × genes per cell type, the cells per donor cap and the largest/smallest donor ratio

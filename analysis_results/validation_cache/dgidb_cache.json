@@ -653,5 +653,3703 @@
         }
       ]
     }
+  },
+  "NFIA": {
+    "gene": "NFIA",
+    "queried_at": "2026-12-09T06:28:31+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "NFIA",
+      "longName": "nuclear factor I A",
+      "conceptId": "hgnc:7784",
+      "interactions": []
+    },
+    "categories_node": {
+      "name": "NFIA",
+      "conceptId": "hgnc:7784",
+      "longName": "nuclear factor I A",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "WT1": {
+    "gene": "WT1",
+    "queried_at": "2026-12-09T06:28:31+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "WT1",
+      "longName": "WT1 transcription factor",
+      "conceptId": "hgnc:12796",
+      "interactions": [
+        {
+          "interactionScore": 0.0891861610263892,
+          "interactionTypes": [],
+          "drug": {
+            "name": "SIROLIMUS",
+            "conceptId": "rxcui:35302",
+            "approved": true,
+            "immunotherapy": true,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 15782132
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 1.672240519244797,
+          "interactionTypes": [],
+          "drug": {
+            "name": "RECOMBINANT ACTIVIN",
+            "conceptId": "ncit:C989",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 11018519
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 3.344481038489594,
+          "interactionTypes": [
+            {
+              "type": "vaccine",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "OMBIPEPIMUT-S",
+            "conceptId": "chembl:CHEMBL4297235",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ChEMBL"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4459308051319459,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DEFEROXAMINE",
+            "conceptId": "rxcui:3131",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 12738801
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2572677721915073,
+          "interactionTypes": [],
+          "drug": {
+            "name": "GANETESPIB",
+            "conceptId": "ncit:C77872",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "Drug Repurposing Hub"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.06756527350484029,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DAUNORUBICIN LIPOSOMAL",
+            "conceptId": "rxcui:214468",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "CIViC"
+              },
+              "publications": [
+                {
+                  "pmid": 18591546
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2572677721915073,
+          "interactionTypes": [],
+          "drug": {
+            "name": "THERAPEUTIC CYTOKINE",
+            "conceptId": "ncit:C1283",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 16828156
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.8361202596223987,
+          "interactionTypes": [],
+          "drug": {
+            "name": "HALOFUGINONE",
+            "conceptId": "ncit:C1120",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 16148645
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 3.344481038489594,
+          "interactionTypes": [],
+          "drug": {
+            "name": "INNO-305",
+            "conceptId": "drugbank:DB06025",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "TTD"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 3.344481038489594,
+          "interactionTypes": [
+            {
+              "type": "vaccine",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "GALINPEPIMUT-S",
+            "conceptId": "chembl:CHEMBL3833386",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ChEMBL"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.5574135064149325,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CURCUMIN",
+            "conceptId": "ncit:C401",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 16490174
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.07350507776900207,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CYTARABINE",
+            "conceptId": "rxcui:3041",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "CIViC"
+              },
+              "publications": [
+                {
+                  "pmid": 18591546
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1102576166535031,
+          "interactionTypes": [],
+          "drug": {
+            "name": "TRETINOIN",
+            "conceptId": "rxcui:10753",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9040935
+                },
+                {
+                  "pmid": 11018519
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4180601298111993,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DIMETHYL SULFOXIDE",
+            "conceptId": "rxcui:3455",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9040935
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "WT1",
+      "conceptId": "hgnc:12796",
+      "longName": "WT1 transcription factor",
+      "geneCategoriesWithSources": [
+        {
+          "name": "CLINICALLY ACTIONABLE",
+          "sourceNames": [
+            "CarisMolecularIntelligence",
+            "FoundationOneGenes",
+            "MskImpact",
+            "Tempus"
+          ]
+        },
+        {
+          "name": "DRUG RESISTANCE",
+          "sourceNames": [
+            "CIViC"
+          ]
+        },
+        {
+          "name": "DRUGGABLE GENOME",
+          "sourceNames": [
+            "HingoraniCasas"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "FOS": {
+    "gene": "FOS",
+    "queried_at": "2026-12-10T00:24:00+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "FOS",
+      "longName": "Fos proto-oncogene, AP-1 transcription factor subunit",
+      "conceptId": "hgnc:3796",
+      "interactions": [
+        {
+          "interactionScore": 0.2601263029936351,
+          "interactionTypes": [],
+          "drug": {
+            "name": "ANTIBIOTIC",
+            "conceptId": "ncit:C258",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 15773551
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.06785903556355699,
+          "interactionTypes": [],
+          "drug": {
+            "name": "TETRADECANOYLPHORBOL ACETATE",
+            "conceptId": "ncit:C866",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9242432
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 1.170568363471358,
+          "interactionTypes": [],
+          "drug": {
+            "name": "INTERFERON-BETA",
+            "conceptId": "rxcui:4381",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 2491749
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4682273453885432,
+          "interactionTypes": [],
+          "drug": {
+            "name": "BROMOCRIPTINE MESYLATE",
+            "conceptId": "rxcui:142426",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 11680511
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.9364546907770864,
+          "interactionTypes": [],
+          "drug": {
+            "name": "SAPONIN",
+            "conceptId": "ncit:C823",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 12451485
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4682273453885432,
+          "interactionTypes": [],
+          "drug": {
+            "name": "IMMUNOTHERAPEUTIC AGENT",
+            "conceptId": "ncit:C308",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 1517537
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.5852841817356791,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DAIDZEIN",
+            "conceptId": "ncit:C1060",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 8593857
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2601263029936351,
+          "interactionTypes": [],
+          "drug": {
+            "name": "URSODIOL",
+            "conceptId": "rxcui:11065",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 11033072
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 2.341136726942716,
+          "interactionTypes": [],
+          "drug": {
+            "name": "RECOMBINANT INTERLEUKIN-1-BETA",
+            "conceptId": "ncit:C585",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 8677009
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.3344481038489594,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PILOCARPINE HYDROCHLORIDE",
+            "conceptId": "rxcui:235426",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9661997
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03547176859004115,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PACLITAXEL PROTEIN-BOUND",
+            "conceptId": "rxcui:486610",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9588740
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1265479311860927,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PHENOBARBITAL",
+            "conceptId": "rxcui:8134",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9187311
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.222965402565973,
+          "interactionTypes": [],
+          "drug": {
+            "name": "THROMBIN ALFA",
+            "conceptId": "rxcui:1367075",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 2119237
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.06002914684468503,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DEHYDRATED ALCOHOL",
+            "conceptId": "rxcui:1310469",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 16750178
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.6688962076979189,
+          "interactionTypes": [],
+          "drug": {
+            "name": "MITOGEN-ACTIVATED PROTEIN KINASE INHIBITOR",
+            "conceptId": "ncit:C2149",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 14511403
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 4.682273453885433,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PROTEIN KINASE A INHIBITOR",
+            "conceptId": "ncit:C2148",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9093533
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2464354449413385,
+          "interactionTypes": [],
+          "drug": {
+            "name": "NIMODIPINE",
+            "conceptId": "rxcui:7426",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 8301097
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.3121515635923622,
+          "interactionTypes": [],
+          "drug": {
+            "name": "BACLOFEN",
+            "conceptId": "rxcui:1292",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 11301212
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.7803789089809055,
+          "interactionTypes": [],
+          "drug": {
+            "name": "TAK-071",
+            "conceptId": "drugbank:DB18954",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "Drug Repurposing Hub"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 1.170568363471358,
+          "interactionTypes": [],
+          "drug": {
+            "name": "MAGNESIUM SULFATE",
+            "conceptId": "ncit:C623",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 11336444
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "FOS",
+      "conceptId": "hgnc:3796",
+      "longName": "Fos proto-oncogene, AP-1 transcription factor subunit",
+      "geneCategoriesWithSources": [
+        {
+          "name": "DRUGGABLE GENOME",
+          "sourceNames": [
+            "HingoraniCasas"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR COMPLEX",
+          "sourceNames": [
+            "GO"
+          ]
+        }
+      ]
+    }
+  },
+  "FOXP1": {
+    "gene": "FOXP1",
+    "queried_at": "2026-12-10T00:24:00+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "FOXP1",
+      "longName": "forkhead box P1",
+      "conceptId": "hgnc:3823",
+      "interactions": [
+        {
+          "interactionScore": 1.114827012829865,
+          "interactionTypes": [],
+          "drug": {
+            "name": "POZIOTINIB",
+            "conceptId": "ncit:C98838",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 1.300631514968175,
+          "interactionTypes": [],
+          "drug": {
+            "name": "SAPITINIB",
+            "conceptId": "ncit:C77887",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "FOXP1",
+      "conceptId": "hgnc:3823",
+      "longName": "forkhead box P1",
+      "geneCategoriesWithSources": [
+        {
+          "name": "CLINICALLY ACTIONABLE",
+          "sourceNames": [
+            "CarisMolecularIntelligence",
+            "FoundationOneGenes",
+            "MskImpact",
+            "Tempus"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR COMPLEX",
+          "sourceNames": [
+            "GO"
+          ]
+        }
+      ]
+    }
+  },
+  "JUNB": {
+    "gene": "JUNB",
+    "queried_at": "2026-12-10T00:24:00+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "JUNB",
+      "longName": "JunB proto-oncogene, AP-1 transcription factor subunit",
+      "conceptId": "hgnc:6205",
+      "interactions": [
+        {
+          "interactionScore": 0.5320765288506173,
+          "interactionTypes": [],
+          "drug": {
+            "name": "BRIGATINIB",
+            "conceptId": "rxcui:1921217",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4502186013351378,
+          "interactionTypes": [],
+          "drug": {
+            "name": "INSULIN, REGULAR, HUMAN",
+            "conceptId": "rxcui:253182",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 8264634
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.9004372026702756,
+          "interactionTypes": [],
+          "drug": {
+            "name": "THERAPEUTIC CYTOKINE",
+            "conceptId": "ncit:C1283",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9591138
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.269096175510657,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DEXAMETHASONE",
+            "conceptId": "rxcui:3264",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9024781
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "JUNB",
+      "conceptId": "hgnc:6205",
+      "longName": "JunB proto-oncogene, AP-1 transcription factor subunit",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR COMPLEX",
+          "sourceNames": [
+            "GO"
+          ]
+        },
+        {
+          "name": "TUMOR SUPPRESSOR",
+          "sourceNames": [
+            "GO"
+          ]
+        }
+      ]
+    }
+  },
+  "POU2F1": {
+    "gene": "POU2F1",
+    "queried_at": "2026-12-10T00:24:00+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "POU2F1",
+      "longName": "POU class 2 homeobox 1",
+      "conceptId": "hgnc:9212",
+      "interactions": []
+    },
+    "categories_node": {
+      "name": "POU2F1",
+      "conceptId": "hgnc:9212",
+      "longName": "POU class 2 homeobox 1",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "KLF3": {
+    "gene": "KLF3",
+    "queried_at": "2026-12-10T00:24:00+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": false,
+    "interactions_node": null,
+    "categories_node": null
+  },
+  "TCF4": {
+    "gene": "TCF4",
+    "queried_at": "2026-12-10T03:03:39+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "TCF4",
+      "longName": "transcription factor 4",
+      "conceptId": "hgnc:11634",
+      "interactions": [
+        {
+          "interactionScore": 46.82273453885433,
+          "interactionTypes": [],
+          "drug": {
+            "name": "&BETA;-CATENIN",
+            "conceptId": "iuphar.ligand:5371",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "GuideToPharmacology"
+              },
+              "publications": []
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "TCF4",
+      "conceptId": "hgnc:11634",
+      "longName": "transcription factor 4",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR COMPLEX",
+          "sourceNames": [
+            "GO"
+          ]
+        }
+      ]
+    }
+  },
+  "ETS1": {
+    "gene": "ETS1",
+    "queried_at": "2026-12-10T03:03:39+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "ETS1",
+      "longName": "ETS proto-oncogene 1, transcription factor",
+      "conceptId": "hgnc:3488",
+      "interactions": []
+    },
+    "categories_node": {
+      "name": "ETS1",
+      "conceptId": "hgnc:3488",
+      "longName": "ETS proto-oncogene 1, transcription factor",
+      "geneCategoriesWithSources": [
+        {
+          "name": "CLINICALLY ACTIONABLE",
+          "sourceNames": [
+            "FoundationOneGenes",
+            "Tempus"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "KLF12": {
+    "gene": "KLF12",
+    "queried_at": "2026-12-10T03:03:39+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "KLF12",
+      "longName": "KLF transcription factor 12",
+      "conceptId": "hgnc:6346",
+      "interactions": [
+        {
+          "interactionScore": 0.2208619553719543,
+          "interactionTypes": [],
+          "drug": {
+            "name": "SORAFENIB",
+            "conceptId": "rxcui:495881",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 11.70568363471358,
+          "interactionTypes": [],
+          "drug": {
+            "name": "GIMERACIL",
+            "conceptId": "ncit:C2416",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "KLF12",
+      "conceptId": "hgnc:6346",
+      "longName": "KLF transcription factor 12",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "THRB": {
+    "gene": "THRB",
+    "queried_at": "2026-12-10T03:03:39+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "THRB",
+      "longName": "thyroid hormone receptor beta",
+      "conceptId": "hgnc:11799",
+      "interactions": [
+        {
+          "interactionScore": 0.2147831859580473,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DEXTROTHYROXINE SODIUM",
+            "conceptId": "rxcui:40070",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "TTD"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2147831859580473,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "DEXTROTHYROXINE SODIUM",
+            "conceptId": "chembl:CHEMBL3545058",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ChEMBL"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1789859882983728,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "LEVOTHYROXINE",
+            "conceptId": "rxcui:10582",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "TdgClinicalTrial"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "TEND"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "Drug Repurposing Hub"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "GuideToPharmacology"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4295663719160947,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "VK-2809",
+            "conceptId": "drugbank:DB15137",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "TTD"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "GuideToPharmacology"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "TTD"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.08591327438321894,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CIRAZOLINE",
+            "conceptId": "ncit:C77294",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02260875641663656,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PICEATANNOL",
+            "conceptId": "chembl:CHEMBL69863",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.07159439531934912,
+          "interactionTypes": [],
+          "drug": {
+            "name": "ORTHO-PHTHALALDEHYDE",
+            "conceptId": "chembl:CHEMBL160145",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.01022777075990701,
+          "interactionTypes": [],
+          "drug": {
+            "name": "GOSSYPOL",
+            "conceptId": "iuphar.ligand:4204",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.01047722858331938,
+          "interactionTypes": [],
+          "drug": {
+            "name": "IDARUBICIN",
+            "conceptId": "rxcui:5650",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2147831859580473,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "KB-141",
+            "conceptId": "drugbank:DB03176",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "GuideToPharmacology"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.6443495578741422,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "SOBETIROME",
+            "conceptId": "ncit:C81539",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "Drug Repurposing Hub"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "TdgClinicalTrial"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "GuideToPharmacology"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL584508",
+            "conceptId": "chembl:CHEMBL584508",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04772959687956608,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL601952",
+            "conceptId": "chembl:CHEMBL601952",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.7159439531934912,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "RESMETIROM",
+            "conceptId": "rxcui:2677894",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "TdgClinicalTrial"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "GuideToPharmacology"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "ChEMBL"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "TTD"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "Drug Repurposing Hub"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "MB07811",
+            "conceptId": "drugbank:DB05192",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "TdgClinicalTrial"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02386479843978304,
+          "interactionTypes": [],
+          "drug": {
+            "name": "WORTMANNIN",
+            "conceptId": "drugbank:DB08059",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.08591327438321894,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL1397308",
+            "conceptId": "chembl:CHEMBL1397308",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.01718265487664379,
+          "interactionTypes": [],
+          "drug": {
+            "name": "BAICALEIN",
+            "conceptId": "iuphar.ligand:5144",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4295663719160947,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "MB07811",
+            "conceptId": "chembl:CHEMBL471897",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ChEMBL"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02260875641663656,
+          "interactionTypes": [],
+          "drug": {
+            "name": "INAMRINONE",
+            "conceptId": "rxcui:738",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02045554151981403,
+          "interactionTypes": [],
+          "drug": {
+            "name": "TRIAMTERENE",
+            "conceptId": "rxcui:10763",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "SHIKONIN",
+            "conceptId": "chembl:CHEMBL9470",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03579719765967456,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHLOROTHALONIL",
+            "conceptId": "chembl:CHEMBL468167",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04772959687956608,
+          "interactionTypes": [],
+          "drug": {
+            "name": "METHYLENE BLUE",
+            "conceptId": "chembl:CHEMBL550495",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.08591327438321894,
+          "interactionTypes": [],
+          "drug": {
+            "name": "OXIDOPAMINE",
+            "conceptId": "chembl:CHEMBL337702",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "METHYLENE BLUE CATION",
+            "conceptId": "chembl:CHEMBL191083",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.8591327438321895,
+          "interactionTypes": [],
+          "drug": {
+            "name": "AMMONIA SOLUTION, STRONG",
+            "conceptId": "chembl:CHEMBL1160819",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": [
+                {
+                  "pmid": 22324546
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02045554151981403,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL578741",
+            "conceptId": "chembl:CHEMBL578741",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03304356707046883,
+          "interactionTypes": [],
+          "drug": {
+            "name": "ZIRAM",
+            "conceptId": "chembl:CHEMBL1519327",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03905148835600861,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CLOSANTEL",
+            "conceptId": "chembl:CHEMBL12131",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2147831859580473,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL603024",
+            "conceptId": "chembl:CHEMBL603024",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04772959687956608,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL581044",
+            "conceptId": "chembl:CHEMBL581044",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "MB07344",
+            "conceptId": "iuphar.ligand:12769",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "Drug Repurposing Hub"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03304356707046883,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DITHIAZANINE IODIDE",
+            "conceptId": "chembl:CHEMBL421701",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.008591327438321895,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL429095",
+            "conceptId": "chembl:CHEMBL429095",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.08591327438321894,
+          "interactionTypes": [],
+          "drug": {
+            "name": "ANAZOLENE",
+            "conceptId": "chembl:CHEMBL1555467",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.05369579648951184,
+          "interactionTypes": [],
+          "drug": {
+            "name": "ROSMARINIC ACID",
+            "conceptId": "chembl:CHEMBL324842",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL1341830",
+            "conceptId": "chembl:CHEMBL1341830",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02045554151981403,
+          "interactionTypes": [],
+          "drug": {
+            "name": "JUGLONE",
+            "conceptId": "iuphar.ligand:13647",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.06608713414093766,
+          "interactionTypes": [],
+          "drug": {
+            "name": "ALBUTEROL SULFATE",
+            "conceptId": "rxcui:142153",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 22212731
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2147831859580473,
+          "interactionTypes": [
+            {
+              "type": "inhibitor",
+              "directionality": "INHIBITORY"
+            }
+          ],
+          "drug": {
+            "name": "NH-3",
+            "conceptId": "iuphar.ligand:2633",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "GuideToPharmacology"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.008260891767617207,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DIPYRIDAMOLE",
+            "conceptId": "rxcui:3521",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.01481263351434809,
+          "interactionTypes": [],
+          "drug": {
+            "name": "HOMIDIUM BROMIDE",
+            "conceptId": "chembl:CHEMBL284328",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.05369579648951184,
+          "interactionTypes": [],
+          "drug": {
+            "name": "ETHIDIUM",
+            "conceptId": "iuphar.ligand:4569",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02684789824475592,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DYCLONINE HYDROCHLORIDE",
+            "conceptId": "chembl:CHEMBL1200478",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02526861011271145,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL1451216",
+            "conceptId": "chembl:CHEMBL1451216",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.08591327438321894,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PYRACLOSTROBIN",
+            "conceptId": "chembl:CHEMBL519873",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.01193239921989152,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DACTINOMYCIN",
+            "conceptId": "rxcui:3100",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02260875641663656,
+          "interactionTypes": [],
+          "drug": {
+            "name": "TRIFLURIDINE",
+            "conceptId": "rxcui:10803",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "HYPERICIN",
+            "conceptId": "rxcui:1546455",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "BENZO(K)FLUORANTHENE",
+            "conceptId": "chembl:CHEMBL1441574",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "RHAMNETIN",
+            "conceptId": "chembl:CHEMBL312163",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.01385697973922886,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL592124",
+            "conceptId": "chembl:CHEMBL592124",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.009762872089002153,
+          "interactionTypes": [],
+          "drug": {
+            "name": "HEXACHLOROPHENE",
+            "conceptId": "rxcui:5293",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4295663719160947,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "COMPOUND 16G [PMID: 35507418]",
+            "conceptId": "iuphar.ligand:12028",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "GuideToPharmacology"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02045554151981403,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PROTOPORPHYRIN",
+            "conceptId": "drugbank:DB02285",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.01534165613986052,
+          "interactionTypes": [],
+          "drug": {
+            "name": "METHYLENE BLUE ANHYDROUS",
+            "conceptId": "chembl:CHEMBL405110",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02045554151981403,
+          "interactionTypes": [],
+          "drug": {
+            "name": "SLAZINIC ACID",
+            "conceptId": "chembl:CHEMBL172439",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03905148835600861,
+          "interactionTypes": [],
+          "drug": {
+            "name": "WEDELOLACTONE",
+            "conceptId": "iuphar.ligand:5551",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04772959687956608,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CARUBICIN",
+            "conceptId": "chembl:CHEMBL474260",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1073915929790236,
+          "interactionTypes": [],
+          "drug": {
+            "name": "METHYL PARATHIONE",
+            "conceptId": "chembl:CHEMBL346516",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "AZORUBINE",
+            "conceptId": "chembl:CHEMBL1552837",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02863775812773965,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL297304",
+            "conceptId": "chembl:CHEMBL297304",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03304356707046883,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL211670",
+            "conceptId": "chembl:CHEMBL211670",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03068331227972105,
+          "interactionTypes": [],
+          "drug": {
+            "name": "METHACYCLINE HYDROCHLORIDE",
+            "conceptId": "chembl:CHEMBL2146123",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "EPROTIROME",
+            "conceptId": "ncit:C81533",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "TdgClinicalTrial"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02147831859580473,
+          "interactionTypes": [],
+          "drug": {
+            "name": "OXYTETRACYCLINE ANHYDROUS",
+            "conceptId": "rxcui:1545999",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.07159439531934912,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "RT3",
+            "conceptId": "iuphar.ligand:2636",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "GuideToPharmacology"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.0613666245594421,
+          "interactionTypes": [],
+          "drug": {
+            "name": "BENZO[B]FLUORANTHENE",
+            "conceptId": "chembl:CHEMBL1337502",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.0130171627853362,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DAUNORUBICIN HYDROCHLORIDE",
+            "conceptId": "chembl:CHEMBL1563",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2147831859580473,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PRIMAQUINE PHOSPHATE",
+            "conceptId": "chembl:CHEMBL43128",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03905148835600861,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL533293",
+            "conceptId": "chembl:CHEMBL533293",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1431887906386982,
+          "interactionTypes": [],
+          "drug": {
+            "name": "QUINALDINE BLUE",
+            "conceptId": "chembl:CHEMBL1433292",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2147831859580473,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL87568",
+            "conceptId": "chembl:CHEMBL87568",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02147831859580473,
+          "interactionTypes": [],
+          "drug": {
+            "name": "ISOTRETINOIN",
+            "conceptId": "rxcui:6064",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.002526861011271145,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DOXORUBICIN HYDROCHLORIDE",
+            "conceptId": "rxcui:142433",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1073915929790236,
+          "interactionTypes": [],
+          "drug": {
+            "name": "OXYCARBOXIN",
+            "conceptId": "chembl:CHEMBL1712057",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.05369579648951184,
+          "interactionTypes": [],
+          "drug": {
+            "name": "M-CHLOROPHENYLPIPERAZINE",
+            "conceptId": "iuphar.ligand:142",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1073915929790236,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DIENOCHLOR",
+            "conceptId": "chembl:CHEMBL1355965",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04772959687956608,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL1493528",
+            "conceptId": "chembl:CHEMBL1493528",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.01718265487664379,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DEPHOSTATIN",
+            "conceptId": "chembl:CHEMBL269733",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04772959687956608,
+          "interactionTypes": [],
+          "drug": {
+            "name": "ERYTHROSINE",
+            "conceptId": "chembl:CHEMBL1332616",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04772959687956608,
+          "interactionTypes": [],
+          "drug": {
+            "name": "OCHRATOXIN A",
+            "conceptId": "iuphar.ligand:4672",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.08591327438321894,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DIBENZ[A,H]ANTHRACENE",
+            "conceptId": "chembl:CHEMBL1346946",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02863775812773965,
+          "interactionTypes": [],
+          "drug": {
+            "name": "QUINALIZARIN",
+            "conceptId": "chembl:CHEMBL29898",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL577415",
+            "conceptId": "chembl:CHEMBL577415",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.0671197456118898,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "LIOTHYRONINE",
+            "conceptId": "rxcui:10814",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ChEMBL"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "Drug Repurposing Hub"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "GuideToPharmacology"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "TdgClinicalTrial"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "TEND"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03579719765967456,
+          "interactionTypes": [],
+          "drug": {
+            "name": "FUMARPROTOCETRARIC ACID",
+            "conceptId": "chembl:CHEMBL366861",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1073915929790236,
+          "interactionTypes": [],
+          "drug": {
+            "name": "3-METHYLCHOLANTHRENE",
+            "conceptId": "chembl:CHEMBL40583",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02386479843978304,
+          "interactionTypes": [],
+          "drug": {
+            "name": "TOLONIUM CHLORIDE",
+            "conceptId": "chembl:CHEMBL1790006",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.004339054261778734,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DAUNORUBICIN LIPOSOMAL",
+            "conceptId": "rxcui:214468",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "4-METHOXYCINNAMIC ACID",
+            "conceptId": "chembl:CHEMBL95770",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04772959687956608,
+          "interactionTypes": [],
+          "drug": {
+            "name": "TETRAIDOFLUORESCEIN",
+            "conceptId": "chembl:CHEMBL1160028",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02260875641663656,
+          "interactionTypes": [],
+          "drug": {
+            "name": "ACID BLUE 129",
+            "conceptId": "chembl:CHEMBL133576",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.8591327438321895,
+          "interactionTypes": [],
+          "drug": {
+            "name": "AXITIROME",
+            "conceptId": "ncit:C75992",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "TTD"
+              },
+              "publications": [
+                {
+                  "pmid": 23667826
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.01047722858331938,
+          "interactionTypes": [],
+          "drug": {
+            "name": "SPIRONOLACTONE",
+            "conceptId": "rxcui:9997",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04295663719160947,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "LIOTHYRONINE SODIUM",
+            "conceptId": "rxcui:142448",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ChEMBL"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02863775812773965,
+          "interactionTypes": [],
+          "drug": {
+            "name": "LOMOFUNGIN",
+            "conceptId": "chembl:CHEMBL1505471",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03579719765967456,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL602969",
+            "conceptId": "chembl:CHEMBL602969",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.03068331227972105,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL1465049",
+            "conceptId": "chembl:CHEMBL1465049",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2147831859580473,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "LEVOTHYROXINE SODIUM",
+            "conceptId": "chembl:CHEMBL2103741",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ChEMBL"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2863775812773965,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "DEXTROTHYROXINE",
+            "conceptId": "rxcui:3292",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ChEMBL"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "GuideToPharmacology"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2147831859580473,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL426404",
+            "conceptId": "chembl:CHEMBL426404",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4295663719160947,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "EPROTIROME",
+            "conceptId": "chembl:CHEMBL2035874",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ChEMBL"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.3436530975328757,
+          "interactionTypes": [
+            {
+              "type": "agonist",
+              "directionality": "ACTIVATING"
+            }
+          ],
+          "drug": {
+            "name": "TIRATRICOL",
+            "conceptId": "rxcui:13982",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ChEMBL"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "Drug Repurposing Hub"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "TTD"
+              },
+              "publications": []
+            },
+            {
+              "source": {
+                "sourceDbName": "GuideToPharmacology"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CHEMBL:CHEMBL387326",
+            "conceptId": "chembl:CHEMBL387326",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.02526861011271145,
+          "interactionTypes": [],
+          "drug": {
+            "name": "GENTIAN VIOLET CATION",
+            "conceptId": "rxcui:1546369",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.0613666245594421,
+          "interactionTypes": [],
+          "drug": {
+            "name": "ROSE BENGAL",
+            "conceptId": "chembl:CHEMBL1160160",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.04295663719160947,
+          "interactionTypes": [],
+          "drug": {
+            "name": "QUINPIROLE",
+            "conceptId": "ncit:C152128",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "DTC"
+              },
+              "publications": []
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "THRB",
+      "conceptId": "hgnc:11799",
+      "longName": "thyroid hormone receptor beta",
+      "geneCategoriesWithSources": [
+        {
+          "name": "DRUGGABLE GENOME",
+          "sourceNames": [
+            "HingoraniCasas",
+            "HopkinsGroom",
+            "RussLampel"
+          ]
+        },
+        {
+          "name": "NUCLEAR HORMONE RECEPTOR",
+          "sourceNames": [
+            "GO",
+            "GuideToPharmacology",
+            "HopkinsGroom",
+            "dGene"
+          ]
+        }
+      ]
+    }
+  },
+  "SMAD1": {
+    "gene": "SMAD1",
+    "queried_at": "2026-12-10T03:03:39+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "SMAD1",
+      "longName": "SMAD family member 1",
+      "conceptId": "hgnc:6767",
+      "interactions": [
+        {
+          "interactionScore": 0.4877368181130659,
+          "interactionTypes": [],
+          "drug": {
+            "name": "NIRAPARIB",
+            "conceptId": "rxcui:1918231",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.3776026978939865,
+          "interactionTypes": [],
+          "drug": {
+            "name": "GEDATOLISIB",
+            "conceptId": "ncit:C91732",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1888013489469932,
+          "interactionTypes": [],
+          "drug": {
+            "name": "TALAZOPARIB",
+            "conceptId": "rxcui:2099704",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.9004372026702756,
+          "interactionTypes": [],
+          "drug": {
+            "name": "PF-03758309",
+            "conceptId": "drugbank:DB11775",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "PRISM"
+              },
+              "publications": []
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "SMAD1",
+      "conceptId": "hgnc:6767",
+      "longName": "SMAD family member 1",
+      "geneCategoriesWithSources": [
+        {
+          "name": "KINASE",
+          "sourceNames": [
+            "Pharos"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR COMPLEX",
+          "sourceNames": [
+            "GO"
+          ]
+        }
+      ]
+    }
   }
 }

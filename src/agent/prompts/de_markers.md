@@ -11,7 +11,7 @@ If a heart tree or processed file is missing, report it and carry on with the ot
 
 ## Design
 There is one sample per donor and every sample has a single age, so young vs old is always a comparison between donors. Cells are not independent replicates: the unit is the donor.
-- Age overlaps with disease: diabetes and DCM appear at many ages, and every donor aged 53–62 is diseased. The healthy/normal contrast is 39, 40, 44 vs 68, 71, 75. Run each comparison on all donors and again on healthy/normal donors only, and report both.
+- Age may overlap with disease. Check in the metadata which diseases appear at which ages, and print the healthy donors (`disease_status` normal) in each age group. Run each comparison on all donors and again on healthy/normal donors only, and report both.
 - With only a handful of donors per group, also check that a gene's trend holds against age as a continuous variable, not only in the binary split.
 
 ## Steps
@@ -31,8 +31,9 @@ There is one sample per donor and every sample has a single age, so young vs old
 4. **Age-associated markers.** From the results, list:
    - up with age: look in particular for senescence (e.g. CDKN1A, CDKN2A), inflammation/SASP (e.g. IL6, CXCL8, B2M, HLA genes) and stress/dysfunction genes
    - down with age: look in particular for metabolism (oxidative phosphorylation, mitochondrial genes) and proteostasis (chaperones, proteasome, autophagy)
+   Give every listed gene one `category` by its known function: `senescence`, `inflammation/SASP`, `stress/dysfunction`, `metabolism/OXPHOS`, `proteostasis`, or `other` when none fits. Do not infer the category from the direction of change.
    Mark which hits hold on the healthy-only comparison and in more than one cell type. These shared, robust hits are the input for the GRN step.
-5. **Check your work.** Plot a few top genes per cell type as donor-level points by age (one point per donor), and view them. Re-check any result driven by a single donor or a single disease group.
+5. **Check your work.** For each cell type that was tested, plot up to 6 top genes as donor-level points by age with `rf.fig_genes_by_age` (see Finish with), and view them. Re-check any result driven by a single donor or a single disease group.
 
 ## Keep in mind
 - Do not change the trees or rebuild clusters. If a bubble mixes clearly different cell types, note it instead of re-clustering.
@@ -47,13 +48,23 @@ Once the work is final, call `save_pipeline_script` with one standalone script t
 
 Save under `{results_dir}/`:
 - `celltype_labels.csv`: sample, bubble, cell_type, n_cells, the markers used
-- `de_heart_<cell_type>.csv`: one table per comparison (all donors and healthy only as columns or separate files)
-- `age_markers.csv`: the up/down lists, with the cell types each gene was found in and whether it holds on healthy donors only
+- `de_heart_<cell_type_tag>.csv` (all donors) and `de_heart_<cell_type_tag>_healthy.csv` (healthy only): PyDESeq2's `results_df` columns (`baseMean`, `log2FoldChange`, `lfcSE`, `stat`, `pvalue`, `padj`) plus `symbol`, `n_young`, `n_old`. Use a file-safe tag (e.g. `endocardial_cells`).
+- `age_markers.csv`: the up/down lists, with `category` (no empty values), the cell types each gene was found in and whether it holds on healthy donors only
+- `donor_cpm_top_genes.csv`: long table `sample`, `cell_type`, `gene`, `value` (pseudobulk CPM of that gene in that cell type, one row per donor) for the genes in the per-cell-type figures
+
+Draw the report figures and view them. `labels` is `celltype_labels.csv`; for each cell type that was tested, `de` is its all-donor DE table and `values` its rows of `donor_cpm_top_genes.csv`:
+```python
+donors = rf.load_donors(age_groups=rf.read_age_groups("<bubbletree results folder>"))  # its age_groups.csv
+rf.fig_celltype_composition(labels, donors, "{results_dir}/fig3_celltype_composition.png")
+rf.fig_volcano(de, "<cell type>", "{results_dir}/fig4_volcano_<cell_type_tag>.png")
+rf.fig_genes_by_age(values, donors, "<cell type>", "{results_dir}/fig5_genes_<cell_type_tag>.png")
+```
 
 Write `{results_dir}/de_markers_decision_log.md`, keeping it very short:
 - how bubbles were labeled, and how many were left `unknown` or flagged
 - which cell type comparisons were run, with donors per group, and which were skipped and why
 - the DE method and thresholds
+- a table of marker counts by direction (up/down) and category, with a few example genes each
 - what you re-ran and why
 
 Then end with a brief summary: the run_dir used, the most robust up and down genes, and anything you are unsure about.

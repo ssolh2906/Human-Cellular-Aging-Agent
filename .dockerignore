@@ -14,3 +14,4 @@ analysis_results
 logs
 notebooks
 **/__pycache__
+local_archive

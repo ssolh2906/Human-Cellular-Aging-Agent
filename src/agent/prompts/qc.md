@@ -3,7 +3,7 @@
 Take every sample from its raw `.h5ad` to a quality-controlled, normalized `.h5ad` with a PCA and neighbor graph, then stop.
 
 ## Input
-`data/converted_h5ad_data/Sample_<id>.h5ad`, one per sample in `data/broad/metadata.json` (20 donors: heart and brain, 10x 5' and 3', healthy and diseased), written by the preprocess stage. `var_names` are Ensembl IDs; donor metadata (age, sex, tissue, disease_status, format) is already in `obs`. If a file is missing, report it and carry on with the others.
+`data/converted_h5ad_data/Sample_<id>.h5ad`, one per sample in `data/broad/metadata.json` (tissues, 10x chemistries and disease status may differ between donors), written by the preprocess stage. `var_names` are Ensembl IDs; donor metadata (age, sex, tissue, disease_status, format) is already in `obs`. If a file is missing, report it and carry on with the others.
 
 ## Steps
 1. **Inspect** before changing anything. Read the metadata and `inspect_h5ad` a few samples covering both tissues and both 10x formats: the range of `X` (integer counts, or already normalized or scaled with negative values?), existing `obs` QC columns, `layers`, `obsm` and `uns`. If a sample is already filtered or normalized, do not filter, normalize or log it again; report what you found and carry on from that state.
@@ -29,6 +29,14 @@ This stage ends once every processed file is saved. Do not cluster (the bubbletr
 
 ## Finish with
 Once the work is final, call `save_pipeline_script` with one standalone script that reproduces this run's outputs (the parameters you settled on, not your earlier attempts). Do not call it before the analysis is complete.
+
+Save `{results_dir}/qc_summary.csv`, one row per sample: `sample`, `age`, `tissue`, `format`, `cells_before`, `doublets_removed`, `cells_after`, `genes_kept`, `status`.
+
+Draw the report figure for the heart samples, then view it (the donor figure, fig1, comes in the bubbletree stage, once young/old is defined):
+```python
+donors = rf.load_donors()  # heart donors from metadata.json
+rf.fig_qc_cells(pd.read_csv("{results_dir}/qc_summary.csv"), donors, "{results_dir}/fig2_qc_cells.png")
+```
 
 Write `{results_dir}/qc_decision_log.md`, keeping it very short:
 - one table row per sample: age, tissue, format, cells before and after QC, doublets removed, genes kept, QC thresholds, PCs, status
