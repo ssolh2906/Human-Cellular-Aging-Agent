@@ -8,7 +8,10 @@
 # Code and data are bind-mounted by docker-compose.yml; the image holds only the environments.
 # Build: docker compose build
 
-FROM debian:bookworm-slim
+# Set by Docker to the CPU architecture being built (amd64 = Intel/AMD, arm64 = ARM); used to pick an arm64-only setting below
+ARG TARGETARCH
+
+FROM debian:bookworm-slim AS base
 
 # gcc/OpenMP: velocyto is compiled from source; curl: its sdist download; git: agent may inspect history
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -35,12 +38,29 @@ RUN uv venv .venv-scenic --python 3.10 \
     && uv pip install --python .venv-scenic/bin/python -r requirements-scenic.txt
 
 # CellOracle env (order-sensitive build, see the script)
+# Some CellOracle deps have no arm64 (aarch64) wheel and compile from source:
+#   zlib1g-dev: pyBigWig (celloracle -> gimmemotifs -> biofluff) needs zlib.h
+#   cmake:      louvain builds its vendored igraph C core with CMake
+RUN apt-get update && apt-get install -y --no-install-recommends zlib1g-dev cmake \
+    && rm -rf /var/lib/apt/lists/*
+
+# arm64 only: numba's LLVM crashes ("incomplete machine model") tuning for newer arm64 CPUs it only partly knows,
+# e.g. Snapdragon X (Oryon); compiling for a generic arm64 CPU avoids it. On amd64 numba keeps tuning for the
+# host CPU (AVX etc.), so nothing changes there. Docker builds only the stage that FROM numba-${TARGETARCH} picks.
+FROM base AS numba-amd64
+FROM base AS numba-arm64
+ENV NUMBA_CPU_NAME=generic
+FROM numba-${TARGETARCH}
+
 COPY requirements-celloracle-build.txt requirements-celloracle.txt ./
 COPY scripts/install_celloracle_env.sh scripts/
 # Strip CR first: a Windows checkout without .gitattributes gives the script CRLF endings, which bash rejects
 RUN sed -i 's/\r$//' scripts/install_celloracle_env.sh && bash scripts/install_celloracle_env.sh
 
 # scGPT env (torch build chosen by CPU architecture, see the script)
+# gfortran: scikit-misc (requirements-scgpt.txt) has no arm64 wheel; its source build compiles Fortran code
+RUN apt-get update && apt-get install -y --no-install-recommends gfortran \
+    && rm -rf /var/lib/apt/lists/*
 COPY requirements-scgpt.txt ./
 COPY scripts/install_scgpt_env.sh scripts/
 RUN sed -i 's/\r$//' scripts/install_scgpt_env.sh && bash scripts/install_scgpt_env.sh

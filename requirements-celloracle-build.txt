@@ -4,4 +4,6 @@
 numpy<2
 cython<3
 setuptools<81
+# louvain (sdist on arm64) reads its version from setuptools_scm; without it the build reports 0.0.0 and uv rejects it
+setuptools-scm<9
 wheel
