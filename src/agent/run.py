@@ -33,6 +33,10 @@ Each all-run records its stages in logs/pipeline_state.json. Every agent stage i
 of the earlier stages of the same run, so it never picks up an older run's output. --resume continues the last
 recorded run from the first stage that did not finish (a stage restarts from its beginning).
 
+Scope: --tissue picks the tissues (metadata.json `tissue`) every agent stage analyses; with no value, or one that
+matches nothing in the data, all tissues are used. An all-run fixes its scope once, so --resume keeps it.
+  python src/agent/run.py --stage all --tissue heart
+
 Pre-checks (PRE_CHECKS) run on the terminal before any stage starts, e.g. qc asks y/N to download the gene
 map and grn asks y/N to download the SCENIC resources if they are missing. A stage whose check fails is not run
 (in all mode, the run stops before it).
@@ -43,6 +47,7 @@ import argparse
 import datetime
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -51,6 +56,7 @@ from dotenv import load_dotenv
 from loop import PROJECT_ROOT, PROMPT_DIR, load_prompt, run_agent
 
 RESULTS_ROOT = PROJECT_ROOT / "analysis_results"
+METADATA_PATH = PROJECT_ROOT / "data" / "broad" / "metadata.json"
 # Progress of the last --stage all run, read by --resume
 STATE_PATH = PROJECT_ROOT / "logs" / "pipeline_state.json"
 
@@ -320,6 +326,53 @@ def upstream_note(state):
             "folder named in this run's bubbletree decision log.\n" + "\n".join(lines))
 
 
+def available_tissues():
+    """Tissues present in metadata.json; empty before the download stage has run."""
+    if not METADATA_PATH.exists():
+        return []
+    rows = json.loads(METADATA_PATH.read_text(encoding="utf-8"))
+    return sorted({r["tissue"] for r in rows if r.get("tissue")})
+
+
+def resolve_tissues(requested, available):
+    """Turns the raw --tissue value (e.g. "heart" or "heart,brain", or None) into the tissues to analyse.
+    No value, or one that matches nothing in `available`, means all of `available`."""
+    if not requested:
+        return list(available)
+    # Split on commas and drop surrounding whitespace in one go; case-insensitive
+    wanted = {t for t in re.split(r"\s*,\s*", requested.strip().lower()) if t}
+    tissues = [t for t in available if t.lower() in wanted]
+    if not tissues:
+        print(f"[scope] --tissue {requested!r} matches no tissue in metadata.json; using all: {', '.join(available)}")
+        return list(available)
+    return tissues
+
+
+def run_scope(args, state=None):
+    """Tissues this run analyses. Resolved lazily (metadata.json only exists after download); an all-run stores
+    them in its state so later stages and --resume use the same scope."""
+    if state is not None and state.get("tissues"):
+        return state["tissues"]
+    available = available_tissues()
+    if not available:
+        return []
+    tissues = resolve_tissues(args.tissue, available)
+    print(f"[scope] tissues: {', '.join(tissues)}")
+    if state is not None:
+        state["tissues"] = tissues
+        save_state(state)
+    return tissues
+
+
+def scope_note(tissues):
+    """Shared block for every agent stage, so the prompts themselves name no tissue."""
+    return ("## Run scope\n"
+            f"Tissues in this run: {', '.join(tissues)}. Use only samples whose `tissue` in `data/broad/metadata.json` "
+            "is one of these, and skip every other sample even if its files exist. Analyse each tissue on its own; never "
+            "pool tissues in one test or model, because they come from different 10x chemistries and a tissue "
+            "difference would look like an age effect.")
+
+
 # Files an agent stage must leave in its results folder (and columns a file must have) to count as done.
 # The agent can end normally after deciding to stop; without this the next stage would run on nothing.
 REQUIRED_OUTPUTS = {
@@ -362,9 +415,9 @@ def missing_outputs(stage, results_dir):
     return missing
 
 
-def run_stage(stage, extra, args, results=None):
+def run_stage(stage, extra, args, results=None, state=None):
     """One stage run: dated results folder, prompt with {results_dir} filled in. Returns True if it finished.
-    `results`, if given, is a dict that receives the stage's results folder."""
+    `results`, if given, is a dict that receives the stage's results folder; `state` is the all-run's state."""
     if stage in SCRIPT_STAGES:
         return SCRIPT_STAGES[stage](results)
     ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
@@ -381,7 +434,8 @@ def run_stage(stage, extra, args, results=None):
         print(f"[results] {run_ctx['results_dir']}")
         if results is not None:
             results["results_dir"] = run_ctx["results_dir"]
-    task = "\n\n".join(part for part in (stage_prompt, extra) if part)
+    tissues = run_scope(args, state) if stage else []
+    task = "\n\n".join(part for part in (stage_prompt, tissues and scope_note(tissues), extra) if part)
     label = f"Sample_{args.sample}" if args.sample else stage or "run"
     _, completed = run_agent(task, label=label, max_iterations=args.max_iterations,
                              confirm=args.confirm, run_ctx=run_ctx)
@@ -407,6 +461,8 @@ def main():
     parser.add_argument("--max-iterations", type=int, default=20, help="hard stop on loop steps, per stage (default 20)")
     parser.add_argument("--confirm", action="store_true", help="show each run_python code and ask before running it")
     parser.add_argument("--resume", action="store_true", help="with --stage all: skip the stages the last all-run finished (default: fresh run)")
+    parser.add_argument("--tissue", help="tissues to analyse, comma-separated (e.g. heart or heart,brain); "
+                                         "default, or a value matching no tissue in metadata.json: all tissues")
     args = parser.parse_args()
     if not (args.task or args.stage):
         parser.error("give a task, a --stage, or both")
@@ -436,6 +492,9 @@ def main():
         n_done = next((i for i, (name, _) in enumerate(to_run) if name not in finished), len(to_run))
         print(f"[all] resuming run {state['run_id']}; already finished: "
               + (", ".join(name for name, _ in to_run[:n_done]) or "none"))
+        if args.tissue and state.get("tissues"):
+            # Finished stages used the stored scope; switching now would mix scopes within one run
+            print(f"[scope] --tissue ignored on resume; this run keeps: {', '.join(state['tissues'])}")
         to_run = to_run[n_done:]
         for name, _ in to_run:
             state["stages"].pop(name, None)
@@ -469,7 +528,7 @@ def main():
         extra = "\n\n".join(part for part in (upstream_note(state), args.task) if part)
         state["stages"][name] = info
         save_state(state)
-        ok = run_stage(name, extra, args, results=info)
+        ok = run_stage(name, extra, args, results=info, state=state)
         info["status"] = "done" if ok else "failed"
         save_state(state)
         if not ok and name in OPTIONAL_STAGES:
