@@ -1,0 +1,16 @@
+#ST
+# Optional GPU add-on. Use it only on a host with an NVIDIA GPU and the NVIDIA container runtime
+# (Linux: NVIDIA Container Toolkit; Windows: Docker Desktop with WSL2). Without this file everything runs on CPU.
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml run --rm agent --stage all --max-iterations 60
+# Check first: docker compose -f docker-compose.yml -f docker-compose.gpu.yml run --rm --entrypoint nvidia-smi agent
+services:
+  agent:
+    environment:
+      SCGPT_DEVICE: auto      # GPU if CUDA works in the container, else CPU (run_scgpt.py falls back, never stops)
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

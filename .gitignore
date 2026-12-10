@@ -14,6 +14,7 @@ build/
 .venv/
 .venv-scenic/
 .venv-celloracle/
+.venv-scgpt/
 venv/
 env/
 
@@ -103,3 +104,6 @@ analysis_results/*/rc_*.txt
 analysis_results/*/ALLDONE*
 
 
+
+# Local-only results and scripts kept off git (moved out of analysis_results/ and src/*/pipeline/)
+local_archive/

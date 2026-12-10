@@ -1,0 +1,24 @@
+#ST
+# Separate env for scGPT only (in silico perturbation, src/06_perturbation/run_scgpt.py). Python 3.11, in .venv-scgpt.
+# Installed by scripts/install_scgpt_env.sh, which adds torch (CPU or CUDA build by CPU architecture) and scGPT itself.
+# scGPT is installed from GitHub with --no-deps: the PyPI release (0.2.4) needs torchtext, which no longer builds
+# against current torch; its full dependency list also pulls scvi-tools, scib, cell-gears and jax (orbax), none of
+# which `import scgpt` or cell embedding uses. These are the packages its import chain does use.
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+anndata==0.10.9
+scanpy==1.10.4
+scikit-misc==0.5.1
+scikit-learn==1.5.2
+matplotlib==3.9.2
+seaborn==0.13.2
+networkx==3.3
+numba==0.60.0
+tqdm==4.67.1
+ipython==8.29.0
+datasets==2.21.0
+pyarrow==17.0.0
+typing-extensions==4.12.2
+# Model checkpoint download from the scGPT Google Drive folder (scgpt_model.py)
+gdown==5.2.0
