@@ -105,36 +105,40 @@ def load_donors(metadata_path=METADATA_PATH, tissue="heart", exclude=(), age_gro
                            age=donors["age"].astype(float))
     donors = donors[~donors["sample"].isin([_sample_key(s) for s in exclude])]
     donors["healthy"] = donors["disease_status"] == HEALTHY
+    donors["age_group"] = None
+    donors["age_cut"] = np.nan
     if age_groups is not None:
-        groups = age_groups.assign(sample=age_groups["sample"].map(_sample_key))[["sample", "age_group"]]
-        donors = donors.merge(groups, on="sample", how="left")
-    else:
-        donors["age_group"] = None
-    cols = ["sample", "age", "sex", "disease_status", "healthy", "age_group"]
+        keep = ["sample", "age_group"] + (["age_cut"] if "age_cut" in age_groups else [])
+        groups = age_groups.assign(sample=age_groups["sample"].map(_sample_key))[keep]
+        donors = donors.drop(columns=keep[1:]).merge(groups, on="sample", how="left")
+    cols = ["sample", "age", "sex", "disease_status", "healthy", "age_group", "age_cut"]
     return donors[cols].sort_values("age").reset_index(drop=True)
 
 
 def _age_cut(df):
-    """Where to draw the young/old line: halfway between the oldest young and the youngest old donor.
-    None when there are no groups or they overlap in age (then no single line describes them)."""
+    """The young/old line as (x, label). Uses the bubbletree stage's age_cut when given; otherwise
+    halfway between the oldest young and the youngest old donor in df. None when there are no
+    groups or they overlap in age (then no single line describes them)."""
     if "age_group" not in df:
         return None
     young = df.loc[df["age_group"] == "young", "age"]
     old = df.loc[df["age_group"] == "old", "age"]
     if young.empty or old.empty or young.max() >= old.min():
         return None
-    return (young.max() + old.min()) / 2, young.max(), old.min()
+    cut = df["age_cut"].dropna().unique() if "age_cut" in df else []
+    if len(cut) == 1 and young.max() < cut[0] <= old.min():
+        return float(cut[0]), f"young < {cut[0]:g} | old ≥ {cut[0]:g}"
+    return (young.max() + old.min()) / 2, f"young ≤ {young.max():g} | old ≥ {old.min():g}"
 
 
-def _draw_cut(ax, df, label=True):
-    cut = _age_cut(df)
+def _draw_cut(ax, cut, label=True):
+    """cut: the result of _age_cut, computed once from all donors so every panel shares one line."""
     if cut is None:
         return
-    x, max_young, min_old = cut
+    x, text = cut
     ax.axvline(x, color="0.4", linestyle="--", linewidth=1)
     if label:
-        ax.text(x + 0.8, 0.97, f"young ≤ {max_young:g} | old ≥ {min_old:g}", transform=ax.get_xaxis_transform(),
-                fontsize=8, color="0.3", va="top")
+        ax.text(x + 0.8, 0.97, text, transform=ax.get_xaxis_transform(), fontsize=8, color="0.3", va="top")
 
 
 def _disease_short(status):
@@ -154,7 +158,11 @@ def fig_donors(donors, out_path):
         kind = "healthy" if status == "healthy" else "diseased"
         ax.scatter(part["age"], [ypos[status]] * len(part), s=70, marker=MARKERS[kind],
                    color=COLORS[kind], edgecolor="white", linewidth=1, zorder=3)
-    _draw_cut(ax, donors)
+    _draw_cut(ax, _age_cut(donors))
+    # Outside the axes, so it never covers points whatever rows the disease statuses give
+    handles = [plt.Line2D([], [], linestyle="", marker=MARKERS[k], markersize=8, color=COLORS[k],
+                          markeredgecolor="white", label=k) for k in ("healthy", "diseased")]
+    ax.legend(handles=handles, frameon=False, bbox_to_anchor=(1.01, 1), loc="upper left", fontsize=8)
     ax.set_yticks(list(ypos.values()), list(ypos.keys()))
     ax.set_ylim(-0.6, len(order) - 0.3)
     ax.set_xlabel("donor age (years)")
@@ -179,13 +187,18 @@ def fig_qc_cells(qc_summary, donors, out_path):
     ax.bar(x, doublets, bottom=qc["cells_after"], color=COLORS["doublets"], label="doublets removed", width=0.7)
     ax.bar(x, other, bottom=qc["cells_after"] + doublets, color=COLORS["qc_removed"],
            label="other QC removed", width=0.7)
+    # Removals can be a few cells per sample (pre-filtered data), too thin to see as a bar: print the count
+    removed = qc["cells_before"] - qc["cells_after"]
+    for xi, top, n in zip(x, qc["cells_before"], removed):
+        if n > 0:
+            ax.text(xi, top, f"−{int(n):,}", ha="center", va="bottom", fontsize=7, color="0.35")
     ax.set_xticks(list(x), _donor_labels(qc))
     ax.set_xlabel("donor age (years)")
     ax.set_ylabel("cells")
     ax.set_title(f"Cells per sample: {int(qc['cells_after'].sum()):,} kept "
                  f"of {int(qc['cells_before'].sum()):,}")
-    # Headroom so the legend never covers the tallest bar
-    ax.set_ylim(0, qc["cells_before"].max() * 1.18)
+    # Headroom so the legend never covers the tallest bar or its count
+    ax.set_ylim(0, qc["cells_before"].max() * 1.25)
     ax.legend(frameon=False, ncols=3, loc="upper left", fontsize=8)
     ax.grid(axis="x", visible=False)
     return _save(fig, out_path)
@@ -316,12 +329,13 @@ def fig_genes_by_age(values, donors, cell_type, out_path, ylabel="CPM"):
     _setup()
     v = values.assign(sample=values["sample"].map(_sample_key))
     v = v.merge(donors[["sample", "age", "healthy", "age_group"]], on="sample", how="inner")
+    cut = _age_cut(donors)
     genes = list(dict.fromkeys(v["gene"]))
     fig, axes = _grid(len(genes))
     for ax, gene in zip(axes, genes):
         part = v[v["gene"] == gene]
         _status_scatter(ax, part, "age", "value")
-        _draw_cut(ax, part, label=False)
+        _draw_cut(ax, cut, label=False)
         ax.set_title(f"{gene}\n{_rho_label(part, 'age', 'value')}", fontsize=8)
         ax.set_xlabel("age")
         ax.set_ylabel(ylabel)
@@ -365,13 +379,20 @@ def fig_regulon_heatmap(hub_tfs, regulon_tests, out_path, rho_all="spearman_rho_
     return _save(fig, out_path)
 
 
-def fig_pseudotime_by_age(donor_check, out_path, value="mean_pseudotime"):
+def fig_pseudotime_by_age(donor_check, out_path, value="mean_pseudotime", age_groups=None):
     """F7: donor mean pseudotime vs age, one panel per cell type. donor_check: the pseudotime stage's
-    pseudotime_donor_check.csv (its age_group column places the young/old line). The root donor was
-    picked by age, so this is descriptive only."""
+    pseudotime_donor_check.csv. age_groups (read_age_groups): gives the bubbletree age_cut for the
+    young/old line; without it the line sits halfway between the groups. The root donor was picked
+    by age, so this is descriptive only."""
     _setup()
     d = donor_check.copy()
     d["healthy"] = d["healthy"].astype(str).str.lower() == "true"
+    # One line for all panels, from every donor in the table (a panel may lack some donors)
+    donors = d.drop_duplicates("sample")[["sample", "age", "age_group"]]
+    if age_groups is not None and "age_cut" in age_groups:
+        donors = donors.assign(age_cut=age_groups["age_cut"].dropna().iloc[0]
+                               if age_groups["age_cut"].notna().any() else np.nan)
+    cut = _age_cut(donors)
     # The pseudotime stage writes file-safe tags (endocardial_cells); match the labels used elsewhere
     d["cell_type"] = d["cell_type"].str.replace("_", " ")
     types = [c for c in CELL_TYPE_COLORS if c in set(d["cell_type"])]
@@ -380,7 +401,7 @@ def fig_pseudotime_by_age(donor_check, out_path, value="mean_pseudotime"):
     for ax, ct in zip(axes, types):
         part = d[d["cell_type"] == ct]
         _status_scatter(ax, part, "age", value)
-        _draw_cut(ax, part, label=False)
+        _draw_cut(ax, cut, label=False)
         ax.set_title(f"{ct}\n{_rho_label(part, 'age', value)}", fontsize=8)
         ax.set_xlabel("age")
         ax.set_ylabel("mean pseudotime")
