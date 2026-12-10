@@ -49,6 +49,27 @@ docker compose -f docker-compose.yml -f docker-compose.gpu.yml run --rm agent --
   docker compose run --rm --entrypoint python agent src/03_bubbletree/pipeline/de_markers_<timestamp>.py
   ```
 
+**Quick checks (tests)**
+
+Before a long run, or after a rebuild, check that the environments and tools work. No agent stage runs and it costs no API tokens:
+
+```
+docker compose run --rm --entrypoint python agent -m pytest tests
+docker compose run --rm --entrypoint python agent -m pytest tests -m "env or unit"
+```
+
+The first runs everything (about 7 minutes); the second only the fast part (under a minute). Pick parts with `-m`:
+
+| Marker | Checks | Needs | Time |
+|---|---|---|---|
+| `env` | each of the four environments imports its tools; scGPT picks CPU by default and never fails when asked for a GPU | the image | ~30 s |
+| `unit` | statistics, candidate flags, figure helpers, stage order, `scgpt` being optional | nothing | ~10 s |
+| `tools` | Scrublet/Leiden, PyDESeq2, `run_palantir.py`, GRNBoost2 and `run_celloracle.py` + `summarize_perturbation.py` on a small made-up dataset with planted answers (`tests/synthetic.py`) | nothing (no downloads) | ~1 min |
+| `data` | downloaded data and resources are readable; `run_scenic.py` and `run_scgpt.py` on a few hundred real cells | `data/`, `output/processed_h5ad/`, SCENIC resources, scGPT model | ~5 min |
+| `network` | DGIdb answers; the Claude API key in `.env` works (a model lookup, no tokens) | internet, `.env` | ~5 s |
+
+Anything a test needs but cannot find (a download, the internet, the API key) makes it **skip with the reason**, not fail, so the same command works before the data is downloaded. Add `-f docker-compose.gpu.yml` as above to also check that the GPU is used.
+
 ## Option B: without Docker
 
 ### Setup: Python environments
@@ -250,6 +271,7 @@ Human-Cellular-Aging-Agent/
 │   ├── 07_validation/        # prioritize_candidates.py, query_dgidb.py (DGIdb GraphQL)
 │   └── agent/                 # run.py, loop.py, tools.py, kernel.py, prompts/
 ├── notebooks/
+├── tests/                     # pytest: env, unit, tools (made-up data), data, network checks
 ├── docs/
 ├── logs/
 ├── scripts/                   # install_celloracle_env.sh, install_scgpt_env.sh
