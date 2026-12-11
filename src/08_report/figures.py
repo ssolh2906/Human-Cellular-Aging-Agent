@@ -6,8 +6,8 @@ and write one PNG each.
 
   import sys; sys.path.insert(0, "src/08_report")
   import figures as rf
-  # heart donors from data/broad/metadata.json, with the young/old groups the bubbletree stage chose
-  donors = rf.load_donors(age_groups=rf.read_age_groups("<bubbletree results folder>"))
+  # donors of one tissue (or a list, or None = all) from data/broad/metadata.json, with the bubbletree young/old groups
+  donors = rf.load_donors(tissue="heart", age_groups=rf.read_age_groups("<bubbletree results folder>"))
   rf.fig_donors(donors, "<results_dir>/fig1_donors.png")
   rf.fig_qc_cells(qc_summary, donors, "<results_dir>/fig2_qc_cells.png")
   rf.fig_celltype_composition(labels, donors, "<results_dir>/fig3_celltype_composition.png")
@@ -43,7 +43,8 @@ METADATA_PATH = PROJECT_ROOT / "data" / "broad" / "metadata.json"
 # Style: change it here, never inside a figure function
 # The young/old split is not set here: the bubbletree stage chooses it per run and saves age_groups.csv
 AGE_GROUPS_FILE = "age_groups.csv"
-HEALTHY = "normal"  # metadata disease_status of healthy hearts
+# metadata disease_status of healthy donors: heart says "normal", brain says "healthy"
+HEALTHY = {"normal", "healthy"}
 COLORS = {"healthy": "#257de0", "diseased": "#f47230", "kept": "#257de0",
           "doublets": "#888780", "qc_removed": "#d3d1c7", "other": "#b4b2a9",
           "fdr": "#ec4647", "nominal": "#257de0", "ns": "#c9c7bf", "null": "#c9c7bf", "hub": "#ec4647"}
@@ -53,7 +54,7 @@ GRID_MAX_CANDIDATES = 32  # above this many hub pairs the F9 dot grid gets too w
 LFC_CUT = 0.5  # |log2FC| for a nominal DE hit, as in the de_markers stage
 EXPECTED_MODE = {"up_with_age": "knockout", "down_with_age": "overexpression"}
 MARKERS = {"healthy": "o", "diseased": "^"}
-# Main heart cell types get fixed colors so they match across figures; the rest fold into "other"
+# Main cell types get fixed colors so they match across figures; the rest fold into "other"
 CELL_TYPE_COLORS = {
     "cardiomyocytes": "#257de0",
     "fibroblasts": "#f47230",
@@ -89,30 +90,56 @@ def _donor_labels(donors):
     return [f"{int(a)}" for a in donors["age"]]
 
 
+def _qualify(df, col="cell_type"):
+    """In a multi-tissue run the same label can occur in two tissues; the perturbation runners then name a cell type
+    "<tissue> <label>" (from its tissue-prefixed tag). Tables with a `tissue` column get the same names here, so
+    merges between them match. Single-tissue tables are returned unchanged."""
+    if "tissue" not in df or df["tissue"].nunique() < 2:
+        return df
+    return df.assign(**{col: df["tissue"].astype(str) + " " + df[col].astype(str)})
+
+
+def _base_type(cell_type):
+    """'heart endothelial cells' -> 'endothelial cells' when the plain label has a fixed color."""
+    head, _, rest = str(cell_type).partition(" ")
+    return rest if cell_type not in CELL_TYPE_COLORS and rest in CELL_TYPE_COLORS else cell_type
+
+
+def _type_color(cell_type):
+    return CELL_TYPE_COLORS.get(_base_type(cell_type), COLORS["other"])
+
+
+def _type_order(cell_types):
+    """Cell types with a fixed color first (in that order), the rest alphabetically."""
+    rank = {c: i for i, c in enumerate(CELL_TYPE_COLORS)}
+    return sorted(dict.fromkeys(cell_types), key=lambda c: (rank.get(_base_type(c), len(rank)), c))
+
+
 def read_age_groups(folder):
     """The bubbletree stage's <folder>/age_groups.csv: one row per donor with sample and age_group."""
     return pd.read_csv(Path(folder) / AGE_GROUPS_FILE)
 
 
-def load_donors(metadata_path=METADATA_PATH, tissue="heart", exclude=(), age_groups=None):
-    """One row per donor, sorted by age: sample, age, sex, disease_status, healthy, age_group.
+def load_donors(metadata_path=METADATA_PATH, tissue=None, exclude=(), age_groups=None):
+    """One row per donor, sorted by age: sample, tissue, age, sex, disease_status, healthy, age_group.
+    tissue: one tissue, a list of tissues, or None for all (the run scope decides which).
     age_groups: the bubbletree stage's table (read_age_groups); without it age_group is empty and
     figures draw no young/old line (fine before the bubbletree stage has run)."""
     rows = json.loads(Path(metadata_path).read_text(encoding="utf-8"))
     donors = pd.DataFrame(rows)
     if tissue:
-        donors = donors[donors["tissue"] == tissue]
+        donors = donors[donors["tissue"].isin([tissue] if isinstance(tissue, str) else list(tissue))]
     donors = donors.assign(sample=donors["sample_id"].map(_sample_key),
                            age=donors["age"].astype(float))
     donors = donors[~donors["sample"].isin([_sample_key(s) for s in exclude])]
-    donors["healthy"] = donors["disease_status"] == HEALTHY
+    donors["healthy"] = donors["disease_status"].isin(HEALTHY)
     donors["age_group"] = None
     donors["age_cut"] = np.nan
     if age_groups is not None:
         keep = ["sample", "age_group"] + (["age_cut"] if "age_cut" in age_groups else [])
         groups = age_groups.assign(sample=age_groups["sample"].map(_sample_key))[keep]
         donors = donors.drop(columns=keep[1:]).merge(groups, on="sample", how="left")
-    cols = ["sample", "age", "sex", "disease_status", "healthy", "age_group", "age_cut"]
+    cols = ["sample", "tissue", "age", "sex", "disease_status", "healthy", "age_group", "age_cut"]
     return donors[cols].sort_values("age").reset_index(drop=True)
 
 
@@ -143,7 +170,7 @@ def _draw_cut(ax, cut, label=True):
 
 
 def _disease_short(status):
-    return "healthy" if status == HEALTHY else status.replace("dilated cardiomyopathy", "DCM").replace(", ", " + ")
+    return "healthy" if status in HEALTHY else status.replace("dilated cardiomyopathy", "DCM").replace(", ", " + ")
 
 
 def fig_donors(donors, out_path):
@@ -168,7 +195,8 @@ def fig_donors(donors, out_path):
     ax.set_ylim(-0.6, len(order) - 0.3)
     ax.set_xlabel("donor age (years)")
     ax.set_ylabel("")
-    ax.set_title(f"Heart donors (n = {len(donors)}): "
+    tissues = ", ".join(sorted(donors["tissue"].dropna().unique())) if "tissue" in donors else ""
+    ax.set_title(f"{tissues.capitalize() or 'All'} donors (n = {len(donors)}): "
                  f"{donors['healthy'].sum()} healthy, {(~donors['healthy']).sum()} diseased")
     return _save(fig, out_path)
 
@@ -252,7 +280,8 @@ def _fmt_p(p):
 def _hub_pairs(hub_tfs):
     """hub_tfs.csv has one row per (TF, cell type) in `cell_types`; `all_hub_cell_types` repeats the TF's
     other cell types, so counting that column double-counts."""
-    return hub_tfs[["TF", "cell_types"]].rename(columns={"cell_types": "cell_type"}).drop_duplicates()
+    pairs = hub_tfs.rename(columns={"cell_types": "cell_type"})
+    return _qualify(pairs)[["TF", "cell_type"]].drop_duplicates()
 
 
 def _spearman_perm(x, y, max_exact=8, n_perm=100_000, seed=0):
@@ -352,11 +381,10 @@ def fig_regulon_heatmap(hub_tfs, regulon_tests, out_path, rho_all="spearman_rho_
     healthy only side by side. Blank = not a hub there; * = p < 0.05 (all donors)."""
     _setup()
     pairs = _hub_pairs(hub_tfs)
-    tests = regulon_tests.rename(columns={"tf": "TF"})
+    tests = _qualify(regulon_tests.rename(columns={"tf": "TF"}))
     d = pairs.merge(tests[["cell_type", "TF", rho_all, rho_healthy, p_all]], on=["cell_type", "TF"], how="left")
     tf_order = d.groupby("TF")[rho_all].apply(lambda s: s.abs().max()).sort_values(ascending=False).index
-    ct_order = [c for c in [*CELL_TYPE_COLORS, *sorted(d["cell_type"].unique())] if c in set(d["cell_type"])]
-    ct_order = list(dict.fromkeys(ct_order))
+    ct_order = _type_order(d["cell_type"])
     fig, axes = plt.subplots(1, 2, figsize=(0.62 * len(ct_order) * 2 + 3, 0.26 * len(tf_order) + 1.8),
                              sharey=True)
     for ax, col, title in ((axes[0], rho_all, "all donors"), (axes[1], rho_healthy, "healthy only")):
@@ -391,13 +419,14 @@ def fig_pseudotime_by_age(donor_check, out_path, value="mean_pseudotime", age_gr
     # One line for all panels, from every donor in the table (a panel may lack some donors)
     donors = d.drop_duplicates("sample")[["sample", "age", "age_group"]]
     if age_groups is not None and "age_cut" in age_groups:
-        donors = donors.assign(age_cut=age_groups["age_cut"].dropna().iloc[0]
-                               if age_groups["age_cut"].notna().any() else np.nan)
+        # Only this table's donors: in a multi-tissue run each tissue may have its own cut
+        ag = age_groups.assign(sample=age_groups["sample"].map(_sample_key))
+        cuts = ag.loc[ag["sample"].isin(donors["sample"].map(_sample_key)), "age_cut"].dropna().unique()
+        donors = donors.assign(age_cut=cuts[0] if len(cuts) == 1 else np.nan)
     cut = _age_cut(donors)
     # The pseudotime stage writes file-safe tags (endocardial_cells); match the labels used elsewhere
     d["cell_type"] = d["cell_type"].str.replace("_", " ")
-    types = [c for c in CELL_TYPE_COLORS if c in set(d["cell_type"])]
-    types += [c for c in sorted(d["cell_type"].unique()) if c not in types]
+    types = _type_order(d["cell_type"])
     fig, axes = _grid(len(types))
     for ax, ct in zip(axes, types):
         part = d[d["cell_type"] == ct]
@@ -501,7 +530,7 @@ def fig_candidate_grid(hub_tfs, candidate_table, out_path):
     order = np.lexsort((d["TF"].values, worst.values, -depth.values))
     d = d.iloc[order].reset_index(drop=True)
     steps = [(label, mask.iloc[order].reset_index(drop=True)) for label, mask in steps]
-    color = d["cell_type"].map(CELL_TYPE_COLORS).fillna(COLORS["other"])
+    color = d["cell_type"].map(_type_color)
 
     n = len(d)
     named = steps[2][1]  # label the shortlist columns
@@ -523,9 +552,8 @@ def fig_candidate_grid(hub_tfs, candidate_table, out_path):
     ax.grid(False)
     for side in ["bottom", "left"]:
         ax.spines[side].set_visible(False)
-    shown = [c for c in dict.fromkeys([*CELL_TYPE_COLORS, *sorted(d["cell_type"].unique())]) if c in set(d["cell_type"])]
-    handles = [plt.Line2D([], [], marker="o", linestyle="", color=CELL_TYPE_COLORS.get(c, COLORS["other"]), label=c)
-               for c in shown]
+    handles = [plt.Line2D([], [], marker="o", linestyle="", color=_type_color(c), label=c)
+               for c in _type_order(d["cell_type"])]
     ax.legend(handles=handles, loc="upper left", bbox_to_anchor=(1.01, 1), frameon=False, fontsize=8.5)
     ax.set_title("From hub TFs to bench candidates (one dot per cell type, TF)")
     return _save(fig, out_path)
@@ -540,7 +568,7 @@ def fig_model_agreement(both, out_path):
     d = both.dropna(subset=[x, y])
     fig, ax = plt.subplots(figsize=(6.4, 5.4))
     for ct, part in d.groupby("cell_type"):
-        ax.scatter(part[x], part[y], s=40, color=CELL_TYPE_COLORS.get(ct, COLORS["other"]), label=ct,
+        ax.scatter(part[x], part[y], s=40, color=_type_color(ct), label=ct,
                    edgecolor="white", linewidth=0.6, zorder=3)
     # Name the hubs that beat 90% of random TFs in either model
     for _, r in d[(d[x] >= 90) | (d[y] >= 90)].iterrows():

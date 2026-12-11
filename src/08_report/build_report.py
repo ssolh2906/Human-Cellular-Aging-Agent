@@ -25,7 +25,7 @@ STATE_PATH = PROJECT_ROOT / "logs" / "pipeline_state.json"
 # Agent stages in run order, with what the report section shows
 STAGES = [
     ("qc", "QC and normalization", "Cells kept per sample."),
-    ("bubbletree", "Clustering and young/old grouping", "Heart donors by age and disease, with the young/old split."),
+    ("bubbletree", "Clustering and young/old grouping", "Donors by age and disease, with the young/old split."),
     ("de_markers", "Cell types and young vs old DE", "Cell type composition, volcano plots, top genes per donor."),
     ("grn", "Gene regulatory networks (SCENIC)", "Hub TF regulon activity vs age."),
     ("pseudotime", "Pseudotime (Palantir)", "Donor mean pseudotime vs age (descriptive)."),

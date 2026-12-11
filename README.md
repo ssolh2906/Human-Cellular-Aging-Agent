@@ -185,7 +185,11 @@ python src/agent/run.py --stage all --max-iterations 60
   ```
   python src/agent/run.py --stage all --max-iterations 60 --resume
   ```
-- Text in quotes is added to every stage, e.g. `--stage all "Only process heart samples."`
+- `--tissue` picks the tissues (the `tissue` field in `metadata.json`) every agent stage analyses, e.g. `--stage all --tissue heart` or `--tissue heart,brain`. Case and surrounding spaces do not matter. With no `--tissue`, or a value that matches no tissue in the data, all tissues are used (the terminal says so). Each tissue is analysed on its own, never pooled. An all-run fixes its tissues once, so `--resume` keeps them. With more than one tissue, cell type tags and DE files carry the tissue (`heart_endocardial_cells`, `de_heart_<cell type>.csv`) and the per-tissue figures end in `_<tissue>`.
+  ```
+  python src/agent/run.py --stage all --max-iterations 60 --tissue heart
+  ```
+- Text in quotes is added to every stage, e.g. `--stage all "Only process samples 1931 and 1932."`
 
 Run one stage (use this while you are developing or checking a stage):
 
@@ -209,7 +213,7 @@ python src/agent/run.py --stage report
 | `preprocess` | Script: one raw `.h5ad` per sample from its `.tar.gz` | `data/broad/` | `data/converted_h5ad_data/` |
 | `qc` | QC metrics, filtering, normalization, PCA per sample | `data/converted_h5ad_data/` | `output/processed_h5ad/` |
 | `bubbletree` | Leiden clustering, young/old grouping, one tree per sample | processed h5ad | `obs['leiden']` and `obs['age_group']` in processed h5ad, `analysis/bubbletree_<time>/` |
-| `de_markers` | Cell-type labels, young vs old DE per cell type (heart only), age markers | trees + processed h5ad | results folder (below) |
+| `de_markers` | Cell-type labels, young vs old DE per cell type and tissue (the `--tissue` scope), age markers | trees + processed h5ad | results folder (below) |
 | `grn` | SCENIC per cell type (GRNBoost2 → cisTarget → AUCell), regulon activity vs age, hub TFs | processed h5ad, `age_markers.csv`, `data/scenic/` | results folder (below) |
 | `pseudotime` | Age-anchored Palantir and DPT coordinates for perturbation; the agent excludes outlier donors (listed in `excluded_samples.txt`, e.g. a child among adults) and roots at the youngest remaining donor. Age associations are descriptive, not independent validation. | processed h5ad, GRN results, age markers | pseudotime h5ad files, age tests, gene/regulon tables and decision log |
 | `perturbation` | CellOracle TF over-expression and knockout simulations, scored against donor-level young-vs-old expression contrasts | age-anchored pseudotime h5ad, GRN hub TFs, CellOracle human promoter base GRN | perturbation scores, simulated gene effects and decision log |
@@ -224,7 +228,7 @@ Report figures have one fixed style, defined in `src/08_report/figures.py`. Each
 | Figure | Stage | Shows |
 |---|---|---|
 | fig2 | `qc` | cells kept, doublets and other QC removals per sample (from `qc_summary.csv`) |
-| fig1 | `bubbletree` | heart donors by age and disease, with the young/old split |
+| fig1 | `bubbletree` | donors by age and disease, with the young/old split, one figure per tissue |
 | fig3, fig4, fig5 | `de_markers` | cell type composition per donor; volcano per cell type; top genes, one point per donor |
 | fig6 | `grn` | hub TF regulon activity vs age (all donors and healthy only) |
 | fig7 | `pseudotime` | donor mean pseudotime vs age per cell type (descriptive) |

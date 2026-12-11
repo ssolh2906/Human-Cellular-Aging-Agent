@@ -1,7 +1,7 @@
 #HH
-Order the cells of each **heart** cell type along a continuous axis with Palantir for downstream perturbation, and report how the resulting coordinate relates to donor age. Then stop.
+Order the cells of each cell type, for each tissue in the run scope (see Run scope below), along a continuous axis with Palantir for downstream perturbation, and report how the resulting coordinate relates to donor age. Then stop.
 
-Heart only: skip every brain sample (tissue = brain).
+With more than one tissue, do everything below separately per tissue: its own excluded donors, its own root donor, and the GRN run's tissue-prefixed cell type tags. Add a `tissue` column to every table you write.
 
 ## Input
 - Processed data: `output/processed_h5ad/Sample_<id>_processed.h5ad`. `X` is log-normalized, raw counts are in `layers['counts']`, cell types in `obs['cell_type']` and flags in `obs['cell_type_flag']` (set by the de_markers stage; `unknown` = unlabeled). `var_names` are **Ensembl IDs**; gene symbols are in `var['symbol']`. Each sample was QC'd and PCA'd on its own, so its stored `obsm['X_pca']`, neighbor graph and UMAP cannot be compared across samples.
@@ -12,6 +12,7 @@ Heart only: skip every brain sample (tissue = brain).
 
 ## Design
 Use the same young/old split as the GRN run (read it from its decision log) and say what it is, so the two stages agree. Same donor logic as the DE and GRN stages: one sample per donor, so every cell of a donor has the same age, and the unit for any age test is the donor, not the cell. Age may overlap with disease: healthy donors are those with `disease_status` normal; print the healthy donors in each age group. Report every age test on all included donors and on healthy/normal donors only.
+
 
 **Excluded donors: age outliers only.** Decide from the metadata, before any analysis, which donors to exclude from every pseudotime input and donor-level test. Exclude a donor only if its age is far outside the adult age range of the others (e.g. a child among adults): it would sit alone at the young end, define the axis by itself, and its differences would reflect development rather than aging. Do not exclude a donor for disease, sex, cell count or how its cells look; diseased donors stay in every analysis, including young diseased donors. Excluding none is fine. Save one `Sample_<id>` per line to `{results_dir}/excluded_samples.txt` (empty file if none).
 
@@ -26,7 +27,7 @@ Pseudotime tools were built for differentiation, where early and late cells sit 
 ## Steps
 1. **Choose cell types.** Use the cell type tags the GRN run used (its `regulons_<tag>.csv` files, seed re-runs aside), and no others. Read the GRN decision log and print the exact mapping from each GRN tag to `obs['cell_type']` labels you use. Drop the excluded donors before pooling. Keep only groups with at least 2 healthy donors per age group and ≥20 cells per donor, and with cells from the root donor (the runner needs them; skip a cell type without them rather than switching to another root). Exclude `unknown` and flagged cells. Say which groups you run and which you skip.
 2. **Pooled matrix per cell type** (in your kernel).
-   - Concatenate that cell type's cells from all heart donors. Make the cell index `<sample>_<barcode>` so it matches the GRN AUCell files, and keep `sample`, `age`, `sex`, `disease_status`, `healthy` in `obs`.
+   - Concatenate that cell type's cells from all donors of its tissue. Make the cell index `<sample>_<barcode>` so it matches the GRN AUCell files, and keep `sample`, `age`, `sex`, `disease_status`, `healthy` in `obs`.
    - Cap cells per donor with a fixed seed, as in the GRN stage, so the largest donors do not define the axis. Report the cap and the largest/smallest donor ratio.
    - `X` is already log-normalized. Do not normalize or log-transform again (skip the tutorial's `normalize_per_cell` and `palantir.preprocess.log_transform`).
    - Select highly variable genes on the pooled cells (e.g. 1,500–3,000). Remove sex-linked genes (XIST, TSIX and chrY genes, using `var['chrom']` from `add_gene_info`) before selecting, since sex differs between donors. Say whether any age markers ended up in the HVG set, but do not add them on purpose.
@@ -55,7 +56,7 @@ python src/05_pseudotime/run_palantir.py --in {results_dir}/palantir_input/<cell
    - Spearman of donor mean pseudotime vs age, on all included donors and on healthy donors only. Use an exact or permutation p-value (with 6 healthy donors, the smallest possible two-sided p is about 0.003). These are descriptive checks only: because the root donor was selected using age, they are not independent validation of an aging trajectory.
    - Leave-one-donor-out: drop each donor in turn and recompute; report the range of rho.
    - Young vs old on donor means (Mann-Whitney), all and healthy only.
-   - Once `pseudotime_donor_check.csv` is saved, draw the report figure of donor mean pseudotime by age and view it: `rf.fig_pseudotime_by_age(pd.read_csv("{results_dir}/pseudotime_donor_check.csv"), "{results_dir}/fig7_pseudotime_by_age.png", age_groups=rf.read_age_groups("<bubbletree results folder>"))`. Also plot the per-donor pseudotime distributions (violin or box, ordered by age).
+   - Once `pseudotime_donor_check.csv` is saved, draw the report figure of donor mean pseudotime by age, once per tissue (that tissue's rows only), and view it: `rf.fig_pseudotime_by_age(<that tissue's rows of pseudotime_donor_check.csv>, "{results_dir}/fig7_pseudotime_by_age_<tissue>.png", age_groups=rf.read_age_groups("<bubbletree results folder>"))`. Also plot the per-donor pseudotime distributions (violin or box, ordered by age).
 7. **Genes and regulons along the axis.** Do this for every cell type, but label results from cell types where step 6 shows no consistent age trend as "axis does not follow age".
    - For each gene in the HVG set plus the age markers: Spearman of expression vs pseudotime within each donor, then summarize across donors (median rho, number of donors with the same sign). A gene counts only if the sign holds in most donors; a pooled per-cell p-value is not evidence on its own, because cells are not independent.
    - Mark which age markers rise or fall along the axis, and whether that matches their direction in `age_markers.csv`.
@@ -92,7 +93,7 @@ Under `{results_dir}/`, per cell type, next to `run_palantir.py`'s outputs, whic
 
 And across cell types:
 - `excluded_samples.txt`: the excluded donors, one `Sample_<id>` per line (empty if none). The perturbation stage passes them to its runner.
-- `pseudotime_donor_check.csv`: per cell type × donor, `sample`, `cell_type`, `age`, `healthy`, `sex`, `disease_status`, `age_group` (the young/old split used here), `n_cells`, `mean_pseudotime`, `median_pseudotime`
+- `pseudotime_donor_check.csv`: per cell type × donor, `sample`, `tissue`, `cell_type`, `age`, `healthy`, `sex`, `disease_status`, `age_group` (the young/old split used here), `n_cells`, `mean_pseudotime`, `median_pseudotime`
 - `pseudotime_age_tests.csv`: per cell type, Spearman (all and healthy) with p-values, leave-one-donor-out rho range, Mann-Whitney young vs old, no post-hoc reversal, root stability, Palantir vs DPT rho, correlation with counts and percent mito
 - `pseudotime_genes.csv`: per cell type × gene, median within-donor rho, donors with the same sign, whether it is an age marker and whether its direction matches
 - `pseudotime_regulons.csv`: the same per regulon, with a hub TF flag

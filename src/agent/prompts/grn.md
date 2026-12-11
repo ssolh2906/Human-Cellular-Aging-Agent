@@ -1,7 +1,7 @@
 #ST
-Find which transcription factors (TFs) regulate the age-associated genes in **heart** samples, with SCENIC (pySCENIC). Then stop.
+Find which transcription factors (TFs) regulate the age-associated genes, for each tissue in the run scope (see Run scope below), with SCENIC (pySCENIC). Then stop.
 
-Heart only: skip every brain sample (tissue = brain).
+With more than one tissue, build and test networks separately per tissue, and prefix each cell type tag with its tissue (e.g. `heart_endocardial_cells`) so file names never collide. Add a `tissue` column to every table you write.
 
 ## Input
 - Processed data: `output/processed_h5ad/Sample_<id>_processed.h5ad`. `X` is log-normalized, raw counts are in `layers['counts']`, cell types in `obs['cell_type']` (set by the de_markers stage; `unknown` = unlabeled). `var_names` are **Ensembl IDs**; gene symbols are in `var['symbol']`.
@@ -26,9 +26,9 @@ It reuses an existing `grn_adjacencies_<name>.csv` in `--out` (GRNBoost2 is slow
 run.py has already checked that `.venv-scenic` and the resources are in place. If `run_scenic.py` still fails, report the error from its log and stop. Do not edit `run_scenic.py`, install packages, download files, or write your own replacement for GRNBoost2 or cisTarget.
 
 ## Design
-Same donor logic as the DE stage: one sample per donor, so any young vs old comparison is between donors, and the unit is the donor. Age may overlap with disease; healthy donors are those with `disease_status` normal, in the age groups of `age_groups.csv`. Report every age comparison on all donors and on healthy/normal donors only, plus Spearman against age as a continuous variable.
+Same donor logic as the DE stage: one sample per donor, so any young vs old comparison is between donors, and the unit is the donor. Age may overlap with disease; healthy donors are those with `disease_status` `normal` (heart) or `healthy` (brain), in the age groups of `age_groups.csv`. Report every age comparison on all donors and on healthy donors only, plus Spearman against age as a continuous variable.
 
-GRNs are built per cell type, pooling all heart donors of that cell type, so the network is not biased toward one age group.
+GRNs are built per cell type, pooling all donors of that cell type within one tissue, so the network is not biased toward one age group.
 
 ## Steps
 1. **Choose cell types.** Start with cell types that have enough cells in both age groups (at least ~2 donors per group with ≥20 cells each) and that carry age markers. Say which cell types you run and which you skip. Use a file-safe tag per cell type, as in the DE stage (e.g. `t/nk cells` → `t_nk_cells`).
@@ -55,7 +55,7 @@ GRNs are built per cell type, pooling all heart donors of that cell type, so the
 6. **Check your work.**
    - Plot the activity of the top regulons as donor-level points by age (one point per donor) and view them.
    - Re-check any result driven by one donor or one disease group.
-   - Check that well-known TFs of each cell type show up, e.g. GATA4/TBX5/MEF2 in cardiomyocytes, ERG/SOX17 in endothelial cells, TCF21/EBF1 in fibroblasts. If none do, something upstream is wrong.
+   - Check that well-known TFs of each cell type show up, e.g. in heart GATA4/TBX5/MEF2 in cardiomyocytes, ERG/SOX17 in endothelial cells, TCF21/EBF1 in fibroblasts; in brain OLIG2/SOX10 in oligodendrocytes, SPI1/IRF8 in microglia. If none do, something upstream is wrong.
 
 ## Keep in mind
 - Run one cell type at a time and keep its outputs before moving on, so a crash does not lose earlier ones.
@@ -76,7 +76,8 @@ Under `{results_dir}/`, next to `run_scenic.py`'s outputs, save:
   | column | content |
   |---|---|
   | `TF` | gene symbol |
-  | `cell_types` | that row's single cell type label, e.g. `endocardial cells` (space, not underscore) |
+  | `cell_types` | that row's single cell type label, e.g. `endocardial cells` (space, not underscore, no tissue prefix) |
+  | `tissue` | the row's tissue (required when the run has more than one tissue; the runners match a tissue-prefixed tag on it) |
   | `all_hub_cell_types` | `;`-joined labels of every cell type where this TF is a hub |
   | `n_targets`, `n_up_markers`, `n_down_markers` | regulon size and age markers among its targets |
   | `p_overlap`, `padj_overlap` | Fisher overlap p and BH-adjusted p |
@@ -87,7 +88,7 @@ Under `{results_dir}/`, next to `run_scenic.py`'s outputs, save:
   | `holds_healthy_only` | `True` if `activity_change_all`, the healthy-only difference has the same sign as the all-donor one, and `t_p_healthy < 0.05` or `spearman_p_healthy < 0.05` |
 
   Check before you finish: `pd.read_csv("{results_dir}/hub_tfs.csv")` has every column above, and `direction_activity` holds only `up_with_age` / `down_with_age`.
-- `regulon_age_tests.csv` must have the columns `cell_type` (label, as in `hub_tfs.csv`), `tf`, `spearman_rho_all`, `spearman_p_all`, `spearman_rho_healthy`.
+- `regulon_age_tests.csv` must have the columns `cell_type` (label, as in `hub_tfs.csv`), `tf`, `spearman_rho_all`, `spearman_p_all`, `spearman_rho_healthy`, plus `tissue` when the run has more than one tissue.
 
 Draw the report figure and view it:
 ```python

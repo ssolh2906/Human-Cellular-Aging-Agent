@@ -1,17 +1,17 @@
 #ST
-Find genes that change with age within the same cell type in **heart** samples, using the saved scBubbleTrees and processed samples. Then stop.
+Find genes that change with age within the same cell type, for each tissue in the run scope (see Run scope below), using the saved scBubbleTrees and processed samples. Then stop.
 
-Heart only: skip every brain sample (tissue = brain), even if its tree or processed file exists.
+With more than one tissue, run every step below separately per tissue: a cell type is matched between donors of the same tissue only.
 
 ## Input
 - Trees: `trees = bt.load_trees(bt.latest_run_dir())` (one tree per sample, from the bubbletree stage). Print the run_dir you use.
 - Processed data: `output/processed_h5ad/Sample_<id>_processed.h5ad`. `X` is log-normalized, raw counts are in `layers['counts']`, clusters in `obs['leiden']`, the group in `obs['age_group']`.
 - `data/broad/metadata.json` for age, tissue, sex, disease status and 10x chemistry.
-If a heart tree or processed file is missing, report it and carry on with the others.
+If an in-scope tree or processed file is missing, report it and carry on with the others.
 
 ## Design
 There is one sample per donor and every sample has a single age, so young vs old is always a comparison between donors. Cells are not independent replicates: the unit is the donor.
-- Age may overlap with disease. Check in the metadata which diseases appear at which ages, and print the healthy donors (`disease_status` normal) in each age group. Run each comparison on all donors and again on healthy/normal donors only, and report both.
+- Age may overlap with disease. Check in the metadata which diseases appear at which ages, and print the healthy donors in each age group (`disease_status` `normal` in heart, `healthy` in brain: the tissues use different words). Run each comparison on all donors and again on healthy donors only, and report both.
 - With only a handful of donors per group, also check that a gene's trend holds against age as a continuous variable, not only in the binary split.
 
 ## Steps
@@ -47,17 +47,17 @@ This stage ends once the DE tables and marker lists are saved. Do not do GRN inf
 Once the work is final, call `save_pipeline_script` with one standalone script that reproduces this run's outputs (the parameters you settled on, not your earlier attempts). Do not call it before the analysis is complete.
 
 Save under `{results_dir}/`:
-- `celltype_labels.csv`: sample, bubble, cell_type, n_cells, the markers used
-- `de_heart_<cell_type_tag>.csv` (all donors) and `de_heart_<cell_type_tag>_healthy.csv` (healthy only): PyDESeq2's `results_df` columns (`baseMean`, `log2FoldChange`, `lfcSE`, `stat`, `pvalue`, `padj`) plus `symbol`, `n_young`, `n_old`. Use a file-safe tag (e.g. `endocardial_cells`).
-- `age_markers.csv`: the up/down lists, with `category` (no empty values), the cell types each gene was found in and whether it holds on healthy donors only
-- `donor_cpm_top_genes.csv`: long table `sample`, `cell_type`, `gene`, `value` (pseudobulk CPM of that gene in that cell type, one row per donor) for the genes in the per-cell-type figures
+- `celltype_labels.csv`: sample, tissue, bubble, cell_type, n_cells, the markers used
+- `de_<tissue>_<cell_type_tag>.csv` (all donors) and `de_<tissue>_<cell_type_tag>_healthy.csv` (healthy only), e.g. `de_heart_endocardial_cells.csv`: PyDESeq2's `results_df` columns (`baseMean`, `log2FoldChange`, `lfcSE`, `stat`, `pvalue`, `padj`) plus `symbol`, `n_young`, `n_old`. Use a file-safe tag (e.g. `endocardial_cells`).
+- `age_markers.csv`: the up/down lists, with `tissue`, `category` (no empty values), the cell types each gene was found in and whether it holds on healthy donors only
+- `donor_cpm_top_genes.csv`: long table `sample`, `tissue`, `cell_type`, `gene`, `value` (pseudobulk CPM of that gene in that cell type, one row per donor) for the genes in the per-cell-type figures
 
-Draw the report figures and view them. `labels` is `celltype_labels.csv`; for each cell type that was tested, `de` is its all-donor DE table and `values` its rows of `donor_cpm_top_genes.csv`:
+Draw the report figures per tissue and view them. `labels` is that tissue's rows of `celltype_labels.csv`; for each cell type that was tested, `de` is its all-donor DE table and `values` its rows of `donor_cpm_top_genes.csv`:
 ```python
-donors = rf.load_donors(age_groups=rf.read_age_groups("<bubbletree results folder>"))  # its age_groups.csv
-rf.fig_celltype_composition(labels, donors, "{results_dir}/fig3_celltype_composition.png")
-rf.fig_volcano(de, "<cell type>", "{results_dir}/fig4_volcano_<cell_type_tag>.png")
-rf.fig_genes_by_age(values, donors, "<cell type>", "{results_dir}/fig5_genes_<cell_type_tag>.png")
+donors = rf.load_donors(tissue="<tissue>", age_groups=rf.read_age_groups("<bubbletree results folder>"))  # its age_groups.csv
+rf.fig_celltype_composition(labels, donors, "{results_dir}/fig3_celltype_composition_<tissue>.png")
+rf.fig_volcano(de, "<tissue> <cell type>", "{results_dir}/fig4_volcano_<tissue>_<cell_type_tag>.png")
+rf.fig_genes_by_age(values, donors, "<tissue> <cell type>", "{results_dir}/fig5_genes_<tissue>_<cell_type_tag>.png")
 ```
 
 Write `{results_dir}/de_markers_decision_log.md`, keeping it very short:

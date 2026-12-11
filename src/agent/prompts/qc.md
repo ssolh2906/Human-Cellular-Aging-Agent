@@ -32,9 +32,9 @@ Once the work is final, call `save_pipeline_script` with one standalone script t
 
 Save `{results_dir}/qc_summary.csv`, one row per sample: `sample`, `age`, `tissue`, `format`, `cells_before`, `doublets_removed`, `cells_after`, `genes_kept`, `status`.
 
-Draw the report figure for the heart samples, then view it (the donor figure, fig1, comes in the bubbletree stage, once young/old is defined):
+Draw the report figure for the samples in the run scope, then view it (the donor figure, fig1, comes in the bubbletree stage, once young/old is defined):
 ```python
-donors = rf.load_donors()  # heart donors from metadata.json
+donors = rf.load_donors(tissue=[<the run scope's tissues>])  # those donors from metadata.json
 rf.fig_qc_cells(pd.read_csv("{results_dir}/qc_summary.csv"), donors, "{results_dir}/fig2_qc_cells.png")
 ```
 
