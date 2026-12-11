@@ -38,6 +38,7 @@ import pandas as pd
 import torch
 from scipy import sparse
 
+from hub_tfs import select_hubs
 from scgpt_model import MODEL_DIR, model_ready, pick_device
 
 try:
@@ -77,10 +78,6 @@ def parse_args():
     parser.add_argument("--exclude-samples", nargs="*", default=[],
                         help="Sample_<id> donors the pseudotime stage excluded; the run stops if any is in the input")
     return parser.parse_args()
-
-
-def tag_to_label(tag):
-    return tag.replace("_", " ")
 
 
 def healthy_values(values):
@@ -368,7 +365,7 @@ def vs_null_table(scores, null, cell_type):
 def main():
     args = parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
-    tag, label = args.cell_type, tag_to_label(args.cell_type)
+    tag = args.cell_type
     t0 = time.time()
     out = {name: args.output / f"scgpt_{name}_{tag}.csv" for name in ("scores", "null_scores", "vs_null", "skipped", "run_summary")}
 
@@ -380,8 +377,7 @@ def main():
     n_null = args.n_null if args.n_null is not None else DEFAULTS[kind]["n_null"]
     print(f"[device] {device_note} | cells/donor {max_cells} | null TFs {n_null}")
 
-    hubs = pd.read_csv(args.grn_dir / "hub_tfs.csv")
-    hubs = hubs[hubs["cell_types"].astype(str).str.strip() == label].drop_duplicates("TF")
+    label, hubs = select_hubs(pd.read_csv(args.grn_dir / "hub_tfs.csv"), tag)
     summary = {"cell_type": label, "device": device_note, "model_dir": str(args.model_dir),
                "max_genes": args.max_genes, "max_cells_per_donor": max_cells, "n_null_requested": n_null,
                "seed": args.seed, "n_hubs": len(hubs)}

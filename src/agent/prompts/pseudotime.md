@@ -1,7 +1,7 @@
 #HH
-Order the cells of each **heart** cell type along a continuous axis with Palantir for downstream perturbation, and report how the resulting coordinate relates to donor age. Then stop.
+Order the cells of each cell type, for each tissue in the run scope (see Run scope below), along a continuous axis with Palantir for downstream perturbation, and report how the resulting coordinate relates to donor age. Then stop.
 
-Heart only: skip every brain sample (tissue = brain).
+With more than one tissue, do everything below separately per tissue: its own excluded donors, its own root donor, and the GRN run's tissue-prefixed cell type tags. Add a `tissue` column to every table you write.
 
 ## Input
 - Processed data: `output/processed_h5ad/Sample_<id>_processed.h5ad`. `X` is log-normalized, raw counts are in `layers['counts']`, cell types in `obs['cell_type']` and flags in `obs['cell_type_flag']` (set by the de_markers stage; `unknown` = unlabeled). `var_names` are **Ensembl IDs**; gene symbols are in `var['symbol']`. Each sample was QC'd and PCA'd on its own, so its stored `obsm['X_pca']`, neighbor graph and UMAP cannot be compared across samples.
@@ -22,7 +22,7 @@ Pseudotime tools were built for differentiation, where early and late cells sit 
 ## Steps
 1. **Choose cell types.** Use the cell type tags the GRN run used (its `regulons_<tag>.csv` files, seed re-runs aside), and no others. Read the GRN decision log and print the exact mapping from each GRN tag to `obs['cell_type']` labels you use. Drop the excluded donors before pooling. Keep only groups with at least 2 healthy donors per age group and ≥20 cells per donor, and with cells from the root donor (the runner needs them). Exclude `unknown` and flagged cells. Say which groups you run and which you skip.
 2. **Pooled matrix per cell type** (in your kernel).
-   - Concatenate that cell type's cells from all heart donors. Make the cell index `<sample>_<barcode>` so it matches the GRN AUCell files, and keep `sample`, `age`, `sex`, `disease_status`, `healthy` in `obs`.
+   - Concatenate that cell type's cells from all donors of its tissue. Make the cell index `<sample>_<barcode>` so it matches the GRN AUCell files, and keep `sample`, `age`, `sex`, `disease_status`, `healthy` in `obs`.
    - Cap cells per donor with a fixed seed, as in the GRN stage, so the largest donors do not define the axis. Report the cap and the largest/smallest donor ratio.
    - `X` is already log-normalized. Do not normalize or log-transform again (skip the tutorial's `normalize_per_cell` and `palantir.preprocess.log_transform`).
    - Select highly variable genes on the pooled cells (e.g. 1,500–3,000). Remove sex-linked genes (XIST, TSIX and chrY genes, using `var['chrom']` from `add_gene_info`) before selecting, since sex differs between donors. Say whether any age markers ended up in the HVG set, but do not add them on purpose.

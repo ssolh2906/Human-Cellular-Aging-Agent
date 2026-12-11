@@ -137,7 +137,7 @@ def test_pipeline_order(run_module):
 def test_optional_scgpt_never_stops_the_run(run_module, monkeypatch, failure):
     calls = []
 
-    def fake_stage(stage, extra, args, results=None):
+    def fake_stage(stage, extra, args, results=None, state=None):
         calls.append(stage)
         return not (stage == "scgpt" and failure == "run")
 

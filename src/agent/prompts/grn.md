@@ -1,7 +1,7 @@
 #ST
-Find which transcription factors (TFs) regulate the age-associated genes in **heart** samples, with SCENIC (pySCENIC). Then stop.
+Find which transcription factors (TFs) regulate the age-associated genes, for each tissue in the run scope (see Run scope below), with SCENIC (pySCENIC). Then stop.
 
-Heart only: skip every brain sample (tissue = brain).
+With more than one tissue, build and test networks separately per tissue, and prefix each cell type tag with its tissue (e.g. `heart_endocardial_cells`) so file names never collide. Add a `tissue` column to every table you write.
 
 ## Input
 - Processed data: `output/processed_h5ad/Sample_<id>_processed.h5ad`. `X` is log-normalized, raw counts are in `layers['counts']`, cell types in `obs['cell_type']` (set by the de_markers stage; `unknown` = unlabeled). `var_names` are **Ensembl IDs**; gene symbols are in `var['symbol']`.
@@ -28,7 +28,7 @@ run.py has already checked that `.venv-scenic` and the resources are in place. I
 ## Design
 Same donor logic as the DE stage: one sample per donor, so any young vs old comparison is between donors, and the unit is the donor. Age may overlap with disease; healthy donors are those with `disease_status` normal, in the age groups of `age_groups.csv`. Report every age comparison on all donors and on healthy/normal donors only, plus Spearman against age as a continuous variable.
 
-GRNs are built per cell type, pooling all heart donors of that cell type, so the network is not biased toward one age group.
+GRNs are built per cell type, pooling all donors of that cell type within one tissue, so the network is not biased toward one age group.
 
 ## Steps
 1. **Choose cell types.** Start with cell types that have enough cells in both age groups (at least ~2 donors per group with ≥20 cells each) and that carry age markers. Say which cell types you run and which you skip. Use a file-safe tag per cell type, as in the DE stage (e.g. `t/nk cells` → `t_nk_cells`).
@@ -55,7 +55,7 @@ GRNs are built per cell type, pooling all heart donors of that cell type, so the
 6. **Check your work.**
    - Plot the activity of the top regulons as donor-level points by age (one point per donor) and view them.
    - Re-check any result driven by one donor or one disease group.
-   - Check that well-known TFs of each cell type show up, e.g. GATA4/TBX5/MEF2 in cardiomyocytes, ERG/SOX17 in endothelial cells, TCF21/EBF1 in fibroblasts. If none do, something upstream is wrong.
+   - Check that well-known TFs of each cell type show up, e.g. in heart GATA4/TBX5/MEF2 in cardiomyocytes, ERG/SOX17 in endothelial cells, TCF21/EBF1 in fibroblasts; in brain OLIG2/SOX10 in oligodendrocytes, SPI1/IRF8 in microglia. If none do, something upstream is wrong.
 
 ## Keep in mind
 - Run one cell type at a time and keep its outputs before moving on, so a crash does not lose earlier ones.

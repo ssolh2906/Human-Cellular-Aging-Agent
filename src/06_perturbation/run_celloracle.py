@@ -28,6 +28,8 @@ import pandas as pd
 from scipy import sparse
 from scipy.stats import spearmanr
 
+from hub_tfs import select_hubs
+
 
 EXPECTED_MODE = {"up_with_age": "knockout", "down_with_age": "overexpression"}
 SCORE_KEYS = ["all_donor_reversal_cosine", "healthy_donor_reversal_cosine"]
@@ -45,11 +47,6 @@ OUTPUT_NULL_COLUMNS = [
     "n_genes_scored", "tf_in_hvg_input", "tf_mean_old_expression", "tf_n_old_links",
 ]
 OUTPUT_EFFECT_COLUMNS = ["cell_type", "TF", "perturbation", "signature_set", "gene", "mean_shift_old"]
-
-
-def tag_to_label(tag):
-    """GRN file tag -> obs['cell_type'] label (smooth_muscle_cells -> smooth muscle cells)."""
-    return tag.replace("_", " ")
 
 
 def parse_args():
@@ -435,7 +432,6 @@ def main():
         raise ValueError("--n-jobs must be at least 1")
     args.output.mkdir(parents=True, exist_ok=True)
     tag = args.cell_type
-    cell_type = tag_to_label(tag)
     if args.input.name != f"pseudotime_{tag}.h5ad":
         print(f"[input] using {args.input} for requested tag {tag}")
 
@@ -447,7 +443,7 @@ def main():
     missing_hub_columns = required_hub_columns - set(hubs.columns)
     if missing_hub_columns:
         raise ValueError(f"{hubs_path} is missing required columns: {sorted(missing_hub_columns)}")
-    candidates = hubs[hubs["cell_types"].astype(str).str.strip() == cell_type].drop_duplicates("TF")
+    cell_type, candidates = select_hubs(hubs, tag)
     if candidates.empty:
         raise ValueError(f"No hub TF candidates in {hubs_path} for cell type '{cell_type}'")
 
