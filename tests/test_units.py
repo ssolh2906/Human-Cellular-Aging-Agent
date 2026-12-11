@@ -24,6 +24,37 @@ def test_age_cut_uses_bubbletree_cut():
     assert rf._age_cut(donors.drop(columns="age_group")) is None
 
 
+def test_load_donors_tissue_and_healthy(tmp_path):
+    import_src("08_report")
+    import figures as rf
+    meta = tmp_path / "metadata.json"
+    meta.write_text('[{"sample_id": "1", "tissue": "heart", "age": 40, "sex": "m", "disease_status": "normal"},'
+                    ' {"sample_id": "2", "tissue": "brain", "age": 60, "sex": "f", "disease_status": "healthy"},'
+                    ' {"sample_id": "3", "tissue": "brain", "age": 35, "sex": "f", "disease_status": "multiple sclerosis"}]')
+    assert len(rf.load_donors(meta)) == 3                                     # default: every tissue
+    brain = rf.load_donors(meta, tissue="brain")
+    assert list(brain["healthy"]) == [False, True]                            # brain's word for healthy
+    assert set(rf.load_donors(meta, tissue=["heart", "brain"])["tissue"]) == {"heart", "brain"}
+
+
+def test_multi_tissue_names_match_between_hub_table_and_runners():
+    """The runners name a prefixed tag "<tissue> <label>"; figures must build the same name from a tissue column."""
+    import_src("06_perturbation")
+    import_src("08_report")
+    import figures as rf
+    from hub_tfs import select_hubs
+    hubs = pd.DataFrame({"TF": ["ERG", "SOX17", "OLIG2"], "tissue": ["heart", "heart", "brain"],
+                         "cell_types": ["endothelial cells"] * 3})
+    name, rows = select_hubs(hubs, "heart_endothelial_cells")
+    assert name == "heart endothelial cells" and list(rows["TF"]) == ["ERG", "SOX17"]
+    assert list(select_hubs(hubs, "brain_endothelial_cells")[1]["TF"]) == ["OLIG2"]
+    assert set(rf._hub_pairs(hubs)["cell_type"]) == {"heart endothelial cells", "brain endothelial cells"}
+    single = hubs[hubs["tissue"] == "heart"]                                  # one tissue: plain labels, as before
+    assert select_hubs(single.drop(columns="tissue"), "endothelial_cells")[0] == "endothelial cells"
+    assert set(rf._hub_pairs(single)["cell_type"]) == {"endothelial cells"}
+    assert rf._type_color("heart endothelial cells") == rf.CELL_TYPE_COLORS["endothelial cells"]
+
+
 def test_model_agreement_figure(tmp_path):
     import_src("08_report")
     import figures as rf
@@ -125,6 +156,15 @@ def run_module(monkeypatch):
     import run
     monkeypatch.setattr(run, "save_state", lambda state: None)
     return run
+
+
+def test_resolve_tissues(run_module):
+    available = ["brain", "heart"]
+    assert run_module.resolve_tissues(None, available) == available
+    assert run_module.resolve_tissues(" Heart ", available) == ["heart"]
+    assert run_module.resolve_tissues("HEART , brain", available) == available
+    assert run_module.resolve_tissues("heart,hart", available) == ["heart"]   # partial: keep the matches
+    assert run_module.resolve_tissues("hart", available) == available         # nothing matches: all
 
 
 def test_pipeline_order(run_module):

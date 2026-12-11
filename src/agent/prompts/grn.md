@@ -26,7 +26,7 @@ It reuses an existing `grn_adjacencies_<name>.csv` in `--out` (GRNBoost2 is slow
 run.py has already checked that `.venv-scenic` and the resources are in place. If `run_scenic.py` still fails, report the error from its log and stop. Do not edit `run_scenic.py`, install packages, download files, or write your own replacement for GRNBoost2 or cisTarget.
 
 ## Design
-Same donor logic as the DE stage: one sample per donor, so any young vs old comparison is between donors, and the unit is the donor. Age may overlap with disease; healthy donors are those with `disease_status` normal, in the age groups of `age_groups.csv`. Report every age comparison on all donors and on healthy/normal donors only, plus Spearman against age as a continuous variable.
+Same donor logic as the DE stage: one sample per donor, so any young vs old comparison is between donors, and the unit is the donor. Age may overlap with disease; healthy donors are those with `disease_status` `normal` (heart) or `healthy` (brain), in the age groups of `age_groups.csv`. Report every age comparison on all donors and on healthy donors only, plus Spearman against age as a continuous variable.
 
 GRNs are built per cell type, pooling all donors of that cell type within one tissue, so the network is not biased toward one age group.
 
@@ -76,7 +76,8 @@ Under `{results_dir}/`, next to `run_scenic.py`'s outputs, save:
   | column | content |
   |---|---|
   | `TF` | gene symbol |
-  | `cell_types` | that row's single cell type label, e.g. `endocardial cells` (space, not underscore) |
+  | `cell_types` | that row's single cell type label, e.g. `endocardial cells` (space, not underscore, no tissue prefix) |
+  | `tissue` | the row's tissue (required when the run has more than one tissue; the runners match a tissue-prefixed tag on it) |
   | `all_hub_cell_types` | `;`-joined labels of every cell type where this TF is a hub |
   | `n_targets`, `n_up_markers`, `n_down_markers` | regulon size and age markers among its targets |
   | `p_overlap`, `padj_overlap` | Fisher overlap p and BH-adjusted p |
@@ -87,7 +88,7 @@ Under `{results_dir}/`, next to `run_scenic.py`'s outputs, save:
   | `holds_healthy_only` | `True` if `activity_change_all`, the healthy-only difference has the same sign as the all-donor one, and `t_p_healthy < 0.05` or `spearman_p_healthy < 0.05` |
 
   Check before you finish: `pd.read_csv("{results_dir}/hub_tfs.csv")` has every column above, and `direction_activity` holds only `up_with_age` / `down_with_age`.
-- `regulon_age_tests.csv` must have the columns `cell_type` (label, as in `hub_tfs.csv`), `tf`, `spearman_rho_all`, `spearman_p_all`, `spearman_rho_healthy`.
+- `regulon_age_tests.csv` must have the columns `cell_type` (label, as in `hub_tfs.csv`), `tf`, `spearman_rho_all`, `spearman_p_all`, `spearman_rho_healthy`, plus `tissue` when the run has more than one tissue.
 
 Draw the report figure and view it:
 ```python

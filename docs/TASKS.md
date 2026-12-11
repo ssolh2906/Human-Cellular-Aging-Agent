@@ -97,6 +97,7 @@ Stages for this step (`python src/agent/run.py --stage <name>`; `--stage all` ru
 ## Decisions
 
 - **2026-11-30 — Solhee: Heart only from DE onward.** Brain samples are left out of DE and the later steps. Why: in brain, 3 of the 4 young donors have MS and only one healthy young donor exists, so age cannot be separated from disease. Heart has a clean healthy contrast (39/40/44 vs 68/71/75).
+- **2026-12-10 — Solhee: Tissue scope is a run option, not a prompt rule.** `run.py --tissue` (default: all tissues; an unmatched value also means all) replaces the "Heart only" lines in the stage prompts, and every agent stage gets the scope as a "Run scope" block. Tissues are always analysed separately. The heart-only analysis above is now `--tissue heart`; the reason to prefer it (brain's MS confound) still holds.
 
 ---
 
