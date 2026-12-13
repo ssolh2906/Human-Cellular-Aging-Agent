@@ -1,0 +1,9 @@
+cell_type,TF,perturbation,direction_activity,holds_healthy_only,n_old_cells,n_cells_changed,frac_old_cells_with_tf,mean_shift_norm,all_donor_reversal_cosine,healthy_donor_reversal_cosine
+heart endothelial cells,GATA6,knockout,up_with_age,False,240,15,0.0625,0.00020587746985256672,-0.022823354229331017,-0.10685372352600098
+heart endothelial cells,GATA6,overexpression,up_with_age,False,240,240,0.0625,0.012382447719573975,-0.0980539470911026,0.17355212569236755
+heart endothelial cells,RARB,knockout,up_with_age,False,240,21,0.0875,0.00015830286429263651,0.02502291277050972,-0.12540645897388458
+heart endothelial cells,RARB,overexpression,up_with_age,False,240,240,0.0875,0.008146066218614578,0.07140451669692993,0.30768728256225586
+heart endothelial cells,ELK3,knockout,up_with_age,False,240,106,0.44166666666666665,0.0008535337983630598,-0.17310966551303864,-0.12631945312023163
+heart endothelial cells,ELK3,overexpression,up_with_age,False,240,240,0.44166666666666665,0.010650000534951687,0.07576190680265427,0.3515821397304535
+heart endothelial cells,FOXP1,knockout,up_with_age,False,240,164,0.6833333333333333,0.0009469815413467586,0.3404249846935272,-0.34889066219329834
+heart endothelial cells,FOXP1,overexpression,up_with_age,False,240,240,0.6833333333333333,0.006958564277738333,-0.10755133628845215,0.2904920279979706

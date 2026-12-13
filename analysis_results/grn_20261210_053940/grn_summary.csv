@@ -1,0 +1,6 @@
+cell_type,cells,genes,cap,max_min_ratio,regulons,regulons_ge10,runtime_s
+cardiomyocytes,6309,5718,542,2.78,192,144,901
+fibroblasts,8888,4324,717,1.38,173,125,652
+endocardial cells,2382,4602,200,3.57,203,162,528
+macrophages,5902,4115,482,1.83,166,129,587
+pericytes,2399,2989,200,1.87,160,133,395

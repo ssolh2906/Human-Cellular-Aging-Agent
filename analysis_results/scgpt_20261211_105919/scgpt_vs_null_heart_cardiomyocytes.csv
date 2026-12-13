@@ -1,0 +1,2 @@
+cell_type,TF,direction_activity,holds_healthy_only,expected_mode,frac_old_cells_with_tf,all_expected_cosine,all_expected_null_percentile,all_expected_empirical_p,all_n_null,healthy_expected_cosine,healthy_expected_null_percentile,healthy_expected_empirical_p,healthy_n_null,all_expected_bh_within_type,healthy_expected_bh_within_type
+heart cardiomyocytes,NFIA,down_with_age,False,overexpression,0.725,0.035676728934049606,80.0,0.22580645161290322,30,-0.0027588752564042807,70.0,0.3225806451612903,30,0.22580645161290322,0.3225806451612903

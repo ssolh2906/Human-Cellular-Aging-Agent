@@ -1,0 +1,1170 @@
+tissue,cell_type,regulon,n_donors,median_rho,n_pos,n_neg,n_same_sign,frac_same_sign,median_rho_healthy,n_donors_healthy,n_same_sign_healthy,direction,consistent,sign_test_p,tf,n_targets,is_hub_tf,found_in_seed1,axis_note
+heart,cardiomyocytes,NFIA(+),12,0.09549453371999961,8,4,8,0.6666666666666666,-0.03160358360296338,6,3,rises,False,0.3876953125,NFIA,516,True,True,axis does not follow age
+heart,cardiomyocytes,FOXO3(+),12,0.2066192405134607,9,3,9,0.75,0.10732599544036317,6,4,rises,True,0.14599609375,FOXO3,411,False,True,axis does not follow age
+heart,cardiomyocytes,ZBTB20(+),12,0.1568856154188169,7,5,7,0.5833333333333334,0.11417331278287897,6,3,rises,False,0.7744140625,ZBTB20,304,False,True,axis does not follow age
+heart,cardiomyocytes,SOX6(+),12,0.21561659836934355,9,3,9,0.75,0.11825838042172566,6,4,rises,True,0.14599609375,SOX6,260,False,True,axis does not follow age
+heart,cardiomyocytes,ZNF407(+),12,0.011759485960561769,6,6,6,0.5,-0.07765442681400252,6,4,rises,False,1.0,ZNF407,240,False,True,axis does not follow age
+heart,cardiomyocytes,TFDP2(+),12,0.04069501734230521,6,6,6,0.5,0.01309012628875953,6,3,rises,False,1.0,TFDP2,229,False,True,axis does not follow age
+heart,cardiomyocytes,ZNF704(+),12,0.13833991210161134,7,5,7,0.5833333333333334,0.04038294500196994,6,3,rises,False,0.7744140625,ZNF704,222,False,True,axis does not follow age
+heart,cardiomyocytes,TCF12(+),12,-0.027408977505241953,4,8,8,0.6666666666666666,-0.058946529286330616,6,6,falls,False,0.3876953125,TCF12,201,False,True,axis does not follow age
+heart,cardiomyocytes,ELF1(+),12,0.13859093573745412,10,2,10,0.8333333333333334,0.0814986239307155,6,5,rises,True,0.03857421875,ELF1,175,False,True,axis does not follow age
+heart,cardiomyocytes,FOXP1(+),12,0.00947117398730302,7,5,7,0.5833333333333334,-0.06942127055056557,6,3,rises,False,0.7744140625,FOXP1,168,False,True,axis does not follow age
+heart,cardiomyocytes,NR3C1(+),12,0.004580808231062898,6,6,6,0.5,-0.042607782291042354,6,4,rises,False,1.0,NR3C1,153,False,True,axis does not follow age
+heart,cardiomyocytes,NFIB(+),12,0.11524512666585514,7,5,7,0.5833333333333334,0.005879425480206485,6,3,rises,False,0.7744140625,NFIB,118,False,True,axis does not follow age
+heart,cardiomyocytes,NFE2L1(+),12,-0.0340122498645092,5,7,7,0.5833333333333334,-0.01990651066519799,6,3,falls,False,0.7744140625,NFE2L1,108,False,True,axis does not follow age
+heart,cardiomyocytes,ATF3(+),12,-0.11676930444952302,5,7,7,0.5833333333333334,0.04518089496095587,6,4,falls,False,0.7744140625,ATF3,107,False,True,axis does not follow age
+heart,cardiomyocytes,FOXO1(+),12,0.08110956248485904,9,3,9,0.75,0.17712823614708928,6,4,rises,True,0.14599609375,FOXO1,106,False,True,axis does not follow age
+heart,cardiomyocytes,BACH2(+),12,0.206366976076243,11,1,11,0.9166666666666666,0.11472275142079513,6,6,rises,True,0.00634765625,BACH2,96,False,True,axis does not follow age
+heart,cardiomyocytes,IKZF2(+),12,0.12280932752857912,8,4,8,0.6666666666666666,-0.023694317617538877,6,3,rises,False,0.3876953125,IKZF2,88,False,True,axis does not follow age
+heart,cardiomyocytes,TEAD1(+),12,0.016890283804094807,6,6,6,0.5,0.08367361804382104,6,3,rises,False,1.0,TEAD1,87,False,True,axis does not follow age
+heart,cardiomyocytes,ETV1(+),12,0.1464304825912381,8,4,8,0.6666666666666666,0.08804151265675987,6,3,rises,False,0.3876953125,ETV1,79,False,True,axis does not follow age
+heart,cardiomyocytes,JUN(+),12,-0.2200319576957454,4,8,8,0.6666666666666666,-0.00500433662197719,6,3,falls,False,0.3876953125,JUN,78,False,True,axis does not follow age
+heart,cardiomyocytes,RFX3(+),12,-0.041669270661519,3,9,9,0.75,-0.05013051330840251,6,4,falls,True,0.14599609375,RFX3,77,False,True,axis does not follow age
+heart,cardiomyocytes,CUX1(+),12,0.09841661703553985,12,0,12,1.0,0.12205171817695142,6,6,rises,True,0.00048828125,CUX1,75,False,False,axis does not follow age
+heart,cardiomyocytes,PGR(+),12,-0.015202491810644429,5,7,7,0.5833333333333334,0.04281163775045866,6,3,falls,False,0.7744140625,PGR,73,False,False,axis does not follow age
+heart,cardiomyocytes,MEF2C(+),12,0.10955232174138056,8,4,8,0.6666666666666666,0.07571648165900477,6,3,rises,False,0.3876953125,MEF2C,73,False,True,axis does not follow age
+heart,cardiomyocytes,UBE2K(+),12,0.09913136343638912,9,3,9,0.75,0.1013896845136529,6,4,rises,True,0.14599609375,UBE2K,71,False,False,axis does not follow age
+heart,cardiomyocytes,ZNF148(+),12,0.022988542744546876,8,4,8,0.6666666666666666,-0.06831031406687378,6,3,rises,False,0.3876953125,ZNF148,70,False,True,axis does not follow age
+heart,cardiomyocytes,TAF1(+),12,0.03003444855391603,7,5,7,0.5833333333333334,0.04401263626482264,6,4,rises,False,0.7744140625,TAF1,68,False,True,axis does not follow age
+heart,cardiomyocytes,ETS1(+),12,-0.04785795279876683,5,7,7,0.5833333333333334,0.027633076410471507,6,3,falls,False,0.7744140625,ETS1,68,False,True,axis does not follow age
+heart,cardiomyocytes,ZBTB16(+),12,0.10049010487670562,8,4,8,0.6666666666666666,0.10049010487670562,6,4,rises,False,0.3876953125,ZBTB16,66,False,False,axis does not follow age
+heart,cardiomyocytes,HAND2(+),12,-0.0044206069441952945,6,6,6,0.5,0.044365756596354354,6,5,falls,False,1.0,HAND2,63,False,True,axis does not follow age
+heart,cardiomyocytes,ZXDC(+),12,0.01797646151653468,7,5,7,0.5833333333333334,0.026225145728845347,6,3,rises,False,0.7744140625,ZXDC,63,False,True,axis does not follow age
+heart,cardiomyocytes,HMBOX1(+),12,0.08821183293707065,7,5,7,0.5833333333333334,0.005604098663440162,6,3,rises,False,0.7744140625,HMBOX1,62,False,True,axis does not follow age
+heart,cardiomyocytes,GATA6(+),12,0.13272177689625497,9,3,9,0.75,0.054380391719454045,6,4,rises,True,0.14599609375,GATA6,61,False,True,axis does not follow age
+heart,cardiomyocytes,MEIS1(+),12,-0.042587649727815396,5,7,7,0.5833333333333334,-0.11279449482455428,6,5,falls,False,0.7744140625,MEIS1,60,False,True,axis does not follow age
+heart,cardiomyocytes,PPARG(+),12,-0.11537802186593378,5,7,7,0.5833333333333334,-0.11537802186593378,6,4,falls,False,0.7744140625,PPARG,60,False,True,axis does not follow age
+heart,cardiomyocytes,KLF12(+),12,0.1820782084010211,10,2,10,0.8333333333333334,0.06889310647512942,6,4,rises,True,0.03857421875,KLF12,60,False,True,axis does not follow age
+heart,cardiomyocytes,PURA(+),12,0.028838162589083748,6,6,6,0.5,0.028838162589083748,6,3,rises,False,1.0,PURA,57,False,True,axis does not follow age
+heart,cardiomyocytes,HLTF(+),12,-0.03546012028916429,5,7,7,0.5833333333333334,-0.049020576253119105,6,3,falls,False,0.7744140625,HLTF,55,False,True,axis does not follow age
+heart,cardiomyocytes,IRX4(+),12,-0.07694150752304948,4,8,8,0.6666666666666666,-0.07694150752304948,6,4,falls,False,0.3876953125,IRX4,54,False,True,axis does not follow age
+heart,cardiomyocytes,CREB1(+),12,-0.03494466781773843,5,7,7,0.5833333333333334,0.00931164689372391,6,3,falls,False,0.7744140625,CREB1,48,False,True,axis does not follow age
+heart,cardiomyocytes,E2F3(+),12,0.01087950019293402,7,5,7,0.5833333333333334,-0.014627881242962847,6,4,rises,False,0.7744140625,E2F3,48,False,True,axis does not follow age
+heart,cardiomyocytes,STAT1(+),12,-0.11627749926782552,4,8,8,0.6666666666666666,-0.1141845594012073,6,4,falls,False,0.3876953125,STAT1,46,False,True,axis does not follow age
+heart,cardiomyocytes,ATF4(+),12,-0.10957401821187346,3,9,9,0.75,-0.05952702999727682,6,4,falls,True,0.14599609375,ATF4,46,False,True,axis does not follow age
+heart,cardiomyocytes,RXRA(+),12,-0.062352831603283865,5,7,7,0.5833333333333334,0.00909815282418443,6,3,falls,False,0.7744140625,RXRA,44,False,True,axis does not follow age
+heart,cardiomyocytes,KMT2B(+),12,0.04544612310007875,7,5,7,0.5833333333333334,0.04544612310007875,6,4,rises,False,0.7744140625,KMT2B,44,False,True,axis does not follow age
+heart,cardiomyocytes,MECP2(+),12,0.037359404517004494,8,4,8,0.6666666666666666,0.01233625788622684,6,3,rises,False,0.3876953125,MECP2,44,False,False,axis does not follow age
+heart,cardiomyocytes,ZFX(+),12,0.03987715420058949,7,5,7,0.5833333333333334,0.09241429420481509,6,4,rises,False,0.7744140625,ZFX,44,False,True,axis does not follow age
+heart,cardiomyocytes,BRCA1(+),12,-0.013859348773693436,6,6,6,0.5,0.060676098169522366,6,4,falls,False,1.0,BRCA1,44,False,False,axis does not follow age
+heart,cardiomyocytes,YY1(+),12,-0.03909984535273095,3,9,9,0.75,-0.03482232348121372,6,5,falls,True,0.14599609375,YY1,43,False,True,axis does not follow age
+heart,cardiomyocytes,STAT3(+),12,-0.07617588605970255,4,8,8,0.6666666666666666,-0.008923130954302952,6,3,falls,False,0.3876953125,STAT3,41,False,True,axis does not follow age
+heart,cardiomyocytes,MAFK(+),12,0.013051337898960262,6,6,6,0.5,-0.07217848899468368,6,4,rises,False,1.0,MAFK,40,False,True,axis does not follow age
+heart,cardiomyocytes,BACH1(+),12,0.16646102691053294,10,2,10,0.8333333333333334,0.18683338156347712,6,6,rises,True,0.03857421875,BACH1,40,False,True,axis does not follow age
+heart,cardiomyocytes,KLF15(+),12,-0.02205779323655343,4,8,8,0.6666666666666666,0.022572360351151018,6,3,falls,False,0.3876953125,KLF15,39,False,True,axis does not follow age
+heart,cardiomyocytes,MZF1(+),12,0.03224994117067241,7,5,7,0.5833333333333334,0.05974975160030217,6,4,rises,False,0.7744140625,MZF1,39,False,True,axis does not follow age
+heart,cardiomyocytes,MAX(+),12,-0.029162969598519294,4,8,8,0.6666666666666666,-0.029162969598519294,6,4,falls,False,0.3876953125,MAX,38,False,True,axis does not follow age
+heart,cardiomyocytes,ETS2(+),12,-0.03685612840499721,6,6,6,0.5,0.15227775353960105,6,4,falls,False,1.0,ETS2,38,False,True,axis does not follow age
+heart,cardiomyocytes,ELF2(+),12,0.015778264863360043,6,6,6,0.5,0.02895091472767372,6,3,rises,False,1.0,ELF2,37,False,True,axis does not follow age
+heart,cardiomyocytes,ELK4(+),12,-0.10633621526783657,3,9,9,0.75,-0.05032681495667826,6,4,falls,True,0.14599609375,ELK4,37,False,True,axis does not follow age
+heart,cardiomyocytes,SMAD1(+),12,0.030618941681516916,8,4,8,0.6666666666666666,0.11115299458926087,6,4,rises,False,0.3876953125,SMAD1,37,False,True,axis does not follow age
+heart,cardiomyocytes,SP1(+),12,0.08655324170019013,8,4,8,0.6666666666666666,0.08315841655484257,6,4,rises,False,0.3876953125,SP1,36,False,True,axis does not follow age
+heart,cardiomyocytes,SREBF2(+),12,-0.0454749696564249,5,7,7,0.5833333333333334,-0.006063088399557139,6,3,falls,False,0.7744140625,SREBF2,36,False,True,axis does not follow age
+heart,cardiomyocytes,BHLHE40(+),12,-0.15153760780840597,5,7,7,0.5833333333333334,0.11666545132514172,6,4,falls,False,0.7744140625,BHLHE40,36,False,True,axis does not follow age
+heart,cardiomyocytes,PRDM5(+),12,-0.006690186405400001,6,6,6,0.5,0.030080971018729655,6,3,falls,False,1.0,PRDM5,35,False,False,axis does not follow age
+heart,cardiomyocytes,STAT5B(+),12,-0.05078851473767815,5,7,7,0.5833333333333334,-0.05078851473767815,6,4,falls,False,0.7744140625,STAT5B,35,False,False,axis does not follow age
+heart,cardiomyocytes,RFX2(+),12,-0.03639209991098165,5,7,7,0.5833333333333334,-0.15155925598894493,6,4,falls,False,0.7744140625,RFX2,34,False,True,axis does not follow age
+heart,cardiomyocytes,NFATC3(+),12,0.030445387591454084,9,3,9,0.75,-0.07578690125611154,6,3,rises,True,0.14599609375,NFATC3,34,False,False,axis does not follow age
+heart,cardiomyocytes,SP3(+),12,0.08091419567952395,8,4,8,0.6666666666666666,-0.018113022733681254,6,3,rises,False,0.3876953125,SP3,33,False,True,axis does not follow age
+heart,cardiomyocytes,RARB(+),12,-0.04054877035449742,5,7,7,0.5833333333333334,-0.09088805309044962,6,5,falls,False,0.7744140625,RARB,33,False,True,axis does not follow age
+heart,cardiomyocytes,KLF7(+),12,0.08642221692627197,8,4,8,0.6666666666666666,0.11845641571347489,6,4,rises,False,0.3876953125,KLF7,32,False,True,axis does not follow age
+heart,cardiomyocytes,RORC(+),12,-0.06963884988539666,6,6,6,0.5,-0.0669758686860014,6,3,falls,False,1.0,RORC,32,False,True,axis does not follow age
+heart,cardiomyocytes,ETV6(+),12,0.05390552018455076,8,4,8,0.6666666666666666,-0.15803595416640662,6,4,rises,False,0.3876953125,ETV6,31,False,False,axis does not follow age
+heart,cardiomyocytes,RFXAP(+),12,-0.05394707905103599,4,8,8,0.6666666666666666,-0.13149536546050655,6,5,falls,False,0.3876953125,RFXAP,31,False,True,axis does not follow age
+heart,cardiomyocytes,AHR(+),12,0.06456834280051475,8,4,8,0.6666666666666666,0.010944398561952673,6,3,rises,False,0.3876953125,AHR,31,False,True,axis does not follow age
+heart,cardiomyocytes,FOSL2(+),12,-0.15523628689004992,3,9,9,0.75,-0.08720412815594009,6,4,falls,True,0.14599609375,FOSL2,30,False,True,axis does not follow age
+heart,cardiomyocytes,FOXK1(+),12,-0.0876879009648455,2,10,10,0.8333333333333334,-0.0876879009648455,6,4,falls,True,0.03857421875,FOXK1,30,False,True,axis does not follow age
+heart,cardiomyocytes,CLOCK(+),12,-0.0032406503102917067,6,6,6,0.5,-0.009135852820165359,6,3,falls,False,1.0,CLOCK,30,False,True,axis does not follow age
+heart,cardiomyocytes,NR1D2(+),12,0.0022728491785501464,6,6,6,0.5,0.05322387769169719,6,4,rises,False,1.0,NR1D2,29,False,True,axis does not follow age
+heart,cardiomyocytes,ATF7(+),12,-0.016761913180503643,6,6,6,0.5,0.09523151079397793,6,4,falls,False,1.0,ATF7,29,False,True,axis does not follow age
+heart,cardiomyocytes,SMARCC2(+),12,-0.02750705098195326,4,8,8,0.6666666666666666,0.01433268050558951,6,3,falls,False,0.3876953125,SMARCC2,29,False,True,axis does not follow age
+heart,cardiomyocytes,JUND(+),12,-0.14499564271365928,2,10,10,0.8333333333333334,-0.1254920496561403,6,5,falls,True,0.03857421875,JUND,28,False,True,axis does not follow age
+heart,cardiomyocytes,BPTF(+),12,-0.008826500723387292,6,6,6,0.5,0.0804646346931143,6,4,falls,False,1.0,BPTF,28,False,True,axis does not follow age
+heart,cardiomyocytes,SP4(+),12,-0.10591173047840559,3,8,8,0.6666666666666666,-0.10335831881296742,6,4,falls,False,0.3876953125,SP4,27,False,True,axis does not follow age
+heart,cardiomyocytes,XBP1(+),12,-0.13426586588851339,3,9,9,0.75,-0.00552573073355664,6,3,falls,True,0.14599609375,XBP1,27,False,True,axis does not follow age
+heart,cardiomyocytes,STAT4(+),12,0.17679057575774074,10,2,10,0.8333333333333334,0.18183809093778486,6,4,rises,True,0.03857421875,STAT4,26,False,True,axis does not follow age
+heart,cardiomyocytes,CREB3L2(+),12,-0.09730260023836945,4,8,8,0.6666666666666666,-0.12476301903321659,6,4,falls,False,0.3876953125,CREB3L2,25,False,False,axis does not follow age
+heart,cardiomyocytes,GABPB1(+),12,-0.0286550062338633,5,7,7,0.5833333333333334,0.07266849123342588,6,5,falls,False,0.7744140625,GABPB1,25,False,True,axis does not follow age
+heart,cardiomyocytes,MTF2(+),12,0.018688768148628524,6,6,6,0.5,0.05358835862711232,6,4,rises,False,1.0,MTF2,25,False,False,axis does not follow age
+heart,cardiomyocytes,NR2C1(+),12,-0.09728705118250382,2,10,10,0.8333333333333334,-0.04851248769139044,6,4,falls,True,0.03857421875,NR2C1,25,False,True,axis does not follow age
+heart,cardiomyocytes,BCLAF1(+),12,-0.007259340902849918,6,6,6,0.5,-0.013754972952336561,6,3,falls,False,1.0,BCLAF1,24,False,True,axis does not follow age
+heart,cardiomyocytes,ATF2(+),12,0.006867000772440987,6,6,6,0.5,0.00920418560923536,6,3,rises,False,1.0,ATF2,24,False,True,axis does not follow age
+heart,cardiomyocytes,MXD4(+),12,-0.08132698974357129,5,7,7,0.5833333333333334,-0.05115852994824026,6,3,falls,False,0.7744140625,MXD4,24,False,True,axis does not follow age
+heart,cardiomyocytes,CHD1(+),12,-0.029628113604369594,5,7,7,0.5833333333333334,0.02733665392622256,6,4,falls,False,0.7744140625,CHD1,23,False,True,axis does not follow age
+heart,cardiomyocytes,USF1(+),12,-0.12077999239309375,3,9,9,0.75,-0.12077999239309375,6,5,falls,True,0.14599609375,USF1,23,False,True,axis does not follow age
+heart,cardiomyocytes,GLI3(+),12,-0.030842900809199294,6,6,6,0.5,0.09030246210742304,6,4,falls,False,1.0,GLI3,23,False,True,axis does not follow age
+heart,cardiomyocytes,IRF3(+),12,-0.006902834650378203,6,6,6,0.5,0.09765082379704927,6,3,falls,False,1.0,IRF3,23,False,True,axis does not follow age
+heart,cardiomyocytes,SIX5(+),12,-0.05988685327791335,4,8,8,0.6666666666666666,-0.10512072134754083,6,4,falls,False,0.3876953125,SIX5,22,False,True,axis does not follow age
+heart,cardiomyocytes,MXI1(+),12,0.007448557763570224,6,6,6,0.5,0.007448557763570224,6,3,rises,False,1.0,MXI1,21,False,True,axis does not follow age
+heart,cardiomyocytes,CEBPD(+),12,-0.11919111067698371,5,7,7,0.5833333333333334,-0.002255303065323039,6,3,falls,False,0.7744140625,CEBPD,21,False,True,axis does not follow age
+heart,cardiomyocytes,FOXP2(+),12,0.05744456931485721,9,3,9,0.75,0.09198867701100712,6,5,rises,True,0.14599609375,FOXP2,20,False,False,axis does not follow age
+heart,cardiomyocytes,GABPA(+),12,-0.04684070074454651,4,8,8,0.6666666666666666,-0.090530802942507,6,5,falls,False,0.3876953125,GABPA,20,False,True,axis does not follow age
+heart,cardiomyocytes,TFDP1(+),12,-0.0495283007387963,4,8,8,0.6666666666666666,-0.05203190918118919,6,5,falls,False,0.3876953125,TFDP1,20,False,True,axis does not follow age
+heart,cardiomyocytes,ZFY(+),12,0.07563751198140553,7,5,7,0.5833333333333334,0.0042885588128460175,6,3,rises,False,0.7744140625,ZFY,20,False,True,axis does not follow age
+heart,cardiomyocytes,E2F6(+),12,-0.007801282758397459,6,6,6,0.5,-0.01689755379126514,6,3,falls,False,1.0,E2F6,20,False,True,axis does not follow age
+heart,cardiomyocytes,CREM(+),12,-0.007709335980823256,6,6,6,0.5,0.03618478038748313,6,3,falls,False,1.0,CREM,19,False,True,axis does not follow age
+heart,cardiomyocytes,PPARD(+),12,0.02369651396819578,8,4,8,0.6666666666666666,0.05288154028872771,6,4,rises,False,0.3876953125,PPARD,19,False,False,axis does not follow age
+heart,cardiomyocytes,NFIC(+),12,0.08840904948766995,7,5,7,0.5833333333333334,0.1733035223208535,6,4,rises,False,0.7744140625,NFIC,18,False,True,axis does not follow age
+heart,cardiomyocytes,ING4(+),12,-0.02501118504658036,5,7,7,0.5833333333333334,-0.007001033569816113,6,3,falls,False,0.7744140625,ING4,18,False,True,axis does not follow age
+heart,cardiomyocytes,EP300(+),12,0.0029779307889079825,6,6,6,0.5,0.0029779307889079825,6,3,rises,False,1.0,EP300,18,False,True,axis does not follow age
+heart,cardiomyocytes,TFEB(+),12,-0.09400332688201607,3,9,9,0.75,-0.0332266498354989,6,4,falls,True,0.14599609375,TFEB,18,False,True,axis does not follow age
+heart,cardiomyocytes,PPARA(+),12,-0.04764578982222918,5,7,7,0.5833333333333334,0.021419872189561186,6,3,falls,False,0.7744140625,PPARA,18,False,True,axis does not follow age
+heart,cardiomyocytes,ZNF507(+),12,-0.09383898908828128,4,8,8,0.6666666666666666,-0.08849452660976176,6,4,falls,False,0.3876953125,ZNF507,17,False,False,axis does not follow age
+heart,cardiomyocytes,ZNF708(+),12,-0.1063898782615208,3,9,9,0.75,0.01235936436243846,6,3,falls,True,0.14599609375,ZNF708,17,False,False,axis does not follow age
+heart,cardiomyocytes,BCL6(+),12,-0.0413709665889848,5,7,7,0.5833333333333334,0.034317777638953564,6,4,falls,False,0.7744140625,BCL6,17,False,True,axis does not follow age
+heart,cardiomyocytes,ZNF639(+),12,-0.04509835052355535,4,8,8,0.6666666666666666,-0.06976854278875037,6,4,falls,False,0.3876953125,ZNF639,16,False,False,axis does not follow age
+heart,cardiomyocytes,E2F5(+),12,-0.08834487361043078,3,9,9,0.75,-0.09459002937718206,6,5,falls,True,0.14599609375,E2F5,15,False,True,axis does not follow age
+heart,cardiomyocytes,E4F1(+),12,-0.06193189627816773,3,9,9,0.75,0.060409733168516555,6,3,falls,True,0.14599609375,E4F1,14,False,True,axis does not follow age
+heart,cardiomyocytes,FOXJ2(+),12,-0.016924826423214433,5,7,7,0.5833333333333334,0.026622733409032952,6,3,falls,False,0.7744140625,FOXJ2,14,False,True,axis does not follow age
+heart,cardiomyocytes,ZNF441(+),12,0.052049067902380446,7,5,7,0.5833333333333334,0.08342828373003923,6,5,rises,False,0.7744140625,ZNF441,14,False,True,axis does not follow age
+heart,cardiomyocytes,ZNF814(+),12,-0.062000390149858295,6,6,6,0.5,-0.043754057005162425,6,3,falls,False,1.0,ZNF814,14,False,True,axis does not follow age
+heart,cardiomyocytes,THRA(+),12,0.07406350861994958,8,4,8,0.6666666666666666,0.03911977439734114,6,3,rises,False,0.3876953125,THRA,14,False,True,axis does not follow age
+heart,cardiomyocytes,NFIL3(+),11,-0.10377146415752715,3,8,8,0.7272727272727273,-0.08622900581126575,6,4,falls,False,0.2265625,NFIL3,14,False,True,axis does not follow age
+heart,cardiomyocytes,RREB1(+),12,-0.07059498347552715,3,9,9,0.75,0.03746997032847032,6,3,falls,True,0.14599609375,RREB1,14,False,False,axis does not follow age
+heart,cardiomyocytes,MLX(+),12,-0.048638607641596804,1,11,11,0.9166666666666666,-0.04010307651334484,6,6,falls,True,0.00634765625,MLX,14,False,True,axis does not follow age
+heart,cardiomyocytes,PBX1(+),12,0.022407273996998527,8,4,8,0.6666666666666666,-0.05811269846152494,6,3,rises,False,0.3876953125,PBX1,14,False,True,axis does not follow age
+heart,cardiomyocytes,ZNF519(+),11,-0.07743868493536259,5,6,6,0.5454545454545454,-0.027122231323601732,6,3,falls,False,1.0,ZNF519,14,False,True,axis does not follow age
+heart,cardiomyocytes,PLAGL1(+),12,-0.035053233995576354,6,6,6,0.5,0.002305357617398173,6,4,falls,False,1.0,PLAGL1,14,False,False,axis does not follow age
+heart,cardiomyocytes,ZNF684(+),12,-0.15634485819075566,3,9,9,0.75,-0.1000868395954693,6,4,falls,True,0.14599609375,ZNF684,13,False,True,axis does not follow age
+heart,cardiomyocytes,ZBTB48(+),12,-0.06967475573428228,2,10,10,0.8333333333333334,-0.06967475573428228,6,5,falls,True,0.03857421875,ZBTB48,12,False,False,axis does not follow age
+heart,cardiomyocytes,SRF(+),12,-0.12730776229039079,4,8,8,0.6666666666666666,0.025287773741175582,6,3,falls,False,0.3876953125,SRF,12,False,True,axis does not follow age
+heart,cardiomyocytes,MITF(+),12,0.08952564564237543,7,5,7,0.5833333333333334,-0.19035271304580814,6,4,rises,False,0.7744140625,MITF,12,False,True,axis does not follow age
+heart,cardiomyocytes,ZNF337(+),12,-0.032632971419970166,6,6,6,0.5,0.0717926245689483,6,4,falls,False,1.0,ZNF337,12,False,False,axis does not follow age
+heart,cardiomyocytes,GMEB2(+),10,-0.04006475083647039,4,6,6,0.6,-0.04006475083647039,4,3,falls,False,0.75390625,GMEB2,11,False,False,axis does not follow age
+heart,cardiomyocytes,TFCP2(+),12,0.055034239942476124,9,3,9,0.75,0.10848531944299072,6,5,rises,True,0.14599609375,TFCP2,11,False,True,axis does not follow age
+heart,cardiomyocytes,TBX5(+),12,-0.09784047851111682,5,7,7,0.5833333333333334,-0.15356636816018923,6,4,falls,False,0.7744140625,TBX5,11,False,False,axis does not follow age
+heart,cardiomyocytes,USF2(+),11,-0.001044620372268078,5,6,6,0.5454545454545454,0.02207976594063295,6,3,falls,False,1.0,USF2,11,False,True,axis does not follow age
+heart,cardiomyocytes,ZNF555(+),12,-0.04015198756178712,5,7,7,0.5833333333333334,-0.04015198756178712,6,4,falls,False,0.7744140625,ZNF555,11,False,False,axis does not follow age
+heart,cardiomyocytes,ZNF142(+),12,-0.04310013135071382,5,7,7,0.5833333333333334,0.10253056356519209,6,4,falls,False,0.7744140625,ZNF142,11,False,False,axis does not follow age
+heart,cardiomyocytes,ZNF283(+),10,-0.11042403163370135,4,6,6,0.6,-0.11712691478378572,4,3,falls,False,0.75390625,ZNF283,11,False,True,axis does not follow age
+heart,cardiomyocytes,ZNF235(+),12,-0.016578749666919364,6,6,6,0.5,-0.02878189980433575,6,3,falls,False,1.0,ZNF235,10,False,True,axis does not follow age
+heart,cardiomyocytes,ZFHX3(+),12,0.017884568782800116,6,6,6,0.5,0.017884568782800116,6,3,rises,False,1.0,ZFHX3,10,False,True,axis does not follow age
+heart,cardiomyocytes,ZNF227(+),9,-0.06638797492938814,3,6,6,0.6666666666666666,0.051752072640662915,4,2,falls,False,0.5078125,ZNF227,10,False,False,axis does not follow age
+heart,cardiomyocytes,AHDC1(+),12,-0.022433788092924067,5,7,7,0.5833333333333334,-0.11737574785586888,6,4,falls,False,0.7744140625,AHDC1,10,False,False,axis does not follow age
+heart,cardiomyocytes,DDIT3(+),12,-0.1259713997019596,2,10,10,0.8333333333333334,-0.09495626706304369,6,5,falls,True,0.03857421875,DDIT3,10,False,True,axis does not follow age
+heart,cardiomyocytes,SKI(+),10,-0.08315851249250779,4,6,6,0.6,-0.06980778260257467,5,3,falls,False,0.75390625,SKI,10,False,True,axis does not follow age
+heart,cardiomyocytes,TCF7L2(+),12,-0.03621982763981624,4,8,8,0.6666666666666666,-0.0033243612575551106,6,3,falls,False,0.3876953125,TCF7L2,10,False,True,axis does not follow age
+heart,cardiomyocytes,FOXN2(+),12,0.001736265996296553,6,6,6,0.5,-0.01832316910459964,6,5,rises,False,1.0,FOXN2,10,False,True,axis does not follow age
+heart,endocardial cells,KLF12(+),12,-0.39326717693002256,0,12,12,1.0,-0.3894402169982853,6,6,falls,True,0.00048828125,KLF12,213,False,not_tested,axis does not follow age
+heart,endocardial cells,FOXO3(+),12,0.40843116706034177,12,0,12,1.0,0.4732982877502167,6,6,rises,True,0.00048828125,FOXO3,192,False,not_tested,axis does not follow age
+heart,endocardial cells,KLF7(+),12,-0.009154622270406802,6,6,6,0.5,-0.038945754196737424,6,3,falls,False,1.0,KLF7,162,False,not_tested,axis does not follow age
+heart,endocardial cells,ETS1(+),12,-0.31176786135236023,3,9,9,0.75,-0.39559370209551686,6,5,falls,True,0.14599609375,ETS1,154,False,not_tested,axis does not follow age
+heart,endocardial cells,FLI1(+),12,0.40101575069020995,12,0,12,1.0,0.43097940887257363,6,6,rises,True,0.00048828125,FLI1,151,False,not_tested,axis does not follow age
+heart,endocardial cells,STAT1(+),12,0.22677987869484234,9,3,9,0.75,0.30573280706350614,6,4,rises,True,0.14599609375,STAT1,148,False,not_tested,axis does not follow age
+heart,endocardial cells,KLF2(+),12,-0.4435809464755336,2,10,10,0.8333333333333334,-0.5095834727884008,6,5,falls,True,0.03857421875,KLF2,147,False,not_tested,axis does not follow age
+heart,endocardial cells,KLF9(+),12,-0.16383646252467052,2,10,10,0.8333333333333334,-0.24043963523766815,6,5,falls,True,0.03857421875,KLF9,146,False,not_tested,axis does not follow age
+heart,endocardial cells,NR3C1(+),12,-0.05671501167658581,3,9,9,0.75,-0.06172697908537575,6,5,falls,True,0.14599609375,NR3C1,140,False,not_tested,axis does not follow age
+heart,endocardial cells,ELF1(+),12,-0.08256992887272775,5,7,7,0.5833333333333334,-0.08256992887272775,6,4,falls,False,0.7744140625,ELF1,137,False,not_tested,axis does not follow age
+heart,endocardial cells,FOS(+),12,0.19127889360335615,11,1,11,0.9166666666666666,0.05646785853460685,6,5,rises,True,0.00634765625,FOS,133,False,not_tested,axis does not follow age
+heart,endocardial cells,TCF7L1(+),12,-0.05248870181202155,4,8,8,0.6666666666666666,-0.0707260383701233,6,4,falls,False,0.3876953125,TCF7L1,125,False,not_tested,axis does not follow age
+heart,endocardial cells,GATA6(+),12,0.11257762389926468,9,3,9,0.75,0.16077244909075009,6,5,rises,True,0.14599609375,GATA6,115,False,not_tested,axis does not follow age
+heart,endocardial cells,FOXP1(+),12,-0.12313406693334594,2,10,10,0.8333333333333334,-0.21126597404026798,6,5,falls,True,0.03857421875,FOXP1,113,False,not_tested,axis does not follow age
+heart,endocardial cells,PBX1(+),12,0.24345698698117557,11,1,11,0.9166666666666666,0.2682609352225126,6,6,rises,True,0.00634765625,PBX1,111,False,not_tested,axis does not follow age
+heart,endocardial cells,POU2F1(+),12,0.13865645551323882,10,2,10,0.8333333333333334,0.2222715741086837,6,5,rises,True,0.03857421875,POU2F1,106,False,not_tested,axis does not follow age
+heart,endocardial cells,FOSB(+),12,0.19150224571670288,10,2,10,0.8333333333333334,0.1017420386102538,6,5,rises,True,0.03857421875,FOSB,105,False,not_tested,axis does not follow age
+heart,endocardial cells,THRB(+),12,0.2323893385861113,10,2,10,0.8333333333333334,0.2697351348685396,6,5,rises,True,0.03857421875,THRB,99,False,not_tested,axis does not follow age
+heart,endocardial cells,ERG(+),12,0.26690304407396104,9,3,9,0.75,0.28502361867814097,6,4,rises,True,0.14599609375,ERG,96,False,not_tested,axis does not follow age
+heart,endocardial cells,ELF2(+),12,0.02545959539634043,6,6,6,0.5,0.11481328576554796,6,4,rises,False,1.0,ELF2,96,False,not_tested,axis does not follow age
+heart,endocardial cells,STAT2(+),12,0.027451286360413944,8,4,8,0.6666666666666666,0.02300160974189521,6,4,rises,False,0.3876953125,STAT2,95,False,not_tested,axis does not follow age
+heart,endocardial cells,NFIB(+),12,0.24278403815902957,9,3,9,0.75,0.2746596501392032,6,5,rises,True,0.14599609375,NFIB,95,False,not_tested,axis does not follow age
+heart,endocardial cells,CREM(+),12,-0.17459461628317247,3,9,9,0.75,-0.19342196352356048,6,5,falls,True,0.14599609375,CREM,90,False,not_tested,axis does not follow age
+heart,endocardial cells,ELK3(+),12,-0.21883308177090308,0,12,12,1.0,-0.21115024813770988,6,6,falls,True,0.00048828125,ELK3,86,False,not_tested,axis does not follow age
+heart,endocardial cells,JUNB(+),12,-0.03429478670310132,5,7,7,0.5833333333333334,-0.06436768567963197,6,4,falls,False,0.7744140625,JUNB,83,False,not_tested,axis does not follow age
+heart,endocardial cells,SP4(+),12,0.056455194351757276,8,4,8,0.6666666666666666,0.10275139824798306,6,5,rises,False,0.3876953125,SP4,80,False,not_tested,axis does not follow age
+heart,endocardial cells,IKZF2(+),12,0.023323925916255837,8,4,8,0.6666666666666666,0.015162880695082858,6,3,rises,False,0.3876953125,IKZF2,79,False,not_tested,axis does not follow age
+heart,endocardial cells,IRF1(+),12,-0.03218471300220647,4,8,8,0.6666666666666666,-0.035922927967042016,6,4,falls,False,0.3876953125,IRF1,75,False,not_tested,axis does not follow age
+heart,endocardial cells,EGR1(+),12,0.22769632457328448,9,3,9,0.75,0.1471825848878928,6,4,rises,True,0.14599609375,EGR1,74,False,not_tested,axis does not follow age
+heart,endocardial cells,KLF6(+),12,-0.012634568053734476,5,7,7,0.5833333333333334,-0.11373668887429457,6,4,falls,False,0.7744140625,KLF6,69,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF148(+),12,0.004826713182471707,7,5,7,0.5833333333333334,0.004826713182471707,6,4,rises,False,0.7744140625,ZNF148,65,False,not_tested,axis does not follow age
+heart,endocardial cells,KLF4(+),12,-0.3364141340204025,2,10,10,0.8333333333333334,-0.442739745763856,6,5,falls,True,0.03857421875,KLF4,64,False,not_tested,axis does not follow age
+heart,endocardial cells,FOXO1(+),12,0.05860443637869776,8,4,8,0.6666666666666666,-0.0689743853072144,6,4,rises,False,0.3876953125,FOXO1,64,False,not_tested,axis does not follow age
+heart,endocardial cells,TCF12(+),12,0.025190833458218386,9,3,9,0.75,0.024562454349964576,6,4,rises,True,0.14599609375,TCF12,63,False,not_tested,axis does not follow age
+heart,endocardial cells,MXI1(+),12,0.08250470815321566,9,3,9,0.75,0.08468824619352597,6,5,rises,True,0.14599609375,MXI1,60,False,not_tested,axis does not follow age
+heart,endocardial cells,E2F6(+),12,0.026564711248255976,7,5,7,0.5833333333333334,-0.02770635602630423,6,4,rises,False,0.7744140625,E2F6,60,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF704(+),12,0.17789813684592976,10,2,10,0.8333333333333334,0.26936318288776295,6,5,rises,True,0.03857421875,ZNF704,58,False,not_tested,axis does not follow age
+heart,endocardial cells,ETS2(+),12,-0.0617951543623551,1,11,11,0.9166666666666666,-0.12759776112964683,6,5,falls,True,0.00634765625,ETS2,58,False,not_tested,axis does not follow age
+heart,endocardial cells,PURA(+),12,0.10961348884631694,11,1,11,0.9166666666666666,0.09396412552003737,6,6,rises,True,0.00634765625,PURA,57,False,not_tested,axis does not follow age
+heart,endocardial cells,BCLAF1(+),12,0.14608724182096694,11,1,11,0.9166666666666666,0.21399014276785674,6,5,rises,True,0.00634765625,BCLAF1,57,False,not_tested,axis does not follow age
+heart,endocardial cells,FOSL2(+),12,-0.015778037355542583,5,7,7,0.5833333333333334,-0.09504465170096216,6,4,falls,False,0.7744140625,FOSL2,56,False,not_tested,axis does not follow age
+heart,endocardial cells,JUND(+),12,-0.18418687168998138,2,10,10,0.8333333333333334,-0.27422748488975746,6,5,falls,True,0.03857421875,JUND,55,False,not_tested,axis does not follow age
+heart,endocardial cells,GABPA(+),12,0.07948757148277881,9,3,9,0.75,0.07103621840734285,6,5,rises,True,0.14599609375,GABPA,53,False,not_tested,axis does not follow age
+heart,endocardial cells,TFDP2(+),12,0.20743474811585985,10,2,10,0.8333333333333334,0.25093056512409717,6,5,rises,True,0.03857421875,TFDP2,53,False,not_tested,axis does not follow age
+heart,endocardial cells,BACH1(+),12,0.027157776069162975,7,5,7,0.5833333333333334,0.08498950074400927,6,4,rises,False,0.7744140625,BACH1,52,False,not_tested,axis does not follow age
+heart,endocardial cells,TEAD1(+),12,0.15041006080362523,12,0,12,1.0,0.2238808997433973,6,6,rises,True,0.00048828125,TEAD1,51,False,not_tested,axis does not follow age
+heart,endocardial cells,MAX(+),12,0.01600940820801607,6,6,6,0.5,0.054499031725508795,6,3,rises,False,1.0,MAX,51,False,not_tested,axis does not follow age
+heart,endocardial cells,CHD1(+),12,0.007484085833787459,7,5,7,0.5833333333333334,0.01776960945842494,6,3,rises,False,0.7744140625,CHD1,50,False,not_tested,axis does not follow age
+heart,endocardial cells,TAF1(+),12,0.0606875082602997,7,5,7,0.5833333333333334,0.10915222123677987,6,4,rises,False,0.7744140625,TAF1,49,False,not_tested,axis does not follow age
+heart,endocardial cells,ETV6(+),12,0.15476096771613732,8,4,8,0.6666666666666666,0.17072597135062384,6,5,rises,False,0.3876953125,ETV6,49,False,not_tested,axis does not follow age
+heart,endocardial cells,WT1(+),12,-0.17032458351198226,0,12,12,1.0,-0.17032458351198226,6,6,falls,True,0.00048828125,WT1,47,False,not_tested,axis does not follow age
+heart,endocardial cells,E2F3(+),12,0.040452386092030744,9,3,9,0.75,0.08941373862996167,6,5,rises,True,0.14599609375,E2F3,46,False,not_tested,axis does not follow age
+heart,endocardial cells,RELB(+),12,-0.09972629062027813,5,7,7,0.5833333333333334,-0.12171315143470304,6,4,falls,False,0.7744140625,RELB,46,False,not_tested,axis does not follow age
+heart,endocardial cells,EGR3(+),12,0.031903624240534736,8,4,8,0.6666666666666666,0.06915803887939494,6,4,rises,False,0.3876953125,EGR3,46,False,not_tested,axis does not follow age
+heart,endocardial cells,MAFK(+),12,0.03172667748593609,9,3,9,0.75,0.07080280424882196,6,5,rises,True,0.14599609375,MAFK,44,False,not_tested,axis does not follow age
+heart,endocardial cells,SP1(+),12,0.10776346181519626,9,3,9,0.75,0.10911628154669006,6,5,rises,True,0.14599609375,SP1,43,False,not_tested,axis does not follow age
+heart,endocardial cells,ZXDC(+),12,0.041605441788515024,8,4,8,0.6666666666666666,0.02436325527357458,6,3,rises,False,0.3876953125,ZXDC,42,False,not_tested,axis does not follow age
+heart,endocardial cells,NFIA(+),12,0.25478054537313916,10,2,10,0.8333333333333334,0.3380841904076356,6,5,rises,True,0.03857421875,NFIA,42,False,not_tested,axis does not follow age
+heart,endocardial cells,FOXK1(+),12,-0.06141762577242495,4,8,8,0.6666666666666666,-0.07929444801274001,6,5,falls,False,0.3876953125,FOXK1,42,False,not_tested,axis does not follow age
+heart,endocardial cells,BCL6B(+),12,-0.326780275077435,1,11,11,0.9166666666666666,-0.2653471893036683,6,5,falls,True,0.00634765625,BCL6B,42,False,not_tested,axis does not follow age
+heart,endocardial cells,TFEB(+),12,-0.0363090667690037,4,8,8,0.6666666666666666,-0.08432826260681668,6,5,falls,False,0.3876953125,TFEB,42,False,not_tested,axis does not follow age
+heart,endocardial cells,TP53(+),12,-0.008030587058152025,5,7,7,0.5833333333333334,-0.03197909595467752,6,5,falls,False,0.7744140625,TP53,41,False,not_tested,axis does not follow age
+heart,endocardial cells,SKI(+),12,0.08151263650432942,7,5,7,0.5833333333333334,0.08151263650432942,6,4,rises,False,0.7744140625,SKI,40,False,not_tested,axis does not follow age
+heart,endocardial cells,PPARG(+),12,0.13314125584253567,9,3,9,0.75,0.13314125584253567,6,5,rises,True,0.14599609375,PPARG,40,False,not_tested,axis does not follow age
+heart,endocardial cells,NR2F2(+),12,-0.01869761648505313,6,6,6,0.5,0.012260831142366257,6,3,falls,False,1.0,NR2F2,39,False,not_tested,axis does not follow age
+heart,endocardial cells,BACH2(+),12,0.22055864060868752,12,0,12,1.0,0.2516387974389974,6,6,rises,True,0.00048828125,BACH2,39,False,not_tested,axis does not follow age
+heart,endocardial cells,ARNT(+),12,-0.041365783310816195,4,8,8,0.6666666666666666,-0.044913657734747287,6,5,falls,False,0.3876953125,ARNT,39,False,not_tested,axis does not follow age
+heart,endocardial cells,SREBF2(+),12,-0.0381064519788301,4,8,8,0.6666666666666666,-0.13148401942683755,6,4,falls,False,0.3876953125,SREBF2,38,False,not_tested,axis does not follow age
+heart,endocardial cells,SMAD3(+),12,-0.07143596290233684,3,9,9,0.75,-0.0950663651796225,6,5,falls,True,0.14599609375,SMAD3,38,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF589(+),12,-0.17622725977917125,2,10,10,0.8333333333333334,-0.24382058554591213,6,6,falls,True,0.03857421875,ZNF589,38,False,not_tested,axis does not follow age
+heart,endocardial cells,KMT2B(+),12,-0.03624302232881494,6,6,6,0.5,-0.09536611464196668,6,4,falls,False,1.0,KMT2B,37,False,not_tested,axis does not follow age
+heart,endocardial cells,CEBPD(+),12,-0.028369705525007047,2,10,10,0.8333333333333334,-0.026098602222342462,6,6,falls,True,0.03857421875,CEBPD,37,False,not_tested,axis does not follow age
+heart,endocardial cells,ELK4(+),12,0.018093837605654816,7,5,7,0.5833333333333334,-0.025600280348056077,6,3,rises,False,0.7744140625,ELK4,37,False,not_tested,axis does not follow age
+heart,endocardial cells,KAT7(+),12,0.05396575726826375,8,4,8,0.6666666666666666,0.03149479866848809,6,4,rises,False,0.3876953125,KAT7,37,False,not_tested,axis does not follow age
+heart,endocardial cells,MECP2(+),12,0.07200089479681396,9,3,9,0.75,0.05593880871022214,6,4,rises,True,0.14599609375,MECP2,37,False,not_tested,axis does not follow age
+heart,endocardial cells,EP300(+),12,0.03746162755718157,7,5,7,0.5833333333333334,0.03746162755718157,6,4,rises,False,0.7744140625,EP300,37,False,not_tested,axis does not follow age
+heart,endocardial cells,FOXN2(+),12,-0.059294860106529707,5,7,7,0.5833333333333334,0.06693473693280563,6,4,falls,False,0.7744140625,FOXN2,37,False,not_tested,axis does not follow age
+heart,endocardial cells,JUN(+),12,-0.26479336000344417,0,12,12,1.0,-0.2131546505319137,6,6,falls,True,0.00048828125,JUN,36,False,not_tested,axis does not follow age
+heart,endocardial cells,GATA2(+),12,0.013552023125890574,7,5,7,0.5833333333333334,0.035962622871870964,6,6,rises,False,0.7744140625,GATA2,36,False,not_tested,axis does not follow age
+heart,endocardial cells,NFXL1(+),12,0.04334530484682153,8,4,8,0.6666666666666666,0.06745469252562002,6,5,rises,False,0.3876953125,NFXL1,35,False,not_tested,axis does not follow age
+heart,endocardial cells,NFE2L1(+),12,-0.03422782869863927,5,7,7,0.5833333333333334,-0.006817109044993164,6,3,falls,False,0.7744140625,NFE2L1,34,False,not_tested,axis does not follow age
+heart,endocardial cells,RARB(+),12,0.004818323319704527,7,5,7,0.5833333333333334,-0.02111932397628406,6,3,rises,False,0.7744140625,RARB,34,False,not_tested,axis does not follow age
+heart,endocardial cells,NFKB1(+),12,-0.08892734385952837,5,7,7,0.5833333333333334,-0.10189671572384909,6,4,falls,False,0.7744140625,NFKB1,33,False,not_tested,axis does not follow age
+heart,endocardial cells,GATA5(+),12,-0.07666651609618719,2,10,10,0.8333333333333334,-0.02986855589942824,6,4,falls,True,0.03857421875,GATA5,33,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF467(+),12,-0.23917504601452472,1,11,11,0.9166666666666666,-0.3308993500520475,6,6,falls,True,0.00634765625,ZNF467,33,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF846(+),12,-0.02604589453610317,3,9,9,0.75,-0.005449909029360146,6,4,falls,True,0.14599609375,ZNF846,33,False,not_tested,axis does not follow age
+heart,endocardial cells,HIF1A(+),12,-0.05228343020670313,5,7,7,0.5833333333333334,-0.08270684438304604,6,4,falls,False,0.7744140625,HIF1A,33,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF263(+),12,0.112918083703725,9,3,9,0.75,0.12027441296753504,6,4,rises,True,0.14599609375,ZNF263,33,False,not_tested,axis does not follow age
+heart,endocardial cells,ZFX(+),12,-0.026982096842837505,6,6,6,0.5,0.019371180940230603,6,4,falls,False,1.0,ZFX,32,False,not_tested,axis does not follow age
+heart,endocardial cells,HDX(+),12,-0.07241813892290579,3,9,9,0.75,-0.09164694594259905,6,4,falls,True,0.14599609375,HDX,32,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF143(+),12,-0.09684415521590271,3,9,9,0.75,-0.08235050616194872,6,4,falls,True,0.14599609375,ZNF143,31,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF333(+),12,-0.002424412516168608,6,6,6,0.5,-0.002424412516168608,6,3,falls,False,1.0,ZNF333,31,False,not_tested,axis does not follow age
+heart,endocardial cells,ZBTB37(+),12,0.0807606926820734,9,3,9,0.75,0.15950205002367612,6,5,rises,True,0.14599609375,ZBTB37,31,False,not_tested,axis does not follow age
+heart,endocardial cells,MAFF(+),12,-0.04134404888337863,3,9,9,0.75,-0.05759948770951613,6,5,falls,True,0.14599609375,MAFF,31,False,not_tested,axis does not follow age
+heart,endocardial cells,YY1(+),12,-0.006160979758819681,6,6,6,0.5,0.058935772212608234,6,4,falls,False,1.0,YY1,30,False,not_tested,axis does not follow age
+heart,endocardial cells,ETV3(+),12,-0.05280261084413363,3,9,9,0.75,-0.00536018178659136,6,3,falls,True,0.14599609375,ETV3,30,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF398(+),12,0.009052053064619467,6,6,6,0.5,-0.07981054264021756,6,4,rises,False,1.0,ZNF398,30,False,not_tested,axis does not follow age
+heart,endocardial cells,NFKB2(+),12,-0.016686846004506563,6,6,6,0.5,-0.02194103339866709,6,3,falls,False,1.0,NFKB2,30,False,not_tested,axis does not follow age
+heart,endocardial cells,ILF2(+),12,-0.03929864953461648,3,9,9,0.75,-0.024963747179502324,6,4,falls,True,0.14599609375,ILF2,30,False,not_tested,axis does not follow age
+heart,endocardial cells,TBP(+),12,-0.014987579083718018,5,7,7,0.5833333333333334,0.046087828602581836,6,4,falls,False,0.7744140625,TBP,30,False,not_tested,axis does not follow age
+heart,endocardial cells,TCF7L2(+),12,0.09918637415036799,10,2,10,0.8333333333333334,0.1479929488802647,6,4,rises,True,0.03857421875,TCF7L2,29,False,not_tested,axis does not follow age
+heart,endocardial cells,NFIC(+),12,-0.05820731019107267,5,7,7,0.5833333333333334,-0.09498339951568491,6,4,falls,False,0.7744140625,NFIC,29,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF25(+),12,0.04000770804691453,10,2,10,0.8333333333333334,0.05139235928368531,6,5,rises,True,0.03857421875,ZNF25,28,False,not_tested,axis does not follow age
+heart,endocardial cells,TCF3(+),12,-0.024964450611057735,4,8,8,0.6666666666666666,-0.02376555160268038,6,4,falls,False,0.3876953125,TCF3,27,False,not_tested,axis does not follow age
+heart,endocardial cells,MYC(+),12,0.03825846408542535,6,6,6,0.5,-0.04649835499312686,6,4,rises,False,1.0,MYC,27,False,not_tested,axis does not follow age
+heart,endocardial cells,HLTF(+),12,0.00030920636637710164,6,6,6,0.5,0.00030920636637710164,6,3,rises,False,1.0,HLTF,27,False,not_tested,axis does not follow age
+heart,endocardial cells,ATF4(+),12,0.021054846768081364,7,5,7,0.5833333333333334,0.10100499632264343,6,4,rises,False,0.7744140625,ATF4,27,False,not_tested,axis does not follow age
+heart,endocardial cells,BPTF(+),12,-0.026195124808277667,5,7,7,0.5833333333333334,-0.038832017170435454,6,4,falls,False,0.7744140625,BPTF,27,False,not_tested,axis does not follow age
+heart,endocardial cells,STAT5A(+),12,0.04667919060309817,7,5,7,0.5833333333333334,0.03341777609566279,6,3,rises,False,0.7744140625,STAT5A,27,False,not_tested,axis does not follow age
+heart,endocardial cells,ATF1(+),12,0.0074437608243939635,6,6,6,0.5,0.01355106660949508,6,3,rises,False,1.0,ATF1,26,False,not_tested,axis does not follow age
+heart,endocardial cells,SREBF1(+),12,-0.018480937173603405,3,9,9,0.75,-0.06808735896858739,6,4,falls,True,0.14599609375,SREBF1,26,False,not_tested,axis does not follow age
+heart,endocardial cells,RXRA(+),12,-0.00859496653375276,4,8,8,0.6666666666666666,-0.004698694159392831,6,4,falls,False,0.3876953125,RXRA,26,False,not_tested,axis does not follow age
+heart,endocardial cells,PML(+),12,-0.06989749462133715,3,9,9,0.75,-0.0565599369370008,6,4,falls,True,0.14599609375,PML,26,False,not_tested,axis does not follow age
+heart,endocardial cells,CEBPG(+),12,0.05941645969933894,8,4,8,0.6666666666666666,0.026555557313758495,6,3,rises,False,0.3876953125,CEBPG,25,False,not_tested,axis does not follow age
+heart,endocardial cells,HINFP(+),12,-0.05740828128387163,4,8,8,0.6666666666666666,-0.058028060538568606,6,5,falls,False,0.3876953125,HINFP,25,False,not_tested,axis does not follow age
+heart,endocardial cells,ZBTB40(+),12,-0.0042301107986853145,6,6,6,0.5,-0.02109481607539052,6,4,falls,False,1.0,ZBTB40,25,False,not_tested,axis does not follow age
+heart,endocardial cells,TFDP1(+),12,-0.043212335345500494,5,7,7,0.5833333333333334,-0.07521033142395706,6,4,falls,False,0.7744140625,TFDP1,25,False,not_tested,axis does not follow age
+heart,endocardial cells,GPBP1L1(+),12,0.008177203460450406,6,6,6,0.5,0.018184131726550114,6,4,rises,False,1.0,GPBP1L1,24,False,not_tested,axis does not follow age
+heart,endocardial cells,NR2F1(+),12,0.1603255206219424,9,3,9,0.75,0.1603255206219424,6,4,rises,True,0.14599609375,NR2F1,24,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF235(+),12,0.05561196965894998,8,4,8,0.6666666666666666,0.062206655399543426,6,5,rises,False,0.3876953125,ZNF235,24,False,not_tested,axis does not follow age
+heart,endocardial cells,FOXJ2(+),12,-0.06403058229907475,2,10,10,0.8333333333333334,-0.05183155652455242,6,5,falls,True,0.03857421875,FOXJ2,24,False,not_tested,axis does not follow age
+heart,endocardial cells,MXD4(+),12,0.041190806339166705,8,4,8,0.6666666666666666,0.096892113101152,6,5,rises,False,0.3876953125,MXD4,24,False,not_tested,axis does not follow age
+heart,endocardial cells,ZBTB7A(+),12,0.06877813125551355,9,3,9,0.75,0.06877813125551355,6,5,rises,True,0.14599609375,ZBTB7A,23,False,not_tested,axis does not follow age
+heart,endocardial cells,SOX5(+),12,-0.14518108782841066,3,9,9,0.75,-0.11736308775724474,6,4,falls,True,0.14599609375,SOX5,23,False,not_tested,axis does not follow age
+heart,endocardial cells,GTF2IRD1(+),12,0.04516473429757144,7,5,7,0.5833333333333334,0.04516473429757144,6,4,rises,False,0.7744140625,GTF2IRD1,23,False,not_tested,axis does not follow age
+heart,endocardial cells,RARA(+),12,0.07148749243917206,10,2,10,0.8333333333333334,0.07585334886939048,6,5,rises,True,0.03857421875,RARA,23,False,not_tested,axis does not follow age
+heart,endocardial cells,SP3(+),12,-0.03530393553936157,3,9,9,0.75,-0.008861535004299427,6,4,falls,True,0.14599609375,SP3,23,False,not_tested,axis does not follow age
+heart,endocardial cells,MTF2(+),12,-0.032126810938607656,4,8,8,0.6666666666666666,-0.008146971325601857,6,4,falls,False,0.3876953125,MTF2,22,False,not_tested,axis does not follow age
+heart,endocardial cells,SIN3A(+),12,-0.0012893966628359649,6,6,6,0.5,-0.022204175292405884,6,4,falls,False,1.0,SIN3A,22,False,not_tested,axis does not follow age
+heart,endocardial cells,MZF1(+),12,0.011604700740936546,7,5,7,0.5833333333333334,0.03671871041547373,6,4,rises,False,0.7744140625,MZF1,22,False,not_tested,axis does not follow age
+heart,endocardial cells,SMC3(+),12,0.06756206882141394,10,2,10,0.8333333333333334,0.05746695092928095,6,4,rises,True,0.03857421875,SMC3,22,False,not_tested,axis does not follow age
+heart,endocardial cells,CLOCK(+),12,-0.024697078599259334,5,7,7,0.5833333333333334,-0.001260493384492814,6,3,falls,False,0.7744140625,CLOCK,21,False,not_tested,axis does not follow age
+heart,endocardial cells,MXD1(+),12,-0.01545647050318961,5,7,7,0.5833333333333334,-0.03672455147451687,6,4,falls,False,0.7744140625,MXD1,21,False,not_tested,axis does not follow age
+heart,endocardial cells,CHD2(+),12,0.10145505978983044,8,4,8,0.6666666666666666,0.16106607655716193,6,4,rises,False,0.3876953125,CHD2,21,False,not_tested,axis does not follow age
+heart,endocardial cells,ZBTB11(+),12,-0.032516187241136446,4,8,8,0.6666666666666666,-0.004163397885843829,6,3,falls,False,0.3876953125,ZBTB11,20,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF444(+),12,0.08200063166507543,8,4,8,0.6666666666666666,0.09197628990525528,6,4,rises,False,0.3876953125,ZNF444,20,False,not_tested,axis does not follow age
+heart,endocardial cells,GRHL1(+),12,0.03711190953790974,7,5,7,0.5833333333333334,-0.034238128428612735,6,3,rises,False,0.7744140625,GRHL1,20,False,not_tested,axis does not follow age
+heart,endocardial cells,NFE2L2(+),12,0.04830216381788775,7,5,7,0.5833333333333334,0.00809292195637398,6,3,rises,False,0.7744140625,NFE2L2,19,False,not_tested,axis does not follow age
+heart,endocardial cells,SMAD1(+),12,0.07756571789671797,7,5,7,0.5833333333333334,0.08103937815561932,6,5,rises,False,0.7744140625,SMAD1,19,True,not_tested,axis does not follow age
+heart,endocardial cells,ZFP64(+),12,0.05787410830899985,9,3,9,0.75,0.07700390684286709,6,5,rises,True,0.14599609375,ZFP64,19,False,not_tested,axis does not follow age
+heart,endocardial cells,ZBTB46(+),12,-0.0178967111855982,3,9,9,0.75,-0.005405470881170608,6,4,falls,True,0.14599609375,ZBTB46,17,False,not_tested,axis does not follow age
+heart,endocardial cells,STAT3(+),12,0.027100687590990883,6,6,6,0.5,0.08690490906174395,6,4,rises,False,1.0,STAT3,17,False,not_tested,axis does not follow age
+heart,endocardial cells,MLX(+),12,-0.049738057906765734,3,9,9,0.75,-0.06624142765646292,6,5,falls,True,0.14599609375,MLX,17,False,not_tested,axis does not follow age
+heart,endocardial cells,E2F4(+),12,0.06294936989032629,7,5,7,0.5833333333333334,0.10209267659353952,6,4,rises,False,0.7744140625,E2F4,16,False,not_tested,axis does not follow age
+heart,endocardial cells,HMGXB4(+),12,0.04590809879350465,9,3,9,0.75,0.02354665659928613,6,4,rises,True,0.14599609375,HMGXB4,16,False,not_tested,axis does not follow age
+heart,endocardial cells,NFYC(+),12,-0.058084295151965476,3,9,9,0.75,-0.03962726619586865,6,4,falls,True,0.14599609375,NFYC,16,False,not_tested,axis does not follow age
+heart,endocardial cells,PKNOX1(+),12,0.08179403138428468,8,4,8,0.6666666666666666,0.11506202996103838,6,5,rises,False,0.3876953125,PKNOX1,15,False,not_tested,axis does not follow age
+heart,endocardial cells,STAT6(+),12,0.0026572095686167273,6,6,6,0.5,0.04510103975929629,6,3,rises,False,1.0,STAT6,15,False,not_tested,axis does not follow age
+heart,endocardial cells,GABPB1(+),12,-0.03188609201336272,4,8,8,0.6666666666666666,0.0015643174934015722,6,3,falls,False,0.3876953125,GABPB1,15,False,not_tested,axis does not follow age
+heart,endocardial cells,NR2C1(+),12,-0.009441680254575233,6,6,6,0.5,-0.04419845123221482,6,4,falls,False,1.0,NR2C1,15,False,not_tested,axis does not follow age
+heart,endocardial cells,SMARCC2(+),12,0.0002471313143265399,6,6,6,0.5,0.0002471313143265399,6,3,rises,False,1.0,SMARCC2,15,False,not_tested,axis does not follow age
+heart,endocardial cells,ARNTL(+),12,0.004258336994061557,6,6,6,0.5,0.01505826510866051,6,3,rises,False,1.0,ARNTL,15,False,not_tested,axis does not follow age
+heart,endocardial cells,PHF20(+),12,-0.029622021106499776,5,7,7,0.5833333333333334,-0.08111660653589262,6,6,falls,False,0.7744140625,PHF20,15,False,not_tested,axis does not follow age
+heart,endocardial cells,ZFY(+),12,0.05595891877629872,9,3,9,0.75,0.09136905181094035,6,5,rises,True,0.14599609375,ZFY,14,False,not_tested,axis does not follow age
+heart,endocardial cells,UBE2K(+),12,-0.0645289310390372,2,10,10,0.8333333333333334,-0.08544545151065186,6,5,falls,True,0.03857421875,UBE2K,13,False,not_tested,axis does not follow age
+heart,endocardial cells,NFATC3(+),12,0.11411403021214468,11,1,11,0.9166666666666666,0.13848605662215005,6,5,rises,True,0.00634765625,NFATC3,13,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF217(+),12,0.0051270752949167525,6,6,6,0.5,0.13299028550654735,6,5,rises,False,1.0,ZNF217,13,False,not_tested,axis does not follow age
+heart,endocardial cells,TEAD4(+),12,0.038397574955363396,7,5,7,0.5833333333333334,-0.01078304720872761,6,3,rises,False,0.7744140625,TEAD4,13,False,not_tested,axis does not follow age
+heart,endocardial cells,MEIS1(+),12,-0.12074447889662661,5,7,7,0.5833333333333334,-0.20101928706281125,6,5,falls,False,0.7744140625,MEIS1,13,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF37A(+),12,-0.012026532957345754,5,7,7,0.5833333333333334,-0.02925546362891492,6,4,falls,False,0.7744140625,ZNF37A,13,False,not_tested,axis does not follow age
+heart,endocardial cells,USF2(+),12,0.046878017482684955,7,5,7,0.5833333333333334,0.0618896653473891,6,3,rises,False,0.7744140625,USF2,12,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF280D(+),12,-0.008719380674262998,6,6,6,0.5,-0.0006008182581475133,6,3,falls,False,1.0,ZNF280D,12,False,not_tested,axis does not follow age
+heart,endocardial cells,KLF10(+),12,-0.02730504190911233,5,7,7,0.5833333333333334,0.024506904591480565,6,3,falls,False,0.7744140625,KLF10,12,False,not_tested,axis does not follow age
+heart,endocardial cells,POU6F1(+),12,-0.02442746678531499,3,9,9,0.75,0.018872674273329726,6,3,falls,True,0.14599609375,POU6F1,12,False,not_tested,axis does not follow age
+heart,endocardial cells,TAL1(+),12,-0.03030729230939267,5,7,7,0.5833333333333334,0.0006836366669082175,6,3,falls,False,0.7744140625,TAL1,12,False,not_tested,axis does not follow age
+heart,endocardial cells,NR2C2(+),12,0.025803321526868244,8,4,8,0.6666666666666666,0.1088181705532259,6,4,rises,False,0.3876953125,NR2C2,12,False,not_tested,axis does not follow age
+heart,endocardial cells,HAND2(+),12,-0.035664226583854416,3,9,9,0.75,-0.04688494595737483,6,5,falls,True,0.14599609375,HAND2,12,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF117(+),12,0.005790666078016104,6,6,6,0.5,0.05536602099518312,6,4,rises,False,1.0,ZNF117,11,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF611(+),12,0.04069105364678192,8,4,8,0.6666666666666666,0.1019020819013654,6,6,rises,False,0.3876953125,ZNF611,11,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF793(+),12,0.017907198252458425,7,5,7,0.5833333333333334,-0.001961433183023137,6,3,rises,False,0.7744140625,ZNF793,11,False,not_tested,axis does not follow age
+heart,endocardial cells,ZBTB25(+),12,-0.03196737960079798,5,7,7,0.5833333333333334,-0.00016361523142755657,6,3,falls,False,0.7744140625,ZBTB25,11,False,not_tested,axis does not follow age
+heart,endocardial cells,REL(+),12,-0.0570455938063452,5,7,7,0.5833333333333334,-0.07950069197647029,6,4,falls,False,0.7744140625,REL,11,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF432(+),12,-0.03139400992602352,3,9,9,0.75,-0.02464626243746551,6,4,falls,True,0.14599609375,ZNF432,11,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF518A(+),12,-0.014744972468240247,5,7,7,0.5833333333333334,-0.044686284974328555,6,4,falls,False,0.7744140625,ZNF518A,11,False,not_tested,axis does not follow age
+heart,endocardial cells,IRF3(+),12,-0.028194671336645646,5,7,7,0.5833333333333334,0.005915766818750856,6,3,falls,False,0.7744140625,IRF3,11,False,not_tested,axis does not follow age
+heart,endocardial cells,EPAS1(+),12,0.0058832500565168915,6,6,6,0.5,0.04322522679461768,6,3,rises,False,1.0,EPAS1,11,False,not_tested,axis does not follow age
+heart,endocardial cells,HMG20B(+),12,-0.0005513145943173842,6,6,6,0.5,0.0316687185662569,6,4,falls,False,1.0,HMG20B,10,False,not_tested,axis does not follow age
+heart,endocardial cells,JDP2(+),12,-0.0162403492054911,5,7,7,0.5833333333333334,0.031123895271767323,6,4,falls,False,0.7744140625,JDP2,10,False,not_tested,axis does not follow age
+heart,endocardial cells,ZNF264(+),12,0.028261028791860817,6,6,6,0.5,0.09455278336276207,6,4,rises,False,1.0,ZNF264,10,False,not_tested,axis does not follow age
+heart,endocardial cells,PGR(+),12,-0.023031626533827315,4,8,8,0.6666666666666666,0.07941118578998907,6,4,falls,False,0.3876953125,PGR,10,False,not_tested,axis does not follow age
+heart,endocardial cells,TBX20(+),10,-0.01335731065875146,2,8,8,0.8,-0.015406746845497326,5,4,falls,True,0.109375,TBX20,10,False,not_tested,axis does not follow age
+heart,endocardial cells,RBPJ(+),12,-0.0034422781621904737,6,6,6,0.5,-0.0034422781621904737,6,3,falls,False,1.0,RBPJ,10,False,not_tested,axis does not follow age
+heart,endocardial cells,YBX1(+),12,-0.09132703241294052,0,12,12,1.0,-0.09374950550045308,6,6,falls,True,0.00048828125,YBX1,10,False,not_tested,axis does not follow age
+heart,endothelial cells,FOXP1(+),11,-0.43713422085021547,0,11,11,1.0,-0.37733217049359113,6,6,falls,True,0.0009765625,FOXP1,167,True,not_tested,axis does not follow age
+heart,endothelial cells,KLF12(+),11,-0.35775631806040675,0,11,11,1.0,-0.4091970357181225,6,6,falls,True,0.0009765625,KLF12,161,False,not_tested,axis does not follow age
+heart,endothelial cells,ELK3(+),11,-0.4472578505086245,0,11,11,1.0,-0.45655666252008686,6,6,falls,True,0.0009765625,ELK3,134,False,not_tested,axis does not follow age
+heart,endothelial cells,NFIB(+),11,0.024849344204182913,8,3,8,0.7272727272727273,0.07868295237735032,6,4,rises,False,0.2265625,NFIB,128,False,not_tested,axis does not follow age
+heart,endothelial cells,ERG(+),11,-0.044489795918367346,3,8,8,0.7272727272727273,-0.049790836872292236,6,4,falls,False,0.2265625,ERG,124,False,not_tested,axis does not follow age
+heart,endothelial cells,FOXO1(+),11,0.03350957607923552,7,4,7,0.6363636363636364,0.06872600919724528,6,4,rises,False,0.548828125,FOXO1,118,False,not_tested,axis does not follow age
+heart,endothelial cells,STAT1(+),11,0.07237319511292115,10,1,10,0.9090909090909091,0.13896094396499828,6,6,rises,True,0.01171875,STAT1,118,False,not_tested,axis does not follow age
+heart,endothelial cells,ZBTB7C(+),11,-0.5201440075332013,0,11,11,1.0,-0.4040346548001723,6,6,falls,True,0.0009765625,ZBTB7C,111,False,not_tested,axis does not follow age
+heart,endothelial cells,STAT2(+),11,-0.0007108530977840031,5,6,6,0.5454545454545454,-0.004099811995931247,6,4,falls,False,1.0,STAT2,103,False,not_tested,axis does not follow age
+heart,endothelial cells,FLI1(+),11,-0.14464130486320745,1,10,10,0.9090909090909091,-0.12763258776073624,6,5,falls,True,0.01171875,FLI1,101,False,not_tested,axis does not follow age
+heart,endothelial cells,EBF1(+),11,-0.10280558672874143,0,11,11,1.0,-0.15384518965931424,6,6,falls,True,0.0009765625,EBF1,97,False,not_tested,axis does not follow age
+heart,endothelial cells,KLF7(+),11,-0.0008028954813421629,5,6,6,0.5454545454545454,0.02760730867628019,6,4,falls,False,1.0,KLF7,95,False,not_tested,axis does not follow age
+heart,endothelial cells,ETV6(+),11,-0.10688790275901988,4,7,7,0.6363636363636364,-0.06847420362978221,6,4,falls,False,0.548828125,ETV6,92,False,not_tested,axis does not follow age
+heart,endothelial cells,PPARG(+),11,0.3940746440938823,11,0,11,1.0,0.3597784169587832,6,6,rises,True,0.0009765625,PPARG,91,False,not_tested,axis does not follow age
+heart,endothelial cells,ETS2(+),11,-0.5032815217727873,0,11,11,1.0,-0.5329006967662836,6,6,falls,True,0.0009765625,ETS2,87,False,not_tested,axis does not follow age
+heart,endothelial cells,ETS1(+),11,-0.12003155590617673,2,9,9,0.8181818181818182,-0.174540827795522,6,5,falls,True,0.0654296875,ETS1,85,False,not_tested,axis does not follow age
+heart,endothelial cells,FOXO3(+),11,0.12484084542908072,9,2,9,0.8181818181818182,0.2022089720450328,6,5,rises,True,0.0654296875,FOXO3,84,False,not_tested,axis does not follow age
+heart,endothelial cells,TCF7L1(+),11,-0.056036378051455185,3,8,8,0.7272727272727273,-0.026878186182641685,6,4,falls,False,0.2265625,TCF7L1,78,False,not_tested,axis does not follow age
+heart,endothelial cells,PDLIM5(+),11,-0.07102040816326531,2,9,9,0.8181818181818182,-0.12140598499909985,6,4,falls,True,0.0654296875,PDLIM5,78,False,not_tested,axis does not follow age
+heart,endothelial cells,RARB(+),11,-0.4654128100703443,0,11,11,1.0,-0.4331757418753406,6,6,falls,True,0.0009765625,RARB,75,False,not_tested,axis does not follow age
+heart,endothelial cells,NFIA(+),11,-0.22459578637922584,1,10,10,0.9090909090909091,-0.19329895639177286,6,5,falls,True,0.01171875,NFIA,68,False,not_tested,axis does not follow age
+heart,endothelial cells,GATA6(+),11,0.03366827984052641,6,5,6,0.5454545454545454,0.049664145114374704,6,4,rises,False,1.0,GATA6,68,False,not_tested,axis does not follow age
+heart,endothelial cells,JUN(+),11,0.0022748517567244006,6,5,6,0.5454545454545454,-0.022530226370579085,6,3,rises,False,1.0,JUN,67,False,not_tested,axis does not follow age
+heart,endothelial cells,TCF7L2(+),11,0.015473123547912943,7,4,7,0.6363636363636364,0.0237804395061307,6,4,rises,False,0.548828125,TCF7L2,65,False,not_tested,axis does not follow age
+heart,endothelial cells,KLF3(+),11,-0.06832198005405318,3,8,8,0.7272727272727273,-0.048881356757104394,6,4,falls,False,0.2265625,KLF3,64,False,not_tested,axis does not follow age
+heart,endothelial cells,FOS(+),11,-0.03436742815058477,3,8,8,0.7272727272727273,-0.006578331689375416,6,4,falls,False,0.2265625,FOS,64,False,not_tested,axis does not follow age
+heart,endothelial cells,KLF4(+),11,-0.016721332561579524,4,7,7,0.6363636363636364,-0.0180175901130373,6,4,falls,False,0.548828125,KLF4,63,False,not_tested,axis does not follow age
+heart,endothelial cells,ZBTB20(+),11,-0.2469915126993409,0,11,11,1.0,-0.20326149341998076,6,6,falls,True,0.0009765625,ZBTB20,62,False,not_tested,axis does not follow age
+heart,endothelial cells,NR3C1(+),11,0.03099877805646666,7,4,7,0.6363636363636364,0.0002976119086479899,6,3,rises,False,0.548828125,NR3C1,60,False,not_tested,axis does not follow age
+heart,endothelial cells,RB1(+),11,0.17667331761291494,9,2,9,0.8181818181818182,0.17895388890191913,6,5,rises,True,0.0654296875,RB1,59,False,not_tested,axis does not follow age
+heart,endothelial cells,YY1(+),11,-0.04341665089996024,1,10,10,0.9090909090909091,-0.05212285735496382,6,6,falls,True,0.01171875,YY1,59,False,not_tested,axis does not follow age
+heart,endothelial cells,ELF2(+),11,0.023991530223553235,6,5,6,0.5454545454545454,0.03937117973679649,6,4,rises,False,1.0,ELF2,58,False,not_tested,axis does not follow age
+heart,endothelial cells,ELK4(+),11,-0.0031674206394649257,5,6,6,0.5454545454545454,0.0140139402030094,6,3,falls,False,1.0,ELK4,58,False,not_tested,axis does not follow age
+heart,endothelial cells,ELF1(+),11,0.06544242873009996,9,2,9,0.8181818181818182,0.1180160886334917,6,5,rises,True,0.0654296875,ELF1,57,False,not_tested,axis does not follow age
+heart,endothelial cells,SMAD9(+),11,0.17300286998814543,9,2,9,0.8181818181818182,0.1745661383536572,6,5,rises,True,0.0654296875,SMAD9,55,False,not_tested,axis does not follow age
+heart,endothelial cells,SMAD1(+),11,-0.27349814501013525,0,11,11,1.0,-0.2485037737647303,6,6,falls,True,0.0009765625,SMAD1,54,False,not_tested,axis does not follow age
+heart,endothelial cells,RELB(+),11,-0.13309829840356235,0,11,11,1.0,-0.2075040268633439,6,6,falls,True,0.0009765625,RELB,49,False,not_tested,axis does not follow age
+heart,endothelial cells,NR2F2(+),11,-0.5093387362519997,0,11,11,1.0,-0.4162393828901968,6,6,falls,True,0.0009765625,NR2F2,48,False,not_tested,axis does not follow age
+heart,endothelial cells,NFATC1(+),11,-0.0014579038461211555,5,6,6,0.5454545454545454,0.01649882103043255,6,3,falls,False,1.0,NFATC1,48,False,not_tested,axis does not follow age
+heart,endothelial cells,IRF2(+),11,-0.1413312083003462,2,9,9,0.8181818181818182,-0.1026950180355263,6,4,falls,True,0.0654296875,IRF2,47,False,not_tested,axis does not follow age
+heart,endothelial cells,SP3(+),11,-0.17922690361833138,1,10,10,0.9090909090909091,-0.16875280935475923,6,5,falls,True,0.01171875,SP3,47,False,not_tested,axis does not follow age
+heart,endothelial cells,KLF9(+),11,0.02694707055116085,7,4,7,0.6363636363636364,0.03401994092349213,6,5,rises,False,0.548828125,KLF9,46,False,not_tested,axis does not follow age
+heart,endothelial cells,SP4(+),11,-0.03711852979245431,5,6,6,0.5454545454545454,-0.018509363845022612,6,3,falls,False,1.0,SP4,45,False,not_tested,axis does not follow age
+heart,endothelial cells,MECP2(+),11,-0.17651885485325566,0,11,11,1.0,-0.1357998788802175,6,6,falls,True,0.0009765625,MECP2,45,False,not_tested,axis does not follow age
+heart,endothelial cells,ZEB1(+),11,0.011942707597401136,6,5,6,0.5454545454545454,0.014518074181344971,6,4,rises,False,1.0,ZEB1,44,False,not_tested,axis does not follow age
+heart,endothelial cells,PURA(+),11,-0.03915553772173974,2,9,9,0.8181818181818182,-0.032336384449304985,6,5,falls,True,0.0654296875,PURA,44,False,not_tested,axis does not follow age
+heart,endothelial cells,RREB1(+),11,-0.22661186555591764,1,10,10,0.9090909090909091,-0.23612657785056168,6,5,falls,True,0.01171875,RREB1,43,False,not_tested,axis does not follow age
+heart,endothelial cells,MZF1(+),11,-0.1795173417296956,1,10,10,0.9090909090909091,-0.19108910908422522,6,6,falls,True,0.01171875,MZF1,42,False,not_tested,axis does not follow age
+heart,endothelial cells,CREB1(+),11,0.015518873923997367,6,5,6,0.5454545454545454,0.062175489134027345,6,4,rises,False,1.0,CREB1,42,False,not_tested,axis does not follow age
+heart,endothelial cells,BACH2(+),11,0.44921262804790496,11,0,11,1.0,0.4501773196191359,6,6,rises,True,0.0009765625,BACH2,39,False,not_tested,axis does not follow age
+heart,endothelial cells,TFDP2(+),11,-0.16695456528356536,2,9,9,0.8181818181818182,-0.0427511840562592,6,4,falls,True,0.0654296875,TFDP2,38,False,not_tested,axis does not follow age
+heart,endothelial cells,AHR(+),11,-0.08656309705676524,2,9,9,0.8181818181818182,-0.1443143763315406,6,5,falls,True,0.0654296875,AHR,37,False,not_tested,axis does not follow age
+heart,endothelial cells,JUNB(+),11,0.09632637240545781,10,1,10,0.9090909090909091,0.07187246997166286,6,6,rises,True,0.01171875,JUNB,37,False,not_tested,axis does not follow age
+heart,endothelial cells,EP300(+),11,-0.02196954135043011,5,6,6,0.5454545454545454,0.012467373125466214,6,3,falls,False,1.0,EP300,37,False,not_tested,axis does not follow age
+heart,endothelial cells,SMAD5(+),11,-0.12003633364073367,1,10,10,0.9090909090909091,-0.1147317521362392,6,5,falls,True,0.01171875,SMAD5,35,False,not_tested,axis does not follow age
+heart,endothelial cells,MAX(+),11,-0.040278731791268396,4,7,7,0.6363636363636364,-0.04312372422998507,6,4,falls,False,0.548828125,MAX,35,False,not_tested,axis does not follow age
+heart,endothelial cells,POU2F1(+),11,-0.10867722472357673,1,10,10,0.9090909090909091,-0.08235243928426042,6,6,falls,True,0.01171875,POU2F1,35,False,not_tested,axis does not follow age
+heart,endothelial cells,CEBPD(+),11,-0.17642124614523463,2,9,9,0.8181818181818182,-0.19847868406315183,6,5,falls,True,0.0654296875,CEBPD,34,False,not_tested,axis does not follow age
+heart,endothelial cells,SOX6(+),11,0.44426947059588145,11,0,11,1.0,0.42835081937253683,6,6,rises,True,0.0009765625,SOX6,34,False,not_tested,axis does not follow age
+heart,endothelial cells,RFX2(+),11,-0.13580105173636875,1,10,10,0.9090909090909091,-0.05344254596483355,6,5,falls,True,0.01171875,RFX2,33,False,not_tested,axis does not follow age
+heart,endothelial cells,NR2C2(+),11,-0.028681912175055644,3,8,8,0.7272727272727273,-0.016781279619323526,6,5,falls,False,0.2265625,NR2C2,33,False,not_tested,axis does not follow age
+heart,endothelial cells,NFE2L1(+),11,0.018393993625260945,6,5,6,0.5454545454545454,0.038121171624545744,6,3,rises,False,1.0,NFE2L1,32,False,not_tested,axis does not follow age
+heart,endothelial cells,SOX17(+),11,0.365975098508617,11,0,11,1.0,0.3641417060804559,6,6,rises,True,0.0009765625,SOX17,32,False,not_tested,axis does not follow age
+heart,endothelial cells,PML(+),11,0.039811745203073394,6,5,6,0.5454545454545454,0.018822486723435485,6,3,rises,False,1.0,PML,32,False,not_tested,axis does not follow age
+heart,endothelial cells,GABPA(+),11,-0.014503886331340423,3,8,8,0.7272727272727273,-0.028109386944426124,6,4,falls,False,0.2265625,GABPA,31,False,not_tested,axis does not follow age
+heart,endothelial cells,SREBF2(+),11,-0.047410872283437586,1,10,10,0.9090909090909091,-0.027807959162200947,6,5,falls,True,0.01171875,SREBF2,31,False,not_tested,axis does not follow age
+heart,endothelial cells,TEAD1(+),11,0.02657223945764449,6,5,6,0.5454545454545454,0.011627863619378634,6,3,rises,False,1.0,TEAD1,30,False,not_tested,axis does not follow age
+heart,endothelial cells,SP1(+),11,-0.06926560023039424,3,8,8,0.7272727272727273,-0.05485706650667663,6,4,falls,False,0.2265625,SP1,29,False,not_tested,axis does not follow age
+heart,endothelial cells,FOSL2(+),11,0.04873374495462449,9,2,9,0.8181818181818182,0.032700829392924735,6,4,rises,True,0.0654296875,FOSL2,29,False,not_tested,axis does not follow age
+heart,endothelial cells,RARA(+),11,-0.07003304182847295,3,8,8,0.7272727272727273,-0.07806506875091596,6,5,falls,False,0.2265625,RARA,29,False,not_tested,axis does not follow age
+heart,endothelial cells,ATF2(+),11,0.0005006374823674305,6,5,6,0.5454545454545454,-0.00906608442998311,6,3,rises,False,1.0,ATF2,28,False,not_tested,axis does not follow age
+heart,endothelial cells,NFATC2(+),11,-0.3557868733150507,0,11,11,1.0,-0.24672050599949544,6,6,falls,True,0.0009765625,NFATC2,27,False,not_tested,axis does not follow age
+heart,endothelial cells,TAL1(+),11,-0.07497050962238609,2,9,9,0.8181818181818182,-0.09747393086797088,6,5,falls,True,0.0654296875,TAL1,26,False,not_tested,axis does not follow age
+heart,endothelial cells,KLF8(+),11,-0.32790412251491724,0,11,11,1.0,-0.2841948209948424,6,6,falls,True,0.0009765625,KLF8,26,False,not_tested,axis does not follow age
+heart,endothelial cells,RXRA(+),11,-0.008915076419199811,5,6,6,0.5454545454545454,0.048477346708301665,6,4,falls,False,1.0,RXRA,26,False,not_tested,axis does not follow age
+heart,endothelial cells,HES1(+),11,0.02500596914986904,6,5,6,0.5454545454545454,-0.026617588306474753,6,4,rises,False,1.0,HES1,25,False,not_tested,axis does not follow age
+heart,endothelial cells,HEY1(+),11,0.49365637027151893,11,0,11,1.0,0.4956607647667002,6,6,rises,True,0.0009765625,HEY1,24,False,not_tested,axis does not follow age
+heart,endothelial cells,WT1(+),11,0.09452884696667664,9,2,9,0.8181818181818182,0.11320003823103286,6,5,rises,True,0.0654296875,WT1,24,False,not_tested,axis does not follow age
+heart,endothelial cells,TAF1(+),11,-0.036544564854539975,4,7,7,0.6363636363636364,-0.012986740143644352,6,3,falls,False,0.548828125,TAF1,24,False,not_tested,axis does not follow age
+heart,endothelial cells,ZNF704(+),11,0.10149833171144992,10,1,10,0.9090909090909091,0.11102208881431563,6,6,rises,True,0.01171875,ZNF704,24,False,not_tested,axis does not follow age
+heart,endothelial cells,FOXN2(+),11,0.004036319029624299,6,5,6,0.5454545454545454,0.032506760782086086,6,4,rises,False,1.0,FOXN2,22,False,not_tested,axis does not follow age
+heart,endothelial cells,SMAD3(+),11,-0.14469223689218733,3,8,8,0.7272727272727273,-0.07367947334982101,6,4,falls,False,0.2265625,SMAD3,22,False,not_tested,axis does not follow age
+heart,endothelial cells,ZNF846(+),11,0.06448525782832057,7,4,7,0.6363636363636364,0.06288305395092986,6,4,rises,False,0.548828125,ZNF846,22,False,not_tested,axis does not follow age
+heart,endothelial cells,GABPB1(+),11,-0.04780490543126179,3,8,8,0.7272727272727273,-0.06814744949565929,6,4,falls,False,0.2265625,GABPB1,22,False,not_tested,axis does not follow age
+heart,endothelial cells,ATF4(+),11,-0.021172934334779292,2,9,9,0.8181818181818182,-0.04656195385424001,6,6,falls,True,0.0654296875,ATF4,21,False,not_tested,axis does not follow age
+heart,endothelial cells,TEAD4(+),11,0.0026817680847880283,6,5,6,0.5454545454545454,0.02338051305921532,6,3,rises,False,1.0,TEAD4,20,False,not_tested,axis does not follow age
+heart,endothelial cells,YBX1(+),11,-0.08058321824490743,3,8,8,0.7272727272727273,-0.10673043584152464,6,6,falls,False,0.2265625,YBX1,20,False,not_tested,axis does not follow age
+heart,endothelial cells,PLAGL1(+),11,0.06246582461202186,7,4,7,0.6363636363636364,0.040096385585839306,6,4,rises,False,0.548828125,PLAGL1,20,False,not_tested,axis does not follow age
+heart,endothelial cells,TCF12(+),11,-9.064168434483522e-05,5,6,6,0.5454545454545454,-0.01769940464958007,6,4,falls,False,1.0,TCF12,20,False,not_tested,axis does not follow age
+heart,endothelial cells,ZNF496(+),11,0.10793136103916619,9,2,9,0.8181818181818182,0.09424688484875687,6,4,rises,True,0.0654296875,ZNF496,20,False,not_tested,axis does not follow age
+heart,endothelial cells,VEZF1(+),11,-0.09946187758213751,1,10,10,0.9090909090909091,-0.09141995280222234,6,5,falls,True,0.01171875,VEZF1,20,False,not_tested,axis does not follow age
+heart,endothelial cells,STAT6(+),11,0.05233746757420172,8,3,8,0.7272727272727273,0.05796558629002106,6,5,rises,False,0.2265625,STAT6,20,False,not_tested,axis does not follow age
+heart,endothelial cells,ZFP64(+),11,-0.023440963255294704,5,6,6,0.5454545454545454,-0.042586265328440495,6,4,falls,False,1.0,ZFP64,20,False,not_tested,axis does not follow age
+heart,endothelial cells,BACH1(+),11,0.1741780421332868,10,1,10,0.9090909090909091,0.15200313478553762,6,5,rises,True,0.01171875,BACH1,19,False,not_tested,axis does not follow age
+heart,endothelial cells,TBL1XR1(+),11,-0.06529743040147082,0,11,11,1.0,-0.04513834631729321,6,6,falls,True,0.0009765625,TBL1XR1,19,False,not_tested,axis does not follow age
+heart,endothelial cells,GATA2(+),11,0.23293514929581605,11,0,11,1.0,0.2527712117133005,6,6,rises,True,0.0009765625,GATA2,19,False,not_tested,axis does not follow age
+heart,endothelial cells,ATF1(+),11,-0.04604395836563934,1,10,10,0.9090909090909091,-0.03986391454810342,6,6,falls,True,0.01171875,ATF1,19,False,not_tested,axis does not follow age
+heart,endothelial cells,SOX4(+),11,-0.07321815884136812,5,6,6,0.5454545454545454,-0.0735989018672643,6,4,falls,False,1.0,SOX4,18,False,not_tested,axis does not follow age
+heart,endothelial cells,FOXK2(+),11,0.02579595046075716,8,3,8,0.7272727272727273,0.06331681939319214,6,5,rises,False,0.2265625,FOXK2,18,False,not_tested,axis does not follow age
+heart,endothelial cells,THRA(+),11,0.07257776748467473,9,2,9,0.8181818181818182,0.11690449627489011,6,5,rises,True,0.0654296875,THRA,18,False,not_tested,axis does not follow age
+heart,endothelial cells,SMAD4(+),11,-0.04927015041282554,3,8,8,0.7272727272727273,-0.042083363587242184,6,5,falls,False,0.2265625,SMAD4,18,False,not_tested,axis does not follow age
+heart,endothelial cells,TFEB(+),11,-0.10650239898544088,3,8,8,0.7272727272727273,-0.01748603223485748,6,3,falls,False,0.2265625,TFEB,17,False,not_tested,axis does not follow age
+heart,endothelial cells,MEF2C(+),11,-0.01776389643865021,5,6,6,0.5454545454545454,-0.042304525855957065,6,3,falls,False,1.0,MEF2C,17,False,not_tested,axis does not follow age
+heart,endothelial cells,ZBTB25(+),11,-0.03416768871402378,3,8,8,0.7272727272727273,-0.048453100359222165,6,5,falls,False,0.2265625,ZBTB25,16,False,not_tested,axis does not follow age
+heart,endothelial cells,ZFP90(+),11,0.015311458535028985,6,5,6,0.5454545454545454,0.04833447509979378,6,4,rises,False,1.0,ZFP90,16,False,not_tested,axis does not follow age
+heart,endothelial cells,REST(+),11,-0.024577126721440645,4,7,7,0.6363636363636364,0.09411559045372528,6,4,falls,False,0.548828125,REST,16,False,not_tested,axis does not follow age
+heart,endothelial cells,MXI1(+),11,-0.07746230726252867,4,7,7,0.6363636363636364,-0.012580604059430369,6,3,falls,False,0.548828125,MXI1,16,False,not_tested,axis does not follow age
+heart,endothelial cells,ZNF141(+),11,-0.03366980508480124,4,7,7,0.6363636363636364,-0.05342973731800079,6,5,falls,False,0.548828125,ZNF141,16,False,not_tested,axis does not follow age
+heart,endothelial cells,HDX(+),11,-0.10912916608056722,3,8,8,0.7272727272727273,-0.11031131195543821,6,5,falls,False,0.2265625,HDX,15,False,not_tested,axis does not follow age
+heart,endothelial cells,NFIC(+),11,-0.06170426594236106,5,6,6,0.5454545454545454,0.017269339476066205,6,4,falls,False,1.0,NFIC,15,False,not_tested,axis does not follow age
+heart,endothelial cells,ZNF148(+),11,-0.077702357596998,1,10,10,0.9090909090909091,-0.09510828830442758,6,6,falls,True,0.01171875,ZNF148,15,False,not_tested,axis does not follow age
+heart,endothelial cells,FOXK1(+),11,0.06913149678911211,9,2,9,0.8181818181818182,0.06080866369795328,6,5,rises,True,0.0654296875,FOXK1,15,False,not_tested,axis does not follow age
+heart,endothelial cells,CREB3L2(+),11,0.0016631859270755374,6,5,6,0.5454545454545454,-0.011629375449145617,6,3,rises,False,1.0,CREB3L2,14,False,not_tested,axis does not follow age
+heart,endothelial cells,BCLAF1(+),11,-0.2930581890404316,0,11,11,1.0,-0.25970791154550865,6,6,falls,True,0.0009765625,BCLAF1,14,False,not_tested,axis does not follow age
+heart,endothelial cells,RFX3(+),11,0.03801153059330688,9,2,9,0.8181818181818182,0.05142832409746616,6,5,rises,True,0.0654296875,RFX3,14,False,not_tested,axis does not follow age
+heart,endothelial cells,ZSCAN5A(+),11,-0.09548223490264746,2,9,9,0.8181818181818182,-0.1268799353365839,6,5,falls,True,0.0654296875,ZSCAN5A,13,False,not_tested,axis does not follow age
+heart,endothelial cells,PPARD(+),11,0.14003730747801393,9,2,9,0.8181818181818182,0.16991780937451023,6,6,rises,True,0.0654296875,PPARD,13,False,not_tested,axis does not follow age
+heart,endothelial cells,CUX1(+),11,-0.04600819656859407,4,7,7,0.6363636363636364,-0.06395008319752317,6,5,falls,False,0.548828125,CUX1,13,False,not_tested,axis does not follow age
+heart,endothelial cells,TBP(+),11,0.04121897462227387,9,2,9,0.8181818181818182,0.02532893706873783,6,4,rises,True,0.0654296875,TBP,12,False,not_tested,axis does not follow age
+heart,endothelial cells,NR1D2(+),11,-0.06551884991319958,1,10,10,0.9090909090909091,-0.05801010898970302,6,5,falls,True,0.01171875,NR1D2,12,False,not_tested,axis does not follow age
+heart,endothelial cells,HDAC1(+),11,0.03506058973917546,8,3,8,0.7272727272727273,0.02633965145006087,6,5,rises,False,0.2265625,HDAC1,12,False,not_tested,axis does not follow age
+heart,endothelial cells,ARNTL(+),11,-0.03680406609904009,3,8,8,0.7272727272727273,-0.057724946611429497,6,5,falls,False,0.2265625,ARNTL,12,False,not_tested,axis does not follow age
+heart,endothelial cells,SETDB1(+),11,-0.009897220661901934,5,6,6,0.5454545454545454,-0.0015787352038074366,6,3,falls,False,1.0,SETDB1,12,False,not_tested,axis does not follow age
+heart,endothelial cells,TRPS1(+),11,-0.2339147924427195,0,11,11,1.0,-0.20564978099953465,6,6,falls,True,0.0009765625,TRPS1,11,False,not_tested,axis does not follow age
+heart,endothelial cells,GTF2B(+),11,0.047668635141497204,7,4,7,0.6363636363636364,0.053826219028753196,6,4,rises,False,0.548828125,GTF2B,11,False,not_tested,axis does not follow age
+heart,endothelial cells,ZBTB7A(+),11,0.013564542129210787,6,5,6,0.5454545454545454,0.016879915615456077,6,4,rises,False,1.0,ZBTB7A,11,False,not_tested,axis does not follow age
+heart,endothelial cells,BPTF(+),11,-0.06612030938517742,1,10,10,0.9090909090909091,-0.07019829516365202,6,5,falls,True,0.01171875,BPTF,11,False,not_tested,axis does not follow age
+heart,endothelial cells,NR1H2(+),11,-0.02338896966834121,5,6,6,0.5454545454545454,0.014135250360124248,6,4,falls,False,1.0,NR1H2,10,False,not_tested,axis does not follow age
+heart,endothelial cells,ZNF562(+),11,0.030285421616318958,6,5,6,0.5454545454545454,0.013680082345812564,6,3,rises,False,1.0,ZNF562,10,False,not_tested,axis does not follow age
+heart,endothelial cells,ZNF384(+),11,0.03853970748813832,8,3,8,0.7272727272727273,0.05702341597495495,6,4,rises,False,0.2265625,ZNF384,10,False,not_tested,axis does not follow age
+heart,endothelial cells,ZNF217(+),11,0.10832501194475329,7,4,7,0.6363636363636364,0.06492273030671142,6,3,rises,False,0.548828125,ZNF217,10,False,not_tested,axis does not follow age
+heart,endothelial cells,SIN3A(+),11,0.06469100158867679,9,2,9,0.8181818181818182,0.010982400506391212,6,4,rises,True,0.0654296875,SIN3A,10,False,not_tested,axis does not follow age
+heart,fibroblasts,FOXP2(+),12,-0.16988705139006832,4,8,8,0.6666666666666666,0.03685995511256873,6,3,falls,False,0.3876953125,FOXP2,381,True,not_tested,axis does not follow age
+heart,fibroblasts,FOXP1(+),12,0.1104779130464727,8,4,8,0.6666666666666666,0.19725512000741358,6,4,rises,False,0.3876953125,FOXP1,366,True,not_tested,axis does not follow age
+heart,fibroblasts,BACH2(+),12,0.0662097853989167,9,3,9,0.75,0.12930835108106192,6,5,rises,True,0.14599609375,BACH2,344,True,not_tested,axis does not follow age
+heart,fibroblasts,NFIA(+),12,-0.13377606691427,3,9,9,0.75,-0.1361279733273445,6,4,falls,True,0.14599609375,NFIA,320,False,not_tested,axis does not follow age
+heart,fibroblasts,SOX6(+),12,-0.2281607458711567,2,10,10,0.8333333333333334,-0.2353279277435707,6,5,falls,True,0.03857421875,SOX6,310,False,not_tested,axis does not follow age
+heart,fibroblasts,KLF12(+),12,0.0855183052960387,10,2,10,0.8333333333333334,0.020140872853594484,6,4,rises,True,0.03857421875,KLF12,301,False,not_tested,axis does not follow age
+heart,fibroblasts,ZBTB20(+),12,-0.11591918237680826,4,8,8,0.6666666666666666,-0.028099235942546257,6,3,falls,False,0.3876953125,ZBTB20,258,False,not_tested,axis does not follow age
+heart,fibroblasts,FOXO3(+),12,-0.020980289601032875,5,7,7,0.5833333333333334,-0.020980289601032875,6,4,falls,False,0.7744140625,FOXO3,247,False,not_tested,axis does not follow age
+heart,fibroblasts,ELF1(+),12,-0.007797022176573387,6,6,6,0.5,0.023547903227579797,6,4,falls,False,1.0,ELF1,183,False,not_tested,axis does not follow age
+heart,fibroblasts,NFIB(+),12,-0.006333708978269405,5,7,7,0.5833333333333334,-0.10286977021620554,6,4,falls,False,0.7744140625,NFIB,176,False,not_tested,axis does not follow age
+heart,fibroblasts,FOXO1(+),12,-0.03287253663691017,5,7,7,0.5833333333333334,-0.0023632782935947543,6,3,falls,False,0.7744140625,FOXO1,165,False,not_tested,axis does not follow age
+heart,fibroblasts,ZNF704(+),12,0.17706299129863712,8,4,8,0.6666666666666666,0.17706299129863712,6,4,rises,False,0.3876953125,ZNF704,157,False,not_tested,axis does not follow age
+heart,fibroblasts,TCF7L2(+),12,-0.08224120009989291,4,8,8,0.6666666666666666,-0.11251096429748038,6,5,falls,False,0.3876953125,TCF7L2,154,False,not_tested,axis does not follow age
+heart,fibroblasts,PBX1(+),12,-0.04820375769194169,4,8,8,0.6666666666666666,-0.09974681656709386,6,4,falls,False,0.3876953125,PBX1,151,True,not_tested,axis does not follow age
+heart,fibroblasts,NR3C1(+),12,-0.02622431611799102,5,7,7,0.5833333333333334,-0.11789368440894105,6,4,falls,False,0.7744140625,NR3C1,146,False,not_tested,axis does not follow age
+heart,fibroblasts,KLF3(+),12,0.20353985321197315,9,3,9,0.75,0.225903824382302,6,4,rises,True,0.14599609375,KLF3,145,False,not_tested,axis does not follow age
+heart,fibroblasts,ARID5B(+),12,-0.07892922688139112,4,8,8,0.6666666666666666,0.08051915041400662,6,3,falls,False,0.3876953125,ARID5B,135,False,not_tested,axis does not follow age
+heart,fibroblasts,TCF7L1(+),12,-0.06559146334291577,2,10,10,0.8333333333333334,-0.07966368364667081,6,5,falls,True,0.03857421875,TCF7L1,131,False,not_tested,axis does not follow age
+heart,fibroblasts,THRB(+),12,-0.00028126411503802233,6,6,6,0.5,-0.00028126411503802233,6,3,falls,False,1.0,THRB,123,False,not_tested,axis does not follow age
+heart,fibroblasts,JUN(+),12,0.04355161663339513,7,5,7,0.5833333333333334,0.06287136780547348,6,3,rises,False,0.7744140625,JUN,120,False,not_tested,axis does not follow age
+heart,fibroblasts,GLIS3(+),12,-0.11970230045355357,2,10,10,0.8333333333333334,-0.138654225250591,6,4,falls,True,0.03857421875,GLIS3,120,False,not_tested,axis does not follow age
+heart,fibroblasts,KLF4(+),12,0.22646027531583818,8,4,8,0.6666666666666666,0.17889712849030548,6,3,rises,False,0.3876953125,KLF4,117,False,not_tested,axis does not follow age
+heart,fibroblasts,POU2F1(+),12,-0.06038514353994908,4,8,8,0.6666666666666666,-0.14349500622919498,6,4,falls,False,0.3876953125,POU2F1,114,False,not_tested,axis does not follow age
+heart,fibroblasts,KLF7(+),12,0.07366400768264014,7,5,7,0.5833333333333334,-0.02092039788718792,6,3,rises,False,0.7744140625,KLF7,106,False,not_tested,axis does not follow age
+heart,fibroblasts,STAT1(+),12,-0.012684172110575924,5,7,7,0.5833333333333334,-0.06651005094705195,6,5,falls,False,0.7744140625,STAT1,103,False,not_tested,axis does not follow age
+heart,fibroblasts,SMAD3(+),12,-0.04801426622450201,4,8,8,0.6666666666666666,-0.0018696252793932687,6,3,falls,False,0.3876953125,SMAD3,103,False,not_tested,axis does not follow age
+heart,fibroblasts,ELF2(+),12,0.08694280664066958,8,4,8,0.6666666666666666,0.16145010706553245,6,6,rises,False,0.3876953125,ELF2,97,True,not_tested,axis does not follow age
+heart,fibroblasts,BPTF(+),12,0.05767945233677034,8,4,8,0.6666666666666666,-0.034653559581820606,6,3,rises,False,0.3876953125,BPTF,91,False,not_tested,axis does not follow age
+heart,fibroblasts,KLF9(+),12,0.006174406066800386,7,5,7,0.5833333333333334,0.017589862678855102,6,5,rises,False,0.7744140625,KLF9,89,True,not_tested,axis does not follow age
+heart,fibroblasts,EBF1(+),12,-0.08594335864266966,4,8,8,0.6666666666666666,0.011514521075984274,6,3,falls,False,0.3876953125,EBF1,83,False,not_tested,axis does not follow age
+heart,fibroblasts,MAX(+),12,0.0004581126839813994,6,6,6,0.5,0.0004581126839813994,6,3,rises,False,1.0,MAX,83,False,not_tested,axis does not follow age
+heart,fibroblasts,ETS1(+),12,-0.16748371417739533,1,11,11,0.9166666666666666,-0.17913594086989632,6,5,falls,True,0.00634765625,ETS1,81,False,not_tested,axis does not follow age
+heart,fibroblasts,FOSL2(+),12,0.14023890468834221,10,2,10,0.8333333333333334,0.14023890468834221,6,6,rises,True,0.03857421875,FOSL2,79,True,not_tested,axis does not follow age
+heart,fibroblasts,NFIC(+),12,0.03742097431299264,7,5,7,0.5833333333333334,-0.1199512627080988,6,4,rises,False,0.7744140625,NFIC,78,False,not_tested,axis does not follow age
+heart,fibroblasts,ZNF407(+),12,-0.0592669925556448,3,9,9,0.75,-0.131966125204256,6,6,falls,True,0.14599609375,ZNF407,77,False,not_tested,axis does not follow age
+heart,fibroblasts,EGR1(+),12,0.05079461543798938,8,4,8,0.6666666666666666,0.03607374641242316,6,4,rises,False,0.3876953125,EGR1,76,False,not_tested,axis does not follow age
+heart,fibroblasts,FHL2(+),12,0.049108336653109166,8,4,8,0.6666666666666666,-0.002404971701951395,6,3,rises,False,0.3876953125,FHL2,75,True,not_tested,axis does not follow age
+heart,fibroblasts,STAT2(+),12,-0.005430481698934752,6,6,6,0.5,-0.07434377222569805,6,4,falls,False,1.0,STAT2,74,False,not_tested,axis does not follow age
+heart,fibroblasts,ZBTB7C(+),12,0.16875092803901576,8,4,8,0.6666666666666666,0.12120116853881852,6,3,rises,False,0.3876953125,ZBTB7C,73,False,not_tested,axis does not follow age
+heart,fibroblasts,CHD1(+),12,-0.06470605438811391,5,7,7,0.5833333333333334,-0.08408950886015107,6,4,falls,False,0.7744140625,CHD1,72,True,not_tested,axis does not follow age
+heart,fibroblasts,STAT3(+),12,0.04894117984589527,8,4,8,0.6666666666666666,0.11043142634296543,6,4,rises,False,0.3876953125,STAT3,70,False,not_tested,axis does not follow age
+heart,fibroblasts,BCLAF1(+),12,-0.03342742724772872,4,8,8,0.6666666666666666,-0.04620032117457622,6,4,falls,False,0.3876953125,BCLAF1,66,False,not_tested,axis does not follow age
+heart,fibroblasts,TFDP2(+),12,0.011019767296517453,7,5,7,0.5833333333333334,0.0189099002315571,6,4,rises,False,0.7744140625,TFDP2,63,False,not_tested,axis does not follow age
+heart,fibroblasts,RFX2(+),12,0.07041347018253367,8,4,8,0.6666666666666666,0.02925726602670734,6,3,rises,False,0.3876953125,RFX2,62,False,not_tested,axis does not follow age
+heart,fibroblasts,IKZF2(+),12,-0.07554322919424603,2,10,10,0.8333333333333334,-0.05162447504140841,6,4,falls,True,0.03857421875,IKZF2,61,False,not_tested,axis does not follow age
+heart,fibroblasts,RXRA(+),12,-0.06273779736142893,2,10,10,0.8333333333333334,-0.04890990848597129,6,5,falls,True,0.03857421875,RXRA,60,False,not_tested,axis does not follow age
+heart,fibroblasts,MBD2(+),12,-0.07459169003109128,3,9,9,0.75,-0.02714706744081215,6,3,falls,True,0.14599609375,MBD2,60,False,not_tested,axis does not follow age
+heart,fibroblasts,KLF8(+),12,0.06804497390828562,7,5,7,0.5833333333333334,-0.08972665396449053,6,4,rises,False,0.7744140625,KLF8,58,False,not_tested,axis does not follow age
+heart,fibroblasts,TAF1(+),12,0.029902385539890865,7,5,7,0.5833333333333334,-0.004075975126251265,6,3,rises,False,0.7744140625,TAF1,58,False,not_tested,axis does not follow age
+heart,fibroblasts,EP300(+),12,-0.014373662499957054,6,6,6,0.5,-0.11259865458944882,6,4,falls,False,1.0,EP300,58,False,not_tested,axis does not follow age
+heart,fibroblasts,PLAGL1(+),12,-0.15207974636974086,3,9,9,0.75,-0.09243108109462854,6,4,falls,True,0.14599609375,PLAGL1,58,False,not_tested,axis does not follow age
+heart,fibroblasts,GABPB1(+),12,-0.019650851021849644,4,8,8,0.6666666666666666,0.00015947860515650586,6,3,falls,False,0.3876953125,GABPB1,54,False,not_tested,axis does not follow age
+heart,fibroblasts,NFE2L1(+),12,0.06226093916621723,8,4,8,0.6666666666666666,-0.04751082654758391,6,3,rises,False,0.3876953125,NFE2L1,54,False,not_tested,axis does not follow age
+heart,fibroblasts,SREBF2(+),12,-0.019160441633600544,6,6,6,0.5,0.037270864301966244,6,4,falls,False,1.0,SREBF2,54,False,not_tested,axis does not follow age
+heart,fibroblasts,PURA(+),12,-0.11587773699426723,3,9,9,0.75,-0.10270160991804442,6,5,falls,True,0.14599609375,PURA,53,False,not_tested,axis does not follow age
+heart,fibroblasts,MZF1(+),12,-0.0977620963588059,4,8,8,0.6666666666666666,-0.12466094778611583,6,5,falls,False,0.3876953125,MZF1,49,True,not_tested,axis does not follow age
+heart,fibroblasts,CLOCK(+),12,-0.08082713280201712,2,10,10,0.8333333333333334,-0.14558234415310473,6,6,falls,True,0.03857421875,CLOCK,49,False,not_tested,axis does not follow age
+heart,fibroblasts,SOX5(+),12,0.14358707653902159,10,2,10,0.8333333333333334,0.11321211408124582,6,5,rises,True,0.03857421875,SOX5,49,False,not_tested,axis does not follow age
+heart,fibroblasts,TCF12(+),12,0.0274778236254063,8,4,8,0.6666666666666666,-0.03308999694085112,6,3,rises,False,0.3876953125,TCF12,49,False,not_tested,axis does not follow age
+heart,fibroblasts,FOS(+),12,0.0732863180779243,8,4,8,0.6666666666666666,0.045618241148133946,6,3,rises,False,0.3876953125,FOS,49,True,not_tested,axis does not follow age
+heart,fibroblasts,ATF3(+),12,0.04822807725137766,7,5,7,0.5833333333333334,-0.11804655539806548,6,4,rises,False,0.7744140625,ATF3,49,True,not_tested,axis does not follow age
+heart,fibroblasts,E2F3(+),12,0.05720009676811563,8,4,8,0.6666666666666666,-0.1314214134567258,6,4,rises,False,0.3876953125,E2F3,45,False,not_tested,axis does not follow age
+heart,fibroblasts,NR2C2(+),12,-0.05293287786734215,3,9,9,0.75,-0.053621299384622755,6,5,falls,True,0.14599609375,NR2C2,45,False,not_tested,axis does not follow age
+heart,fibroblasts,TCF4(+),12,-0.19203762652746365,2,10,10,0.8333333333333334,-0.15363015977476943,6,5,falls,True,0.03857421875,TCF4,45,False,not_tested,axis does not follow age
+heart,fibroblasts,FLI1(+),12,0.011101466242358327,6,6,6,0.5,0.011101466242358327,6,3,rises,False,1.0,FLI1,45,False,not_tested,axis does not follow age
+heart,fibroblasts,JUNB(+),12,0.1450763617655384,10,2,10,0.8333333333333334,0.20065929818349215,6,5,rises,True,0.03857421875,JUNB,45,False,not_tested,axis does not follow age
+heart,fibroblasts,GPBP1L1(+),12,0.034892471787923096,7,5,7,0.5833333333333334,0.034892471787923096,6,4,rises,False,0.7744140625,GPBP1L1,44,False,not_tested,axis does not follow age
+heart,fibroblasts,IKZF5(+),12,0.003132464364073089,7,5,7,0.5833333333333334,-0.017461852462195445,6,3,rises,False,0.7744140625,IKZF5,43,False,not_tested,axis does not follow age
+heart,fibroblasts,SREBF1(+),12,0.028788214597721185,8,4,8,0.6666666666666666,-0.009028492578318358,6,3,rises,False,0.3876953125,SREBF1,43,False,not_tested,axis does not follow age
+heart,fibroblasts,REL(+),12,0.050769257768431914,7,5,7,0.5833333333333334,0.007106807626788315,6,3,rises,False,0.7744140625,REL,43,False,not_tested,axis does not follow age
+heart,fibroblasts,HOXB2(+),12,-0.08797256034165564,3,9,9,0.75,-0.1157468134332809,6,4,falls,True,0.14599609375,HOXB2,42,False,not_tested,axis does not follow age
+heart,fibroblasts,FOXJ3(+),12,-0.04254521860576446,4,8,8,0.6666666666666666,-0.06432675689740491,6,4,falls,False,0.3876953125,FOXJ3,42,False,not_tested,axis does not follow age
+heart,fibroblasts,ZFY(+),12,-0.07063598955816074,3,9,9,0.75,-0.08338293338726147,6,5,falls,True,0.14599609375,ZFY,41,False,not_tested,axis does not follow age
+heart,fibroblasts,CEBPD(+),12,0.11392522410105158,7,5,7,0.5833333333333334,0.179851626168534,6,5,rises,False,0.7744140625,CEBPD,41,False,not_tested,axis does not follow age
+heart,fibroblasts,MITF(+),12,-0.08606485900551156,4,8,8,0.6666666666666666,-0.08606485900551156,6,5,falls,False,0.3876953125,MITF,41,False,not_tested,axis does not follow age
+heart,fibroblasts,PGR(+),12,-0.0018090164670730392,6,6,6,0.5,0.020790395485883805,6,4,falls,False,1.0,PGR,40,False,not_tested,axis does not follow age
+heart,fibroblasts,RB1(+),12,-0.0433762407921411,4,8,8,0.6666666666666666,-0.07499988802915264,6,5,falls,False,0.3876953125,RB1,37,False,not_tested,axis does not follow age
+heart,fibroblasts,STAT6(+),12,-0.09523140861350723,1,11,11,0.9166666666666666,-0.08645978636466206,6,5,falls,True,0.00634765625,STAT6,36,False,not_tested,axis does not follow age
+heart,fibroblasts,ATF7(+),12,-0.049144509028246706,3,9,9,0.75,-0.06459944090794639,6,4,falls,True,0.14599609375,ATF7,36,False,not_tested,axis does not follow age
+heart,fibroblasts,FOXK2(+),12,0.028040037496555714,8,4,8,0.6666666666666666,0.0034117823134216458,6,4,rises,False,0.3876953125,FOXK2,35,False,not_tested,axis does not follow age
+heart,fibroblasts,SIN3A(+),12,-0.06104462250929818,4,8,8,0.6666666666666666,-0.06038830308252571,6,4,falls,False,0.3876953125,SIN3A,35,False,not_tested,axis does not follow age
+heart,fibroblasts,RARA(+),12,-0.007276116824453344,6,6,6,0.5,0.014936695709588962,6,3,falls,False,1.0,RARA,34,False,not_tested,axis does not follow age
+heart,fibroblasts,YY1(+),12,0.010612248799483902,7,5,7,0.5833333333333334,0.07182194906243855,6,4,rises,False,0.7744140625,YY1,33,False,not_tested,axis does not follow age
+heart,fibroblasts,CCNT2(+),12,0.007651310698429699,6,6,6,0.5,0.02555342209063427,6,4,rises,False,1.0,CCNT2,33,False,not_tested,axis does not follow age
+heart,fibroblasts,GABPA(+),12,0.030492008008703747,9,3,9,0.75,0.016452434138987424,6,4,rises,True,0.14599609375,GABPA,33,False,not_tested,axis does not follow age
+heart,fibroblasts,NFIL3(+),12,0.11544089702606983,8,4,8,0.6666666666666666,0.1732112482411105,6,5,rises,False,0.3876953125,NFIL3,32,False,not_tested,axis does not follow age
+heart,fibroblasts,UBE2K(+),12,-0.07113445484940989,3,9,9,0.75,-0.07113445484940989,6,5,falls,True,0.14599609375,UBE2K,32,False,not_tested,axis does not follow age
+heart,fibroblasts,WT1(+),12,0.055807290022205316,8,4,8,0.6666666666666666,0.06791745976986299,6,5,rises,False,0.3876953125,WT1,31,True,not_tested,axis does not follow age
+heart,fibroblasts,JUND(+),12,0.13596504614889948,8,4,8,0.6666666666666666,0.13854843499635372,6,4,rises,False,0.3876953125,JUND,31,False,not_tested,axis does not follow age
+heart,fibroblasts,ZNF398(+),12,-0.0027986620571956826,6,6,6,0.5,0.0005167330553473362,6,3,falls,False,1.0,ZNF398,31,False,not_tested,axis does not follow age
+heart,fibroblasts,SETDB1(+),12,-0.014237991614161219,4,8,8,0.6666666666666666,-0.0003531251048711375,6,3,falls,False,0.3876953125,SETDB1,31,False,not_tested,axis does not follow age
+heart,fibroblasts,SMAD1(+),12,-0.0883806766943904,1,11,11,0.9166666666666666,-0.13078027209610077,6,5,falls,True,0.00634765625,SMAD1,30,False,not_tested,axis does not follow age
+heart,fibroblasts,RARB(+),12,-0.049166241094620367,4,8,8,0.6666666666666666,-0.03338561434391033,6,4,falls,False,0.3876953125,RARB,30,False,not_tested,axis does not follow age
+heart,fibroblasts,ZBTB44(+),12,-0.01593944707518252,5,7,7,0.5833333333333334,-0.01593944707518252,6,4,falls,False,0.7744140625,ZBTB44,30,False,not_tested,axis does not follow age
+heart,fibroblasts,MAFK(+),12,0.12268034947237945,10,2,10,0.8333333333333334,0.14874066572026345,6,5,rises,True,0.03857421875,MAFK,30,False,not_tested,axis does not follow age
+heart,fibroblasts,MTF1(+),12,-0.04006343995116545,3,9,9,0.75,-0.040112677722025064,6,4,falls,True,0.14599609375,MTF1,30,False,not_tested,axis does not follow age
+heart,fibroblasts,TBP(+),12,-0.05414668903443552,4,8,8,0.6666666666666666,-0.08110877694169234,6,5,falls,False,0.3876953125,TBP,29,False,not_tested,axis does not follow age
+heart,fibroblasts,TBX15(+),12,0.06515818139489274,10,2,10,0.8333333333333334,0.06781031046191385,6,5,rises,True,0.03857421875,TBX15,29,False,not_tested,axis does not follow age
+heart,fibroblasts,KLF10(+),12,0.07455374909574239,8,4,8,0.6666666666666666,0.05900058184032461,6,4,rises,False,0.3876953125,KLF10,27,False,not_tested,axis does not follow age
+heart,fibroblasts,ZBTB40(+),12,-0.03760748013937498,4,8,8,0.6666666666666666,-0.06742281182574124,6,5,falls,False,0.3876953125,ZBTB40,26,False,not_tested,axis does not follow age
+heart,fibroblasts,MECP2(+),12,0.05292771124759506,8,4,8,0.6666666666666666,0.03713272641009195,6,4,rises,False,0.3876953125,MECP2,26,False,not_tested,axis does not follow age
+heart,fibroblasts,AHR(+),12,0.07085895666350531,8,4,8,0.6666666666666666,-0.0030380714870650687,6,3,rises,False,0.3876953125,AHR,26,False,not_tested,axis does not follow age
+heart,fibroblasts,RFX3(+),12,0.07366394073736177,8,4,8,0.6666666666666666,0.0025210579693524596,6,3,rises,False,0.3876953125,RFX3,25,False,not_tested,axis does not follow age
+heart,fibroblasts,PIR(+),12,-0.015657181704751083,5,7,7,0.5833333333333334,-0.015657181704751083,6,4,falls,False,0.7744140625,PIR,24,False,not_tested,axis does not follow age
+heart,fibroblasts,ZSCAN5A(+),12,-0.04126012574903654,4,8,8,0.6666666666666666,-0.0002228140637052685,6,3,falls,False,0.3876953125,ZSCAN5A,24,False,not_tested,axis does not follow age
+heart,fibroblasts,ZNF263(+),12,-0.12921994519330549,2,10,10,0.8333333333333334,-0.12245596790298764,6,4,falls,True,0.03857421875,ZNF263,24,False,not_tested,axis does not follow age
+heart,fibroblasts,PML(+),12,-0.08434687153133516,5,7,7,0.5833333333333334,-0.09397747186750213,6,4,falls,False,0.7744140625,PML,23,False,not_tested,axis does not follow age
+heart,fibroblasts,IRF3(+),12,0.015423328343141664,8,4,8,0.6666666666666666,-0.004736035171713845,6,3,rises,False,0.3876953125,IRF3,22,False,not_tested,axis does not follow age
+heart,fibroblasts,ZNF429(+),12,-0.07789813145069913,4,8,8,0.6666666666666666,-0.07789813145069913,6,4,falls,False,0.3876953125,ZNF429,22,False,not_tested,axis does not follow age
+heart,fibroblasts,TBX20(+),12,0.06954102156023154,10,2,10,0.8333333333333334,0.06485078024749655,6,5,rises,True,0.03857421875,TBX20,22,False,not_tested,axis does not follow age
+heart,fibroblasts,LCOR(+),12,0.05757495721526181,10,2,10,0.8333333333333334,0.04527649715227155,6,5,rises,True,0.03857421875,LCOR,22,False,not_tested,axis does not follow age
+heart,fibroblasts,GATAD1(+),12,-0.010989158720009827,6,6,6,0.5,-0.044226399368721,6,4,falls,False,1.0,GATAD1,22,False,not_tested,axis does not follow age
+heart,fibroblasts,E2F6(+),12,-0.06866381782163392,4,8,8,0.6666666666666666,-0.10985883185905215,6,4,falls,False,0.3876953125,E2F6,19,False,not_tested,axis does not follow age
+heart,fibroblasts,SP3(+),12,-0.10886993310882324,3,9,9,0.75,-0.08460543965332139,6,5,falls,True,0.14599609375,SP3,18,False,not_tested,axis does not follow age
+heart,fibroblasts,CREB3L1(+),12,0.07200303917228902,10,2,10,0.8333333333333334,0.05860603743872329,6,5,rises,True,0.03857421875,CREB3L1,18,False,not_tested,axis does not follow age
+heart,fibroblasts,RREB1(+),12,0.012290798718904513,7,5,7,0.5833333333333334,-0.046945433743808725,6,3,rises,False,0.7744140625,RREB1,18,False,not_tested,axis does not follow age
+heart,fibroblasts,SP4(+),12,-0.005126243791118893,6,6,6,0.5,0.013249393840347295,6,4,falls,False,1.0,SP4,18,False,not_tested,axis does not follow age
+heart,fibroblasts,ARNT(+),12,0.0856971328444174,8,4,8,0.6666666666666666,0.0803776823700474,6,4,rises,False,0.3876953125,ARNT,18,False,not_tested,axis does not follow age
+heart,fibroblasts,NFATC3(+),12,-0.004171947089230187,5,7,7,0.5833333333333334,-0.03988674089664267,6,5,falls,False,0.7744140625,NFATC3,17,False,not_tested,axis does not follow age
+heart,fibroblasts,SOX9(+),12,0.009384477469079982,7,5,7,0.5833333333333334,0.02686600541436784,6,4,rises,False,0.7744140625,SOX9,17,False,not_tested,axis does not follow age
+heart,fibroblasts,HES1(+),12,0.04850806894182212,8,4,8,0.6666666666666666,0.04850806894182212,6,4,rises,False,0.3876953125,HES1,17,False,not_tested,axis does not follow age
+heart,fibroblasts,HIF1A(+),12,-0.05034965449705501,5,7,7,0.5833333333333334,0.0830734236061769,6,4,falls,False,0.7744140625,HIF1A,16,False,not_tested,axis does not follow age
+heart,fibroblasts,ZSCAN18(+),12,0.009833254876333955,7,5,7,0.5833333333333334,-0.00861462553854114,6,3,rises,False,0.7744140625,ZSCAN18,15,False,not_tested,axis does not follow age
+heart,fibroblasts,AR(+),12,-0.003501658063615327,6,6,6,0.5,-0.011980042681822688,6,3,falls,False,1.0,AR,14,False,not_tested,axis does not follow age
+heart,fibroblasts,NFIX(+),12,0.04355951006254369,9,3,9,0.75,0.04254962185374913,6,4,rises,True,0.14599609375,NFIX,14,False,not_tested,axis does not follow age
+heart,fibroblasts,VEZF1(+),12,0.09014022532920311,9,3,9,0.75,0.19206246079035835,6,5,rises,True,0.14599609375,VEZF1,14,False,not_tested,axis does not follow age
+heart,fibroblasts,TBX18(+),12,-0.10103450379000772,2,10,10,0.8333333333333334,-0.11249681121797997,6,5,falls,True,0.03857421875,TBX18,14,False,not_tested,axis does not follow age
+heart,fibroblasts,ELK3(+),12,-0.054593127909096345,4,8,8,0.6666666666666666,-0.068187023627037,6,6,falls,False,0.3876953125,ELK3,14,False,not_tested,axis does not follow age
+heart,fibroblasts,ZNF516(+),12,-0.07047887895919216,1,11,11,0.9166666666666666,-0.07856842179276906,6,6,falls,True,0.00634765625,ZNF516,13,False,not_tested,axis does not follow age
+heart,fibroblasts,ZNF484(+),12,0.0022699474662592613,7,5,7,0.5833333333333334,0.0022699474662592613,6,4,rises,False,0.7744140625,ZNF484,13,False,not_tested,axis does not follow age
+heart,fibroblasts,ACAA1(+),12,-0.04347382032380963,4,8,8,0.6666666666666666,-0.026881039091777255,6,4,falls,False,0.3876953125,ACAA1,13,False,not_tested,axis does not follow age
+heart,fibroblasts,RBPJ(+),12,-0.013559580972039376,6,6,6,0.5,-0.013559580972039376,6,3,falls,False,1.0,RBPJ,13,False,not_tested,axis does not follow age
+heart,fibroblasts,CREB1(+),12,0.007904375331939556,7,5,7,0.5833333333333334,-0.010682386603765968,6,3,rises,False,0.7744140625,CREB1,13,False,not_tested,axis does not follow age
+heart,fibroblasts,NFE2L2(+),12,0.003930399238950423,6,6,6,0.5,0.03717410828329564,6,4,rises,False,1.0,NFE2L2,13,False,not_tested,axis does not follow age
+heart,fibroblasts,ATF4(+),12,0.05003751905116954,7,5,7,0.5833333333333334,0.019937109983909563,6,3,rises,False,0.7744140625,ATF4,12,False,not_tested,axis does not follow age
+heart,fibroblasts,POU6F1(+),12,0.05988009239043743,9,3,9,0.75,0.040675184358717774,6,4,rises,True,0.14599609375,POU6F1,12,False,not_tested,axis does not follow age
+heart,fibroblasts,ETV5(+),12,0.068099209224256,9,3,9,0.75,0.11507113472975763,6,4,rises,True,0.14599609375,ETV5,12,False,not_tested,axis does not follow age
+heart,fibroblasts,ZBTB7A(+),12,0.15347756202936672,9,3,9,0.75,0.14542078495716643,6,4,rises,True,0.14599609375,ZBTB7A,12,False,not_tested,axis does not follow age
+heart,fibroblasts,IRF2(+),12,0.020180298346006778,7,5,7,0.5833333333333334,-0.1301134076993929,6,4,rises,False,0.7744140625,IRF2,12,False,not_tested,axis does not follow age
+heart,fibroblasts,MEIS1(+),12,0.033103737258404646,8,4,8,0.6666666666666666,0.0318180857431261,6,4,rises,False,0.3876953125,MEIS1,12,True,not_tested,axis does not follow age
+heart,fibroblasts,ZNF529(+),12,-0.04100520250181883,5,7,7,0.5833333333333334,0.008535878709129276,6,4,falls,False,0.7744140625,ZNF529,12,False,not_tested,axis does not follow age
+heart,fibroblasts,SMAD4(+),12,-0.040456944882116014,4,8,8,0.6666666666666666,-0.07832923464517823,6,5,falls,False,0.3876953125,SMAD4,12,False,not_tested,axis does not follow age
+heart,fibroblasts,SOX4(+),12,0.0670983643203513,7,5,7,0.5833333333333334,0.11492907032728122,6,5,rises,False,0.7744140625,SOX4,12,False,not_tested,axis does not follow age
+heart,fibroblasts,ZBTB17(+),12,0.0652003618566219,8,4,8,0.6666666666666666,0.09247231898327388,6,5,rises,False,0.3876953125,ZBTB17,11,False,not_tested,axis does not follow age
+heart,fibroblasts,ETV6(+),12,0.024743331134392105,6,6,6,0.5,0.09819705573375415,6,4,rises,False,1.0,ETV6,11,False,not_tested,axis does not follow age
+heart,fibroblasts,RELA(+),12,0.016173475741370735,7,5,7,0.5833333333333334,0.016173475741370735,6,4,rises,False,0.7744140625,RELA,11,False,not_tested,axis does not follow age
+heart,fibroblasts,HTATIP2(+),12,-0.050389849419221144,4,8,8,0.6666666666666666,-0.034104430900706924,6,4,falls,False,0.3876953125,HTATIP2,11,False,not_tested,axis does not follow age
+heart,fibroblasts,POLR3A(+),12,-0.03364228335507227,5,7,7,0.5833333333333334,-0.06432521209720546,6,4,falls,False,0.7744140625,POLR3A,11,False,not_tested,axis does not follow age
+heart,fibroblasts,BHLHE40(+),12,0.06970016882030627,9,3,9,0.75,0.05837541415731179,6,4,rises,True,0.14599609375,BHLHE40,11,False,not_tested,axis does not follow age
+heart,fibroblasts,SP1(+),12,-0.010799581772440513,5,7,7,0.5833333333333334,0.026065611533466038,6,4,falls,False,0.7744140625,SP1,10,False,not_tested,axis does not follow age
+heart,fibroblasts,ZNF75D(+),12,-0.006548224811431922,5,7,7,0.5833333333333334,0.047827070174712924,6,4,falls,False,0.7744140625,ZNF75D,10,False,not_tested,axis does not follow age
+heart,fibroblasts,REST(+),12,0.03810300960486161,8,4,8,0.6666666666666666,0.05760277649586442,6,4,rises,False,0.3876953125,REST,10,False,not_tested,axis does not follow age
+heart,fibroblasts,MEOX2(+),12,0.0011051799505955512,7,5,7,0.5833333333333334,-0.034545017537490945,6,3,rises,False,0.7744140625,MEOX2,10,False,not_tested,axis does not follow age
+heart,fibroblasts,PRDM10(+),12,-0.020860012379236542,5,7,7,0.5833333333333334,-0.006850938165125635,6,3,falls,False,0.7744140625,PRDM10,10,False,not_tested,axis does not follow age
+heart,fibroblasts,NR1H3(+),12,-0.02339681698118006,5,7,7,0.5833333333333334,-0.048773867802474294,6,4,falls,False,0.7744140625,NR1H3,10,False,not_tested,axis does not follow age
+heart,fibroblasts,NRF1(+),12,-0.02501482148405807,5,7,7,0.5833333333333334,-0.03367785603024409,6,5,falls,False,0.7744140625,NRF1,10,False,not_tested,axis does not follow age
+heart,macrophages,FOXO3(+),12,-0.4756277442544865,0,12,12,1.0,-0.5299924352881791,6,6,falls,True,0.00048828125,FOXO3,249,False,not_tested,axis does not follow age
+heart,macrophages,FLI1(+),12,0.06154815389083479,8,4,8,0.6666666666666666,-0.00153052736603206,6,3,rises,False,0.3876953125,FLI1,232,False,not_tested,axis does not follow age
+heart,macrophages,THRB(+),12,-0.7601291445113236,0,12,12,1.0,-0.7828528072108214,6,6,falls,True,0.00048828125,THRB,217,False,not_tested,axis does not follow age
+heart,macrophages,POU2F1(+),12,0.035497647984428685,7,5,7,0.5833333333333334,-0.06913649414938293,6,4,rises,False,0.7744140625,POU2F1,154,False,not_tested,axis does not follow age
+heart,macrophages,NR3C1(+),12,-0.015170042253204286,5,7,7,0.5833333333333334,-0.026259734540380514,6,4,falls,False,0.7744140625,NR3C1,144,False,not_tested,axis does not follow age
+heart,macrophages,IKZF1(+),12,0.4072442443534353,12,0,12,1.0,0.4181768533294453,6,6,rises,True,0.00048828125,IKZF1,137,False,not_tested,axis does not follow age
+heart,macrophages,AHR(+),12,0.3886669212914253,12,0,12,1.0,0.4025713509741991,6,6,rises,True,0.00048828125,AHR,134,False,not_tested,axis does not follow age
+heart,macrophages,ELF2(+),12,0.0855539560795476,8,4,8,0.6666666666666666,-0.029953225283182554,6,4,rises,False,0.3876953125,ELF2,134,False,not_tested,axis does not follow age
+heart,macrophages,ETS2(+),12,0.33252929280020044,11,1,11,0.9166666666666666,0.3438242643154033,6,6,rises,True,0.00634765625,ETS2,130,True,not_tested,axis does not follow age
+heart,macrophages,ELF1(+),12,0.23004346746736598,12,0,12,1.0,0.22075680206073844,6,6,rises,True,0.00048828125,ELF1,124,False,not_tested,axis does not follow age
+heart,macrophages,STAT2(+),12,0.04319053688867247,8,4,8,0.6666666666666666,0.046264363450874785,6,4,rises,False,0.3876953125,STAT2,123,False,not_tested,axis does not follow age
+heart,macrophages,ZNF148(+),12,0.14793545786511894,12,0,12,1.0,0.14793545786511894,6,6,rises,True,0.00048828125,ZNF148,118,False,not_tested,axis does not follow age
+heart,macrophages,FOXO1(+),12,0.03182747185630593,7,5,7,0.5833333333333334,-0.04339300634634413,6,3,rises,False,0.7744140625,FOXO1,117,False,not_tested,axis does not follow age
+heart,macrophages,TCF4(+),12,-0.25104610239321207,0,12,12,1.0,-0.3265903017375231,6,6,falls,True,0.00048828125,TCF4,113,False,not_tested,axis does not follow age
+heart,macrophages,E2F3(+),12,0.26027816709633594,12,0,12,1.0,0.2883283424919707,6,6,rises,True,0.00048828125,E2F3,111,False,not_tested,axis does not follow age
+heart,macrophages,MAF(+),12,-0.6954325220663078,0,12,12,1.0,-0.7527282025628361,6,6,falls,True,0.00048828125,MAF,105,False,not_tested,axis does not follow age
+heart,macrophages,STAT1(+),12,-0.022483146157470265,4,8,8,0.6666666666666666,-0.022483146157470265,6,4,falls,False,0.3876953125,STAT1,105,False,not_tested,axis does not follow age
+heart,macrophages,KLF7(+),12,-0.14516126414591338,3,9,9,0.75,-0.2204519225019272,6,6,falls,True,0.14599609375,KLF7,104,False,not_tested,axis does not follow age
+heart,macrophages,FOXP1(+),12,0.026385293836217443,7,5,7,0.5833333333333334,-0.023088634058926225,6,4,rises,False,0.7744140625,FOXP1,102,False,not_tested,axis does not follow age
+heart,macrophages,KLF6(+),12,0.22220353322753,12,0,12,1.0,0.26620682567874465,6,6,rises,True,0.00048828125,KLF6,95,False,not_tested,axis does not follow age
+heart,macrophages,ZNF407(+),12,0.22805962732360344,12,0,12,1.0,0.23786106332234214,6,6,rises,True,0.00048828125,ZNF407,92,False,not_tested,axis does not follow age
+heart,macrophages,SP3(+),12,0.16536488491721163,9,3,9,0.75,0.12584624999426522,6,4,rises,True,0.14599609375,SP3,90,False,not_tested,axis does not follow age
+heart,macrophages,NFKB1(+),12,0.25657040469870934,12,0,12,1.0,0.25657040469870934,6,6,rises,True,0.00048828125,NFKB1,88,False,not_tested,axis does not follow age
+heart,macrophages,STAT6(+),12,0.18029923530509762,12,0,12,1.0,0.19465005844697736,6,6,rises,True,0.00048828125,STAT6,86,False,not_tested,axis does not follow age
+heart,macrophages,BPTF(+),12,0.1557448625003717,12,0,12,1.0,0.13521271921084177,6,6,rises,True,0.00048828125,BPTF,83,False,not_tested,axis does not follow age
+heart,macrophages,KLF12(+),12,-0.06943727905606831,3,9,9,0.75,-0.06202751808942325,6,5,falls,True,0.14599609375,KLF12,79,False,not_tested,axis does not follow age
+heart,macrophages,CLOCK(+),12,0.20311915227611768,12,0,12,1.0,0.23132016883188938,6,6,rises,True,0.00048828125,CLOCK,78,False,not_tested,axis does not follow age
+heart,macrophages,NFIA(+),12,-0.685489451599247,0,12,12,1.0,-0.7488768670658315,6,6,falls,True,0.00048828125,NFIA,73,False,not_tested,axis does not follow age
+heart,macrophages,RXRA(+),12,0.14697683661269734,12,0,12,1.0,0.1952475559739687,6,6,rises,True,0.00048828125,RXRA,73,False,not_tested,axis does not follow age
+heart,macrophages,EP300(+),12,0.15557704206923811,12,0,12,1.0,0.15557704206923811,6,6,rises,True,0.00048828125,EP300,72,False,not_tested,axis does not follow age
+heart,macrophages,SPI1(+),12,0.19376876063747478,12,0,12,1.0,0.23535317741355605,6,6,rises,True,0.00048828125,SPI1,71,False,not_tested,axis does not follow age
+heart,macrophages,PPARG(+),12,0.2031615256077513,12,0,12,1.0,0.26306598995241204,6,6,rises,True,0.00048828125,PPARG,69,False,not_tested,axis does not follow age
+heart,macrophages,ELK4(+),12,0.15517510472814006,10,2,10,0.8333333333333334,0.1857853945490466,6,5,rises,True,0.03857421875,ELK4,68,False,not_tested,axis does not follow age
+heart,macrophages,MLX(+),12,0.15620902782114587,11,1,11,0.9166666666666666,0.16215991865665164,6,6,rises,True,0.00634765625,MLX,66,False,not_tested,axis does not follow age
+heart,macrophages,NFATC2(+),12,-0.5796467146432341,0,12,12,1.0,-0.5737045864410217,6,6,falls,True,0.00048828125,NFATC2,66,False,not_tested,axis does not follow age
+heart,macrophages,CREB1(+),12,0.11299425009356948,10,2,10,0.8333333333333334,0.08972616728367241,6,5,rises,True,0.03857421875,CREB1,66,False,not_tested,axis does not follow age
+heart,macrophages,JUNB(+),12,0.2111064152363729,11,1,11,0.9166666666666666,0.2567372552886286,6,6,rises,True,0.00634765625,JUNB,65,False,not_tested,axis does not follow age
+heart,macrophages,KLF9(+),12,0.0866146321257327,8,4,8,0.6666666666666666,0.10316337798805852,6,3,rises,False,0.3876953125,KLF9,62,False,not_tested,axis does not follow age
+heart,macrophages,CUX1(+),12,0.40447346546305246,12,0,12,1.0,0.41376358998722695,6,6,rises,True,0.00048828125,CUX1,62,False,not_tested,axis does not follow age
+heart,macrophages,YY1(+),12,0.2198585699991748,12,0,12,1.0,0.21008141571003336,6,6,rises,True,0.00048828125,YY1,61,False,not_tested,axis does not follow age
+heart,macrophages,ETV5(+),12,-0.39764708511120095,0,12,12,1.0,-0.4117462810524249,6,6,falls,True,0.00048828125,ETV5,59,False,not_tested,axis does not follow age
+heart,macrophages,FOSL2(+),12,0.19860303775487742,12,0,12,1.0,0.21249930317740065,6,6,rises,True,0.00048828125,FOSL2,59,False,not_tested,axis does not follow age
+heart,macrophages,BCLAF1(+),12,0.19372855894382102,12,0,12,1.0,0.19847164409557294,6,6,rises,True,0.00048828125,BCLAF1,56,False,not_tested,axis does not follow age
+heart,macrophages,ARID5B(+),12,0.25513288400238243,12,0,12,1.0,0.29132840681013306,6,6,rises,True,0.00048828125,ARID5B,55,False,not_tested,axis does not follow age
+heart,macrophages,RELB(+),12,0.1277880834685869,12,0,12,1.0,0.11613087316791453,6,6,rises,True,0.00048828125,RELB,54,False,not_tested,axis does not follow age
+heart,macrophages,SMAD3(+),12,0.39194132770835743,12,0,12,1.0,0.42848476880131814,6,6,rises,True,0.00048828125,SMAD3,53,False,not_tested,axis does not follow age
+heart,macrophages,POU2F2(+),12,0.3555262819877417,12,0,12,1.0,0.38843476354460404,6,6,rises,True,0.00048828125,POU2F2,52,False,not_tested,axis does not follow age
+heart,macrophages,ELK3(+),12,0.30465212815718856,12,0,12,1.0,0.33144551354617297,6,6,rises,True,0.00048828125,ELK3,48,False,not_tested,axis does not follow age
+heart,macrophages,ARID3A(+),12,-0.35842454810498325,0,12,12,1.0,-0.3445798894305771,6,6,falls,True,0.00048828125,ARID3A,47,False,not_tested,axis does not follow age
+heart,macrophages,ZBTB16(+),12,0.18487841947492356,10,2,10,0.8333333333333334,0.13990721275294557,6,5,rises,True,0.03857421875,ZBTB16,46,False,not_tested,axis does not follow age
+heart,macrophages,NR2C2(+),12,0.23824208749396597,12,0,12,1.0,0.17566428131620446,6,6,rises,True,0.00048828125,NR2C2,46,False,not_tested,axis does not follow age
+heart,macrophages,TCF7L2(+),12,0.30143334815547135,12,0,12,1.0,0.3199542203124708,6,6,rises,True,0.00048828125,TCF7L2,43,False,not_tested,axis does not follow age
+heart,macrophages,MAX(+),12,0.06447680238574093,10,2,10,0.8333333333333334,0.06447680238574093,6,6,rises,True,0.03857421875,MAX,43,False,not_tested,axis does not follow age
+heart,macrophages,GATAD1(+),12,0.07236366658419538,9,3,9,0.75,0.10683474356608083,6,6,rises,True,0.14599609375,GATAD1,43,False,not_tested,axis does not follow age
+heart,macrophages,CHD1(+),12,0.028292615124468436,9,3,9,0.75,0.13960787599437863,6,5,rises,True,0.14599609375,CHD1,43,False,not_tested,axis does not follow age
+heart,macrophages,FOS(+),12,0.013875668458742925,7,5,7,0.5833333333333334,0.13858491747630056,6,5,rises,False,0.7744140625,FOS,42,False,not_tested,axis does not follow age
+heart,macrophages,FOXJ3(+),12,0.002207290401276712,6,6,6,0.5,-0.027580286361658615,6,4,rises,False,1.0,FOXJ3,42,False,not_tested,axis does not follow age
+heart,macrophages,JUN(+),12,0.0656080387018595,11,1,11,0.9166666666666666,0.0656080387018595,6,5,rises,True,0.00634765625,JUN,41,False,not_tested,axis does not follow age
+heart,macrophages,PURA(+),12,-0.1649796776486817,0,12,12,1.0,-0.13386611527292752,6,6,falls,True,0.00048828125,PURA,40,False,not_tested,axis does not follow age
+heart,macrophages,ETV6(+),12,0.4209417177298841,12,0,12,1.0,0.4631543914378907,6,6,rises,True,0.00048828125,ETV6,39,False,not_tested,axis does not follow age
+heart,macrophages,TBP(+),12,0.13712532304348785,11,1,11,0.9166666666666666,0.16213170889199438,6,6,rises,True,0.00634765625,TBP,39,False,not_tested,axis does not follow age
+heart,macrophages,KLF10(+),12,0.13176288066919634,9,3,9,0.75,0.14921125756292458,6,6,rises,True,0.14599609375,KLF10,39,False,not_tested,axis does not follow age
+heart,macrophages,SKI(+),12,0.14426406680932985,11,1,11,0.9166666666666666,0.22025804711771482,6,6,rises,True,0.00634765625,SKI,38,False,not_tested,axis does not follow age
+heart,macrophages,JDP2(+),12,-0.08996241954498754,1,11,11,0.9166666666666666,-0.043783916978100496,6,5,falls,True,0.00634765625,JDP2,36,False,not_tested,axis does not follow age
+heart,macrophages,MAFG(+),12,0.014511878669271144,7,5,7,0.5833333333333334,0.014511878669271144,6,4,rises,False,0.7744140625,MAFG,35,False,not_tested,axis does not follow age
+heart,macrophages,NFE2L2(+),12,0.006669287886890592,6,6,6,0.5,-0.039669049425088615,6,4,rises,False,1.0,NFE2L2,35,False,not_tested,axis does not follow age
+heart,macrophages,IRF5(+),12,0.1596507958985715,12,0,12,1.0,0.16730679713957747,6,6,rises,True,0.00048828125,IRF5,35,False,not_tested,axis does not follow age
+heart,macrophages,IRF3(+),12,0.11934847939667624,10,2,10,0.8333333333333334,0.17152117407034842,6,6,rises,True,0.03857421875,IRF3,35,False,not_tested,axis does not follow age
+heart,macrophages,ZBTB25(+),12,0.015432679237526115,7,5,7,0.5833333333333334,-0.006973309932576516,6,3,rises,False,0.7744140625,ZBTB25,34,False,not_tested,axis does not follow age
+heart,macrophages,RARA(+),12,0.16090483988534732,12,0,12,1.0,0.2472589832503886,6,6,rises,True,0.00048828125,RARA,33,False,not_tested,axis does not follow age
+heart,macrophages,FOXK2(+),12,0.05043348305326415,9,3,9,0.75,0.05559254776365484,6,5,rises,True,0.14599609375,FOXK2,33,False,not_tested,axis does not follow age
+heart,macrophages,NFIC(+),12,-0.09659064168382232,1,11,11,0.9166666666666666,-0.11667623724353535,6,6,falls,True,0.00634765625,NFIC,32,False,not_tested,axis does not follow age
+heart,macrophages,KLF3(+),12,-0.03244263495838361,4,8,8,0.6666666666666666,-0.08053305713468008,6,6,falls,False,0.3876953125,KLF3,32,False,not_tested,axis does not follow age
+heart,macrophages,SP1(+),12,0.16410337120492452,11,1,11,0.9166666666666666,0.16530856133139116,6,5,rises,True,0.00634765625,SP1,32,False,not_tested,axis does not follow age
+heart,macrophages,ZNF431(+),12,-0.047551124050914384,5,7,7,0.5833333333333334,-0.02214892552849025,6,3,falls,False,0.7744140625,ZNF431,31,False,not_tested,axis does not follow age
+heart,macrophages,TFDP2(+),12,0.05581694105452625,9,3,9,0.75,0.02693812183912374,6,4,rises,True,0.14599609375,TFDP2,31,False,not_tested,axis does not follow age
+heart,macrophages,CEBPD(+),12,0.03824313978364635,9,3,9,0.75,0.03824313978364635,6,5,rises,True,0.14599609375,CEBPD,30,False,not_tested,axis does not follow age
+heart,macrophages,BACH2(+),12,0.1280804047528333,10,2,10,0.8333333333333334,0.1454634116769392,6,6,rises,True,0.03857421875,BACH2,30,False,not_tested,axis does not follow age
+heart,macrophages,ELF4(+),12,0.09758290777567777,10,2,10,0.8333333333333334,0.0884239506165441,6,5,rises,True,0.03857421875,ELF4,30,False,not_tested,axis does not follow age
+heart,macrophages,ZEB1(+),12,0.09513608794716233,10,2,10,0.8333333333333334,0.07196787237617004,6,5,rises,True,0.03857421875,ZEB1,29,False,not_tested,axis does not follow age
+heart,macrophages,IKZF2(+),12,-0.41361769894814954,0,12,12,1.0,-0.5120328396115359,6,6,falls,True,0.00048828125,IKZF2,29,False,not_tested,axis does not follow age
+heart,macrophages,VEZF1(+),12,0.08947392149169447,11,1,11,0.9166666666666666,0.1152648326319037,6,6,rises,True,0.00634765625,VEZF1,27,False,not_tested,axis does not follow age
+heart,macrophages,CREB5(+),12,0.25491949342076203,12,0,12,1.0,0.19947945216392152,6,6,rises,True,0.00048828125,CREB5,27,False,not_tested,axis does not follow age
+heart,macrophages,CEBPB(+),12,0.07943495628738723,9,3,9,0.75,0.14848641207400914,6,6,rises,True,0.14599609375,CEBPB,27,False,not_tested,axis does not follow age
+heart,macrophages,KLF4(+),12,-0.07694732054519701,3,9,9,0.75,-0.001662208017283677,6,3,falls,True,0.14599609375,KLF4,26,False,not_tested,axis does not follow age
+heart,macrophages,RFX2(+),12,0.06787051290559185,9,3,9,0.75,0.05852185609259659,6,4,rises,True,0.14599609375,RFX2,26,False,not_tested,axis does not follow age
+heart,macrophages,ZNF267(+),12,0.13399465726713997,10,2,10,0.8333333333333334,0.15237193294394025,6,6,rises,True,0.03857421875,ZNF267,26,False,not_tested,axis does not follow age
+heart,macrophages,MXD4(+),12,-0.05910702348712051,4,8,8,0.6666666666666666,-0.0665819670083103,6,5,falls,False,0.3876953125,MXD4,24,False,not_tested,axis does not follow age
+heart,macrophages,DRAP1(+),12,0.1345553457296111,11,1,11,0.9166666666666666,0.18119967726806202,6,6,rises,True,0.00634765625,DRAP1,24,False,not_tested,axis does not follow age
+heart,macrophages,TP53(+),12,0.09150315263098804,11,1,11,0.9166666666666666,0.13017143207135265,6,5,rises,True,0.00634765625,TP53,24,False,not_tested,axis does not follow age
+heart,macrophages,ESRRA(+),12,0.05606665721547646,9,3,9,0.75,0.08150140313064524,6,5,rises,True,0.14599609375,ESRRA,24,False,not_tested,axis does not follow age
+heart,macrophages,REL(+),12,-0.022377436844350923,5,7,7,0.5833333333333334,0.034636589543783194,6,3,falls,False,0.7744140625,REL,24,False,not_tested,axis does not follow age
+heart,macrophages,SREBF2(+),12,0.005792452199961313,6,6,6,0.5,0.10762603742055687,6,4,rises,False,1.0,SREBF2,24,False,not_tested,axis does not follow age
+heart,macrophages,NFE2L1(+),12,-0.05093648685685276,2,10,10,0.8333333333333334,-0.06520680436539503,6,5,falls,True,0.03857421875,NFE2L1,23,False,not_tested,axis does not follow age
+heart,macrophages,GABPB1(+),12,0.16188497799485582,12,0,12,1.0,0.16031349041235018,6,6,rises,True,0.00048828125,GABPB1,23,False,not_tested,axis does not follow age
+heart,macrophages,USF1(+),12,0.1795074144851716,12,0,12,1.0,0.20967673143885718,6,6,rises,True,0.00048828125,USF1,22,False,not_tested,axis does not follow age
+heart,macrophages,THRA(+),12,0.02689579051376399,8,4,8,0.6666666666666666,0.0515018370409039,6,4,rises,False,0.3876953125,THRA,22,False,not_tested,axis does not follow age
+heart,macrophages,MXD1(+),12,0.19011500805631448,11,1,11,0.9166666666666666,0.21711726418666166,6,6,rises,True,0.00634765625,MXD1,21,False,not_tested,axis does not follow age
+heart,macrophages,NFXL1(+),12,0.38846071174528995,12,0,12,1.0,0.38846071174528995,6,6,rises,True,0.00048828125,NFXL1,20,False,not_tested,axis does not follow age
+heart,macrophages,ZNF518A(+),12,0.0234676033936181,7,5,7,0.5833333333333334,0.040368287214029436,6,4,rises,False,0.7744140625,ZNF518A,20,False,not_tested,axis does not follow age
+heart,macrophages,TFE3(+),12,0.0932263629827429,11,1,11,0.9166666666666666,0.09165020678221773,6,5,rises,True,0.00634765625,TFE3,20,False,not_tested,axis does not follow age
+heart,macrophages,NFATC3(+),12,0.0667202899810209,9,3,9,0.75,0.02651323774055442,6,5,rises,True,0.14599609375,NFATC3,19,False,not_tested,axis does not follow age
+heart,macrophages,MXI1(+),12,0.12690935917110305,11,1,11,0.9166666666666666,0.13104484890575505,6,6,rises,True,0.00634765625,MXI1,19,False,not_tested,axis does not follow age
+heart,macrophages,ZNF217(+),12,0.0782117560126622,10,2,10,0.8333333333333334,0.07280566396420476,6,5,rises,True,0.03857421875,ZNF217,19,False,not_tested,axis does not follow age
+heart,macrophages,RFX3(+),12,0.05427053892727227,9,3,9,0.75,0.05885310557656323,6,5,rises,True,0.14599609375,RFX3,18,False,not_tested,axis does not follow age
+heart,macrophages,IRF2(+),12,0.0624436573980167,9,3,9,0.75,0.026404576850393487,6,3,rises,True,0.14599609375,IRF2,16,False,not_tested,axis does not follow age
+heart,macrophages,SP4(+),12,0.13831200424380108,11,1,11,0.9166666666666666,0.09016972797677825,6,6,rises,True,0.00634765625,SP4,16,False,not_tested,axis does not follow age
+heart,macrophages,IRF1(+),12,0.0920713539129247,12,0,12,1.0,0.1123289845265165,6,6,rises,True,0.00048828125,IRF1,16,False,not_tested,axis does not follow age
+heart,macrophages,ESR1(+),12,-0.049028571127105375,3,9,9,0.75,-0.09109139236272785,6,5,falls,True,0.14599609375,ESR1,16,False,not_tested,axis does not follow age
+heart,macrophages,ZFY(+),12,0.049104119879504415,12,0,12,1.0,0.04281170731194243,6,6,rises,True,0.00048828125,ZFY,16,False,not_tested,axis does not follow age
+heart,macrophages,NCOA1(+),12,-0.084505892580143,0,12,12,1.0,-0.11687441682983718,6,6,falls,True,0.00048828125,NCOA1,16,False,not_tested,axis does not follow age
+heart,macrophages,ZBTB11(+),12,0.15603621128469242,12,0,12,1.0,0.13478132503202161,6,6,rises,True,0.00048828125,ZBTB11,15,False,not_tested,axis does not follow age
+heart,macrophages,BACH1(+),12,0.13480457900506615,10,2,10,0.8333333333333334,0.1611528870691919,6,6,rises,True,0.03857421875,BACH1,15,False,not_tested,axis does not follow age
+heart,macrophages,MAFB(+),12,-0.06086780490998787,5,7,7,0.5833333333333334,-0.11739498542390744,6,4,falls,False,0.7744140625,MAFB,15,False,not_tested,axis does not follow age
+heart,macrophages,MLLT10(+),12,0.09255817489646143,9,3,9,0.75,0.09956731213266692,6,5,rises,True,0.14599609375,MLLT10,15,False,not_tested,axis does not follow age
+heart,macrophages,ZBTB7B(+),12,0.14742137861372584,12,0,12,1.0,0.15672472431950824,6,6,rises,True,0.00048828125,ZBTB7B,15,False,not_tested,axis does not follow age
+heart,macrophages,DPF2(+),12,0.046889936613610045,9,3,9,0.75,0.029664244585435692,6,5,rises,True,0.14599609375,DPF2,15,False,not_tested,axis does not follow age
+heart,macrophages,ZNF761(+),12,-0.04636236100182199,5,7,7,0.5833333333333334,0.07165677445521543,6,4,falls,False,0.7744140625,ZNF761,14,False,not_tested,axis does not follow age
+heart,macrophages,ZNF280D(+),12,-0.1344603898913392,2,10,10,0.8333333333333334,-0.14621495198702378,6,4,falls,True,0.03857421875,ZNF280D,14,False,not_tested,axis does not follow age
+heart,macrophages,ZXDC(+),12,0.0721789432090972,12,0,12,1.0,0.10443429912997299,6,6,rises,True,0.00048828125,ZXDC,14,False,not_tested,axis does not follow age
+heart,macrophages,MGA(+),12,-0.03286279635690995,4,8,8,0.6666666666666666,-0.04249550765064061,6,4,falls,False,0.3876953125,MGA,14,False,not_tested,axis does not follow age
+heart,macrophages,SMAD5(+),12,0.04312362370739331,8,4,8,0.6666666666666666,0.054846923801800396,6,6,rises,False,0.3876953125,SMAD5,13,False,not_tested,axis does not follow age
+heart,macrophages,RFX7(+),12,-0.03816979683834937,1,11,11,0.9166666666666666,-0.03273908779662574,6,5,falls,True,0.00634765625,RFX7,13,False,not_tested,axis does not follow age
+heart,macrophages,NFATC1(+),12,-0.05843127989780639,3,9,9,0.75,-0.05843127989780639,6,5,falls,True,0.14599609375,NFATC1,13,False,not_tested,axis does not follow age
+heart,macrophages,AHDC1(+),12,0.05403713065868477,9,3,9,0.75,0.0847097042899208,6,6,rises,True,0.14599609375,AHDC1,12,False,not_tested,axis does not follow age
+heart,macrophages,WRNIP1(+),12,0.01220429881613065,7,5,7,0.5833333333333334,0.010266331043761213,6,3,rises,False,0.7744140625,WRNIP1,12,False,not_tested,axis does not follow age
+heart,macrophages,MBD1(+),12,0.017133243147776856,8,4,8,0.6666666666666666,0.02111077514415874,6,4,rises,False,0.3876953125,MBD1,12,False,not_tested,axis does not follow age
+heart,macrophages,TFEB(+),12,0.0708772837839511,12,0,12,1.0,0.07690685050989383,6,6,rises,True,0.00048828125,TFEB,12,False,not_tested,axis does not follow age
+heart,macrophages,MBD2(+),12,0.11378763582939573,12,0,12,1.0,0.1261845484362028,6,6,rises,True,0.00048828125,MBD2,12,False,not_tested,axis does not follow age
+heart,macrophages,HDX(+),12,0.09071196207506246,10,2,10,0.8333333333333334,0.13141770819875828,6,6,rises,True,0.03857421875,HDX,12,False,not_tested,axis does not follow age
+heart,macrophages,ARID3B(+),12,0.01742146235822456,7,5,7,0.5833333333333334,-0.03586389596044602,6,4,rises,False,0.7744140625,ARID3B,12,False,not_tested,axis does not follow age
+heart,macrophages,DDIT3(+),12,0.038774938102419484,8,4,8,0.6666666666666666,0.07762632226961025,6,5,rises,False,0.3876953125,DDIT3,12,False,not_tested,axis does not follow age
+heart,macrophages,STAT3(+),12,-0.0520221996083491,3,9,9,0.75,-0.0520221996083491,6,4,falls,True,0.14599609375,STAT3,11,False,not_tested,axis does not follow age
+heart,macrophages,ARNT(+),12,0.06943164650164643,10,2,10,0.8333333333333334,0.0903999400722251,6,6,rises,True,0.03857421875,ARNT,11,False,not_tested,axis does not follow age
+heart,macrophages,PAX8(+),12,-0.022600473000422016,2,10,10,0.8333333333333334,-0.037565156291762936,6,6,falls,True,0.03857421875,PAX8,11,False,not_tested,axis does not follow age
+heart,macrophages,ZBTB7A(+),12,0.09727511207487885,12,0,12,1.0,0.10825053210292357,6,6,rises,True,0.00048828125,ZBTB7A,11,False,not_tested,axis does not follow age
+heart,macrophages,ZFP14(+),12,-0.012182325543812812,5,7,7,0.5833333333333334,0.00984314666457465,6,4,falls,False,0.7744140625,ZFP14,11,False,not_tested,axis does not follow age
+heart,macrophages,ATF4(+),12,0.05203751798189664,8,4,8,0.6666666666666666,0.104101747674887,6,6,rises,False,0.3876953125,ATF4,11,False,not_tested,axis does not follow age
+heart,macrophages,SETDB1(+),12,0.05691080803054199,10,2,10,0.8333333333333334,0.07957657991378826,6,6,rises,True,0.03857421875,SETDB1,11,False,not_tested,axis does not follow age
+heart,macrophages,UBE2K(+),12,0.008725160608205017,7,5,7,0.5833333333333334,-0.01962622363252248,6,3,rises,False,0.7744140625,UBE2K,11,False,not_tested,axis does not follow age
+heart,macrophages,ZNF337(+),12,0.0272359255841289,7,5,7,0.5833333333333334,0.04103865336658158,6,4,rises,False,0.7744140625,ZNF337,10,False,not_tested,axis does not follow age
+heart,macrophages,ING4(+),12,0.057718116140376426,8,4,8,0.6666666666666666,0.09734223116592186,6,5,rises,False,0.3876953125,ING4,10,False,not_tested,axis does not follow age
+heart,macrophages,ZNF429(+),12,-0.005510541432388541,5,7,7,0.5833333333333334,-0.03744630254314178,6,4,falls,False,0.7744140625,ZNF429,10,False,not_tested,axis does not follow age
+heart,macrophages,ZNF207(+),12,0.01858649771370315,6,6,6,0.5,0.06643755635472598,6,4,rises,False,1.0,ZNF207,10,False,not_tested,axis does not follow age
+heart,macrophages,ZNF680(+),12,0.011090129708498065,6,6,6,0.5,0.01073051210495291,6,3,rises,False,1.0,ZNF680,10,False,not_tested,axis does not follow age
+heart,macrophages,RREB1(+),12,0.06371593980411916,7,5,7,0.5833333333333334,-0.05124161404503205,6,4,rises,False,0.7744140625,RREB1,10,False,not_tested,axis does not follow age
+heart,neurons,FOXO1(+),6,0.1148866306508947,3,3,3,0.5,0.3944415392660494,4,3,rises,False,1.0,FOXO1,195,False,not_tested,axis does not follow age
+heart,neurons,KLF6(+),6,-0.1108568106883131,3,3,3,0.5,-0.10498772729776142,4,2,falls,False,1.0,KLF6,185,False,not_tested,axis does not follow age
+heart,neurons,ETS1(+),6,0.06446310582956297,5,1,5,0.8333333333333334,0.05434758726154955,4,3,rises,True,0.21875,ETS1,166,False,not_tested,axis does not follow age
+heart,neurons,NFIA(+),6,0.19745865661616874,6,0,6,1.0,0.22538135841290602,4,4,rises,True,0.03125,NFIA,157,False,not_tested,axis does not follow age
+heart,neurons,ZBTB20(+),6,0.2967159277504105,5,1,5,0.8333333333333334,0.4345341729543028,4,3,rises,True,0.21875,ZBTB20,153,False,not_tested,axis does not follow age
+heart,neurons,KLF9(+),6,0.16209644825969577,4,2,4,0.6666666666666666,0.16209644825969577,4,3,rises,False,0.6875,KLF9,149,False,not_tested,axis does not follow age
+heart,neurons,ELF1(+),6,0.15236298131955756,4,2,4,0.6666666666666666,0.15236298131955756,4,3,rises,False,0.6875,ELF1,145,False,not_tested,axis does not follow age
+heart,neurons,BACH2(+),6,-0.04461788949106444,3,3,3,0.5,0.24597759741258468,4,3,falls,False,1.0,BACH2,144,False,not_tested,axis does not follow age
+heart,neurons,NR3C1(+),6,-0.013683634373289545,3,3,3,0.5,0.02700351111560316,4,2,falls,False,1.0,NR3C1,143,False,not_tested,axis does not follow age
+heart,neurons,MAX(+),6,0.222332309640289,5,1,5,0.8333333333333334,0.222332309640289,4,4,rises,True,0.21875,MAX,142,False,not_tested,axis does not follow age
+heart,neurons,KLF12(+),6,0.11314923784467697,6,0,6,1.0,0.06578332154172692,4,4,rises,True,0.03125,KLF12,133,False,not_tested,axis does not follow age
+heart,neurons,YY1(+),6,-0.08741860100629074,2,4,4,0.6666666666666666,-0.10945576259836849,4,3,falls,False,0.6875,YY1,132,False,not_tested,axis does not follow age
+heart,neurons,SREBF2(+),6,0.05819250341514668,5,1,5,0.8333333333333334,0.07843569757169341,4,4,rises,True,0.21875,SREBF2,126,False,not_tested,axis does not follow age
+heart,neurons,TAF1(+),6,-0.08959802433457544,3,3,3,0.5,-0.1928177216232862,4,3,falls,False,1.0,TAF1,123,False,not_tested,axis does not follow age
+heart,neurons,FOXP1(+),6,0.09395041184790748,4,2,4,0.6666666666666666,0.1842626079967852,4,3,rises,False,0.6875,FOXP1,115,False,not_tested,axis does not follow age
+heart,neurons,RB1(+),6,0.2323068763699,4,2,4,0.6666666666666666,0.3484359086279645,4,4,rises,False,0.6875,RB1,98,False,not_tested,axis does not follow age
+heart,neurons,PURA(+),6,-0.239199864255953,1,5,5,0.8333333333333334,-0.239199864255953,4,3,falls,True,0.21875,PURA,98,False,not_tested,axis does not follow age
+heart,neurons,TFDP2(+),6,0.2005101405533193,6,0,6,1.0,0.35975723962411,4,4,rises,True,0.03125,TFDP2,95,False,not_tested,axis does not follow age
+heart,neurons,ELF2(+),6,0.021952963610360712,3,3,3,0.5,0.021952963610360712,4,2,rises,False,1.0,ELF2,94,False,not_tested,axis does not follow age
+heart,neurons,KLF3(+),6,0.11284705549234497,5,1,5,0.8333333333333334,0.16650898731867741,4,3,rises,True,0.21875,KLF3,93,False,not_tested,axis does not follow age
+heart,neurons,BPTF(+),6,0.21881402505912134,6,0,6,1.0,0.21881402505912134,4,4,rises,True,0.03125,BPTF,92,False,not_tested,axis does not follow age
+heart,neurons,ZXDC(+),6,0.058645434202863014,4,2,4,0.6666666666666666,0.09539254142029156,4,3,rises,False,0.6875,ZXDC,91,False,not_tested,axis does not follow age
+heart,neurons,ZNF148(+),6,0.0439875133006042,4,2,4,0.6666666666666666,-0.004770849132809656,4,2,rises,False,0.6875,ZNF148,90,False,not_tested,axis does not follow age
+heart,neurons,NFE2L1(+),6,0.11863126047824717,4,2,4,0.6666666666666666,0.04810366713602374,4,2,rises,False,0.6875,NFE2L1,86,False,not_tested,axis does not follow age
+heart,neurons,ZNF704(+),6,0.27088151473790933,6,0,6,1.0,0.27088151473790933,4,4,rises,True,0.03125,ZNF704,85,False,not_tested,axis does not follow age
+heart,neurons,SMAD5(+),6,0.04759408437905624,5,1,5,0.8333333333333334,0.011570661694857952,4,3,rises,True,0.21875,SMAD5,84,False,not_tested,axis does not follow age
+heart,neurons,STAT1(+),6,-0.1061576354679803,0,6,6,1.0,-0.19707007161886872,4,4,falls,True,0.03125,STAT1,83,False,not_tested,axis does not follow age
+heart,neurons,RARG(+),6,-0.021252823477769113,2,4,4,0.6666666666666666,-0.043210543348524554,4,3,falls,False,0.6875,RARG,83,False,not_tested,axis does not follow age
+heart,neurons,ELK3(+),6,0.05078395872791272,3,3,3,0.5,0.17647123029950024,4,3,rises,False,1.0,ELK3,82,False,not_tested,axis does not follow age
+heart,neurons,SP4(+),6,-0.08470329308310653,2,4,4,0.6666666666666666,-0.03107161314311313,4,2,falls,False,0.6875,SP4,81,False,not_tested,axis does not follow age
+heart,neurons,MXI1(+),6,0.03485507374320401,3,3,3,0.5,0.17538593986241788,4,3,rises,False,1.0,MXI1,81,False,not_tested,axis does not follow age
+heart,neurons,HLTF(+),6,-0.03851345334133464,2,4,4,0.6666666666666666,0.031140701666737176,4,2,falls,False,0.6875,HLTF,80,False,not_tested,axis does not follow age
+heart,neurons,HES1(+),6,-0.27101115344371063,0,6,6,1.0,-0.17164854596096962,4,4,falls,True,0.03125,HES1,79,False,not_tested,axis does not follow age
+heart,neurons,RXRG(+),6,0.007293208283338241,3,3,3,0.5,0.0647365837676021,4,3,rises,False,1.0,RXRG,78,False,not_tested,axis does not follow age
+heart,neurons,MAFK(+),6,0.10476551445771577,4,2,4,0.6666666666666666,0.17689291588051653,4,3,rises,False,0.6875,MAFK,77,False,not_tested,axis does not follow age
+heart,neurons,CHD1(+),6,-0.06512576996096234,2,4,4,0.6666666666666666,0.08469084224212989,4,2,falls,False,0.6875,CHD1,77,False,not_tested,axis does not follow age
+heart,neurons,POU2F1(+),6,-0.021831592290118818,3,3,3,0.5,-0.055349919498042674,4,2,falls,False,1.0,POU2F1,74,False,not_tested,axis does not follow age
+heart,neurons,SOX13(+),6,0.2535408857757177,6,0,6,1.0,0.2535408857757177,4,4,rises,True,0.03125,SOX13,74,False,not_tested,axis does not follow age
+heart,neurons,PBX1(+),6,0.23741276609256595,5,1,5,0.8333333333333334,0.23741276609256595,4,4,rises,True,0.21875,PBX1,73,False,not_tested,axis does not follow age
+heart,neurons,JUN(+),6,-0.15298355726180818,2,4,4,0.6666666666666666,-0.06575285034090217,4,2,falls,False,0.6875,JUN,72,False,not_tested,axis does not follow age
+heart,neurons,NFE2L2(+),6,0.03704922518387588,3,3,3,0.5,0.1925408249229246,4,3,rises,False,1.0,NFE2L2,71,False,not_tested,axis does not follow age
+heart,neurons,KLF15(+),6,0.06451412127972583,4,2,4,0.6666666666666666,-0.10123794892173262,4,2,rises,False,0.6875,KLF15,69,False,not_tested,axis does not follow age
+heart,neurons,NFIC(+),6,-0.004577478682024549,3,3,3,0.5,0.05105551980135953,4,2,falls,False,1.0,NFIC,69,False,not_tested,axis does not follow age
+heart,neurons,THRA(+),6,-0.004716368757749441,3,3,3,0.5,0.13309025700654542,4,3,falls,False,1.0,THRA,68,False,not_tested,axis does not follow age
+heart,neurons,ZNF37A(+),6,-0.04928703857881694,2,4,4,0.6666666666666666,0.043406566758814685,4,2,falls,False,0.6875,ZNF37A,68,False,not_tested,axis does not follow age
+heart,neurons,KAT7(+),6,-0.011474472067532951,3,3,3,0.5,-0.011474472067532951,4,2,falls,False,1.0,KAT7,64,False,not_tested,axis does not follow age
+heart,neurons,CREB1(+),6,-0.029912797480212455,2,4,4,0.6666666666666666,0.08879627436430541,4,2,falls,False,0.6875,CREB1,63,False,not_tested,axis does not follow age
+heart,neurons,EP300(+),6,0.01528558999227817,3,3,3,0.5,0.02108220155411058,4,2,rises,False,1.0,EP300,62,False,not_tested,axis does not follow age
+heart,neurons,FOXN2(+),6,0.15304481072704557,4,2,4,0.6666666666666666,0.19390414296568814,4,3,rises,False,0.6875,FOXN2,61,False,not_tested,axis does not follow age
+heart,neurons,RARA(+),6,0.02435120734428476,3,3,3,0.5,0.06788988341315039,4,3,rises,False,1.0,RARA,60,False,not_tested,axis does not follow age
+heart,neurons,FOSL2(+),6,-0.03312839990939909,3,3,3,0.5,-0.03312839990939909,4,2,falls,False,1.0,FOSL2,56,False,not_tested,axis does not follow age
+heart,neurons,IKZF2(+),6,0.12426245645069185,4,2,4,0.6666666666666666,0.13058159860162086,4,3,rises,False,0.6875,IKZF2,56,False,not_tested,axis does not follow age
+heart,neurons,NR1D2(+),6,-0.12001488714147751,1,5,5,0.8333333333333334,-0.12001488714147751,4,3,falls,True,0.21875,NR1D2,55,False,not_tested,axis does not follow age
+heart,neurons,SREBF1(+),6,0.023767837801011087,4,2,4,0.6666666666666666,0.023767837801011087,4,3,rises,False,0.6875,SREBF1,55,False,not_tested,axis does not follow age
+heart,neurons,FOXK1(+),6,0.005421825221771204,3,3,3,0.5,-0.0995264698161612,4,3,rises,False,1.0,FOXK1,55,False,not_tested,axis does not follow age
+heart,neurons,STAT6(+),6,0.025351738518906104,3,3,3,0.5,0.06216641619806072,4,2,rises,False,1.0,STAT6,55,False,not_tested,axis does not follow age
+heart,neurons,MZF1(+),6,0.012397838449740966,4,2,4,0.6666666666666666,0.022568930401166663,4,3,rises,False,0.6875,MZF1,55,False,not_tested,axis does not follow age
+heart,neurons,GABPB1(+),6,-0.05605480680075409,0,6,6,1.0,-0.09849063602448345,4,4,falls,True,0.03125,GABPB1,55,False,not_tested,axis does not follow age
+heart,neurons,BACH1(+),6,-0.028277663767835727,3,3,3,0.5,-0.028277663767835727,4,2,falls,False,1.0,BACH1,54,False,not_tested,axis does not follow age
+heart,neurons,BCL6(+),6,-0.03055507387484883,2,4,4,0.6666666666666666,-0.03055507387484883,4,3,falls,False,0.6875,BCL6,54,False,not_tested,axis does not follow age
+heart,neurons,NFATC3(+),6,-0.013705704751310981,3,3,3,0.5,-0.013705704751310981,4,2,falls,False,1.0,NFATC3,53,False,not_tested,axis does not follow age
+heart,neurons,ZEB1(+),6,0.299432342789567,6,0,6,1.0,0.37786427912198345,4,4,rises,True,0.03125,ZEB1,52,False,not_tested,axis does not follow age
+heart,neurons,SOX10(+),6,-0.13038452389605212,0,6,6,1.0,-0.13038452389605212,4,4,falls,True,0.03125,SOX10,52,False,not_tested,axis does not follow age
+heart,neurons,TBP(+),6,-0.004592681345464463,3,3,3,0.5,0.08931356380432687,4,3,falls,False,1.0,TBP,51,False,not_tested,axis does not follow age
+heart,neurons,PPARG(+),6,0.02898039931601874,3,3,3,0.5,0.10057468617353227,4,3,rises,False,1.0,PPARG,50,False,not_tested,axis does not follow age
+heart,neurons,FOS(+),6,0.13695667452477608,6,0,6,1.0,0.18289891480723486,4,4,rises,True,0.03125,FOS,49,False,not_tested,axis does not follow age
+heart,neurons,ZNF431(+),6,0.12047071702244116,5,1,5,0.8333333333333334,0.21859397177924356,4,3,rises,True,0.21875,ZNF431,48,False,not_tested,axis does not follow age
+heart,neurons,TCF7L1(+),6,-0.05244078471346403,3,3,3,0.5,-0.032420652509899575,4,2,falls,False,1.0,TCF7L1,48,False,not_tested,axis does not follow age
+heart,neurons,NR2F2(+),6,-0.13858683710806496,1,5,5,0.8333333333333334,-0.13858683710806496,4,3,falls,True,0.21875,NR2F2,47,False,not_tested,axis does not follow age
+heart,neurons,NFIX(+),6,0.0009155626907641976,3,3,3,0.5,0.0009155626907641976,4,2,rises,False,1.0,NFIX,45,False,not_tested,axis does not follow age
+heart,neurons,ETV6(+),6,-0.07938270320237624,2,4,4,0.6666666666666666,-0.0994233469759056,4,4,falls,False,0.6875,ETV6,45,False,not_tested,axis does not follow age
+heart,neurons,NR4A2(+),6,-0.140529236018264,1,5,5,0.8333333333333334,-0.12370523189662697,4,3,falls,True,0.21875,NR4A2,45,False,not_tested,axis does not follow age
+heart,neurons,EBF1(+),6,0.10670578358186251,6,0,6,1.0,0.17703751767182088,4,4,rises,True,0.03125,EBF1,44,False,not_tested,axis does not follow age
+heart,neurons,TCF7L2(+),6,-0.026141597642812674,3,3,3,0.5,0.06356279113808577,4,3,falls,False,1.0,TCF7L2,44,False,not_tested,axis does not follow age
+heart,neurons,SMAD3(+),6,-0.04791167481746998,3,3,3,0.5,-0.04791167481746998,4,2,falls,False,1.0,SMAD3,44,False,not_tested,axis does not follow age
+heart,neurons,NFATC2(+),6,0.14369441196398758,5,1,5,0.8333333333333334,0.14369441196398758,4,3,rises,True,0.21875,NFATC2,43,False,not_tested,axis does not follow age
+heart,neurons,ZNF529(+),6,-0.09341534526716577,1,5,5,0.8333333333333334,-0.13258161819702335,4,4,falls,True,0.21875,ZNF529,43,False,not_tested,axis does not follow age
+heart,neurons,NONO(+),6,0.21985036999170154,4,2,4,0.6666666666666666,0.25236470643551734,4,3,rises,False,0.6875,NONO,43,False,not_tested,axis does not follow age
+heart,neurons,CUX1(+),6,0.11251048871794464,5,1,5,0.8333333333333334,0.05220435515684556,4,3,rises,True,0.21875,CUX1,42,False,not_tested,axis does not follow age
+heart,neurons,GLIS3(+),6,0.0041254857132024415,3,3,3,0.5,0.0964050632295955,4,3,rises,False,1.0,GLIS3,41,False,not_tested,axis does not follow age
+heart,neurons,RXRA(+),6,-0.00734103102768377,3,3,3,0.5,0.15127027025002845,4,2,falls,False,1.0,RXRA,41,False,not_tested,axis does not follow age
+heart,neurons,ZNF133(+),6,-0.06645869106689065,1,5,5,0.8333333333333334,-0.10608130368994648,4,3,falls,True,0.21875,ZNF133,41,False,not_tested,axis does not follow age
+heart,neurons,SP1(+),6,-0.06533435130463676,2,4,4,0.6666666666666666,-0.06533435130463676,4,3,falls,False,0.6875,SP1,40,False,not_tested,axis does not follow age
+heart,neurons,ATF2(+),6,-0.08785809046177087,1,5,5,0.8333333333333334,-0.17628193205654677,4,4,falls,True,0.21875,ATF2,39,False,not_tested,axis does not follow age
+heart,neurons,ILF3(+),6,0.14451020088699745,5,1,5,0.8333333333333334,0.2161113415560389,4,3,rises,True,0.21875,ILF3,39,False,not_tested,axis does not follow age
+heart,neurons,PKNOX1(+),6,-0.14272561941860115,1,5,5,0.8333333333333334,-0.18258776938202498,4,4,falls,True,0.21875,PKNOX1,37,False,not_tested,axis does not follow age
+heart,neurons,GATAD1(+),6,0.010428556804581423,3,3,3,0.5,0.010428556804581423,4,2,rises,False,1.0,GATAD1,37,False,not_tested,axis does not follow age
+heart,neurons,TRIM28(+),6,-0.007266880158590942,3,3,3,0.5,0.11470736108869684,4,2,falls,False,1.0,TRIM28,37,False,not_tested,axis does not follow age
+heart,neurons,SOX4(+),6,-0.004678819387079883,3,3,3,0.5,0.08947105323292977,4,3,falls,False,1.0,SOX4,36,False,not_tested,axis does not follow age
+heart,neurons,HMBOX1(+),6,-0.05995922695313159,2,4,4,0.6666666666666666,-0.11674396732594977,4,4,falls,False,0.6875,HMBOX1,36,False,not_tested,axis does not follow age
+heart,neurons,MAF(+),6,-0.08365771792322876,1,5,5,0.8333333333333334,-0.12580541296830478,4,4,falls,True,0.21875,MAF,33,False,not_tested,axis does not follow age
+heart,neurons,ZNF263(+),6,0.05181402096097907,3,3,3,0.5,0.12462058074634973,4,3,rises,False,1.0,ZNF263,32,False,not_tested,axis does not follow age
+heart,neurons,MEIS1(+),6,0.05680318416908285,5,1,5,0.8333333333333334,0.05680318416908285,4,3,rises,True,0.21875,MEIS1,32,False,not_tested,axis does not follow age
+heart,neurons,SOX6(+),6,0.16640014204608228,6,0,6,1.0,0.16640014204608228,4,4,rises,True,0.03125,SOX6,31,False,not_tested,axis does not follow age
+heart,neurons,GABPA(+),6,-0.013439408588436279,2,3,3,0.5,-0.11453980076050163,4,3,falls,False,1.0,GABPA,31,False,not_tested,axis does not follow age
+heart,neurons,HTATIP2(+),6,-0.08762947130642097,1,5,5,0.8333333333333334,-0.04849946135956025,4,3,falls,True,0.21875,HTATIP2,31,False,not_tested,axis does not follow age
+heart,neurons,CLOCK(+),6,-0.11459523248696751,1,5,5,0.8333333333333334,-0.1383153562599617,4,3,falls,True,0.21875,CLOCK,30,False,not_tested,axis does not follow age
+heart,neurons,VEZF1(+),6,-0.0538977976972983,2,4,4,0.6666666666666666,-0.0538977976972983,4,3,falls,False,0.6875,VEZF1,30,False,not_tested,axis does not follow age
+heart,neurons,IRF3(+),6,-0.04430150037003836,0,6,6,1.0,-0.12304074107238647,4,4,falls,True,0.03125,IRF3,29,False,not_tested,axis does not follow age
+heart,neurons,TCF12(+),6,0.1206110371415683,5,1,5,0.8333333333333334,0.1206110371415683,4,4,rises,True,0.21875,TCF12,28,False,not_tested,axis does not follow age
+heart,neurons,RARB(+),6,0.13298815539900719,5,1,5,0.8333333333333334,0.07989745944142904,4,3,rises,True,0.21875,RARB,28,False,not_tested,axis does not follow age
+heart,neurons,FOXO3(+),6,0.14445207550381428,6,0,6,1.0,0.13542825361512792,4,4,rises,True,0.03125,FOXO3,27,False,not_tested,axis does not follow age
+heart,neurons,MECP2(+),6,0.04918881300267269,4,2,4,0.6666666666666666,-0.022427077179628344,4,2,rises,False,0.6875,MECP2,25,False,not_tested,axis does not follow age
+heart,neurons,NF1(+),6,0.08187578692671751,4,2,4,0.6666666666666666,0.020459330853137128,4,2,rises,False,0.6875,NF1,25,False,not_tested,axis does not follow age
+heart,neurons,PIR(+),6,-0.19042928144105048,1,5,5,0.8333333333333334,-0.24125559712145794,4,3,falls,True,0.21875,PIR,25,False,not_tested,axis does not follow age
+heart,neurons,NR2C2(+),6,0.00870057392010528,3,3,3,0.5,0.00870057392010528,4,2,rises,False,1.0,NR2C2,22,False,not_tested,axis does not follow age
+heart,neurons,ZBTB40(+),6,-0.030291761894271328,1,5,5,0.8333333333333334,-0.033119677519830526,4,3,falls,True,0.21875,ZBTB40,22,False,not_tested,axis does not follow age
+heart,neurons,JUNB(+),6,-0.0384106763308636,3,3,3,0.5,-0.0907777545531799,4,3,falls,False,1.0,JUNB,22,False,not_tested,axis does not follow age
+heart,neurons,ZFP64(+),6,-0.09964755194166136,2,4,4,0.6666666666666666,-0.09964755194166136,4,3,falls,False,0.6875,ZFP64,22,False,not_tested,axis does not follow age
+heart,neurons,HMGA2(+),6,0.09587106001422713,6,0,6,1.0,0.06179484215174115,4,4,rises,True,0.03125,HMGA2,21,False,not_tested,axis does not follow age
+heart,neurons,SSBP3(+),6,-0.014660068976323909,3,3,3,0.5,-0.014660068976323909,4,2,falls,False,1.0,SSBP3,21,False,not_tested,axis does not follow age
+heart,neurons,HIF1A(+),6,-0.10405444722424578,2,4,4,0.6666666666666666,-0.108418015742828,4,3,falls,False,0.6875,HIF1A,20,False,not_tested,axis does not follow age
+heart,neurons,NFAT5(+),6,-0.0712794029461123,1,5,5,0.8333333333333334,-0.07830395226028505,4,4,falls,True,0.21875,NFAT5,20,False,not_tested,axis does not follow age
+heart,neurons,ZBTB16(+),6,0.07911406875257217,5,1,5,0.8333333333333334,0.16344489248243066,4,3,rises,True,0.21875,ZBTB16,20,False,not_tested,axis does not follow age
+heart,neurons,ZNF189(+),6,-0.17134677587468647,1,5,5,0.8333333333333334,-0.22159863961255608,4,4,falls,True,0.21875,ZNF189,20,False,not_tested,axis does not follow age
+heart,neurons,ZNF518A(+),6,-0.025126738862954662,3,3,3,0.5,-0.025126738862954662,4,2,falls,False,1.0,ZNF518A,19,False,not_tested,axis does not follow age
+heart,neurons,ZNF692(+),6,0.013596544773392887,3,3,3,0.5,-0.09758144292381121,4,3,rises,False,1.0,ZNF692,18,False,not_tested,axis does not follow age
+heart,neurons,PRDM5(+),6,-0.049286224355700986,2,4,4,0.6666666666666666,0.006814283629160124,4,2,falls,False,0.6875,PRDM5,18,False,not_tested,axis does not follow age
+heart,neurons,RUNX1(+),6,-0.03789728191803535,2,4,4,0.6666666666666666,0.014598755678613521,4,2,falls,False,0.6875,RUNX1,18,False,not_tested,axis does not follow age
+heart,neurons,HAND2(+),6,0.24118006254673874,6,0,6,1.0,0.3514271482097265,4,4,rises,True,0.03125,HAND2,18,False,not_tested,axis does not follow age
+heart,neurons,NFYC(+),6,-0.11157174456670049,2,4,4,0.6666666666666666,-0.13488091113653355,4,3,falls,False,0.6875,NFYC,18,False,not_tested,axis does not follow age
+heart,neurons,RFX2(+),6,0.11243697441258643,5,1,5,0.8333333333333334,0.12472832272353226,4,3,rises,True,0.21875,RFX2,17,False,not_tested,axis does not follow age
+heart,neurons,ZSCAN30(+),6,-0.002892880632235655,3,3,3,0.5,-0.12203705563081282,4,3,falls,False,1.0,ZSCAN30,17,False,not_tested,axis does not follow age
+heart,neurons,MEF2A(+),6,0.05280524963220701,4,2,4,0.6666666666666666,0.11686664155912947,4,3,rises,False,0.6875,MEF2A,16,False,not_tested,axis does not follow age
+heart,neurons,TBX3(+),6,0.032442622174681066,4,2,4,0.6666666666666666,-0.016920316593421705,4,2,rises,False,0.6875,TBX3,16,False,not_tested,axis does not follow age
+heart,neurons,GTF2B(+),6,-0.022050673028958623,3,3,3,0.5,0.07796955463670537,4,3,falls,False,1.0,GTF2B,16,False,not_tested,axis does not follow age
+heart,neurons,SOX5(+),6,-0.02268806144760905,2,4,4,0.6666666666666666,-0.02268806144760905,4,3,falls,False,0.6875,SOX5,16,False,not_tested,axis does not follow age
+heart,neurons,OTUD4(+),6,0.012126053152174049,3,3,3,0.5,0.012126053152174049,4,2,rises,False,1.0,OTUD4,15,False,not_tested,axis does not follow age
+heart,neurons,ZNF84(+),6,0.04272733981725547,3,3,3,0.5,-0.1580384607200239,4,3,rises,False,1.0,ZNF84,15,False,not_tested,axis does not follow age
+heart,neurons,MGA(+),6,-0.12319910974076423,1,5,5,0.8333333333333334,-0.14539610322814747,4,4,falls,True,0.21875,MGA,14,False,not_tested,axis does not follow age
+heart,neurons,TCF4(+),6,-0.011364996697560005,2,4,4,0.6666666666666666,0.05237522119957256,4,2,falls,False,0.6875,TCF4,14,False,not_tested,axis does not follow age
+heart,neurons,BHLHE40(+),6,0.09160102602547718,5,1,5,0.8333333333333334,0.10077245589408955,4,3,rises,True,0.21875,BHLHE40,13,False,not_tested,axis does not follow age
+heart,neurons,RORA(+),6,0.08514837444802281,3,3,3,0.5,0.33481751055047726,4,3,rises,False,1.0,RORA,13,False,not_tested,axis does not follow age
+heart,neurons,ZNF407(+),6,0.00933337374468463,3,3,3,0.5,0.06035946310929487,4,3,rises,False,1.0,ZNF407,12,False,not_tested,axis does not follow age
+heart,neurons,ATF1(+),6,-0.11094237431959673,2,4,4,0.6666666666666666,-0.1375653321660442,4,4,falls,False,0.6875,ATF1,12,False,not_tested,axis does not follow age
+heart,neurons,ING4(+),6,-0.06619483596320863,3,3,3,0.5,-0.06619483596320863,4,2,falls,False,1.0,ING4,12,False,not_tested,axis does not follow age
+heart,neurons,ZBTB25(+),6,-0.19131398333494853,1,5,5,0.8333333333333334,-0.19131398333494853,4,4,falls,True,0.21875,ZBTB25,11,False,not_tested,axis does not follow age
+heart,neurons,MBNL2(+),6,-0.01151971373747879,1,5,5,0.8333333333333334,-0.004531390008404503,4,3,falls,True,0.21875,MBNL2,11,False,not_tested,axis does not follow age
+heart,neurons,TRPS1(+),6,-0.04139220577453773,1,5,5,0.8333333333333334,-0.04697907101423814,4,3,falls,True,0.21875,TRPS1,11,False,not_tested,axis does not follow age
+heart,neurons,ZNF432(+),6,-0.08532395165099414,1,5,5,0.8333333333333334,-0.06394544944124735,4,3,falls,True,0.21875,ZNF432,11,False,not_tested,axis does not follow age
+heart,neurons,ZBTB43(+),6,-0.08741184416243801,2,4,4,0.6666666666666666,-0.1694856810902352,4,3,falls,False,0.6875,ZBTB43,10,False,not_tested,axis does not follow age
+heart,pericytes,KLF12(+),7,0.032940056377993916,4,3,4,0.5714285714285714,0.032940056377993916,5,3,rises,False,1.0,KLF12,208,False,not_tested,axis does not follow age
+heart,pericytes,ZBTB20(+),7,-0.21833094441790094,0,7,7,1.0,-0.21833094441790094,5,5,falls,True,0.015625,ZBTB20,186,False,not_tested,axis does not follow age
+heart,pericytes,EBF1(+),7,-0.31009615384615385,0,7,7,1.0,-0.31009615384615385,5,5,falls,True,0.015625,EBF1,158,False,not_tested,axis does not follow age
+heart,pericytes,NFIB(+),7,-0.11869677897075158,2,5,5,0.7142857142857143,-0.11869677897075158,5,4,falls,False,0.453125,NFIB,98,False,not_tested,axis does not follow age
+heart,pericytes,FOXO3(+),7,0.02798216276477146,4,3,4,0.5714285714285714,0.05897754214348387,5,4,rises,False,1.0,FOXO3,92,False,not_tested,axis does not follow age
+heart,pericytes,THRB(+),7,0.07630164093565069,4,3,4,0.5714285714285714,0.11379245816485387,5,4,rises,False,1.0,THRB,91,False,not_tested,axis does not follow age
+heart,pericytes,ZBTB7C(+),7,0.180506993006993,6,1,6,0.8571428571428571,0.19466553060168074,5,5,rises,True,0.125,ZBTB7C,86,False,not_tested,axis does not follow age
+heart,pericytes,BACH1(+),7,0.10506491903618488,6,1,6,0.8571428571428571,0.20429819452533488,5,4,rises,True,0.125,BACH1,84,False,not_tested,axis does not follow age
+heart,pericytes,POU2F1(+),7,-0.06285261527608059,3,4,4,0.5714285714285714,-0.06285261527608059,5,3,falls,False,1.0,POU2F1,81,False,not_tested,axis does not follow age
+heart,pericytes,ETS1(+),7,-0.12781595806639487,1,6,6,0.8571428571428571,-0.12781595806639487,5,5,falls,True,0.125,ETS1,79,False,not_tested,axis does not follow age
+heart,pericytes,ZNF148(+),7,-0.05177635410599884,2,5,5,0.7142857142857143,-0.05177635410599884,5,3,falls,False,0.453125,ZNF148,79,False,not_tested,axis does not follow age
+heart,pericytes,FLI1(+),7,-0.064368288164534,1,6,6,0.8571428571428571,-0.064368288164534,5,5,falls,True,0.125,FLI1,76,False,not_tested,axis does not follow age
+heart,pericytes,PPARG(+),7,-0.11846362592631249,1,6,6,0.8571428571428571,-0.2120251758607923,5,5,falls,True,0.125,PPARG,68,False,not_tested,axis does not follow age
+heart,pericytes,NR3C1(+),7,0.04966078697421981,6,1,6,0.8571428571428571,0.2132090856144438,5,5,rises,True,0.125,NR3C1,68,False,not_tested,axis does not follow age
+heart,pericytes,MZF1(+),7,-0.13162492719860222,0,7,7,1.0,-0.13162492719860222,5,5,falls,True,0.015625,MZF1,67,False,not_tested,axis does not follow age
+heart,pericytes,TCF7L1(+),7,-0.025386612307922697,3,4,4,0.5714285714285714,0.011224261205592997,5,3,falls,False,1.0,TCF7L1,66,False,not_tested,axis does not follow age
+heart,pericytes,ARNT(+),7,0.005864538056718025,4,3,4,0.5714285714285714,-0.07955759917797034,5,3,rises,False,1.0,ARNT,65,False,not_tested,axis does not follow age
+heart,pericytes,FOXP1(+),7,0.0608705346555085,4,3,4,0.5714285714285714,0.10230531747524495,5,4,rises,False,1.0,FOXP1,64,False,not_tested,axis does not follow age
+heart,pericytes,EP300(+),7,-0.07608619685497961,1,6,6,0.8571428571428571,-0.07608619685497961,5,4,falls,True,0.125,EP300,64,False,not_tested,axis does not follow age
+heart,pericytes,CREB3L2(+),7,-0.07989473021473892,2,5,5,0.7142857142857143,-0.10114355700507652,5,4,falls,False,0.453125,CREB3L2,62,True,not_tested,axis does not follow age
+heart,pericytes,MEF2C(+),7,-0.05563093622795115,2,5,5,0.7142857142857143,-0.15816640842309634,5,4,falls,False,0.453125,MEF2C,58,False,not_tested,axis does not follow age
+heart,pericytes,NFIC(+),7,-0.10026671420968533,2,5,5,0.7142857142857143,-0.10026671420968533,5,4,falls,False,0.453125,NFIC,57,False,not_tested,axis does not follow age
+heart,pericytes,ZNF407(+),7,-0.1767366102264454,2,5,5,0.7142857142857143,-0.1767366102264454,5,4,falls,False,0.453125,ZNF407,56,False,not_tested,axis does not follow age
+heart,pericytes,KLF6(+),7,0.0998907127687471,4,3,4,0.5714285714285714,0.0998907127687471,5,3,rises,False,1.0,KLF6,56,False,not_tested,axis does not follow age
+heart,pericytes,PBX1(+),7,-0.19017305430582265,1,6,6,0.8571428571428571,-0.19017305430582265,5,4,falls,True,0.125,PBX1,54,False,not_tested,axis does not follow age
+heart,pericytes,MEF2A(+),7,-0.16800445930880714,1,6,6,0.8571428571428571,-0.16800445930880714,5,5,falls,True,0.125,MEF2A,54,False,not_tested,axis does not follow age
+heart,pericytes,SP1(+),7,-0.017898963865553442,3,4,4,0.5714285714285714,-0.017898963865553442,5,3,falls,False,1.0,SP1,52,False,not_tested,axis does not follow age
+heart,pericytes,CHD1(+),7,-0.019207786133534795,2,5,5,0.7142857142857143,-0.019207786133534795,5,4,falls,False,0.453125,CHD1,52,False,not_tested,axis does not follow age
+heart,pericytes,FOXO1(+),7,-0.020919871124358273,2,5,5,0.7142857142857143,-0.012264992623569735,5,3,falls,False,0.453125,FOXO1,50,False,not_tested,axis does not follow age
+heart,pericytes,ELF2(+),7,-0.0345038266126439,2,5,5,0.7142857142857143,-0.030373496950658985,5,3,falls,False,0.453125,ELF2,49,False,not_tested,axis does not follow age
+heart,pericytes,ZBTB16(+),7,0.06286546301688993,5,2,5,0.7142857142857143,0.06286546301688993,5,3,rises,False,0.453125,ZBTB16,49,False,not_tested,axis does not follow age
+heart,pericytes,BACH2(+),7,-0.054068863383931874,2,5,5,0.7142857142857143,-0.054068863383931874,5,4,falls,False,0.453125,BACH2,48,False,not_tested,axis does not follow age
+heart,pericytes,FOXP2(+),7,-0.14014400513957942,3,4,4,0.5714285714285714,-0.14014400513957942,5,3,falls,False,1.0,FOXP2,47,False,not_tested,axis does not follow age
+heart,pericytes,SREBF1(+),7,-0.18626098260887108,1,6,6,0.8571428571428571,-0.19811625839004504,5,5,falls,True,0.125,SREBF1,47,False,not_tested,axis does not follow age
+heart,pericytes,ELF1(+),7,-0.14460979702962654,2,5,5,0.7142857142857143,-0.1525173841834011,5,4,falls,False,0.453125,ELF1,46,False,not_tested,axis does not follow age
+heart,pericytes,SP3(+),7,-0.1617472335468841,2,5,5,0.7142857142857143,-0.1617472335468841,5,4,falls,False,0.453125,SP3,46,False,not_tested,axis does not follow age
+heart,pericytes,UBE2K(+),7,-0.14377689223748505,1,6,6,0.8571428571428571,-0.10202331167321732,5,4,falls,True,0.125,UBE2K,45,False,not_tested,axis does not follow age
+heart,pericytes,NR2C2(+),7,-0.12584955038739315,2,5,5,0.7142857142857143,-0.12584955038739315,5,4,falls,False,0.453125,NR2C2,45,False,not_tested,axis does not follow age
+heart,pericytes,ARID5B(+),7,0.0945720255674227,7,0,7,1.0,0.2334521571297074,5,5,rises,True,0.015625,ARID5B,43,False,not_tested,axis does not follow age
+heart,pericytes,CEBPD(+),7,0.320459426670113,6,1,6,0.8571428571428571,0.320459426670113,5,4,rises,True,0.125,CEBPD,41,False,not_tested,axis does not follow age
+heart,pericytes,PURA(+),7,0.03616304395315731,4,3,4,0.5714285714285714,0.03616304395315731,5,3,rises,False,1.0,PURA,40,False,not_tested,axis does not follow age
+heart,pericytes,ZFX(+),7,-0.11483598518779713,0,7,7,1.0,-0.12361893370805105,5,5,falls,True,0.015625,ZFX,39,False,not_tested,axis does not follow age
+heart,pericytes,ZNF91(+),7,-0.02437873155131651,2,5,5,0.7142857142857143,-0.02437873155131651,5,4,falls,False,0.453125,ZNF91,39,False,not_tested,axis does not follow age
+heart,pericytes,RXRA(+),7,-0.040492992891252584,2,5,5,0.7142857142857143,-0.02732148310596824,5,3,falls,False,0.453125,RXRA,39,False,not_tested,axis does not follow age
+heart,pericytes,NFE2L2(+),7,-0.002038581191159591,3,4,4,0.5714285714285714,0.0469958611228715,5,3,falls,False,1.0,NFE2L2,39,False,not_tested,axis does not follow age
+heart,pericytes,ETS2(+),7,0.10738278659463045,6,1,6,0.8571428571428571,0.07655798337776676,5,4,rises,True,0.125,ETS2,39,False,not_tested,axis does not follow age
+heart,pericytes,ZXDC(+),7,-0.22686063053799202,0,7,7,1.0,-0.2686358065874162,5,5,falls,True,0.015625,ZXDC,39,False,not_tested,axis does not follow age
+heart,pericytes,NR2F2(+),7,0.38380143504521297,6,1,6,0.8571428571428571,0.38380143504521297,5,5,rises,True,0.125,NR2F2,38,False,not_tested,axis does not follow age
+heart,pericytes,HLTF(+),7,-0.06592649202470113,2,5,5,0.7142857142857143,-0.06592649202470113,5,4,falls,False,0.453125,HLTF,38,False,not_tested,axis does not follow age
+heart,pericytes,TAF1(+),7,-0.08733974475252461,1,6,6,0.8571428571428571,-0.08733974475252461,5,5,falls,True,0.125,TAF1,37,False,not_tested,axis does not follow age
+heart,pericytes,ZFP64(+),7,-0.07460521656458623,2,5,5,0.7142857142857143,-0.07460521656458623,5,4,falls,False,0.453125,ZFP64,37,False,not_tested,axis does not follow age
+heart,pericytes,GLI3(+),7,-0.057523696840186336,3,4,4,0.5714285714285714,0.014316784838472176,5,3,falls,False,1.0,GLI3,37,False,not_tested,axis does not follow age
+heart,pericytes,STAT2(+),7,0.01936558727610553,4,3,4,0.5714285714285714,0.01936558727610553,5,3,rises,False,1.0,STAT2,37,False,not_tested,axis does not follow age
+heart,pericytes,PML(+),7,0.12712571965944602,5,2,5,0.7142857142857143,0.15047435434423928,5,4,rises,False,0.453125,PML,37,False,not_tested,axis does not follow age
+heart,pericytes,IRF2(+),7,-0.04174100633373589,2,5,5,0.7142857142857143,-0.04174100633373589,5,4,falls,False,0.453125,IRF2,36,False,not_tested,axis does not follow age
+heart,pericytes,KLF8(+),7,0.005930097814779737,4,3,4,0.5714285714285714,-0.049036786235406485,5,3,rises,False,1.0,KLF8,36,False,not_tested,axis does not follow age
+heart,pericytes,BHLHE40(+),7,-0.011823590200544857,3,4,4,0.5714285714285714,-0.021139652855528508,5,4,falls,False,1.0,BHLHE40,36,True,not_tested,axis does not follow age
+heart,pericytes,MGA(+),7,-0.01273035905094625,2,5,5,0.7142857142857143,-0.00415697230992202,5,3,falls,False,0.453125,MGA,36,False,not_tested,axis does not follow age
+heart,pericytes,GPBP1L1(+),7,-0.0489603355714273,2,5,5,0.7142857142857143,-0.08684503901895206,5,4,falls,False,0.453125,GPBP1L1,36,False,not_tested,axis does not follow age
+heart,pericytes,NFE2L1(+),7,0.20693352167531107,5,2,5,0.7142857142857143,0.20693352167531107,5,4,rises,False,0.453125,NFE2L1,36,False,not_tested,axis does not follow age
+heart,pericytes,SIN3A(+),7,-0.038515056593812456,3,4,4,0.5714285714285714,-0.038515056593812456,5,3,falls,False,1.0,SIN3A,35,False,not_tested,axis does not follow age
+heart,pericytes,SMAD3(+),7,-0.14909785901307354,1,6,6,0.8571428571428571,-0.17436408072146292,5,5,falls,True,0.125,SMAD3,35,False,not_tested,axis does not follow age
+heart,pericytes,PLAGL1(+),7,-0.1573231628111036,1,6,6,0.8571428571428571,-0.1573231628111036,5,5,falls,True,0.125,PLAGL1,34,False,not_tested,axis does not follow age
+heart,pericytes,THRA(+),7,0.0670124256790356,4,3,4,0.5714285714285714,0.0670124256790356,5,3,rises,False,1.0,THRA,34,False,not_tested,axis does not follow age
+heart,pericytes,ZNF704(+),7,0.09036241442753039,7,0,7,1.0,0.1850028235819408,5,5,rises,True,0.015625,ZNF704,34,False,not_tested,axis does not follow age
+heart,pericytes,HDX(+),7,0.04203404459801378,4,3,4,0.5714285714285714,0.04203404459801378,5,3,rises,False,1.0,HDX,33,False,not_tested,axis does not follow age
+heart,pericytes,JUND(+),7,0.1410144240210835,7,0,7,1.0,0.1410144240210835,5,5,rises,True,0.015625,JUND,33,False,not_tested,axis does not follow age
+heart,pericytes,GABPB1(+),7,0.03809387456016313,4,3,4,0.5714285714285714,0.047145672602383365,5,4,rises,False,1.0,GABPB1,33,False,not_tested,axis does not follow age
+heart,pericytes,GATA6(+),7,0.09557491098303522,5,2,5,0.7142857142857143,0.09557491098303522,5,4,rises,False,0.453125,GATA6,32,True,not_tested,axis does not follow age
+heart,pericytes,SMAD5(+),7,-0.12695316586608202,0,7,7,1.0,-0.12695316586608202,5,5,falls,True,0.015625,SMAD5,32,False,not_tested,axis does not follow age
+heart,pericytes,HIC1(+),7,-0.017719605788000345,3,4,4,0.5714285714285714,-0.040274763955126455,5,3,falls,False,1.0,HIC1,32,False,not_tested,axis does not follow age
+heart,pericytes,JUN(+),7,0.24952410623951138,7,0,7,1.0,0.24952410623951138,5,5,rises,True,0.015625,JUN,31,False,not_tested,axis does not follow age
+heart,pericytes,STAT6(+),7,-0.1261541026214982,2,5,5,0.7142857142857143,-0.1261541026214982,5,3,falls,False,0.453125,STAT6,31,False,not_tested,axis does not follow age
+heart,pericytes,RARB(+),7,-0.0637068272460787,2,5,5,0.7142857142857143,-0.0637068272460787,5,4,falls,False,0.453125,RARB,29,False,not_tested,axis does not follow age
+heart,pericytes,MITF(+),7,0.008521494704200432,4,3,4,0.5714285714285714,0.008521494704200432,5,3,rises,False,1.0,MITF,28,True,not_tested,axis does not follow age
+heart,pericytes,ZBTB11(+),7,-0.0833488817814475,1,6,6,0.8571428571428571,-0.0833488817814475,5,4,falls,True,0.125,ZBTB11,28,False,not_tested,axis does not follow age
+heart,pericytes,YY1(+),7,-0.07374844435416093,3,4,4,0.5714285714285714,-0.15852235733341727,5,3,falls,False,1.0,YY1,26,False,not_tested,axis does not follow age
+heart,pericytes,BCLAF1(+),7,-0.024032232422851813,3,4,4,0.5714285714285714,-0.024032232422851813,5,3,falls,False,1.0,BCLAF1,25,False,not_tested,axis does not follow age
+heart,pericytes,RFX3(+),7,-0.014579100525518182,3,4,4,0.5714285714285714,0.03176328028682044,5,3,falls,False,1.0,RFX3,25,False,not_tested,axis does not follow age
+heart,pericytes,TEAD1(+),7,0.055228080720148,4,3,4,0.5714285714285714,0.055228080720148,5,3,rises,False,1.0,TEAD1,24,False,not_tested,axis does not follow age
+heart,pericytes,KLF9(+),7,-0.0006061244185037166,2,5,5,0.7142857142857143,-0.05065132912042593,5,3,falls,False,0.453125,KLF9,24,False,not_tested,axis does not follow age
+heart,pericytes,SKI(+),7,-0.0657797690943888,2,5,5,0.7142857142857143,-0.1460984973115504,5,4,falls,False,0.453125,SKI,23,False,not_tested,axis does not follow age
+heart,pericytes,RARA(+),7,-0.022751004688523917,3,4,4,0.5714285714285714,-0.022751004688523917,5,3,falls,False,1.0,RARA,23,False,not_tested,axis does not follow age
+heart,pericytes,AHDC1(+),7,-0.09044047151305798,2,5,5,0.7142857142857143,-0.06959081485187124,5,3,falls,False,0.453125,AHDC1,23,False,not_tested,axis does not follow age
+heart,pericytes,ELK4(+),7,0.004759992506503893,4,3,4,0.5714285714285714,0.02517275271438328,5,3,rises,False,1.0,ELK4,22,False,not_tested,axis does not follow age
+heart,pericytes,ZNF263(+),7,0.005354609656718571,4,3,4,0.5714285714285714,0.012763847865043322,5,3,rises,False,1.0,ZNF263,22,False,not_tested,axis does not follow age
+heart,pericytes,TBP(+),7,0.08925284406446932,4,3,4,0.5714285714285714,-0.0760023024400047,5,3,rises,False,1.0,TBP,22,False,not_tested,axis does not follow age
+heart,pericytes,STAT1(+),7,-0.034184580775948846,3,4,4,0.5714285714285714,-0.03786731966779986,5,3,falls,False,1.0,STAT1,22,False,not_tested,axis does not follow age
+heart,pericytes,SREBF2(+),7,-0.15877068451864576,2,5,5,0.7142857142857143,-0.16102373866082378,5,4,falls,False,0.453125,SREBF2,21,False,not_tested,axis does not follow age
+heart,pericytes,BPTF(+),7,0.06608253855019545,4,3,4,0.5714285714285714,0.06608253855019545,5,3,rises,False,1.0,BPTF,21,False,not_tested,axis does not follow age
+heart,pericytes,ZBTB10(+),7,-0.11169867320724605,3,4,4,0.5714285714285714,-0.11169867320724605,5,3,falls,False,1.0,ZBTB10,21,False,not_tested,axis does not follow age
+heart,pericytes,ZBTB1(+),7,-0.013402127815818421,2,5,5,0.7142857142857143,-0.013402127815818421,5,4,falls,False,0.453125,ZBTB1,21,False,not_tested,axis does not follow age
+heart,pericytes,NCALD(+),7,-0.13169519571209723,2,5,5,0.7142857142857143,-0.13169519571209723,5,4,falls,False,0.453125,NCALD,21,False,not_tested,axis does not follow age
+heart,pericytes,NFATC3(+),7,-0.10895875843208118,1,6,6,0.8571428571428571,-0.09023791735188107,5,4,falls,True,0.125,NFATC3,21,False,not_tested,axis does not follow age
+heart,pericytes,STAT3(+),7,0.05032472620968848,5,2,5,0.7142857142857143,0.05032472620968848,5,4,rises,False,0.453125,STAT3,21,False,not_tested,axis does not follow age
+heart,pericytes,ZNF322(+),7,0.025304131571820584,4,3,4,0.5714285714285714,0.025304131571820584,5,3,rises,False,1.0,ZNF322,20,False,not_tested,axis does not follow age
+heart,pericytes,HIF1A(+),7,0.038935552597542326,5,2,5,0.7142857142857143,0.038935552597542326,5,4,rises,False,0.453125,HIF1A,20,False,not_tested,axis does not follow age
+heart,pericytes,FOSL2(+),7,0.07218108193302693,5,2,5,0.7142857142857143,0.07218108193302693,5,4,rises,False,0.453125,FOSL2,20,False,not_tested,axis does not follow age
+heart,pericytes,ZBTB44(+),7,-0.04469976991809008,2,5,5,0.7142857142857143,-0.04469976991809008,5,4,falls,False,0.453125,ZBTB44,18,False,not_tested,axis does not follow age
+heart,pericytes,ATF2(+),7,-0.024851161736557135,3,4,4,0.5714285714285714,-0.024851161736557135,5,3,falls,False,1.0,ATF2,17,False,not_tested,axis does not follow age
+heart,pericytes,HMBOX1(+),7,-0.06125860018332415,2,5,5,0.7142857142857143,-0.05503796040941261,5,3,falls,False,0.453125,HMBOX1,17,False,not_tested,axis does not follow age
+heart,pericytes,SETDB1(+),7,0.00976163288125414,4,3,4,0.5714285714285714,-0.004032639739267607,5,3,rises,False,1.0,SETDB1,17,False,not_tested,axis does not follow age
+heart,pericytes,SOX6(+),7,0.19020332735979972,7,0,7,1.0,0.2924867060550518,5,5,rises,True,0.015625,SOX6,17,False,not_tested,axis does not follow age
+heart,pericytes,HEYL(+),7,0.20501818450800352,7,0,7,1.0,0.20501818450800352,5,5,rises,True,0.015625,HEYL,17,False,not_tested,axis does not follow age
+heart,pericytes,RB1(+),7,-0.12067533590811952,1,6,6,0.8571428571428571,-0.12067533590811952,5,5,falls,True,0.125,RB1,16,False,not_tested,axis does not follow age
+heart,pericytes,FOS(+),7,0.11282560483707213,5,2,5,0.7142857142857143,0.11282560483707213,5,4,rises,False,0.453125,FOS,16,True,not_tested,axis does not follow age
+heart,pericytes,HOXB2(+),7,-0.049779568804953093,2,5,5,0.7142857142857143,-0.07408688916762154,5,4,falls,False,0.453125,HOXB2,15,False,not_tested,axis does not follow age
+heart,pericytes,JUNB(+),7,0.07928218496955257,6,1,6,0.8571428571428571,0.07928218496955257,5,4,rises,True,0.125,JUNB,15,False,not_tested,axis does not follow age
+heart,pericytes,TCF4(+),7,-0.17154218082028116,1,6,6,0.8571428571428571,-0.17154218082028116,5,5,falls,True,0.125,TCF4,15,False,not_tested,axis does not follow age
+heart,pericytes,ZNF708(+),7,-0.16079554631766585,0,7,7,1.0,-0.16079554631766585,5,5,falls,True,0.015625,ZNF708,14,False,not_tested,axis does not follow age
+heart,pericytes,NFKB1(+),7,0.02044720460430205,4,3,4,0.5714285714285714,0.021021117958249652,5,4,rises,False,1.0,NFKB1,14,False,not_tested,axis does not follow age
+heart,pericytes,ETV1(+),7,-0.013803394176522094,3,4,4,0.5714285714285714,0.04567163887498394,5,3,falls,False,1.0,ETV1,14,False,not_tested,axis does not follow age
+heart,pericytes,ZNF25(+),7,-0.04739817678296737,3,4,4,0.5714285714285714,0.018204756968170616,5,3,falls,False,1.0,ZNF25,13,False,not_tested,axis does not follow age
+heart,pericytes,ZNF236(+),7,-0.15080290303652977,1,6,6,0.8571428571428571,-0.15080290303652977,5,4,falls,True,0.125,ZNF236,13,False,not_tested,axis does not follow age
+heart,pericytes,ZBTB40(+),7,-0.13587217560102738,1,6,6,0.8571428571428571,-0.13587217560102738,5,4,falls,True,0.125,ZBTB40,13,False,not_tested,axis does not follow age
+heart,pericytes,TFDP2(+),7,-0.05330303926009229,3,4,4,0.5714285714285714,-0.05330303926009229,5,3,falls,False,1.0,TFDP2,13,False,not_tested,axis does not follow age
+heart,pericytes,STAT5B(+),7,0.05916144985540296,6,1,6,0.8571428571428571,0.05916144985540296,5,5,rises,True,0.125,STAT5B,13,False,not_tested,axis does not follow age
+heart,pericytes,NFIL3(+),7,0.04808760365129993,5,2,5,0.7142857142857143,0.03658579223015728,5,3,rises,False,0.453125,NFIL3,13,False,not_tested,axis does not follow age
+heart,pericytes,SMAD4(+),7,0.0015460045975915927,4,3,4,0.5714285714285714,0.0015460045975915927,5,3,rises,False,1.0,SMAD4,13,False,not_tested,axis does not follow age
+heart,pericytes,HMGXB4(+),7,-0.03278554368692205,1,6,6,0.8571428571428571,-0.026519540482961273,5,4,falls,True,0.125,HMGXB4,12,False,not_tested,axis does not follow age
+heart,pericytes,SP4(+),7,-0.05914391508461162,1,6,6,0.8571428571428571,-0.05914391508461162,5,4,falls,True,0.125,SP4,12,False,not_tested,axis does not follow age
+heart,pericytes,SOX5(+),7,-0.046520734000822135,3,4,4,0.5714285714285714,0.05269041612603543,5,3,falls,False,1.0,SOX5,12,False,not_tested,axis does not follow age
+heart,pericytes,LCOR(+),7,-0.00021081420668984452,3,4,4,0.5714285714285714,-0.018957043721680382,5,4,falls,False,1.0,LCOR,11,False,not_tested,axis does not follow age
+heart,pericytes,ZNF680(+),7,-0.10590733937997228,3,4,4,0.5714285714285714,0.023028216577975963,5,3,falls,False,1.0,ZNF680,11,False,not_tested,axis does not follow age
+heart,pericytes,NFIA(+),7,-0.029625580534223397,3,4,4,0.5714285714285714,0.14772145315362697,5,3,falls,False,1.0,NFIA,11,False,not_tested,axis does not follow age
+heart,pericytes,DNMT1(+),7,0.06807276695828679,4,3,4,0.5714285714285714,0.06807276695828679,5,3,rises,False,1.0,DNMT1,11,False,not_tested,axis does not follow age
+heart,pericytes,RFX2(+),7,-0.016635846780892815,2,5,5,0.7142857142857143,-0.010910665029313347,5,3,falls,False,0.453125,RFX2,10,False,not_tested,axis does not follow age
+heart,pericytes,MECP2(+),7,-0.030076075236928266,3,4,4,0.5714285714285714,-0.030076075236928266,5,3,falls,False,1.0,MECP2,10,False,not_tested,axis does not follow age
+heart,smooth muscle cells,KLF12(+),5,-0.08879499634040855,0,5,5,1.0,-0.1487656287424011,4,4,falls,True,0.0625,KLF12,307,False,not_tested,axis does not follow age
+heart,smooth muscle cells,NFIA(+),5,0.20997524938123457,4,1,4,0.8,0.14460939032164355,4,3,rises,True,0.375,NFIA,209,True,not_tested,axis does not follow age
+heart,smooth muscle cells,SP3(+),5,-0.03027525688142204,2,3,3,0.6,-0.007362878801315902,4,2,falls,False,1.0,SP3,186,False,not_tested,axis does not follow age
+heart,smooth muscle cells,THRB(+),5,0.0795319882997075,4,1,4,0.8,0.1493880275176601,4,3,rises,True,0.375,THRB,179,True,not_tested,axis does not follow age
+heart,smooth muscle cells,ZBTB20(+),5,-0.10566747995817356,2,3,3,0.6,-0.14634286776813346,4,3,falls,False,1.0,ZBTB20,178,False,not_tested,axis does not follow age
+heart,smooth muscle cells,FOXO3(+),5,-0.0522612116443745,1,4,4,0.8,-0.026280316381772053,4,3,falls,True,0.375,FOXO3,162,False,not_tested,axis does not follow age
+heart,smooth muscle cells,JUNB(+),5,0.36454961374034356,4,1,4,0.8,0.4585819896901133,4,3,rises,True,0.375,JUNB,157,False,not_tested,axis does not follow age
+heart,smooth muscle cells,CREM(+),5,0.4099071597167584,4,1,4,0.8,0.42301948577360976,4,3,rises,True,0.375,CREM,139,False,not_tested,axis does not follow age
+heart,smooth muscle cells,NFIB(+),5,-0.12197554938873474,0,5,5,1.0,-0.11966109193711516,4,4,falls,True,0.0625,NFIB,138,False,not_tested,axis does not follow age
+heart,smooth muscle cells,FOSL2(+),5,0.34533235744227825,5,0,5,1.0,0.4155646838352225,4,4,rises,True,0.0625,FOSL2,124,False,not_tested,axis does not follow age
+heart,smooth muscle cells,TCF7L2(+),5,0.21742963603699514,5,0,5,1.0,0.2255656371192295,4,4,rises,True,0.0625,TCF7L2,121,True,not_tested,axis does not follow age
+heart,smooth muscle cells,ZBTB7C(+),5,-0.3545478741100539,0,5,5,1.0,-0.3362955890197423,4,4,falls,True,0.0625,ZBTB7C,117,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ELF1(+),5,0.11895515342250194,4,1,4,0.8,0.12523568058019485,4,3,rises,True,0.375,ELF1,116,True,not_tested,axis does not follow age
+heart,smooth muscle cells,CHD1(+),5,0.2722320180983432,4,1,4,0.8,0.384125450433908,4,3,rises,True,0.375,CHD1,112,False,not_tested,axis does not follow age
+heart,smooth muscle cells,TAF1(+),5,-0.00601515037875947,2,3,3,0.6,0.006530386952161367,4,2,falls,False,1.0,TAF1,109,False,not_tested,axis does not follow age
+heart,smooth muscle cells,BACH1(+),5,-0.13943043449331294,0,5,5,1.0,-0.15252245564162104,4,4,falls,True,0.0625,BACH1,109,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ETS1(+),5,-0.051011840181140626,2,3,3,0.6,-0.0831096147577017,4,3,falls,False,1.0,ETS1,104,False,not_tested,axis does not follow age
+heart,smooth muscle cells,YY1(+),5,0.0257546562014245,4,1,4,0.8,0.025028498017816817,4,3,rises,True,0.375,YY1,99,False,not_tested,axis does not follow age
+heart,smooth muscle cells,TCF7L1(+),5,-0.15427585689642243,0,5,5,1.0,-0.14411896182460565,4,4,falls,True,0.0625,TCF7L1,98,False,not_tested,axis does not follow age
+heart,smooth muscle cells,POU2F1(+),5,-0.12232485186476122,0,5,5,1.0,-0.13593037456502416,4,4,falls,True,0.0625,POU2F1,96,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ATF3(+),5,0.12394064363329801,4,1,4,0.8,0.12587537936116502,4,3,rises,True,0.375,ATF3,94,False,not_tested,axis does not follow age
+heart,smooth muscle cells,CREB3L2(+),5,0.11099374542551067,4,1,4,0.8,0.17590349566666827,4,3,rises,True,0.375,CREB3L2,91,False,not_tested,axis does not follow age
+heart,smooth muscle cells,BCLAF1(+),5,-0.025289891731004453,1,4,4,0.8,-0.03482801460322065,4,3,falls,True,0.375,BCLAF1,90,False,not_tested,axis does not follow age
+heart,smooth muscle cells,BACH2(+),5,0.3009598110320048,4,1,4,0.8,0.30902303461632313,4,3,rises,True,0.375,BACH2,87,False,not_tested,axis does not follow age
+heart,smooth muscle cells,SREBF2(+),5,-0.1855828731119835,0,5,5,1.0,-0.18520617310016838,4,4,falls,True,0.0625,SREBF2,87,False,not_tested,axis does not follow age
+heart,smooth muscle cells,KLF6(+),5,0.10911118856744507,4,1,4,0.8,0.06268570939450835,4,3,rises,True,0.375,KLF6,84,False,not_tested,axis does not follow age
+heart,smooth muscle cells,KLF9(+),5,0.09395436664044059,3,2,3,0.6,0.11559868175657667,4,3,rises,False,1.0,KLF9,84,False,not_tested,axis does not follow age
+heart,smooth muscle cells,STAT1(+),5,0.06595594131798671,5,0,5,1.0,0.11829661739384778,4,4,rises,True,0.0625,STAT1,83,False,not_tested,axis does not follow age
+heart,smooth muscle cells,SOX5(+),5,-0.09996099902497564,2,3,3,0.6,-0.017539107842854437,4,2,falls,False,1.0,SOX5,82,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZXDC(+),5,0.022350110854285583,4,1,4,0.8,0.043401648660817055,4,3,rises,True,0.375,ZXDC,82,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ELF2(+),5,0.02794020456333595,3,2,3,0.6,-0.014593484291823836,4,2,rises,False,1.0,ELF2,79,False,not_tested,axis does not follow age
+heart,smooth muscle cells,UBE2K(+),5,0.13380934523363086,4,1,4,0.8,0.12759316100182666,4,3,rises,True,0.375,UBE2K,79,False,not_tested,axis does not follow age
+heart,smooth muscle cells,MZF1(+),5,0.05099167509650081,4,1,4,0.8,0.08887034988151718,4,4,rises,True,0.375,MZF1,73,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ELK4(+),5,0.018414474381171386,4,1,4,0.8,0.06376883245857594,4,3,rises,True,0.375,ELK4,72,False,not_tested,axis does not follow age
+heart,smooth muscle cells,SP4(+),5,-0.012942186287406591,2,3,3,0.6,-0.026745212329835504,4,3,falls,False,1.0,SP4,72,False,not_tested,axis does not follow age
+heart,smooth muscle cells,KLF8(+),5,-0.03159755178787884,1,4,4,0.8,-0.023134780094623577,4,3,falls,True,0.375,KLF8,70,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ETV6(+),5,0.09568528717545238,3,2,3,0.6,0.11510301305443932,4,3,rises,False,1.0,ETV6,69,False,not_tested,axis does not follow age
+heart,smooth muscle cells,IKZF2(+),5,0.030773199407710106,3,2,3,0.6,0.0034878474480243803,4,2,rises,False,1.0,IKZF2,69,False,not_tested,axis does not follow age
+heart,smooth muscle cells,NR3C1(+),5,-0.024876621915547893,0,5,5,1.0,-0.09312337123837004,4,4,falls,True,0.0625,NR3C1,67,False,not_tested,axis does not follow age
+heart,smooth muscle cells,NR2C2(+),5,-0.16159911970378038,1,4,4,0.8,-0.11529869499317938,4,3,falls,True,0.375,NR2C2,66,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ATF4(+),5,0.17213464739802525,5,0,5,1.0,0.23172461622449378,4,4,rises,True,0.0625,ATF4,62,False,not_tested,axis does not follow age
+heart,smooth muscle cells,NR1D2(+),5,-0.09720245985092489,1,4,4,0.8,-0.09855726033799464,4,4,falls,True,0.375,NR1D2,60,False,not_tested,axis does not follow age
+heart,smooth muscle cells,TBP(+),5,-0.10868968530659465,1,4,4,0.8,-0.09599694761084948,4,3,falls,True,0.375,TBP,60,False,not_tested,axis does not follow age
+heart,smooth muscle cells,MAFK(+),5,0.0659146839598879,3,2,3,0.6,0.02129243592811306,4,2,rises,False,1.0,MAFK,59,False,not_tested,axis does not follow age
+heart,smooth muscle cells,RARB(+),5,-0.22911000190548586,0,5,5,1.0,-0.23861804196096797,4,4,falls,True,0.0625,RARB,58,True,not_tested,axis does not follow age
+heart,smooth muscle cells,NR2C1(+),5,-0.07213888110678127,0,5,5,1.0,-0.04393819936858022,4,4,falls,True,0.0625,NR2C1,58,False,not_tested,axis does not follow age
+heart,smooth muscle cells,NFE2L1(+),5,0.0704994306073978,3,2,3,0.6,0.01011391805633658,4,2,rises,False,1.0,NFE2L1,58,False,not_tested,axis does not follow age
+heart,smooth muscle cells,FOXO1(+),5,-0.05311250914877912,1,4,4,0.8,-0.04281267523298067,4,3,falls,True,0.375,FOXO1,58,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF407(+),5,0.01825557809330629,3,2,3,0.6,0.039180072072097546,4,3,rises,False,1.0,ZNF407,58,False,not_tested,axis does not follow age
+heart,smooth muscle cells,JUN(+),5,-0.05461160092390791,0,5,5,1.0,-0.053894282316978494,4,4,falls,True,0.0625,JUN,57,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF263(+),5,0.16304231162114885,4,1,4,0.8,0.1984970327074628,4,3,rises,True,0.375,ZNF263,57,False,not_tested,axis does not follow age
+heart,smooth muscle cells,MAX(+),5,-0.041019734098766907,2,3,3,0.6,-0.0163717861816807,4,2,falls,False,1.0,MAX,56,False,not_tested,axis does not follow age
+heart,smooth muscle cells,PPARG(+),5,-0.21351683792094805,0,5,5,1.0,-0.1780998232291957,4,4,falls,True,0.0625,PPARG,55,False,not_tested,axis does not follow age
+heart,smooth muscle cells,BPTF(+),5,-0.1671713479379927,0,5,5,1.0,-0.16961102495708605,4,4,falls,True,0.0625,BPTF,52,False,not_tested,axis does not follow age
+heart,smooth muscle cells,GABPB1(+),5,-0.0692897991547968,1,4,4,0.8,-0.04887674730682417,4,3,falls,True,0.375,GABPB1,52,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF846(+),5,0.06524944235642106,3,2,3,0.6,0.02465097612845522,4,2,rises,False,1.0,ZNF846,52,False,not_tested,axis does not follow age
+heart,smooth muscle cells,MXD4(+),5,0.07434451541241362,3,2,3,0.6,0.011726208522905443,4,2,rises,False,1.0,MXD4,52,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZBTB11(+),5,-0.1542205497187832,2,3,3,0.6,-0.16873486512649738,4,3,falls,False,1.0,ZBTB11,52,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZBTB10(+),5,-0.0034438835837590537,2,3,3,0.6,-0.020751856934967325,4,3,falls,False,1.0,ZBTB10,49,False,not_tested,axis does not follow age
+heart,smooth muscle cells,SIN3A(+),5,0.060419200030567104,3,2,3,0.6,-0.023880275290667757,4,2,rises,False,1.0,SIN3A,49,False,not_tested,axis does not follow age
+heart,smooth muscle cells,CEBPD(+),5,0.1566663501254588,4,1,4,0.8,0.16851636737729891,4,3,rises,True,0.375,CEBPD,48,False,not_tested,axis does not follow age
+heart,smooth muscle cells,BCL6(+),5,0.05537574301383873,5,0,5,1.0,0.04954799401800225,4,4,rises,True,0.0625,BCL6,48,False,not_tested,axis does not follow age
+heart,smooth muscle cells,CTCF(+),5,-0.002316874124358824,2,3,3,0.6,0.011824628862591124,4,2,falls,False,1.0,CTCF,48,False,not_tested,axis does not follow age
+heart,smooth muscle cells,GATA6(+),5,0.055573067646441834,4,1,4,0.8,0.08797625636400958,4,3,rises,True,0.375,GATA6,46,False,not_tested,axis does not follow age
+heart,smooth muscle cells,GLI3(+),5,0.1722090054833501,4,1,4,0.8,0.14445376795881051,4,3,rises,True,0.375,GLI3,45,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF507(+),5,-0.15800622905265457,0,5,5,1.0,-0.1082678477828393,4,4,falls,True,0.0625,ZNF507,44,False,not_tested,axis does not follow age
+heart,smooth muscle cells,PURA(+),5,-0.018218458386071123,2,3,3,0.6,0.021329545733282614,4,2,falls,False,1.0,PURA,44,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ATF2(+),5,-0.12204743412086587,1,4,4,0.8,-0.14473074058893678,4,3,falls,True,0.375,ATF2,44,False,not_tested,axis does not follow age
+heart,smooth muscle cells,KLF7(+),5,-0.07134134830750415,1,4,4,0.8,-0.09224580755670642,4,3,falls,True,0.375,KLF7,44,False,not_tested,axis does not follow age
+heart,smooth muscle cells,MEIS1(+),5,-0.0031882688092371375,2,3,3,0.6,-0.023035953064709874,4,3,falls,False,1.0,MEIS1,44,False,not_tested,axis does not follow age
+heart,smooth muscle cells,FOXJ3(+),5,0.04942781934995535,4,1,4,0.8,0.05067138940300562,4,3,rises,True,0.375,FOXJ3,44,False,not_tested,axis does not follow age
+heart,smooth muscle cells,WRNIP1(+),5,-0.07870682270235892,0,5,5,1.0,-0.12678911707325818,4,4,falls,True,0.0625,WRNIP1,43,False,not_tested,axis does not follow age
+heart,smooth muscle cells,STAT6(+),5,0.06208996570468206,3,2,3,0.6,-0.03031920902031022,4,2,rises,False,1.0,STAT6,41,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZFY(+),5,0.028107377848267643,4,1,4,0.8,0.019494556861811698,4,3,rises,True,0.375,ZFY,40,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ETS2(+),5,0.10954919495293007,3,2,3,0.6,0.11879356058354168,4,3,rises,False,1.0,ETS2,39,True,not_tested,axis does not follow age
+heart,smooth muscle cells,IRF2(+),5,-0.037920955225328484,2,3,3,0.6,0.02393576499994047,4,2,falls,False,1.0,IRF2,38,False,not_tested,axis does not follow age
+heart,smooth muscle cells,CPSF4(+),5,-0.05181431943351691,1,4,4,0.8,-0.049028356215392865,4,3,falls,True,0.375,CPSF4,37,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF529(+),5,0.04269172168403293,4,1,4,0.8,0.030548224155605187,4,3,rises,True,0.375,ZNF529,37,False,not_tested,axis does not follow age
+heart,smooth muscle cells,SMAD2(+),5,-0.03531411337179989,1,4,4,0.8,-0.0315441261575108,4,3,falls,True,0.375,SMAD2,36,False,not_tested,axis does not follow age
+heart,smooth muscle cells,NR2F2(+),5,-0.0069259985374938255,2,3,3,0.6,-0.07602897998537017,4,3,falls,False,1.0,NR2F2,35,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ARID5B(+),5,-0.017501530587932173,2,3,3,0.6,0.01868880903324669,4,2,falls,False,1.0,ARID5B,35,False,not_tested,axis does not follow age
+heart,smooth muscle cells,SMAD1(+),5,-0.0005019666394692777,2,3,3,0.6,0.053309041145843526,4,2,falls,False,1.0,SMAD1,35,False,not_tested,axis does not follow age
+heart,smooth muscle cells,PBX1(+),5,0.1108003566025214,5,0,5,1.0,0.16394554093767885,4,4,rises,True,0.0625,PBX1,34,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF460(+),5,0.044927342258155784,4,1,4,0.8,0.045642971992144836,4,3,rises,True,0.375,ZNF460,33,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZBTB40(+),5,-0.005921366103703495,2,3,3,0.6,0.010840333195424448,4,2,falls,False,1.0,ZBTB40,33,False,not_tested,axis does not follow age
+heart,smooth muscle cells,THRA(+),5,-0.07542803459387305,1,4,4,0.8,-0.043427140441418995,4,3,falls,True,0.375,THRA,33,False,not_tested,axis does not follow age
+heart,smooth muscle cells,KLF3(+),5,0.1360804182868417,5,0,5,1.0,0.1332516556943264,4,4,rises,True,0.0625,KLF3,32,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ILF3(+),5,-0.12453771021580352,0,5,5,1.0,-0.14620481730557952,4,4,falls,True,0.0625,ILF3,31,False,not_tested,axis does not follow age
+heart,smooth muscle cells,NFATC1(+),5,0.03577310963561767,3,2,3,0.6,0.03478466658081073,4,2,rises,False,1.0,NFATC1,31,False,not_tested,axis does not follow age
+heart,smooth muscle cells,TCF12(+),5,-0.030015916000961193,2,3,3,0.6,-0.08616291852251878,4,3,falls,False,1.0,TCF12,30,False,not_tested,axis does not follow age
+heart,smooth muscle cells,NFIX(+),5,0.187526220412948,4,1,4,0.8,0.1349916430262252,4,3,rises,True,0.375,NFIX,29,False,not_tested,axis does not follow age
+heart,smooth muscle cells,E2F4(+),5,0.08320488872379006,3,2,3,0.6,0.0023593988112179318,4,2,rises,False,1.0,E2F4,29,False,not_tested,axis does not follow age
+heart,smooth muscle cells,SMAD3(+),5,0.016637608343524075,4,1,4,0.8,0.013353757320468694,4,3,rises,True,0.375,SMAD3,28,False,not_tested,axis does not follow age
+heart,smooth muscle cells,NFIC(+),5,0.12068167321016444,5,0,5,1.0,0.07318774825254011,4,4,rises,True,0.0625,NFIC,26,False,not_tested,axis does not follow age
+heart,smooth muscle cells,HLTF(+),5,0.007187278687988129,3,2,3,0.6,0.000915223851668005,4,2,rises,False,1.0,HLTF,26,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF333(+),5,-0.09002744884061212,2,3,3,0.6,-0.10083938219606142,4,3,falls,False,1.0,ZNF333,24,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZBTB37(+),5,-0.11277805845152278,0,5,5,1.0,-0.16936018692144564,4,4,falls,True,0.0625,ZBTB37,24,False,not_tested,axis does not follow age
+heart,smooth muscle cells,PML(+),5,0.07753363939169218,4,1,4,0.8,0.07793747584706853,4,3,rises,True,0.375,PML,23,False,not_tested,axis does not follow age
+heart,smooth muscle cells,CUX1(+),5,-0.04379370641103513,2,3,3,0.6,-0.06958866487981157,4,3,falls,False,1.0,CUX1,23,False,not_tested,axis does not follow age
+heart,smooth muscle cells,MAF(+),5,-0.0329997453024151,2,3,3,0.6,-0.040519170298507066,4,3,falls,False,1.0,MAF,23,False,not_tested,axis does not follow age
+heart,smooth muscle cells,IRF3(+),5,0.07492827438911029,3,2,3,0.6,0.13156388531662305,4,2,rises,False,1.0,IRF3,22,False,not_tested,axis does not follow age
+heart,smooth muscle cells,HMBOX1(+),5,-0.07169420944560305,2,3,3,0.6,-0.0008093558866551914,4,2,falls,False,1.0,HMBOX1,21,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF704(+),5,-0.05606540863372982,1,4,4,0.8,-0.10223530610639983,4,3,falls,True,0.375,ZNF704,20,False,not_tested,axis does not follow age
+heart,smooth muscle cells,HDAC2(+),5,0.07558633337180354,5,0,5,1.0,0.06975894033632622,4,4,rises,True,0.0625,HDAC2,20,False,not_tested,axis does not follow age
+heart,smooth muscle cells,HES1(+),5,0.05809560862581464,3,2,3,0.6,0.02493141413278863,4,2,rises,False,1.0,HES1,20,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ING4(+),5,-0.1080222732548924,0,5,5,1.0,-0.08979073796711737,4,4,falls,True,0.0625,ING4,20,False,not_tested,axis does not follow age
+heart,smooth muscle cells,EP300(+),5,-0.015707815141694236,1,4,4,0.8,-0.016091262775877795,4,3,falls,True,0.375,EP300,19,False,not_tested,axis does not follow age
+heart,smooth muscle cells,RREB1(+),5,0.053236544081005824,3,2,3,0.6,0.015576342078314494,4,2,rises,False,1.0,RREB1,19,False,not_tested,axis does not follow age
+heart,smooth muscle cells,MXI1(+),5,-0.009035316785042307,2,3,3,0.6,0.017389636489373285,4,2,falls,False,1.0,MXI1,19,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ATF7(+),5,0.0014677486483712448,3,2,3,0.6,-0.000863908974705542,4,2,rises,False,1.0,ATF7,19,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZFX(+),5,0.0018405422472964504,3,2,3,0.6,-0.022244652861217133,4,2,rises,False,1.0,ZFX,18,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF429(+),5,-0.13903440833839562,0,5,5,1.0,-0.15378278565228426,4,4,falls,True,0.0625,ZNF429,18,False,not_tested,axis does not follow age
+heart,smooth muscle cells,EBF1(+),5,-0.03129177871819568,1,4,4,0.8,-0.04068025502441865,4,3,falls,True,0.375,EBF1,18,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF441(+),5,-0.03326597655865358,2,3,3,0.6,-0.007115238298658733,4,2,falls,False,1.0,ZNF441,17,False,not_tested,axis does not follow age
+heart,smooth muscle cells,HOXB2(+),5,-0.014726114361895876,2,3,3,0.6,-0.09056835485149713,4,3,falls,False,1.0,HOXB2,17,False,not_tested,axis does not follow age
+heart,smooth muscle cells,E2F3(+),5,-0.037771548540478816,2,3,3,0.6,0.0687314068248919,4,2,falls,False,1.0,E2F3,17,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ATF1(+),5,0.053136361752740086,4,1,4,0.8,0.12133961814912032,4,3,rises,True,0.375,ATF1,17,False,not_tested,axis does not follow age
+heart,smooth muscle cells,VEZF1(+),5,-0.013608678187219484,2,3,3,0.6,0.008385004537206916,4,2,falls,False,1.0,VEZF1,17,False,not_tested,axis does not follow age
+heart,smooth muscle cells,CERS5(+),5,0.00617681690250267,3,2,3,0.6,-0.022818915843675742,4,2,rises,False,1.0,CERS5,15,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF83(+),5,-0.05735685890109739,2,3,3,0.6,-0.06559708383771794,4,2,falls,False,1.0,ZNF83,14,False,not_tested,axis does not follow age
+heart,smooth muscle cells,SMAD4(+),5,0.07341689968119146,3,2,3,0.6,0.0379498487831742,4,2,rises,False,1.0,SMAD4,14,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF148(+),5,-0.1314820553231792,0,5,5,1.0,-0.12591777832407672,4,4,falls,True,0.0625,ZNF148,14,False,not_tested,axis does not follow age
+heart,smooth muscle cells,STAT3(+),5,0.16734335538902087,5,0,5,1.0,0.188944831715031,4,4,rises,True,0.0625,STAT3,14,False,not_tested,axis does not follow age
+heart,smooth muscle cells,CREB1(+),5,-0.05072596904572277,1,4,4,0.8,-0.03742554296164163,4,3,falls,True,0.375,CREB1,13,False,not_tested,axis does not follow age
+heart,smooth muscle cells,CHD2(+),5,0.06086144951855976,3,2,3,0.6,-0.07020331907059837,4,2,rises,False,1.0,CHD2,13,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZEB1(+),5,-0.05739802132255604,2,3,3,0.6,-0.20971844745409277,4,3,falls,False,1.0,ZEB1,13,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF91(+),5,0.009990784070330995,3,2,3,0.6,-0.0016264666113430457,4,2,rises,False,1.0,ZNF91,13,False,not_tested,axis does not follow age
+heart,smooth muscle cells,PRRX1(+),5,0.04052427446365594,3,2,3,0.6,-0.005112871535487524,4,2,rises,False,1.0,PRRX1,13,False,not_tested,axis does not follow age
+heart,smooth muscle cells,FOS(+),5,0.04439020810968074,3,2,3,0.6,0.016819934317291615,4,2,rises,False,1.0,FOS,13,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ARNT(+),5,0.09909592209126852,5,0,5,1.0,0.11097720719585927,4,4,rises,True,0.0625,ARNT,12,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF782(+),5,0.015046369424699401,3,2,3,0.6,0.0008541087754171195,4,2,rises,False,1.0,ZNF782,11,False,not_tested,axis does not follow age
+heart,smooth muscle cells,MLX(+),5,-0.006305310456704745,2,3,3,0.6,-0.03892276201397475,4,3,falls,False,1.0,MLX,11,False,not_tested,axis does not follow age
+heart,smooth muscle cells,TBX18(+),5,0.09074470901860716,4,1,4,0.8,0.1219340619976724,4,4,rises,True,0.375,TBX18,10,False,not_tested,axis does not follow age
+heart,smooth muscle cells,STAT2(+),5,-0.005617700599757176,1,4,4,0.8,-0.003690154867396552,4,3,falls,True,0.375,STAT2,10,False,not_tested,axis does not follow age
+heart,smooth muscle cells,RFX3(+),5,-0.14211110658209397,0,5,5,1.0,-0.14329790533650905,4,4,falls,True,0.0625,RFX3,10,False,not_tested,axis does not follow age
+heart,smooth muscle cells,MEOX2(+),5,-0.21736080113496004,1,4,4,0.8,-0.18816132299471527,4,3,falls,True,0.375,MEOX2,10,False,not_tested,axis does not follow age
+heart,smooth muscle cells,ZNF592(+),5,0.01933443436647989,3,2,3,0.6,0.05232242072822375,4,3,rises,False,1.0,ZNF592,10,False,not_tested,axis does not follow age

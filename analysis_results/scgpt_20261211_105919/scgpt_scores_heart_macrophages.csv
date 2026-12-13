@@ -1,0 +1,3 @@
+cell_type,TF,perturbation,direction_activity,holds_healthy_only,n_old_cells,n_cells_changed,frac_old_cells_with_tf,mean_shift_norm,all_donor_reversal_cosine,healthy_donor_reversal_cosine
+heart macrophages,ETS2,knockout,down_with_age,False,240,55,0.22916666666666666,0.0003417827538214624,-0.1653253734111786,0.14202110469341278
+heart macrophages,ETS2,overexpression,down_with_age,False,240,240,0.22916666666666666,0.009272764436900616,-0.023566102609038353,-0.19545282423496246

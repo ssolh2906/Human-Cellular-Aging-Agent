@@ -1,0 +1,4 @@
+gene,drug,drug_concept_id,approved,anti_neoplastic,immunotherapy,interaction_types,directionality,interaction_score,sources,n_publications,pmids
+ATF3,TROFINETIDE,rxcui:2632852,True,False,False,,,3.344481038489594,Drug Repurposing Hub,0,
+ATF3,PROGESTERONE,rxcui:8727,True,False,False,,,0.7432180085532433,NCI,1,15674352
+JUND,CLOZAPINE,rxcui:2626,True,False,False,,,0.9364546907770865,NCI,1,12093589

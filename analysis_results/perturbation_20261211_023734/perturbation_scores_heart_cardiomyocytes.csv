@@ -1,0 +1,5 @@
+cell_type,TF,perturbation,target_expression,activity_change_all,direction_activity,holds_healthy_only,n_old_donors,n_healthy_old_donors,all_donor_reversal_cosine,all_donor_reversal_spearman,healthy_donor_reversal_cosine,healthy_donor_reversal_spearman,n_genes_scored,tf_in_hvg_input,tf_mean_old_expression,tf_n_old_links
+heart cardiomyocytes,POU2F1,knockout,0.0,False,up_with_age,False,8,3,-0.17945950701913108,-0.24036708385904512,-0.2801747184959832,-0.3275217132712363,2008,True,0.2660860623862592,130
+heart cardiomyocytes,POU2F1,overexpression,0.8158724400304982,False,up_with_age,False,8,3,0.17398986027084742,0.23581611604852493,0.2797495964433612,0.3308424814056297,2008,True,0.2660860623862592,130
+heart cardiomyocytes,NRF1,knockout,0.0,False,up_with_age,False,8,3,-0.23430537160778483,-0.25879841512404506,-0.33347358055764836,-0.34945132638835147,2008,False,0.2952718656293286,642
+heart cardiomyocytes,NRF1,overexpression,0.9179932194371382,False,up_with_age,False,8,3,0.21556634556307658,0.24109046786564048,0.32436586433282044,0.33894099339106937,2008,False,0.2952718656293286,642

@@ -1,0 +1,5 @@
+cell_type,TF,perturbation,direction_activity,holds_healthy_only,n_old_cells,n_cells_changed,frac_old_cells_with_tf,mean_shift_norm,all_donor_reversal_cosine,healthy_donor_reversal_cosine
+cardiomyocytes,JUND,knockout,up_with_age,False,800,18,0.0225,3.3136857382487506e-05,0.361698180437088,0.2823808789253235
+cardiomyocytes,JUND,overexpression,up_with_age,False,800,800,0.0225,0.014916001819074154,-0.3773411810398102,-0.24704241752624512
+cardiomyocytes,ATF3,knockout,up_with_age,False,800,53,0.06625,0.00012992302072234452,0.1645989865064621,0.35851141810417175
+cardiomyocytes,ATF3,overexpression,up_with_age,False,800,800,0.06625,0.02917799912393093,-0.24441857635974884,-0.20811259746551514

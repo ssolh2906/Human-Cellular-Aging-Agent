@@ -1,0 +1,3 @@
+cell_type,TF,direction_activity,holds_healthy_only,expected_mode,frac_old_cells_with_tf,all_expected_cosine,all_expected_null_percentile,all_expected_empirical_p,all_n_null,healthy_expected_cosine,healthy_expected_null_percentile,healthy_expected_empirical_p,healthy_n_null,all_expected_bh_within_type,healthy_expected_bh_within_type
+heart cardiomyocytes,POU2F1,up_with_age,False,knockout,0.165,-0.35756397247314453,5.0,0.9504950495049505,100,-0.26139122247695923,6.382978723404255,0.9368421052631579,94,0.9504950495049505,0.9368421052631579
+heart cardiomyocytes,NRF1,up_with_age,False,knockout,0.1975,0.21099786460399628,57.99999999999999,0.42574257425742573,100,-0.08271504938602448,24.46808510638298,0.7578947368421053,94,0.8514851485148515,0.9368421052631579

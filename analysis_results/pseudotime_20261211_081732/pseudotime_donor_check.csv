@@ -1,0 +1,27 @@
+sample,tissue,cell_type,age,healthy,sex,disease_status,age_group,n_cells,mean_pseudotime,median_pseudotime
+Sample_3443,brain,astrocytes,35.0,False,female,multiple sclerosis,young,270,0.6656102564339486,0.6628412549993282
+Sample_3444,brain,astrocytes,50.0,False,female,multiple sclerosis,old,216,0.6508216145448289,0.5634470217953311
+Sample_3450,brain,astrocytes,68.0,True,male,healthy,old,270,0.6815041332528599,0.6946011024362566
+Sample_3455,brain,astrocytes,64.0,True,male,healthy,old,270,0.6044211165726162,0.5930734844162742
+Sample_3458,brain,astrocytes,34.0,True,female,healthy,young,270,0.03516089786274212,0.018791246834825793
+Sample_3460,brain,astrocytes,61.0,True,female,healthy,old,216,0.7103181981642407,0.7060625301529724
+Sample_3443,brain,neurons,35.0,False,female,multiple sclerosis,young,600,0.3173590837142681,0.07443143440237998
+Sample_3444,brain,neurons,50.0,False,female,multiple sclerosis,old,600,0.3171715457275457,0.19906748672660918
+Sample_3447,brain,neurons,34.0,False,female,multiple sclerosis,young,600,0.2761351390169772,0.11753820743654003
+Sample_3450,brain,neurons,68.0,True,male,healthy,old,600,0.2863889961461876,0.0680993812895
+Sample_3455,brain,neurons,64.0,True,male,healthy,old,600,0.2504184665068817,0.060017806976272195
+Sample_3458,brain,neurons,34.0,True,female,healthy,young,600,0.5169050869164078,0.5326830970727932
+Sample_3460,brain,neurons,61.0,True,female,healthy,old,600,0.23453090212480585,0.05389145146036639
+Sample_3443,brain,oligodendrocyte_progenitor_cells,35.0,False,female,multiple sclerosis,young,200,0.6097237287997587,0.5437108139919191
+Sample_3444,brain,oligodendrocyte_progenitor_cells,50.0,False,female,multiple sclerosis,old,89,0.4936564232223078,0.4880226447789842
+Sample_3447,brain,oligodendrocyte_progenitor_cells,34.0,False,female,multiple sclerosis,young,200,0.5655994464997679,0.5523819303790742
+Sample_3450,brain,oligodendrocyte_progenitor_cells,68.0,True,male,healthy,old,200,0.554230356460572,0.5361494475460524
+Sample_3455,brain,oligodendrocyte_progenitor_cells,64.0,True,male,healthy,old,200,0.5399154308203905,0.535262047803832
+Sample_3458,brain,oligodendrocyte_progenitor_cells,34.0,True,female,healthy,young,188,0.16705462224528442,0.13690253982238926
+Sample_3460,brain,oligodendrocyte_progenitor_cells,61.0,True,female,healthy,old,186,0.5389434122461865,0.5327366536726365
+Sample_3443,brain,oligodendrocytes,35.0,False,female,multiple sclerosis,young,500,0.723857108455747,0.7401774353660018
+Sample_3444,brain,oligodendrocytes,50.0,False,female,multiple sclerosis,old,500,0.39452589661603027,0.38419551078801994
+Sample_3447,brain,oligodendrocytes,34.0,False,female,multiple sclerosis,young,500,0.7396550719620966,0.7472988428132028
+Sample_3450,brain,oligodendrocytes,68.0,True,male,healthy,old,500,0.7404837873053883,0.7519330185793398
+Sample_3455,brain,oligodendrocytes,64.0,True,male,healthy,old,500,0.6952546809227069,0.6961224399079982
+Sample_3458,brain,oligodendrocytes,34.0,True,female,healthy,young,102,0.4704407716558132,0.48642264438491734

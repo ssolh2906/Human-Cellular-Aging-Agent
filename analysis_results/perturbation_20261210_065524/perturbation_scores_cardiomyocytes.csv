@@ -1,0 +1,5 @@
+cell_type,TF,perturbation,target_expression,activity_change_all,direction_activity,holds_healthy_only,n_old_donors,n_healthy_old_donors,all_donor_reversal_cosine,all_donor_reversal_spearman,healthy_donor_reversal_cosine,healthy_donor_reversal_spearman,n_genes_scored,tf_in_hvg_input,tf_mean_old_expression,tf_n_old_links
+cardiomyocytes,JUND,knockout,0.0,True,up_with_age,False,8,3,0.34575689376298796,0.20965262118891625,0.3211885255442969,0.12890993352934446,2012,False,0.03228678961292828,139
+cardiomyocytes,JUND,overexpression,0.2705509962830754,True,up_with_age,False,8,3,-0.3537109979672586,-0.21893162906132077,-0.32829772944529817,-0.1315468851826953,2012,False,0.03228678961292828,139
+cardiomyocytes,ATF3,knockout,0.0,False,up_with_age,False,8,3,0.42162834645190905,0.2168718916708369,0.5285834286197371,0.36349622181603863,2012,True,0.05073272900063243,443
+cardiomyocytes,ATF3,overexpression,0.532783240510465,False,up_with_age,False,8,3,-0.422679128615248,-0.2172910151367611,-0.517971586194633,-0.3462633116949136,2012,True,0.05073272900063243,443

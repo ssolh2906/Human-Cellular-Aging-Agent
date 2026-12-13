@@ -1,0 +1,2 @@
+cell_type,TF,direction_activity,holds_healthy_only,expected_mode,frac_old_cells_with_tf,all_expected_cosine,all_expected_null_percentile,all_expected_empirical_p,all_n_null,healthy_expected_cosine,healthy_expected_null_percentile,healthy_expected_empirical_p,healthy_n_null,all_expected_bh_within_type,healthy_expected_bh_within_type
+endocardial cells,ETS1,down_with_age,False,overexpression,0.47375,-0.3677258789539337,54.0,0.46534653465346537,100,-0.009763737209141254,3.0,0.9702970297029703,100,0.46534653465346537,0.9702970297029703

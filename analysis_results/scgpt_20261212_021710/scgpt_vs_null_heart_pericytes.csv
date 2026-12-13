@@ -1,0 +1,4 @@
+cell_type,TF,direction_activity,holds_healthy_only,expected_mode,frac_old_cells_with_tf,all_expected_cosine,all_expected_null_percentile,all_expected_empirical_p,all_n_null,healthy_expected_cosine,healthy_expected_null_percentile,healthy_expected_empirical_p,healthy_n_null,all_expected_bh_within_type,healthy_expected_bh_within_type
+heart pericytes,CHD1,up_with_age,False,knockout,0.2175,0.3194825351238251,91.0,0.09900990099009901,100,-0.009447791613638401,64.58333333333334,0.36082474226804123,96,0.19306930693069307,0.5412371134020618
+heart pericytes,STAT3,up_with_age,False,knockout,0.27875,0.25932765007019043,88.0,0.12871287128712872,100,0.0907207727432251,77.08333333333334,0.23711340206185566,96,0.19306930693069307,0.5412371134020618
+heart pericytes,IRF2,down_with_age,False,overexpression,0.11625,-0.039126574993133545,48.0,0.5247524752475248,100,0.1899043321609497,27.0,0.7326732673267327,100,0.5247524752475248,0.7326732673267328

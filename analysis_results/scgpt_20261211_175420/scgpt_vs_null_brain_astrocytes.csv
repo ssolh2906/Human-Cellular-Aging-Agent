@@ -1,0 +1,2 @@
+cell_type,TF,direction_activity,holds_healthy_only,expected_mode,frac_old_cells_with_tf,all_expected_cosine,all_expected_null_percentile,all_expected_empirical_p,all_n_null,healthy_expected_cosine,healthy_expected_null_percentile,healthy_expected_empirical_p,healthy_n_null,all_expected_bh_within_type,healthy_expected_bh_within_type
+brain astrocytes,JUN,down_with_age,False,overexpression,0.045,0.3196355104446411,83.0,0.1782178217821782,100,0.34955984354019165,59.0,0.4158415841584158,100,0.1782178217821782,0.4158415841584158

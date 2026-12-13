@@ -436,7 +436,7 @@ def fig_pseudotime_by_age(donor_check, out_path, value="mean_pseudotime", age_gr
         ax.set_xlabel("age")
         ax.set_ylabel("mean pseudotime")
     axes[0].legend(frameon=False, fontsize=7)
-    fig.suptitle("Donor mean pseudotime vs age (descriptive; root = youngest donor)", y=1.0)
+    fig.suptitle("Donor mean pseudotime vs age (descriptive; root = youngest healthy donor)", y=1.0)
     fig.tight_layout()
     return _save(fig, out_path)
 

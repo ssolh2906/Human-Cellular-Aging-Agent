@@ -1,0 +1,5 @@
+gene,category,sources
+THRB,DRUGGABLE GENOME,HingoraniCasas;HopkinsGroom;RussLampel
+THRB,NUCLEAR HORMONE RECEPTOR,GO;GuideToPharmacology;HopkinsGroom;dGene
+TCF7L2,CLINICALLY ACTIONABLE,CarisMolecularIntelligence;Tempus
+TCF7L2,TRANSCRIPTION FACTOR,Pharos

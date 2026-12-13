@@ -1,0 +1,34 @@
+# Pseudotime decision log (heart) - Palantir, age-anchored root
+**Folders:** de_markers `analysis_results/de_markers_20261211_085439` (the same one the GRN log names; age_markers.csv are exploratory candidates, almost nothing passed FDR). GRN `analysis_results/grn_20261211_085941`. Age groups from `analysis_results/bubbletree_20261211_085325/age_groups.csv`: young < 53 y, old >= 53 y (same as GRN). All 13 heart donors are 10x 5' v1, one study (35959412), so no chemistry/study batch effect to flag; no donor batch correction done. No Yamanaka/reprogramming samples in this data set; none looked for.
+**GRN tag -> obs['cell_type']:** heart_cardiomyocytes->cardiomyocytes, heart_endocardial_cells->endocardial cells, heart_endothelial_cells->endothelial cells, heart_fibroblasts->fibroblasts, heart_macrophages->macrophages, heart_neurons->neurons, heart_pericytes->pericytes, heart_smooth_muscle_cells->smooth muscle cells (the 8 tags with regulons_*.csv; seed1 file ignored as a tag).
+
+**Excluded donor:** Sample_1941 (9 y, dilated cardiomyopathy). A child; 18 y gap to the next youngest (27 y), the biggest gap in the age list (all other gaps <= 12 y). Decided from metadata only. No other exclusions.
+**Healthy donors (normal):** young 1940 (44), 1945 (39), 1950 (40); old 1931 (68), 1943 (75), 1946 (71).
+**Root donor:** Sample_1945, 39 y, female, normal; youngest included healthy donor. Youngest included donor overall: Sample_1939, 27 y, male, diabetes (gap 12 y). 1939 is the only included donor younger than the root; kept in every analysis, not used as root because it is not healthy. Same root donor for all cell types.
+
+**Groups:** all 8 GRN cell types pass (>=2 healthy donors per age group, >=20 cells per donor, root donor present); none skipped. Unknown and flagged cells removed. `cell_type_flag` is NOT in the processed files, so flags were taken from `analysis_results/de_markers_20261211_085439/celltype_labels.csv` (flag per sample x bubble, joined on obs['leiden']). This removes many pericyte cells (1764; whole bubbles flagged low counts), so pericytes keep 7 donors. Donors with <20 unflagged cells of a type are dropped from that type. Cap per donor = lower quartile of donor counts clipped to 200-300 (as GRN), cell sampling seed 0; Palantir seed 0.
+Cells x HVG, donors, cap, max/min donor, PCs: see `pseudotime_input_summary.csv` (cardiomyocytes 3495 x 2000, 12 donors, cap 300, 1.5; endocardial 2197, 12, 200, 2.9; endothelial 3207, 11, 300, 1.4; fibroblasts 3600, 12, 300, 1.0; macrophages 3596, 12, 300, 1.0; neurons 326, 6, 200, 3.6; pericytes 1937, 7, 300, 2.2; SMC 674, 5, 200, 2.3).
+**Method:** genes common to all donors of the type; XIST/TSIX/chrY removed; 2000 HVGs (seurat, pooled, no age markers added; 8-69 age markers fall in the HVG set per type by chance of being variable); scaled PCA on pooled cells; PCs = count of the first 50 with variance > 2x the mean of the last 10, clipped to 10-30 -> 10 PCs (12 for macrophages). Diffusion components 10, multiscale components 2-8 (see tests). No post-hoc reversal; raw root-defined values stored as `pseudotime_age`, `dpt_pseudotime_age`. Cell index is `<id>_<barcode>` (e.g. `1945_TWCM-11-256_...`, what run_celloracle.py expects); AUCell indexes (`Sample_<id>_<barcode>`) were converted by dropping `Sample_`.
+**Donor grouping (median share of 30 nearest neighbours from the same donor; chance 0.08-0.22):** cardiomyocytes 0.69, endocardial 0.41, endothelial 0.31, fibroblasts 0.41, macrophages 0.38, neurons 0.41, pericytes 0.45, SMC 0.55. Cells cluster strongly by donor in every type, so pseudotime partly orders donors; read it at donor level.
+**Root cells:** medoid of Sample_1945 in multiscale space (in the runner logs). Root stability is poor in 6 of 8 types (min Spearman vs alternative roots: endocardial 0.77, endothelial -0.56, fibroblasts -0.02, macrophages -0.43, neurons -0.31, pericytes 0.07, SMC -0.10; cardiomyocytes 1.00). Palantir vs DPT rho 0.30-0.80. Spearman with total_counts up to 0.50 (cardiomyocytes), 0.34 neurons, 0.32 fibroblasts; with pct mito |rho| <= 0.21.
+**Re-runs:** none. Each runner call ran once (all returned `done`).
+**Gene/regulon tests:** per-donor Spearman, then median rho and sign agreement (consistent = same sign in >=75% of donors); sign-test p BH-adjusted. Expression is not imputed. HVGs make up the space that defines the axis, so gene-vs-pseudotime results are circular and descriptive. AUCell only covers SCENIC-sampled cells (per-donor matches in `aucell_matched_cells_per_donor.csv`; pericytes 614 of 1937 cells, others 70-100%).
+
+## Summary
+Pseudotime is a root-anchored coordinate, not independent evidence of aging.
+| cell type | all donors rho (p) | healthy rho (p) | verdict |
+|---|---|---|---|
+| cardiomyocytes | -0.11 (0.73) | -0.03 (1.00) | axis does not follow age |
+| endocardial cells | -0.03 (0.94) | -0.03 (1.00) | axis does not follow age |
+| endothelial cells | +0.06 (0.86) | -0.37 (0.50) | axis does not follow age |
+| fibroblasts | +0.57 (0.06) | +0.77 (0.10) | borderline (rho>0 all/healthy, p=0.055 / 0.10; unstable root) |
+| macrophages | +0.01 (0.99) | -0.31 (0.56) | axis does not follow age |
+| neurons | +0.89 (0.03) | +0.80 (0.33) | follows age (weak: few donors, unstable root) |
+| pericytes | +0.00 (1.00) | -0.20 (0.78) | axis does not follow age |
+| smooth muscle cells | +0.50 (0.45) | +0.20 (0.92) | axis does not follow age |
+
+- Only neurons (6 donors, 326 cells, 2 multiscale components, unstable root) and fibroblasts (borderline) lean toward age; for neurons the healthy-only test has 4 donors and cannot reach p < 0.08. The other six: axis does not follow age.
+- Genes: many HVGs keep their sign in >=75% of donors (circular, since HVGs build the axis). Strongest: endothelial TSHZ2, LYST, NR2F2-AS1 (rise); macrophages NAV2, SCN9A, FGF13 (rise), CD74 (fall); cardiomyocytes FHL1, GRIK2, PDK4 (rise). Age-marker direction matched along the axis in 22/32 (cardiomyocytes), 35/41 (fibroblasts), 7/7 (neurons), 52/64 (SMC), 3/11 (endocardial) of the consistent markers; only meaningful where the axis follows age.
+- Regulons: endothelial PPARG(+) falls, FOXP1/NR2F2/ZBTB7C rise; macrophages THRB, MAF, NFIA rise; cardiomyocytes NFIB, ZBTB20 rise.
+- Hub TFs: most hub regulons are almost flat along pseudotime (|median rho| < 0.1). Ten with a consistent change (FOXP1 endothelial/fibroblasts, FOSL2, FOS/BHLHE40/GATA6 pericytes, NFIA/TCF7L2/RARB SMC, ETS2 macrophages) all agree with the GRN direction. GRN age effects themselves were not significant after FDR. Only cardiomyocyte NFIA could be checked against seed 1 (found); other types `not_tested`.
+- Unsure: small types (neurons, SMC, pericytes) have 5-7 donors; unstable roots; the 12-y root gap to the youngest (diseased) donor; flag-based filtering shrinks pericytes; ~3 healthy donors per group.

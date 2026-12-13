@@ -1,0 +1,3 @@
+cell_type,TF,direction_activity,holds_healthy_only,expected_mode,frac_old_cells_with_tf,all_expected_cosine,all_expected_null_percentile,all_expected_empirical_p,all_n_null,healthy_expected_cosine,healthy_expected_null_percentile,healthy_expected_empirical_p,healthy_n_null,all_expected_bh_within_type,healthy_expected_bh_within_type
+cardiomyocytes,JUND,up_with_age,False,knockout,0.0225,0.361698180437088,89.0,0.1188118811881188,100,0.2823808789253235,91.86046511627907,0.09195402298850575,86,0.2376237623762376,0.09195402298850575
+cardiomyocytes,ATF3,up_with_age,False,knockout,0.06625,0.1645989865064621,69.0,0.31683168316831684,100,0.35851141810417175,97.67441860465115,0.034482758620689655,86,0.31683168316831684,0.06896551724137931

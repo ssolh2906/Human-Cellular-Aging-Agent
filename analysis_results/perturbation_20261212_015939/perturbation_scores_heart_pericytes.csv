@@ -1,0 +1,5 @@
+cell_type,TF,perturbation,target_expression,activity_change_all,direction_activity,holds_healthy_only,n_old_donors,n_healthy_old_donors,all_donor_reversal_cosine,all_donor_reversal_spearman,healthy_donor_reversal_cosine,healthy_donor_reversal_spearman,n_genes_scored,tf_in_hvg_input,tf_mean_old_expression,tf_n_old_links
+heart pericytes,STAT3,knockout,0.0,False,up_with_age,False,8,3,-0.013343385375779466,0.022041384992214974,0.37498196920076987,0.2942449072346225,2006,False,0.22780035958735104,278
+heart pericytes,STAT3,overexpression,0.6766179177068897,False,up_with_age,False,8,3,-0.038789857713323335,-0.09132096284174622,-0.392734500029181,-0.3158644907251295,2006,False,0.22780035958735104,278
+heart pericytes,IRF2,knockout,0.0,False,down_with_age,False,8,3,0.06125790201363223,0.2671477029831879,0.1379039986272064,0.18071693180111115,2006,False,0.0640440649753483,182
+heart pericytes,IRF2,overexpression,0.28493846924074234,False,down_with_age,False,8,3,-0.13988736902349017,-0.3021027099648834,-0.14995933069641856,-0.1443262227670463,2006,False,0.0640440649753483,182

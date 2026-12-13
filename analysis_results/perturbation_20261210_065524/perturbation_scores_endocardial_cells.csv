@@ -1,0 +1,3 @@
+cell_type,TF,perturbation,target_expression,activity_change_all,direction_activity,holds_healthy_only,n_old_donors,n_healthy_old_donors,all_donor_reversal_cosine,all_donor_reversal_spearman,healthy_donor_reversal_cosine,healthy_donor_reversal_spearman,n_genes_scored,tf_in_hvg_input,tf_mean_old_expression,tf_n_old_links
+endocardial cells,ETS1,knockout,0.0,False,down_with_age,False,8,3,-0.298523838322674,-0.17444804716482984,0.4229350661262212,0.2705968007103639,2047,False,0.46601744976868764,399
+endocardial cells,ETS1,overexpression,1.5846533924453885,False,down_with_age,False,8,3,0.2756387784680895,0.1702910515447957,-0.39157357043068064,-0.2565809739944987,2047,False,0.46601744976868764,399

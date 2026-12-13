@@ -1,0 +1,27 @@
+tissue,cell_type,sample,n_cells_in_pseudotime,n_matched_aucell
+brain,astrocytes,Sample_3443,270,270
+brain,astrocytes,Sample_3444,216,216
+brain,astrocytes,Sample_3450,270,226
+brain,astrocytes,Sample_3455,270,158
+brain,astrocytes,Sample_3458,270,189
+brain,astrocytes,Sample_3460,216,216
+brain,neurons,Sample_3443,600,600
+brain,neurons,Sample_3444,600,427
+brain,neurons,Sample_3447,600,600
+brain,neurons,Sample_3450,600,173
+brain,neurons,Sample_3455,600,600
+brain,neurons,Sample_3458,600,600
+brain,neurons,Sample_3460,600,600
+brain,oligodendrocyte progenitor cells,Sample_3443,200,200
+brain,oligodendrocyte progenitor cells,Sample_3444,89,89
+brain,oligodendrocyte progenitor cells,Sample_3447,200,200
+brain,oligodendrocyte progenitor cells,Sample_3450,200,200
+brain,oligodendrocyte progenitor cells,Sample_3455,200,200
+brain,oligodendrocyte progenitor cells,Sample_3458,188,188
+brain,oligodendrocyte progenitor cells,Sample_3460,186,186
+brain,oligodendrocytes,Sample_3443,500,500
+brain,oligodendrocytes,Sample_3444,500,500
+brain,oligodendrocytes,Sample_3447,500,500
+brain,oligodendrocytes,Sample_3450,500,500
+brain,oligodendrocytes,Sample_3455,500,500
+brain,oligodendrocytes,Sample_3458,102,102

@@ -1,0 +1,2 @@
+cell_type,device,model_dir,max_genes,max_cells_per_donor,n_null_requested,seed,n_hubs
+heart macrophages,cuda (NVIDIA GeForce RTX 5090),/app/data/scgpt/whole_human,1200,100,100,0,0
