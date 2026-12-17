@@ -1,3 +1,0 @@
-cell_type,TF,perturbation,direction_activity,holds_healthy_only,n_old_cells,n_cells_changed,frac_old_cells_with_tf,mean_shift_norm,all_donor_reversal_cosine,healthy_donor_reversal_cosine
-heart cardiomyocytes,NFIA,knockout,down_with_age,False,800,607,0.75875,0.0007470952114090323,-0.1533438116312027,-0.14404653012752533
-heart cardiomyocytes,NFIA,overexpression,down_with_age,False,800,800,0.75875,0.005630495958030224,-0.0620984248816967,0.0010240612318739295

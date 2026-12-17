@@ -1,3 +1,0 @@
-cell_type,TF,direction_activity,holds_healthy_only,expected_mode,frac_old_cells_with_tf,all_expected_cosine,all_expected_null_percentile,all_expected_empirical_p,all_n_null,healthy_expected_cosine,healthy_expected_null_percentile,healthy_expected_empirical_p,healthy_n_null,all_expected_bh_within_type,healthy_expected_bh_within_type
-macrophages,ETV6,down_with_age,False,overexpression,0.64375,0.014271427877247334,75.0,0.25742574257425743,100,-0.19811490178108215,5.0,0.9504950495049505,100,0.5148514851485149,0.9504950495049505
-macrophages,MAF,up_with_age,False,knockout,0.47625,0.0036375608760863543,44.0,0.5643564356435643,100,-0.21544809639453888,9.574468085106384,0.9052631578947369,94,0.5643564356435643,0.9504950495049505

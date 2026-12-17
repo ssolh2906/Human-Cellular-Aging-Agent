@@ -1,7 +1,0 @@
-cell_type,TF,perturbation,target_expression,activity_change_all,direction_activity,holds_healthy_only,n_old_donors,n_healthy_old_donors,all_donor_reversal_cosine,all_donor_reversal_spearman,healthy_donor_reversal_cosine,healthy_donor_reversal_spearman,n_genes_scored,tf_in_hvg_input,tf_mean_old_expression,tf_n_old_links
-brain neurons,MEF2D,knockout,0.0,False,down_with_age,False,4,3,-0.5013434965671675,-0.5197986048390583,-0.5540245321441534,-0.5493418385846175,2219,True,0.16199170003975594,113
-brain neurons,MEF2D,overexpression,1.4167967927071359,False,down_with_age,False,4,3,0.518550782791191,0.5182950744334675,0.5672564194922969,0.5503999841247464,2219,True,0.16199170003975594,113
-brain neurons,KLF9,knockout,0.0,False,down_with_age,False,4,3,-0.5589316671294836,-0.5449429395213223,-0.5992625369642585,-0.5864178083312557,2219,False,0.13763082575733945,541
-brain neurons,KLF9,overexpression,1.3470972661049136,False,down_with_age,False,4,3,0.6271864784036906,0.5463177382212749,0.6698665522338373,0.5904738927523407,2219,False,0.13763082575733945,541
-brain neurons,GABPA,knockout,0.0,False,down_with_age,False,4,3,-0.4125790221827993,-0.36758159145621444,-0.4564414855023716,-0.37545635411525374,2219,False,0.07337985686076585,682
-brain neurons,GABPA,overexpression,0.5044491014172955,False,down_with_age,False,4,3,0.41304946320404307,0.36346095390920935,0.45861337372505984,0.37170957421229883,2219,False,0.07337985686076585,682

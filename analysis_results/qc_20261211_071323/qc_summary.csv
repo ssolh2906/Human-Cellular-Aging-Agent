@@ -1,8 +1,0 @@
-sample,age,tissue,format,cells_before,doublets_removed,cells_after,genes_kept,status
-Sample_3443,35.0,brain,10x 3' v2,24241,3,4948,22194,ok
-Sample_3444,50.0,brain,10x 3' v2,6618,14,2093,21559,ok
-Sample_3447,34.0,brain,10x 3' v2,80129,1,6877,23530,ok
-Sample_3450,68.0,brain,10x 3' v2,74513,78,3838,23939,ok
-Sample_3455,64.0,brain,10x 3' v2,35988,99,4711,22764,ok
-Sample_3458,34.0,brain,10x 3' v2,24185,17,3014,23818,ok
-Sample_3460,61.0,brain,10x 3' v2,47755,1,3963,20740,ok

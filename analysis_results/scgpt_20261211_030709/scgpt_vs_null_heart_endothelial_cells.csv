@@ -1,5 +1,0 @@
-cell_type,TF,direction_activity,holds_healthy_only,expected_mode,frac_old_cells_with_tf,all_expected_cosine,all_expected_null_percentile,all_expected_empirical_p,all_n_null,healthy_expected_cosine,healthy_expected_null_percentile,healthy_expected_empirical_p,healthy_n_null,all_expected_bh_within_type,healthy_expected_bh_within_type
-heart endothelial cells,GATA6,up_with_age,False,knockout,0.0625,-0.022823354229331017,43.333333333333336,0.5806451612903226,30,-0.10685372352600098,37.5,0.64,24,0.7741935483870969,0.8533333333333334
-heart endothelial cells,RARB,up_with_age,False,knockout,0.0875,0.02502291277050972,50.0,0.5161290322580645,30,-0.12540645897388458,37.5,0.64,24,0.7741935483870969,0.8533333333333334
-heart endothelial cells,ELK3,up_with_age,False,knockout,0.44166666666666665,-0.17310966551303864,20.0,0.8064516129032258,30,-0.12631945312023163,37.5,0.64,24,0.8064516129032258,0.8533333333333334
-heart endothelial cells,FOXP1,up_with_age,False,knockout,0.6833333333333333,0.3404249846935272,96.66666666666667,0.06451612903225806,30,-0.34889066219329834,0.0,1.0,24,0.25806451612903225,1.0

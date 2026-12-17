@@ -1,3 +1,0 @@
-gene,found_in_dgidb,n_interactions,n_approved_drugs,approved_drugs,top_drugs,dgidb_categories,druggability_note,queried_at
-ATF3,True,2,2,PROGESTERONE;TROFINETIDE,PROGESTERONE;TROFINETIDE,TRANSCRIPTION FACTOR,"2 interaction(s), 2 with an approved drug. Check that the drug's direction (inhibitor vs activator) matches the predicted mode, and that it is not approved for an unrelated target class.",2026-12-10T07:49:20+0000
-JUND,True,1,1,CLOZAPINE,CLOZAPINE,TRANSCRIPTION FACTOR;TRANSCRIPTION FACTOR COMPLEX;TUMOR SUPPRESSOR,"1 interaction(s), 1 with an approved drug. Check that the drug's direction (inhibitor vs activator) matches the predicted mode, and that it is not approved for an unrelated target class.",2026-12-10T07:49:20+0000

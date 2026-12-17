@@ -1,3 +1,0 @@
-cell_type,TF,perturbation,direction_activity,holds_healthy_only,n_old_cells,n_cells_changed,frac_old_cells_with_tf,mean_shift_norm,all_donor_reversal_cosine,healthy_donor_reversal_cosine
-heart endothelial cells,FOXP1,knockout,up_with_age,False,700,521,0.7442857142857143,0.0008033026824705303,0.3927287459373474,0.007877957075834274
-heart endothelial cells,FOXP1,overexpression,up_with_age,False,700,700,0.7442857142857143,0.006385836750268936,-0.3009504973888397,0.1304519921541214

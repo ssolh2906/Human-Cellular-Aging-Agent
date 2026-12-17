@@ -1,6 +1,0 @@
-gene,category,sources
-THRB,DRUGGABLE GENOME,HingoraniCasas;HopkinsGroom;RussLampel
-THRB,NUCLEAR HORMONE RECEPTOR,GO;GuideToPharmacology;HopkinsGroom;dGene
-KLF12,TRANSCRIPTION FACTOR,Pharos
-MAFK,ENZYME,Pharos
-MAFK,TRANSCRIPTION FACTOR,Pharos

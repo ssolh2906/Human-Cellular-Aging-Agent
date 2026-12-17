@@ -1,3 +1,0 @@
-cell_type,TF,direction_activity,holds_healthy_only,expected_mode,frac_old_cells_with_tf,all_expected_cosine,all_expected_null_percentile,all_expected_empirical_p,all_n_null,healthy_expected_cosine,healthy_expected_null_percentile,healthy_expected_empirical_p,healthy_n_null,all_expected_bh_within_type,healthy_expected_bh_within_type
-brain oligodendrocytes,FOS,down_with_age,False,overexpression,0.013333333333333334,0.2428523600101471,27.0,0.7326732673267327,100,0.2952291965484619,21.0,0.7920792079207921,100,0.7326732673267327,0.7920792079207921
-brain oligodendrocytes,ZBTB7A,down_with_age,False,overexpression,0.07,0.5726378560066223,94.0,0.06930693069306931,100,0.5694255232810974,86.0,0.1485148514851485,100,0.13861386138613863,0.297029702970297

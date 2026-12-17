@@ -107,3 +107,19 @@ analysis_results/*/ALLDONE*
 
 # Local-only results and scripts kept off git (moved out of analysis_results/ and src/*/pipeline/)
 local_archive/
+
+# analysis_results: only the final heart-only run (pipeline run 20261211_084736)
+# is tracked on GitHub. Every other run stays on local disk only.
+# See docs/RESULTS_KEPT.md.
+analysis_results/*
+!analysis_results/.gitkeep
+!analysis_results/validation_cache/
+!analysis_results/qc_20261211_084749/
+!analysis_results/bubbletree_20261211_085325/
+!analysis_results/de_markers_20261211_085439/
+!analysis_results/grn_20261211_085941/
+!analysis_results/pseudotime_20261211_232334/
+!analysis_results/perturbation_20261211_233155/
+!analysis_results/scgpt_20261212_000405/
+!analysis_results/validation_20261212_002816/
+!analysis_results/report_20261211_084736_heartonly/

@@ -1,4 +1,0 @@
-cell_type,TF,direction_activity,holds_healthy_only,expected_mode,frac_old_cells_with_tf,all_expected_cosine,all_expected_null_percentile,all_expected_empirical_p,all_n_null,healthy_expected_cosine,healthy_expected_null_percentile,healthy_expected_empirical_p,healthy_n_null,all_expected_bh_within_type,healthy_expected_bh_within_type
-brain neurons,MEF2D,down_with_age,False,overexpression,0.05,0.3446003496646881,94.0,0.06930693069306931,100,0.3282383680343628,94.0,0.06930693069306931,100,0.20792079207920794,0.20792079207920794
-brain neurons,KLF9,down_with_age,False,overexpression,0.0525,0.2893461585044861,84.0,0.16831683168316833,100,0.2447081059217453,67.0,0.33663366336633666,100,0.2524752475247525,0.504950495049505
-brain neurons,GABPA,down_with_age,False,overexpression,0.0325,0.1480913907289505,39.0,0.6138613861386139,100,0.1524827927350998,39.0,0.6138613861386139,100,0.6138613861386139,0.6138613861386139

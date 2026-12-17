@@ -1,2 +1,0 @@
-cell_type,device,model_dir,max_genes,max_cells_per_donor,n_null_requested,seed,n_hubs
-heart endocardial cells,cpu (default),/app/data/scgpt/whole_human,1200,30,30,0,0

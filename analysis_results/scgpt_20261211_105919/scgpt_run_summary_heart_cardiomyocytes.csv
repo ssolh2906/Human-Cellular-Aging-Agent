@@ -1,2 +1,0 @@
-cell_type,device,model_dir,max_genes,max_cells_per_donor,n_null_requested,seed,n_hubs,n_cells,n_donors,n_vocab_genes,n_young_donors,n_old_donors,n_healthy_young_donors,n_healthy_old_donors,n_hubs_simulated,n_null_tfs,n_null_pool,device_end,device_fallback,seconds
-heart cardiomyocytes,cpu (default),/app/data/scgpt/whole_human,1200,30,30,0,1,360,12,16651,4,8,3,3,1,30,1102,cpu,,2502

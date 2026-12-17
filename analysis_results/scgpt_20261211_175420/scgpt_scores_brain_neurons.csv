@@ -1,7 +1,0 @@
-cell_type,TF,perturbation,direction_activity,holds_healthy_only,n_old_cells,n_cells_changed,frac_old_cells_with_tf,mean_shift_norm,all_donor_reversal_cosine,healthy_donor_reversal_cosine
-brain neurons,MEF2D,knockout,down_with_age,False,400,20,0.05,5.5053853429853916e-05,-0.16800044476985931,-0.1222485825419426
-brain neurons,MEF2D,overexpression,down_with_age,False,400,400,0.05,0.015428425744175911,0.3446003496646881,0.3282383680343628
-brain neurons,KLF9,knockout,down_with_age,False,400,21,0.0525,6.650360592175275e-05,-0.0521005280315876,-0.028547031804919243
-brain neurons,KLF9,overexpression,down_with_age,False,400,400,0.0525,0.010925899259746075,0.2893461585044861,0.2447081059217453
-brain neurons,GABPA,knockout,down_with_age,False,400,13,0.0325,2.6927240469376557e-05,0.009346366859972477,0.027882281690835953
-brain neurons,GABPA,overexpression,down_with_age,False,400,400,0.0325,0.014520476572215557,0.1480913907289505,0.1524827927350998

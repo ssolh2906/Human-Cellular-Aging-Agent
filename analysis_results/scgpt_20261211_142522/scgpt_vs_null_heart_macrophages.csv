@@ -1,2 +1,0 @@
-cell_type,TF,direction_activity,holds_healthy_only,expected_mode,frac_old_cells_with_tf,all_expected_cosine,all_expected_null_percentile,all_expected_empirical_p,all_n_null,healthy_expected_cosine,healthy_expected_null_percentile,healthy_expected_empirical_p,healthy_n_null,all_expected_bh_within_type,healthy_expected_bh_within_type
-heart macrophages,ETS2,down_with_age,False,overexpression,0.24875,-0.02812877856194973,70.0,0.3069306930693069,100,-0.26293709874153137,5.0,0.9504950495049505,100,0.3069306930693069,0.9504950495049505

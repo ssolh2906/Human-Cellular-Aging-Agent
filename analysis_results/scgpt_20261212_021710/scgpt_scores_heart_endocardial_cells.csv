@@ -1,3 +1,0 @@
-cell_type,TF,perturbation,direction_activity,holds_healthy_only,n_old_cells,n_cells_changed,frac_old_cells_with_tf,mean_shift_norm,all_donor_reversal_cosine,healthy_donor_reversal_cosine
-heart endocardial cells,MXI1,knockout,down_with_age,False,800,65,0.08125,5.1741117204073817e-05,0.035699766129255295,-0.042730703949928284
-heart endocardial cells,MXI1,overexpression,down_with_age,False,800,800,0.08125,0.009246580302715302,0.07675164192914963,0.18903903663158417

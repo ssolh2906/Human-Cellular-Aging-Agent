@@ -1,2 +1,0 @@
-cell_type,device,model_dir,max_genes,max_cells_per_donor,n_null_requested,seed,n_hubs,n_cells,n_donors,n_vocab_genes,n_young_donors,n_old_donors,n_healthy_young_donors,n_healthy_old_donors,n_hubs_simulated,n_null_tfs,n_null_pool,device_end,device_fallback,seconds
-heart endothelial cells,cuda (NVIDIA GeForce RTX 5090),/app/data/scgpt/whole_human,1200,100,100,0,1,1100,11,16642,4,7,3,3,1,100,1321,cuda,,201

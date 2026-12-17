@@ -1,5 +1,0 @@
-cell_type,TF,perturbation,direction_activity,holds_healthy_only,n_old_cells,n_cells_changed,frac_old_cells_with_tf,mean_shift_norm,all_donor_reversal_cosine,healthy_donor_reversal_cosine
-macrophages,ETV6,knockout,down_with_age,False,800,515,0.64375,0.0004704585298895836,-0.07893449813127518,0.07917561382055283
-macrophages,ETV6,overexpression,down_with_age,False,800,800,0.64375,0.006311742123216391,0.014271427877247334,-0.19811490178108215
-macrophages,MAF,knockout,up_with_age,False,800,381,0.47625,0.0008241799077950418,0.0036375608760863543,-0.21544809639453888
-macrophages,MAF,overexpression,up_with_age,False,800,800,0.47625,0.01174305472522974,-0.22390863299369812,0.40173253417015076

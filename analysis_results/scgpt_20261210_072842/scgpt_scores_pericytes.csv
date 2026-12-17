@@ -1,9 +1,0 @@
-cell_type,TF,perturbation,direction_activity,holds_healthy_only,n_old_cells,n_cells_changed,frac_old_cells_with_tf,mean_shift_norm,all_donor_reversal_cosine,healthy_donor_reversal_cosine
-pericytes,GLIS3,knockout,up_with_age,False,800,63,0.07875,9.245771798305213e-05,0.5701304078102112,0.14861048758029938
-pericytes,GLIS3,overexpression,up_with_age,False,800,800,0.07875,0.008051437325775623,-0.6155521273612976,-0.321242094039917
-pericytes,FOSL2,knockout,up_with_age,False,800,48,0.06,9.637777839088812e-05,0.37965863943099976,-0.05207071453332901
-pericytes,FOSL2,overexpression,up_with_age,False,800,800,0.06,0.02387707680463791,-0.546132504940033,-0.14571772515773773
-pericytes,ZBTB16,knockout,down_with_age,False,800,388,0.485,0.001173688331618905,0.20575307309627533,0.08153865486383438
-pericytes,ZBTB16,overexpression,down_with_age,False,800,800,0.485,0.010538805276155472,-0.2836952805519104,0.05248129740357399
-pericytes,NFIA,knockout,up_with_age,False,800,439,0.54875,0.0006052023964002728,0.4036771357059479,0.09382934868335724
-pericytes,NFIA,overexpression,up_with_age,False,800,800,0.54875,0.0059372312389314175,-0.321050763130188,-0.3486739993095398

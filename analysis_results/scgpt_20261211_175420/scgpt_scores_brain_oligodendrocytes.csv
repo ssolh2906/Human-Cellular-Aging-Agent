@@ -1,5 +1,0 @@
-cell_type,TF,perturbation,direction_activity,holds_healthy_only,n_old_cells,n_cells_changed,frac_old_cells_with_tf,mean_shift_norm,all_donor_reversal_cosine,healthy_donor_reversal_cosine
-brain oligodendrocytes,FOS,knockout,down_with_age,False,300,4,0.013333333333333334,9.8284705018159e-05,-0.17876456677913666,-0.21754127740859985
-brain oligodendrocytes,FOS,overexpression,down_with_age,False,300,300,0.013333333333333334,0.02889162115752697,0.2428523600101471,0.2952291965484619
-brain oligodendrocytes,ZBTB7A,knockout,down_with_age,False,300,21,0.07,9.55991490627639e-05,-0.45931276679039,-0.215217724442482
-brain oligodendrocytes,ZBTB7A,overexpression,down_with_age,False,300,300,0.07,0.011823959648609161,0.5726378560066223,0.5694255232810974

@@ -1,3 +1,0 @@
-cell_type,TF,perturbation,target_expression,activity_change_all,direction_activity,holds_healthy_only,n_old_donors,n_healthy_old_donors,all_donor_reversal_cosine,all_donor_reversal_spearman,healthy_donor_reversal_cosine,healthy_donor_reversal_spearman,n_genes_scored,tf_in_hvg_input,tf_mean_old_expression,tf_n_old_links
-heart endocardial cells,MXI1,knockout,0.0,False,down_with_age,False,8,3,0.4452148112419508,0.2619964992825314,0.6576450852295505,0.4764934835914694,1967,False,0.09598804156439493,282
-heart endocardial cells,MXI1,overexpression,0.647842973278415,False,down_with_age,False,8,3,-0.46803623934264305,-0.25015456530185204,-0.6566372838235427,-0.4532549696238092,1967,False,0.09598804156439493,282

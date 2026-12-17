@@ -1,3 +1,0 @@
-cell_type,TF,perturbation,direction_activity,holds_healthy_only,n_old_cells,n_cells_changed,frac_old_cells_with_tf,mean_shift_norm,all_donor_reversal_cosine,healthy_donor_reversal_cosine
-heart endocardial cells,SMAD1,knockout,down_with_age,False,800,81,0.10125,7.048271072562784e-05,0.16059571504592896,-0.096665158867836
-heart endocardial cells,SMAD1,overexpression,down_with_age,False,800,800,0.10125,0.010706791654229164,-0.18583647906780243,0.1984369307756424
