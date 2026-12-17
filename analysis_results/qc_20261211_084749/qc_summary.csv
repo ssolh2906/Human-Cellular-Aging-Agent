@@ -1,0 +1,14 @@
+sample,age,tissue,format,cells_before,doublets_removed,cells_after,genes_kept,status
+Sample_1931,68.0,heart,10x 5' v1,8763,15,8738,16288,ok
+Sample_1933,53.0,heart,10x 5' v1,1744,3,1741,14868,ok
+Sample_1932,58.0,heart,10x 5' v1,5431,20,5400,16612,ok
+Sample_1934,62.0,heart,10x 5' v1,3849,2,3847,15685,ok
+Sample_1935,61.0,heart,10x 5' v1,2798,1,2797,15156,ok
+Sample_1936,60.0,heart,10x 5' v1,3965,2,3959,15449,ok
+Sample_1940,44.0,heart,10x 5' v1,3967,2,3963,15649,ok
+Sample_1939,27.0,heart,10x 5' v1,11813,21,11787,16747,ok
+Sample_1941,9.0,heart,10x 5' v1,5337,9,5327,16337,ok
+Sample_1943,75.0,heart,10x 5' v1,5535,8,5526,16449,ok
+Sample_1945,39.0,heart,10x 5' v1,5899,3,5893,15955,ok
+Sample_1946,71.0,heart,10x 5' v1,8869,15,8851,16595,ok
+Sample_1950,40.0,heart,10x 5' v1,2899,2,2894,15415,ok

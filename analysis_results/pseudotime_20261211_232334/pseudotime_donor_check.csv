@@ -1,0 +1,78 @@
+sample,tissue,cell_type,cell_type_tag,age,healthy,sex,disease_status,age_group,n_cells,mean_pseudotime,median_pseudotime
+Sample_1931,heart,cardiomyocytes,heart_cardiomyocytes,68.0,True,male,normal,old,300,0.790593522280889,0.8193226181476415
+Sample_1932,heart,cardiomyocytes,heart_cardiomyocytes,58.0,False,male,dilated cardiomyopathy,old,300,0.6380269900835653,0.6851765496052764
+Sample_1933,heart,cardiomyocytes,heart_cardiomyocytes,53.0,False,female,diabetes,old,195,0.5262079655973415,0.5570093315250365
+Sample_1934,heart,cardiomyocytes,heart_cardiomyocytes,62.0,False,female,diabetes,old,300,0.6489920865096666,0.6464649886946561
+Sample_1935,heart,cardiomyocytes,heart_cardiomyocytes,61.0,False,female,"dilated cardiomyopathy, diabetes",old,300,0.5074312611479536,0.5484932825080255
+Sample_1936,heart,cardiomyocytes,heart_cardiomyocytes,60.0,False,male,diabetes,old,300,0.5263872709192801,0.5190900641620411
+Sample_1939,heart,cardiomyocytes,heart_cardiomyocytes,27.0,False,male,diabetes,young,300,0.697368066264529,0.7454754433281705
+Sample_1940,heart,cardiomyocytes,heart_cardiomyocytes,44.0,True,male,normal,young,300,0.7095360964704319,0.7235954921948632
+Sample_1943,heart,cardiomyocytes,heart_cardiomyocytes,75.0,True,female,normal,old,300,0.44388008706485643,0.48605196994759725
+Sample_1945,heart,cardiomyocytes,heart_cardiomyocytes,39.0,True,female,normal,young,300,0.44968738230207084,0.4588576187856713
+Sample_1946,heart,cardiomyocytes,heart_cardiomyocytes,71.0,True,female,normal,old,300,0.69732593553532,0.742531483524832
+Sample_1950,heart,cardiomyocytes,heart_cardiomyocytes,40.0,True,male,normal,young,300,0.6748939112760589,0.743593994379149
+Sample_1931,heart,endocardial cells,heart_endocardial_cells,68.0,True,male,normal,old,200,0.3670962323275198,0.3467977352067765
+Sample_1932,heart,endocardial cells,heart_endocardial_cells,58.0,False,male,dilated cardiomyopathy,old,200,0.6063513604531495,0.6401039503147781
+Sample_1933,heart,endocardial cells,heart_endocardial_cells,53.0,False,female,diabetes,old,200,0.4312900285674057,0.43679991575878296
+Sample_1934,heart,endocardial cells,heart_endocardial_cells,62.0,False,female,diabetes,old,200,0.3893136137576692,0.2985234441195084
+Sample_1935,heart,endocardial cells,heart_endocardial_cells,61.0,False,female,"dilated cardiomyopathy, diabetes",old,199,0.6003065266995301,0.6111628863267065
+Sample_1936,heart,endocardial cells,heart_endocardial_cells,60.0,False,male,diabetes,old,200,0.42478990465739824,0.3226047248740228
+Sample_1939,heart,endocardial cells,heart_endocardial_cells,27.0,False,male,diabetes,young,200,0.38462416700830554,0.34169710615600846
+Sample_1940,heart,endocardial cells,heart_endocardial_cells,44.0,True,male,normal,young,70,0.43170152865217215,0.43610092111845056
+Sample_1943,heart,endocardial cells,heart_endocardial_cells,75.0,True,female,normal,old,189,0.4055884194562191,0.34952511056412794
+Sample_1945,heart,endocardial cells,heart_endocardial_cells,39.0,True,female,normal,young,200,0.3763178504910539,0.3375402450935593
+Sample_1946,heart,endocardial cells,heart_endocardial_cells,71.0,True,female,normal,old,200,0.44036723529905886,0.38502427128303796
+Sample_1950,heart,endocardial cells,heart_endocardial_cells,40.0,True,male,normal,young,139,0.7330290842342542,0.7519497727992427
+Sample_1931,heart,endothelial cells,heart_endothelial_cells,68.0,True,male,normal,old,300,0.4658224593711611,0.43582002371552997
+Sample_1932,heart,endothelial cells,heart_endothelial_cells,58.0,False,male,dilated cardiomyopathy,old,300,0.43701134206076725,0.3237358620011378
+Sample_1933,heart,endothelial cells,heart_endothelial_cells,53.0,False,female,diabetes,old,207,0.4063854518435528,0.3016179374233482
+Sample_1934,heart,endothelial cells,heart_endothelial_cells,62.0,False,female,diabetes,old,300,0.39013209229600787,0.3060328386441913
+Sample_1935,heart,endothelial cells,heart_endothelial_cells,61.0,False,female,"dilated cardiomyopathy, diabetes",old,300,0.5434526125476947,0.5730306634068514
+Sample_1939,heart,endothelial cells,heart_endothelial_cells,27.0,False,male,diabetes,young,300,0.29150399345328953,0.23163749618778887
+Sample_1940,heart,endothelial cells,heart_endothelial_cells,44.0,True,male,normal,young,300,0.3143534404767898,0.2793037150707566
+Sample_1943,heart,endothelial cells,heart_endothelial_cells,75.0,True,female,normal,old,300,0.3537717640227539,0.26678471714225127
+Sample_1945,heart,endothelial cells,heart_endothelial_cells,39.0,True,female,normal,young,300,0.3891733719077497,0.3002146817712189
+Sample_1946,heart,endothelial cells,heart_endothelial_cells,71.0,True,female,normal,old,300,0.2835830871142518,0.23083291755192287
+Sample_1950,heart,endothelial cells,heart_endothelial_cells,40.0,True,male,normal,young,300,0.4605191387690646,0.37140092015627135
+Sample_1931,heart,fibroblasts,heart_fibroblasts,68.0,True,male,normal,old,300,0.4780778004776778,0.48440050369255494
+Sample_1932,heart,fibroblasts,heart_fibroblasts,58.0,False,male,dilated cardiomyopathy,old,300,0.3671224763461685,0.3684097611998489
+Sample_1933,heart,fibroblasts,heart_fibroblasts,53.0,False,female,diabetes,old,300,0.4135969168857025,0.4093297013482086
+Sample_1934,heart,fibroblasts,heart_fibroblasts,62.0,False,female,diabetes,old,300,0.2790964783054766,0.28420478650463604
+Sample_1935,heart,fibroblasts,heart_fibroblasts,61.0,False,female,"dilated cardiomyopathy, diabetes",old,300,0.5605859842733235,0.5832375249254267
+Sample_1936,heart,fibroblasts,heart_fibroblasts,60.0,False,male,diabetes,old,300,0.17215323838073338,0.15126380798636946
+Sample_1939,heart,fibroblasts,heart_fibroblasts,27.0,False,male,diabetes,young,300,0.3200155850463684,0.3143209675673836
+Sample_1940,heart,fibroblasts,heart_fibroblasts,44.0,True,male,normal,young,300,0.23024337307631407,0.1763659621466821
+Sample_1943,heart,fibroblasts,heart_fibroblasts,75.0,True,female,normal,old,300,0.5210526708129354,0.5012516757158415
+Sample_1945,heart,fibroblasts,heart_fibroblasts,39.0,True,female,normal,young,300,0.2775523653037711,0.2769798144112457
+Sample_1946,heart,fibroblasts,heart_fibroblasts,71.0,True,female,normal,old,300,0.46471076555425933,0.47929769554766843
+Sample_1950,heart,fibroblasts,heart_fibroblasts,40.0,True,male,normal,young,300,0.3614657805540521,0.37361294470793677
+Sample_1931,heart,macrophages,heart_macrophages,68.0,True,male,normal,old,300,0.16836089639143784,0.16102631388426492
+Sample_1932,heart,macrophages,heart_macrophages,58.0,False,male,dilated cardiomyopathy,old,300,0.3387624419494222,0.358596371252502
+Sample_1933,heart,macrophages,heart_macrophages,53.0,False,female,diabetes,old,296,0.38613144401647453,0.40774963064086583
+Sample_1934,heart,macrophages,heart_macrophages,62.0,False,female,diabetes,old,300,0.2594175017936378,0.24035528110996923
+Sample_1935,heart,macrophages,heart_macrophages,61.0,False,female,"dilated cardiomyopathy, diabetes",old,300,0.42381582099922493,0.44332749853498044
+Sample_1936,heart,macrophages,heart_macrophages,60.0,False,male,diabetes,old,300,0.2519832851760293,0.2414868725274425
+Sample_1939,heart,macrophages,heart_macrophages,27.0,False,male,diabetes,young,300,0.16629257193714939,0.1436495829089205
+Sample_1940,heart,macrophages,heart_macrophages,44.0,True,male,normal,young,300,0.23163024541560773,0.21411755608867133
+Sample_1943,heart,macrophages,heart_macrophages,75.0,True,female,normal,old,300,0.24491406089498993,0.24927548595507115
+Sample_1945,heart,macrophages,heart_macrophages,39.0,True,female,normal,young,300,0.2876309437718798,0.2340745092477676
+Sample_1946,heart,macrophages,heart_macrophages,71.0,True,female,normal,old,300,0.1863314574091158,0.1964303256070265
+Sample_1950,heart,macrophages,heart_macrophages,40.0,True,male,normal,young,300,0.2086618812453752,0.22327794449543903
+Sample_1934,heart,neurons,heart_neurons,62.0,False,female,diabetes,old,28,0.4379054037548556,0.4338038275973458
+Sample_1939,heart,neurons,heart_neurons,27.0,False,male,diabetes,young,101,0.21296670150294197,0.17701792971781724
+Sample_1943,heart,neurons,heart_neurons,75.0,True,female,normal,old,58,0.6017746067469413,0.655440409064915
+Sample_1945,heart,neurons,heart_neurons,39.0,True,female,normal,young,29,0.3378357324204251,0.33352598370077313
+Sample_1946,heart,neurons,heart_neurons,71.0,True,female,normal,old,80,0.6881811925190738,0.7778764484196805
+Sample_1950,heart,neurons,heart_neurons,40.0,True,male,normal,young,30,0.5229287667479915,0.42604660921246157
+Sample_1934,heart,pericytes,heart_pericytes,62.0,False,female,diabetes,old,300,0.5168205773683447,0.4392640758984897
+Sample_1939,heart,pericytes,heart_pericytes,27.0,False,male,diabetes,young,300,0.277925327156138,0.20820275117757103
+Sample_1940,heart,pericytes,heart_pericytes,44.0,True,male,normal,young,300,0.5240059551562123,0.5207927834519528
+Sample_1943,heart,pericytes,heart_pericytes,75.0,True,female,normal,old,300,0.233781313001305,0.17826031618978502
+Sample_1945,heart,pericytes,heart_pericytes,39.0,True,female,normal,young,300,0.3304209514650918,0.3188771050592629
+Sample_1946,heart,pericytes,heart_pericytes,71.0,True,female,normal,old,300,0.3790660290510296,0.304041373272503
+Sample_1950,heart,pericytes,heart_pericytes,40.0,True,male,normal,young,137,0.2348522980005023,0.19292490950236235
+Sample_1931,heart,smooth muscle cells,heart_smooth_muscle_cells,68.0,True,male,normal,old,151,0.6443056352829267,0.6590058431383391
+Sample_1939,heart,smooth muscle cells,heart_smooth_muscle_cells,27.0,False,male,diabetes,young,200,0.4171686641744048,0.3449130472636869
+Sample_1940,heart,smooth muscle cells,heart_smooth_muscle_cells,44.0,True,male,normal,young,86,0.6818366017127071,0.7540027558523619
+Sample_1943,heart,smooth muscle cells,heart_smooth_muscle_cells,75.0,True,female,normal,old,124,0.6017864993548803,0.6353811158243529
+Sample_1945,heart,smooth muscle cells,heart_smooth_muscle_cells,39.0,True,female,normal,young,113,0.3637126129540514,0.280092781663486

@@ -4351,5 +4351,847 @@
         }
       ]
     }
+  },
+  "KLF7": {
+    "gene": "KLF7",
+    "queried_at": "2026-12-11T07:11:39+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": false,
+    "interactions_node": null,
+    "categories_node": null
+  },
+  "MAFK": {
+    "gene": "MAFK",
+    "queried_at": "2026-12-11T07:11:39+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "MAFK",
+      "longName": "MAF bZIP transcription factor K",
+      "conceptId": "hgnc:6782",
+      "interactions": [
+        {
+          "interactionScore": 3.121515635923622,
+          "interactionTypes": [],
+          "drug": {
+            "name": "RIFAMPIN",
+            "conceptId": "rxcui:9384",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 22341855
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "MAFK",
+      "conceptId": "hgnc:6782",
+      "longName": "MAF bZIP transcription factor K",
+      "geneCategoriesWithSources": [
+        {
+          "name": "ENZYME",
+          "sourceNames": [
+            "Pharos"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "ATF2": {
+    "gene": "ATF2",
+    "queried_at": "2026-12-11T08:45:53+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "ATF2",
+      "longName": "activating transcription factor 2",
+      "conceptId": "hgnc:784",
+      "interactions": [
+        {
+          "interactionScore": 0.4590464170475914,
+          "interactionTypes": [],
+          "drug": {
+            "name": "THERAPEUTIC GLUCOCORTICOID",
+            "conceptId": "ncit:C521",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 17525285
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 1.04050521197454,
+          "interactionTypes": [],
+          "drug": {
+            "name": "EFLORNITHINE",
+            "conceptId": "rxcui:569",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 17804813
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.3185220036656757,
+          "interactionTypes": [],
+          "drug": {
+            "name": "STREPTOZOCIN",
+            "conceptId": "rxcui:10114",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 12805110
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.8214514831377951,
+          "interactionTypes": [],
+          "drug": {
+            "name": "2-METHOXYESTRADIOL",
+            "conceptId": "ncit:C965",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 15691880
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.7432180085532433,
+          "interactionTypes": [],
+          "drug": {
+            "name": "RECOMBINANT TRANSFORMING GROWTH FACTOR-BETA 1",
+            "conceptId": "ncit:C1293",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 16125722
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.3806726385272709,
+          "interactionTypes": [],
+          "drug": {
+            "name": "HYDROGEN PEROXIDE",
+            "conceptId": "rxcui:5499",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 9773928
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "ATF2",
+      "conceptId": "hgnc:784",
+      "longName": "activating transcription factor 2",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "KLF9": {
+    "gene": "KLF9",
+    "queried_at": "2026-12-11T08:45:53+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "KLF9",
+      "longName": "KLF transcription factor 9",
+      "conceptId": "hgnc:1123",
+      "interactions": []
+    },
+    "categories_node": {
+      "name": "KLF9",
+      "conceptId": "hgnc:1123",
+      "longName": "KLF transcription factor 9",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "MEF2D": {
+    "gene": "MEF2D",
+    "queried_at": "2026-12-11T08:45:53+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "MEF2D",
+      "longName": "myocyte enhancer factor 2D",
+      "conceptId": "hgnc:6997",
+      "interactions": [
+        {
+          "interactionScore": 0.8513224461609877,
+          "interactionTypes": [],
+          "drug": {
+            "name": "METFORMIN",
+            "conceptId": "rxcui:6809",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": []
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "MEF2D",
+      "conceptId": "hgnc:6997",
+      "longName": "myocyte enhancer factor 2D",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "GABPA": {
+    "gene": "GABPA",
+    "queried_at": "2026-12-11T08:45:53+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "GABPA",
+      "longName": "GA binding protein transcription factor subunit alpha",
+      "conceptId": "hgnc:4071",
+      "interactions": [
+        {
+          "interactionScore": 1.950947272452263,
+          "interactionTypes": [],
+          "drug": {
+            "name": "OMAVELOXOLONE",
+            "conceptId": "rxcui:2631931",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "TTD"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 2.926420908678395,
+          "interactionTypes": [],
+          "drug": {
+            "name": "ASTILBIN",
+            "conceptId": "chembl:CHEMBL486017",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "Drug Repurposing Hub"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 5.852841817356791,
+          "interactionTypes": [],
+          "drug": {
+            "name": "OT-551",
+            "conceptId": "drugbank:DB05650",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "TTD"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.06845429026148293,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CISPLATIN",
+            "conceptId": "rxcui:2555",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 18036733
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.06885696255713872,
+          "interactionTypes": [],
+          "drug": {
+            "name": "DOXORUBICIN HYDROCHLORIDE",
+            "conceptId": "rxcui:142433",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 17081560
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1984014175375183,
+          "interactionTypes": [],
+          "drug": {
+            "name": "VALPROIC ACID",
+            "conceptId": "rxcui:11118",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 40744310
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1330191322126543,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CYCLOSPORINE",
+            "conceptId": "rxcui:3008",
+            "approved": true,
+            "immunotherapy": true,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 16612258
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.7803789089809055,
+          "interactionTypes": [],
+          "drug": {
+            "name": "QUERCETIN",
+            "conceptId": "ncit:C792",
+            "approved": false,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "NCI"
+              },
+              "publications": [
+                {
+                  "pmid": 17462537
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "GABPA",
+      "conceptId": "hgnc:4071",
+      "longName": "GA binding protein transcription factor subunit alpha",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "TCF7L2": {
+    "gene": "TCF7L2",
+    "queried_at": "2026-12-11T14:49:49+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "TCF7L2",
+      "longName": "transcription factor 7 like 2",
+      "conceptId": "hgnc:11641",
+      "interactions": [
+        {
+          "interactionScore": 0.9180928340951829,
+          "interactionTypes": [],
+          "drug": {
+            "name": "REPAGLINIDE",
+            "conceptId": "rxcui:73044",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 20054294
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2837741487203292,
+          "interactionTypes": [],
+          "drug": {
+            "name": "METFORMIN",
+            "conceptId": "rxcui:6809",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 29326107
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 1.950947272452263,
+          "interactionTypes": [],
+          "drug": {
+            "name": "LINAGLIPTIN",
+            "conceptId": "rxcui:1100699",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 24906949
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.3547176859004116,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CYCLOSPORINE",
+            "conceptId": "rxcui:3008",
+            "approved": true,
+            "immunotherapy": true,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 19713311
+                },
+                {
+                  "pmid": 23041303
+                },
+                {
+                  "pmid": 21857094
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.2890292255484835,
+          "interactionTypes": [],
+          "drug": {
+            "name": "HYDROCHLOROTHIAZIDE",
+            "conceptId": "rxcui:5487",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 24128935
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.4162020847898162,
+          "interactionTypes": [],
+          "drug": {
+            "name": "SIROLIMUS",
+            "conceptId": "rxcui:35302",
+            "approved": true,
+            "immunotherapy": true,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 19713311
+                },
+                {
+                  "pmid": 23041303
+                },
+                {
+                  "pmid": 21857094
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "TCF7L2",
+      "conceptId": "hgnc:11641",
+      "longName": "transcription factor 7 like 2",
+      "geneCategoriesWithSources": [
+        {
+          "name": "CLINICALLY ACTIONABLE",
+          "sourceNames": [
+            "CarisMolecularIntelligence",
+            "Tempus"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "ELF1": {
+    "gene": "ELF1",
+    "queried_at": "2026-12-11T14:49:49+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "ELF1",
+      "longName": "E74 like ETS transcription factor 1",
+      "conceptId": "hgnc:3316",
+      "interactions": []
+    },
+    "categories_node": {
+      "name": "ELF1",
+      "conceptId": "hgnc:3316",
+      "longName": "E74 like ETS transcription factor 1",
+      "geneCategoriesWithSources": [
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "CREB3L2": {
+    "gene": "CREB3L2",
+    "queried_at": "2026-12-12T00:28:26+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "CREB3L2",
+      "longName": "cAMP responsive element binding protein 3 like 2",
+      "conceptId": "hgnc:23720",
+      "interactions": []
+    },
+    "categories_node": {
+      "name": "CREB3L2",
+      "conceptId": "hgnc:23720",
+      "longName": "cAMP responsive element binding protein 3 like 2",
+      "geneCategoriesWithSources": [
+        {
+          "name": "CLINICALLY ACTIONABLE",
+          "sourceNames": [
+            "CarisMolecularIntelligence",
+            "FoundationOneGenes"
+          ]
+        },
+        {
+          "name": "TRANSCRIPTION FACTOR",
+          "sourceNames": [
+            "Pharos"
+          ]
+        }
+      ]
+    }
+  },
+  "MECP2": {
+    "gene": "MECP2",
+    "queried_at": "2026-12-12T02:30:55+0000",
+    "api_url": "https://dgidb.org/api/graphql",
+    "found": true,
+    "interactions_node": {
+      "name": "MECP2",
+      "longName": "methyl-CpG binding protein 2",
+      "conceptId": "hgnc:6990",
+      "interactions": [
+        {
+          "interactionScore": 0.1369085805229658,
+          "interactionTypes": [],
+          "drug": {
+            "name": "CISPLATIN",
+            "conceptId": "rxcui:2555",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 21635146
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.1696475889088925,
+          "interactionTypes": [],
+          "drug": {
+            "name": "FLUOROURACIL",
+            "conceptId": "rxcui:4492",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 21635146
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "interactionScore": 1.672240519244797,
+          "interactionTypes": [],
+          "drug": {
+            "name": "TROFINETIDE",
+            "conceptId": "rxcui:2632852",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": false
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": []
+            }
+          ]
+        },
+        {
+          "interactionScore": 0.5574135064149325,
+          "interactionTypes": [],
+          "drug": {
+            "name": "MITOXANTRONE",
+            "conceptId": "rxcui:7005",
+            "approved": true,
+            "immunotherapy": false,
+            "antiNeoplastic": true
+          },
+          "interactionClaims": [
+            {
+              "source": {
+                "sourceDbName": "ClinPGx"
+              },
+              "publications": [
+                {
+                  "pmid": 21635146
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "categories_node": {
+      "name": "MECP2",
+      "conceptId": "hgnc:6990",
+      "longName": "methyl-CpG binding protein 2",
+      "geneCategoriesWithSources": []
+    }
   }
 }

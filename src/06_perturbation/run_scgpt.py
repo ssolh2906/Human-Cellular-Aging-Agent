@@ -134,7 +134,8 @@ def load_counts(cells, processed_dir, vocab):
         loc = pd.Index(parts["obs"].index.astype(str)).get_indexer(barcodes)
         if (loc < 0).any():
             raise ValueError(f"{(loc < 0).sum()} cells of {sample} not found in {path}")
-        symbols = parts["var"]["symbol"].fillna("").astype(str).to_numpy()
+        # object first: some files store symbol as Categorical, where fillna("") raises (no "" category)
+        symbols = parts["var"]["symbol"].astype(object).fillna("").astype(str).to_numpy()
         in_vocab = np.array([s in vocab for s in symbols])
         found |= set(symbols[in_vocab])
         per_sample[sample] = (rows, sparse.csr_matrix(parts["layers/counts"])[loc][:, in_vocab], symbols[in_vocab])

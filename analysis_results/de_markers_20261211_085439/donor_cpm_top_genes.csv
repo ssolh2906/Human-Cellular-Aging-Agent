@@ -1,0 +1,703 @@
+sample,tissue,cell_type,gene,value
+Sample_1931,heart,cardiomyocytes,MXRA7,87.67128906275035
+Sample_1932,heart,cardiomyocytes,MXRA7,94.41830456197775
+Sample_1933,heart,cardiomyocytes,MXRA7,92.71366197936977
+Sample_1934,heart,cardiomyocytes,MXRA7,91.3297613248904
+Sample_1935,heart,cardiomyocytes,MXRA7,105.39386646022244
+Sample_1936,heart,cardiomyocytes,MXRA7,90.05808112020414
+Sample_1939,heart,cardiomyocytes,MXRA7,52.90466118470224
+Sample_1940,heart,cardiomyocytes,MXRA7,38.319160077152006
+Sample_1941,heart,cardiomyocytes,MXRA7,63.4731132527938
+Sample_1943,heart,cardiomyocytes,MXRA7,83.17610790763914
+Sample_1945,heart,cardiomyocytes,MXRA7,27.725966380201065
+Sample_1946,heart,cardiomyocytes,MXRA7,107.06356000731125
+Sample_1950,heart,cardiomyocytes,MXRA7,49.618163423375414
+Sample_1931,heart,cardiomyocytes,PRUNE2,22.558694261760323
+Sample_1932,heart,cardiomyocytes,PRUNE2,4.348211394301607
+Sample_1933,heart,cardiomyocytes,PRUNE2,6.690676637686479
+Sample_1934,heart,cardiomyocytes,PRUNE2,2.0127771090884936
+Sample_1935,heart,cardiomyocytes,PRUNE2,1.27750141163906
+Sample_1936,heart,cardiomyocytes,PRUNE2,0.9865517493606089
+Sample_1939,heart,cardiomyocytes,PRUNE2,0.7608532289266862
+Sample_1940,heart,cardiomyocytes,PRUNE2,0.20713059501163245
+Sample_1941,heart,cardiomyocytes,PRUNE2,0.3565905238921
+Sample_1943,heart,cardiomyocytes,PRUNE2,9.409061980502166
+Sample_1945,heart,cardiomyocytes,PRUNE2,0.29495708915107516
+Sample_1946,heart,cardiomyocytes,PRUNE2,2.26023071126546
+Sample_1950,heart,cardiomyocytes,PRUNE2,0.0
+Sample_1931,heart,cardiomyocytes,CUBN,1.5380927905745674
+Sample_1932,heart,cardiomyocytes,CUBN,4.969384450630408
+Sample_1933,heart,cardiomyocytes,CUBN,7.646487585927404
+Sample_1934,heart,cardiomyocytes,CUBN,5.535137049993358
+Sample_1935,heart,cardiomyocytes,CUBN,7.665008469834358
+Sample_1936,heart,cardiomyocytes,CUBN,5.77837453196928
+Sample_1939,heart,cardiomyocytes,CUBN,1.724600652233822
+Sample_1940,heart,cardiomyocytes,CUBN,0.8285223800465298
+Sample_1941,heart,cardiomyocytes,CUBN,1.4263620955684
+Sample_1943,heart,cardiomyocytes,CUBN,3.7636247922008663
+Sample_1945,heart,cardiomyocytes,CUBN,1.4747854457553757
+Sample_1946,heart,cardiomyocytes,CUBN,4.52046142253092
+Sample_1950,heart,cardiomyocytes,CUBN,1.9847265369350167
+Sample_1931,heart,cardiomyocytes,CCDC144A,1.5380927905745674
+Sample_1932,heart,cardiomyocytes,CCDC144A,1.0352884272146683
+Sample_1933,heart,cardiomyocytes,CCDC144A,1.911621896481851
+Sample_1934,heart,cardiomyocytes,CCDC144A,5.0319427727212345
+Sample_1935,heart,cardiomyocytes,CCDC144A,2.55500282327812
+Sample_1936,heart,cardiomyocytes,CCDC144A,0.9865517493606089
+Sample_1939,heart,cardiomyocytes,CCDC144A,3.347754207277419
+Sample_1940,heart,cardiomyocytes,CCDC144A,7.8709626104420325
+Sample_1941,heart,cardiomyocytes,CCDC144A,6.775219953949899
+Sample_1943,heart,cardiomyocytes,CCDC144A,0.0
+Sample_1945,heart,cardiomyocytes,CCDC144A,22.810014894349813
+Sample_1946,heart,cardiomyocytes,CCDC144A,1.3680343778711994
+Sample_1950,heart,cardiomyocytes,CCDC144A,3.9694530738700333
+Sample_1931,heart,cardiomyocytes,NXPH1,3.332534379578229
+Sample_1932,heart,cardiomyocytes,NXPH1,1.4494037981005357
+Sample_1933,heart,cardiomyocytes,NXPH1,4.779054741204628
+Sample_1934,heart,cardiomyocytes,NXPH1,0.2515971386360617
+Sample_1935,heart,cardiomyocytes,NXPH1,2.55500282327812
+Sample_1936,heart,cardiomyocytes,NXPH1,0.5637438567774907
+Sample_1939,heart,cardiomyocytes,NXPH1,0.15217064578533723
+Sample_1940,heart,cardiomyocytes,NXPH1,0.0
+Sample_1941,heart,cardiomyocytes,NXPH1,0.0
+Sample_1943,heart,cardiomyocytes,NXPH1,1.1290874376602598
+Sample_1945,heart,cardiomyocytes,NXPH1,0.1966380594340501
+Sample_1946,heart,cardiomyocytes,NXPH1,0.4163582889173215
+Sample_1950,heart,cardiomyocytes,NXPH1,0.0
+Sample_1931,heart,cardiomyocytes,ASB9,6.408719960727364
+Sample_1932,heart,cardiomyocytes,ASB9,70.81372842148332
+Sample_1933,heart,cardiomyocytes,ASB9,28.674328447227765
+Sample_1934,heart,cardiomyocytes,ASB9,26.920893834058603
+Sample_1935,heart,cardiomyocytes,ASB9,1.27750141163906
+Sample_1936,heart,cardiomyocytes,ASB9,0.0
+Sample_1939,heart,cardiomyocytes,ASB9,0.20289419438044964
+Sample_1940,heart,cardiomyocytes,ASB9,0.0
+Sample_1941,heart,cardiomyocytes,ASB9,0.0
+Sample_1943,heart,cardiomyocytes,ASB9,0.0
+Sample_1945,heart,cardiomyocytes,ASB9,0.29495708915107516
+Sample_1946,heart,cardiomyocytes,ASB9,0.05947975555961736
+Sample_1950,heart,cardiomyocytes,ASB9,0.0
+Sample_1931,heart,endocardial cells,CCDC80,74.50000115376108
+Sample_1932,heart,endocardial cells,CCDC80,53.15907282982831
+Sample_1933,heart,endocardial cells,CCDC80,59.203385556566644
+Sample_1934,heart,endocardial cells,CCDC80,44.61331410003792
+Sample_1935,heart,endocardial cells,CCDC80,29.795424614596183
+Sample_1936,heart,endocardial cells,CCDC80,57.06483833742651
+Sample_1939,heart,endocardial cells,CCDC80,80.97219937405416
+Sample_1940,heart,endocardial cells,CCDC80,98.14204834722656
+Sample_1941,heart,endocardial cells,CCDC80,152.23275910147245
+Sample_1943,heart,endocardial cells,CCDC80,47.057162688375705
+Sample_1945,heart,endocardial cells,CCDC80,85.55811111482218
+Sample_1946,heart,endocardial cells,CCDC80,46.34731024234305
+Sample_1950,heart,endocardial cells,CCDC80,72.59603418236124
+Sample_1931,heart,endocardial cells,GRK5,1224.305328694994
+Sample_1932,heart,endocardial cells,GRK5,1112.5434527956925
+Sample_1933,heart,endocardial cells,GRK5,947.2541689050663
+Sample_1934,heart,endocardial cells,GRK5,694.4805894905903
+Sample_1935,heart,endocardial cells,GRK5,1167.9806448921704
+Sample_1936,heart,endocardial cells,GRK5,1610.4965486340368
+Sample_1939,heart,endocardial cells,GRK5,657.0022759337811
+Sample_1940,heart,endocardial cells,GRK5,558.1828999748511
+Sample_1941,heart,endocardial cells,GRK5,666.8560799633683
+Sample_1943,heart,endocardial cells,GRK5,1342.5996729527192
+Sample_1945,heart,endocardial cells,GRK5,654.2679085251109
+Sample_1946,heart,endocardial cells,GRK5,737.6744666844129
+Sample_1950,heart,endocardial cells,GRK5,648.1788766282253
+Sample_1931,heart,endocardial cells,LRP1B,99.55309888688427
+Sample_1932,heart,endocardial cells,LRP1B,39.86930462237124
+Sample_1933,heart,endocardial cells,LRP1B,144.7193869160518
+Sample_1934,heart,endocardial cells,LRP1B,70.63774732506003
+Sample_1935,heart,endocardial cells,LRP1B,17.877254768757712
+Sample_1936,heart,endocardial cells,LRP1B,50.724300744379114
+Sample_1939,heart,endocardial cells,LRP1B,15.886950510099231
+Sample_1940,heart,endocardial cells,LRP1B,0.0
+Sample_1941,heart,endocardial cells,LRP1B,6.94143083953255
+Sample_1943,heart,endocardial cells,LRP1B,35.292872016281784
+Sample_1945,heart,endocardial cells,LRP1B,8.693070113270704
+Sample_1946,heart,endocardial cells,LRP1B,25.721543904127554
+Sample_1950,heart,endocardial cells,LRP1B,46.66887911723222
+Sample_1931,heart,endocardial cells,SRI,41.205752850531574
+Sample_1932,heart,endocardial cells,SRI,30.37661304561618
+Sample_1933,heart,endocardial cells,SRI,30.69805177007159
+Sample_1934,heart,endocardial cells,SRI,41.639093160035394
+Sample_1935,heart,endocardial cells,SRI,23.836339691676944
+Sample_1936,heart,endocardial cells,SRI,31.702687965236947
+Sample_1939,heart,endocardial cells,SRI,52.27319200097167
+Sample_1940,heart,endocardial cells,SRI,73.60653626041993
+Sample_1941,heart,endocardial cells,SRI,42.606023773682544
+Sample_1943,heart,endocardial cells,SRI,24.999117678199593
+Sample_1945,heart,endocardial cells,SRI,64.51173084058786
+Sample_1946,heart,endocardial cells,SRI,34.21450651398099
+Sample_1950,heart,endocardial cells,SRI,54.447025636770924
+Sample_1931,heart,endocardial cells,F3,4.615044319259536
+Sample_1932,heart,endocardial cells,F3,1.8985383153510111
+Sample_1933,heart,endocardial cells,F3,0.0
+Sample_1934,heart,endocardial cells,F3,2.974220940002528
+Sample_1935,heart,endocardial cells,F3,5.959084922919236
+Sample_1936,heart,endocardial cells,F3,2.1135125310157963
+Sample_1939,heart,endocardial cells,F3,3.58737592163531
+Sample_1940,heart,endocardial cells,F3,18.401634065104982
+Sample_1941,heart,endocardial cells,F3,18.909415045623152
+Sample_1943,heart,endocardial cells,F3,2.9410726680234816
+Sample_1945,heart,endocardial cells,F3,2.28765002980808
+Sample_1946,heart,endocardial cells,F3,1.4559364474034466
+Sample_1950,heart,endocardial cells,F3,31.112586078154816
+Sample_1931,heart,endocardial cells,RELN,2.9668142052382733
+Sample_1932,heart,endocardial cells,RELN,7.594153261404045
+Sample_1933,heart,endocardial cells,RELN,6.578153950729627
+Sample_1934,heart,endocardial cells,RELN,3.71777617500316
+Sample_1935,heart,endocardial cells,RELN,2.979542461459618
+Sample_1936,heart,endocardial cells,RELN,2.1135125310157963
+Sample_1939,heart,endocardial cells,RELN,3.0748936471159802
+Sample_1940,heart,endocardial cells,RELN,159.48082856424315
+Sample_1941,heart,endocardial cells,RELN,2.6329565253399325
+Sample_1943,heart,endocardial cells,RELN,8.823218004070446
+Sample_1945,heart,endocardial cells,RELN,2.745180035769696
+Sample_1946,heart,endocardial cells,RELN,2.4265607456724108
+Sample_1950,heart,endocardial cells,RELN,23.33443955861611
+Sample_1931,heart,endothelial cells,LRFN5,1.0092487555962844
+Sample_1932,heart,endothelial cells,LRFN5,3.6187436445814742
+Sample_1933,heart,endothelial cells,LRFN5,7.139695277805543
+Sample_1934,heart,endothelial cells,LRFN5,1.0298364207829227
+Sample_1935,heart,endothelial cells,LRFN5,6.4198450249410985
+Sample_1936,heart,endothelial cells,LRFN5,7.53108455148626
+Sample_1939,heart,endothelial cells,LRFN5,30.34213283280052
+Sample_1940,heart,endothelial cells,LRFN5,8.276198009219684
+Sample_1941,heart,endothelial cells,LRFN5,30.322551500378413
+Sample_1943,heart,endothelial cells,LRFN5,7.160472758279744
+Sample_1945,heart,endothelial cells,LRFN5,25.397916077896795
+Sample_1946,heart,endothelial cells,LRFN5,3.8275000410089293
+Sample_1950,heart,endothelial cells,LRFN5,63.59870374278372
+Sample_1931,heart,endothelial cells,DLEU1,71.15203726953804
+Sample_1932,heart,endothelial cells,DLEU1,39.80618009039621
+Sample_1933,heart,endothelial cells,DLEU1,42.83817166683326
+Sample_1934,heart,endothelial cells,DLEU1,67.9692037716729
+Sample_1935,heart,endothelial cells,DLEU1,29.53128711472905
+Sample_1936,heart,endothelial cells,DLEU1,52.717591860403815
+Sample_1939,heart,endothelial cells,DLEU1,126.1446077956244
+Sample_1940,heart,endothelial cells,DLEU1,83.94429409351395
+Sample_1941,heart,endothelial cells,DLEU1,155.9445505733747
+Sample_1943,heart,endothelial cells,DLEU1,42.66448351808348
+Sample_1945,heart,endothelial cells,DLEU1,85.42935408019831
+Sample_1946,heart,endothelial cells,DLEU1,61.786786376287
+Sample_1950,heart,endothelial cells,DLEU1,132.97910782582048
+Sample_1931,heart,endothelial cells,ELOVL7,35.82833082366809
+Sample_1932,heart,endothelial cells,ELOVL7,41.01242797192337
+Sample_1933,heart,endothelial cells,ELOVL7,71.39695277805544
+Sample_1934,heart,endothelial cells,ELOVL7,28.83541978192184
+Sample_1935,heart,endothelial cells,ELOVL7,68.05035726437563
+Sample_1936,heart,endothelial cells,ELOVL7,75.3108455148626
+Sample_1939,heart,endothelial cells,ELOVL7,28.09456743777826
+Sample_1940,heart,endothelial cells,ELOVL7,20.09933802239066
+Sample_1941,heart,endothelial cells,ELOVL7,6.807103398044133
+Sample_1943,heart,endothelial cells,ELOVL7,64.4442548245177
+Sample_1945,heart,endothelial cells,ELOVL7,7.850264969531736
+Sample_1946,heart,endothelial cells,ELOVL7,109.35714402882655
+Sample_1950,heart,endothelial cells,ELOVL7,27.46307661620206
+Sample_1931,heart,endothelial cells,CP,22.708097000916396
+Sample_1932,heart,endothelial cells,CP,12.06247881527158
+Sample_1933,heart,endothelial cells,CP,14.279390555611085
+Sample_1934,heart,endothelial cells,CP,8.238691366263382
+Sample_1935,heart,endothelial cells,CP,17.97556606983507
+Sample_1936,heart,endothelial cells,CP,7.53108455148626
+Sample_1939,heart,endothelial cells,CP,3.3713480925333914
+Sample_1940,heart,endothelial cells,CP,2.3646280026341957
+Sample_1941,heart,endothelial cells,CP,5.5694482347633825
+Sample_1943,heart,endothelial cells,CP,19.989653116864286
+Sample_1945,heart,endothelial cells,CP,1.3853408769761886
+Sample_1946,heart,endothelial cells,CP,10.388928682738522
+Sample_1950,heart,endothelial cells,CP,8.672550510379597
+Sample_1931,heart,endothelial cells,SEMA3E,4.541619400183279
+Sample_1932,heart,endothelial cells,SEMA3E,8.443735170690106
+Sample_1933,heart,endothelial cells,SEMA3E,17.84923819451386
+Sample_1934,heart,endothelial cells,SEMA3E,12.358037049395074
+Sample_1935,heart,endothelial cells,SEMA3E,14.123659054870416
+Sample_1936,heart,endothelial cells,SEMA3E,0.0
+Sample_1939,heart,endothelial cells,SEMA3E,0.28094567437778256
+Sample_1940,heart,endothelial cells,SEMA3E,1.1823140013170979
+Sample_1941,heart,endothelial cells,SEMA3E,2.475310326561503
+Sample_1943,heart,endothelial cells,SEMA3E,7.757178821469722
+Sample_1945,heart,endothelial cells,SEMA3E,1.8471211693015852
+Sample_1946,heart,endothelial cells,SEMA3E,7.6550000820178585
+Sample_1950,heart,endothelial cells,SEMA3E,2.8908501701265323
+Sample_1931,heart,endothelial cells,FTL,107.48499247100428
+Sample_1932,heart,endothelial cells,FTL,86.84984746995539
+Sample_1933,heart,endothelial cells,FTL,67.82710513915266
+Sample_1934,heart,endothelial cells,FTL,91.65544144968013
+Sample_1935,heart,endothelial cells,FTL,52.642729204517
+Sample_1936,heart,endothelial cells,FTL,94.13855689357825
+Sample_1939,heart,endothelial cells,FTL,251.72732424249318
+Sample_1940,heart,endothelial cells,FTL,153.70082017122272
+Sample_1941,heart,endothelial cells,FTL,144.80565410384793
+Sample_1943,heart,endothelial cells,FTL,83.24049581500202
+Sample_1945,heart,endothelial cells,FTL,123.75711834320619
+Sample_1946,heart,endothelial cells,FTL,128.49464423387118
+Sample_1950,heart,endothelial cells,FTL,247.16768954581852
+Sample_1931,heart,fibroblasts,CP,99.66881560914209
+Sample_1932,heart,fibroblasts,CP,19.297033201751688
+Sample_1933,heart,fibroblasts,CP,28.829953303955048
+Sample_1934,heart,fibroblasts,CP,35.22226199270423
+Sample_1935,heart,fibroblasts,CP,44.46967299095173
+Sample_1936,heart,fibroblasts,CP,18.829003359931047
+Sample_1939,heart,fibroblasts,CP,11.187084157318726
+Sample_1940,heart,fibroblasts,CP,10.324398019671781
+Sample_1941,heart,fibroblasts,CP,7.324343921893196
+Sample_1943,heart,fibroblasts,CP,79.76099687252933
+Sample_1945,heart,fibroblasts,CP,22.419290554005578
+Sample_1946,heart,fibroblasts,CP,139.35700300468832
+Sample_1950,heart,fibroblasts,CP,13.236565866132237
+Sample_1931,heart,fibroblasts,NBL1,17.153683398606056
+Sample_1932,heart,fibroblasts,NBL1,17.1864201953101
+Sample_1933,heart,fibroblasts,NBL1,20.35055527338003
+Sample_1934,heart,fibroblasts,NBL1,17.135154482937192
+Sample_1935,heart,fibroblasts,NBL1,17.43908744743205
+Sample_1936,heart,fibroblasts,NBL1,12.552668906620696
+Sample_1939,heart,fibroblasts,NBL1,5.239520428111302
+Sample_1940,heart,fibroblasts,NBL1,8.694229911302553
+Sample_1941,heart,fibroblasts,NBL1,3.0159063207795516
+Sample_1943,heart,fibroblasts,NBL1,9.095552274937555
+Sample_1945,heart,fibroblasts,NBL1,7.473096851335193
+Sample_1946,heart,fibroblasts,NBL1,10.089194787669742
+Sample_1950,heart,fibroblasts,NBL1,5.392674982498318
+Sample_1931,heart,fibroblasts,XG,24.251759287684425
+Sample_1932,heart,fibroblasts,XG,12.060645751094805
+Sample_1933,heart,fibroblasts,XG,21.198495076437535
+Sample_1934,heart,fibroblasts,XG,12.375389348787973
+Sample_1935,heart,fibroblasts,XG,36.622083639607304
+Sample_1936,heart,fibroblasts,XG,2.0921114844367827
+Sample_1939,heart,fibroblasts,XG,2.973781864603712
+Sample_1940,heart,fibroblasts,XG,1.6301681083692288
+Sample_1941,heart,fibroblasts,XG,6.4626564016704675
+Sample_1943,heart,fibroblasts,XG,64.13530450276481
+Sample_1945,heart,fibroblasts,XG,7.473096851335193
+Sample_1946,heart,fibroblasts,XG,38.780342465105576
+Sample_1950,heart,fibroblasts,XG,6.373161342952558
+Sample_1931,heart,fibroblasts,CARMN,10.05560750952769
+Sample_1932,heart,fibroblasts,CARMN,13.869742613759025
+Sample_1933,heart,fibroblasts,CARMN,17.80673586420753
+Sample_1934,heart,fibroblasts,CARMN,18.087107509767037
+Sample_1935,heart,fibroblasts,CARMN,8.719543723716026
+Sample_1936,heart,fibroblasts,CARMN,11.506613164402305
+Sample_1939,heart,fibroblasts,CARMN,23.082211615733573
+Sample_1940,heart,fibroblasts,CARMN,27.16946847282048
+Sample_1941,heart,fibroblasts,CARMN,36.621719609465984
+Sample_1943,heart,fibroblasts,CARMN,10.028429431341408
+Sample_1945,heart,fibroblasts,CARMN,19.928258270227182
+Sample_1946,heart,fibroblasts,CARMN,9.143332776325705
+Sample_1950,heart,fibroblasts,CARMN,19.119484028857677
+Sample_1931,heart,fibroblasts,RASGRF2,11.238620157707416
+Sample_1932,heart,fibroblasts,RASGRF2,18.392484770419575
+Sample_1933,heart,fibroblasts,RASGRF2,18.65467566726503
+Sample_1934,heart,fibroblasts,RASGRF2,22.84687264391626
+Sample_1935,heart,fibroblasts,RASGRF2,23.542768054033267
+Sample_1936,heart,fibroblasts,RASGRF2,19.875059102149436
+Sample_1939,heart,fibroblasts,RASGRF2,8.638128273372686
+Sample_1940,heart,fibroblasts,RASGRF2,10.867787389128193
+Sample_1941,heart,fibroblasts,RASGRF2,7.324343921893196
+Sample_1943,heart,fibroblasts,RASGRF2,25.420902512004965
+Sample_1945,heart,fibroblasts,RASGRF2,8.303440945927992
+Sample_1946,heart,fibroblasts,RASGRF2,30.582871700123906
+Sample_1950,heart,fibroblasts,RASGRF2,12.746322685905117
+Sample_1931,heart,fibroblasts,ANKH,387.14088911681597
+Sample_1932,heart,fibroblasts,ANKH,202.31733247461537
+Sample_1933,heart,fibroblasts,ANKH,262.8613389478254
+Sample_1934,heart,fibroblasts,ANKH,292.24957923676214
+Sample_1935,heart,fibroblasts,ANKH,231.06790867847468
+Sample_1936,heart,fibroblasts,ANKH,171.5531417238162
+Sample_1939,heart,fibroblasts,ANKH,127.44779419730193
+Sample_1940,heart,fibroblasts,ANKH,117.37210380258446
+Sample_1941,heart,fibroblasts,ANKH,97.37068978516838
+Sample_1943,heart,fibroblasts,ANKH,197.0702992903137
+Sample_1945,heart,fibroblasts,ANKH,124.55161418891988
+Sample_1946,heart,fibroblasts,ANKH,215.3412512493261
+Sample_1950,heart,fibroblasts,ANKH,186.29240848630556
+Sample_1932,heart,lymphatic cells,PTCHD4,321.08387844142106
+Sample_1935,heart,lymphatic cells,PTCHD4,367.6470588235294
+Sample_1936,heart,lymphatic cells,PTCHD4,107.73153301971487
+Sample_1939,heart,lymphatic cells,PTCHD4,87.50835704809809
+Sample_1941,heart,lymphatic cells,PTCHD4,159.41759438850067
+Sample_1943,heart,lymphatic cells,PTCHD4,440.1822205178632
+Sample_1946,heart,lymphatic cells,PTCHD4,228.5484940883981
+Sample_1950,heart,lymphatic cells,PTCHD4,55.420766777097676
+Sample_1932,heart,lymphatic cells,TGM2,50.366098579046444
+Sample_1935,heart,lymphatic cells,TGM2,40.849673202614376
+Sample_1936,heart,lymphatic cells,TGM2,0.0
+Sample_1939,heart,lymphatic cells,TGM2,311.52975109122923
+Sample_1941,heart,lymphatic cells,TGM2,132.84799532375058
+Sample_1943,heart,lymphatic cells,TGM2,25.366433046792114
+Sample_1946,heart,lymphatic cells,TGM2,16.72306054305352
+Sample_1950,heart,lymphatic cells,TGM2,36.94717785139845
+Sample_1932,heart,lymphatic cells,NRG1,88.14067251333127
+Sample_1935,heart,lymphatic cells,NRG1,194.03594771241828
+Sample_1936,heart,lymphatic cells,NRG1,0.0
+Sample_1939,heart,lymphatic cells,NRG1,0.0
+Sample_1941,heart,lymphatic cells,NRG1,26.569599064750115
+Sample_1943,heart,lymphatic cells,NRG1,32.8271486487898
+Sample_1946,heart,lymphatic cells,NRG1,83.6153027152676
+Sample_1950,heart,lymphatic cells,NRG1,6.157862975233075
+Sample_1932,heart,lymphatic cells,ADAMTS15,125.9152464476161
+Sample_1935,heart,lymphatic cells,ADAMTS15,20.424836601307188
+Sample_1936,heart,lymphatic cells,ADAMTS15,35.910511006571625
+Sample_1939,heart,lymphatic cells,ADAMTS15,143.51370555888087
+Sample_1941,heart,lymphatic cells,ADAMTS15,212.55679251800092
+Sample_1943,heart,lymphatic cells,ADAMTS15,46.25643673238562
+Sample_1946,heart,lymphatic cells,ADAMTS15,44.59482811480939
+Sample_1950,heart,lymphatic cells,ADAMTS15,203.20947818269147
+Sample_1932,heart,lymphatic cells,IGFBP4,138.5067710923777
+Sample_1935,heart,lymphatic cells,IGFBP4,102.12418300653594
+Sample_1936,heart,lymphatic cells,IGFBP4,215.46306603942975
+Sample_1939,heart,lymphatic cells,IGFBP4,458.543790932034
+Sample_1941,heart,lymphatic cells,IGFBP4,438.39838456837685
+Sample_1943,heart,lymphatic cells,IGFBP4,144.73788267875503
+Sample_1946,heart,lymphatic cells,IGFBP4,295.44073626061214
+Sample_1950,heart,lymphatic cells,IGFBP4,320.2088747121199
+Sample_1932,heart,lymphatic cells,CLU,44.070336256665634
+Sample_1935,heart,lymphatic cells,CLU,40.849673202614376
+Sample_1936,heart,lymphatic cells,CLU,35.910511006571625
+Sample_1939,heart,lymphatic cells,CLU,31.50300853731531
+Sample_1941,heart,lymphatic cells,CLU,332.1199883093764
+Sample_1943,heart,lymphatic cells,CLU,31.335005528390262
+Sample_1946,heart,lymphatic cells,CLU,66.89224217221408
+Sample_1950,heart,lymphatic cells,CLU,197.0516152074584
+Sample_1931,heart,macrophages,CCDC85B,13.544758654975366
+Sample_1932,heart,macrophages,CCDC85B,12.038312993305283
+Sample_1933,heart,macrophages,CCDC85B,7.346040759507154
+Sample_1934,heart,macrophages,CCDC85B,10.667315239433224
+Sample_1935,heart,macrophages,CCDC85B,11.852656395801143
+Sample_1936,heart,macrophages,CCDC85B,11.892856177527909
+Sample_1939,heart,macrophages,CCDC85B,27.431868075926136
+Sample_1940,heart,macrophages,CCDC85B,31.040559368617284
+Sample_1941,heart,macrophages,CCDC85B,33.608872742403996
+Sample_1943,heart,macrophages,CCDC85B,11.738028080841104
+Sample_1945,heart,macrophages,CCDC85B,22.799617667949875
+Sample_1946,heart,macrophages,CCDC85B,14.768071134845043
+Sample_1950,heart,macrophages,CCDC85B,19.49180623788648
+Sample_1931,heart,macrophages,SV2B,1.003315455924101
+Sample_1932,heart,macrophages,SV2B,9.913904818016114
+Sample_1933,heart,macrophages,SV2B,58.768326076057235
+Sample_1934,heart,macrophages,SV2B,7.467120667603257
+Sample_1935,heart,macrophages,SV2B,1.0775142178001038
+Sample_1936,heart,macrophages,SV2B,11.892856177527909
+Sample_1939,heart,macrophages,SV2B,1.3188398113426028
+Sample_1940,heart,macrophages,SV2B,1.7737462496352734
+Sample_1941,heart,macrophages,SV2B,1.6004225115430475
+Sample_1943,heart,macrophages,SV2B,16.954929450103815
+Sample_1945,heart,macrophages,SV2B,0.876908371844226
+Sample_1946,heart,macrophages,SV2B,38.02778317222599
+Sample_1950,heart,macrophages,SV2B,4.237349182149234
+Sample_1931,heart,macrophages,SMIM3,25.08288639810253
+Sample_1932,heart,macrophages,SMIM3,19.827809636032228
+Sample_1933,heart,macrophages,SMIM3,34.89369360765899
+Sample_1934,heart,macrophages,SMIM3,43.73599248167621
+Sample_1935,heart,macrophages,SMIM3,31.247912316203013
+Sample_1936,heart,macrophages,SMIM3,34.597399789172094
+Sample_1939,heart,macrophages,SMIM3,49.58837690648186
+Sample_1940,heart,macrophages,SMIM3,63.85486498686984
+Sample_1941,heart,macrophages,SMIM3,68.81816799635104
+Sample_1943,heart,macrophages,SMIM3,28.69295753094492
+Sample_1945,heart,macrophages,SMIM3,49.98377719512088
+Sample_1946,heart,macrophages,SMIM3,42.458204512679494
+Sample_1950,heart,macrophages,SMIM3,53.390599695080354
+Sample_1931,heart,macrophages,STX16,78.2586055620799
+Sample_1932,heart,macrophages,STX16,55.94274861594808
+Sample_1933,heart,macrophages,STX16,78.96993816470192
+Sample_1934,heart,macrophages,STX16,100.2727632506723
+Sample_1935,heart,macrophages,STX16,94.82125116640914
+Sample_1936,heart,macrophages,STX16,100.5486931372814
+Sample_1939,heart,macrophages,STX16,119.4868869076398
+Sample_1940,heart,macrophages,STX16,166.73214746571568
+Sample_1941,heart,macrophages,STX16,104.02746325029808
+Sample_1943,heart,macrophages,STX16,80.86197122357206
+Sample_1945,heart,macrophages,STX16,192.91984180572973
+Sample_1946,heart,macrophages,STX16,108.91452461948218
+Sample_1950,heart,macrophages,STX16,122.88312628232778
+Sample_1931,heart,macrophages,FLVCR2,99.82988786444807
+Sample_1932,heart,macrophages,FLVCR2,23.36848992818084
+Sample_1933,heart,macrophages,FLVCR2,34.89369360765899
+Sample_1934,heart,macrophages,FLVCR2,55.47003924505277
+Sample_1935,heart,macrophages,FLVCR2,56.0307393256054
+Sample_1936,heart,macrophages,FLVCR2,37.84090601940698
+Sample_1939,heart,macrophages,FLVCR2,140.58832388912145
+Sample_1940,heart,macrophages,FLVCR2,124.16223747446914
+Sample_1941,heart,macrophages,FLVCR2,193.65112389670873
+Sample_1943,heart,macrophages,FLVCR2,59.12488218497741
+Sample_1945,heart,macrophages,FLVCR2,68.39885300384964
+Sample_1946,heart,macrophages,FLVCR2,88.97762858744137
+Sample_1950,heart,macrophages,FLVCR2,144.9173420295038
+Sample_1931,heart,macrophages,COL1A2,15.551389566823568
+Sample_1932,heart,macrophages,COL1A2,13.454585110164727
+Sample_1933,heart,macrophages,COL1A2,9.182550949383941
+Sample_1934,heart,macrophages,COL1A2,5.333657619716612
+Sample_1935,heart,macrophages,COL1A2,12.930170613601247
+Sample_1936,heart,macrophages,COL1A2,6.487012460469767
+Sample_1939,heart,macrophages,COL1A2,73.85502943518576
+Sample_1940,heart,macrophages,COL1A2,14.189969997082187
+Sample_1941,heart,macrophages,COL1A2,86.42281562332455
+Sample_1943,heart,macrophages,COL1A2,10.433802738525426
+Sample_1945,heart,macrophages,COL1A2,9.645992090286486
+Sample_1946,heart,macrophages,COL1A2,15.506474691587295
+Sample_1950,heart,macrophages,COL1A2,16.949396728596938
+Sample_1934,heart,mast cells,B4GALT5,885.3696836056263
+Sample_1936,heart,mast cells,B4GALT5,320.07681843642473
+Sample_1939,heart,mast cells,B4GALT5,103.11333530394374
+Sample_1940,heart,mast cells,B4GALT5,47.44845911129036
+Sample_1945,heart,mast cells,B4GALT5,106.3422519035263
+Sample_1946,heart,mast cells,B4GALT5,263.48214908439957
+Sample_1934,heart,mast cells,SYAP1,701.6137115365341
+Sample_1936,heart,mast cells,SYAP1,200.04801152276548
+Sample_1939,heart,mast cells,SYAP1,34.37111176798125
+Sample_1940,heart,mast cells,SYAP1,47.44845911129036
+Sample_1945,heart,mast cells,SYAP1,127.61070228423156
+Sample_1946,heart,mast cells,SYAP1,247.98319913825836
+Sample_1934,heart,mast cells,VAV3,684.9086231666165
+Sample_1936,heart,mast cells,VAV3,360.0864207409778
+Sample_1939,heart,mast cells,VAV3,206.22667060788748
+Sample_1940,heart,mast cells,VAV3,118.62114777822589
+Sample_1945,heart,mast cells,VAV3,127.61070228423156
+Sample_1946,heart,mast cells,VAV3,643.2064227648576
+Sample_1934,heart,mast cells,SYCP2L,33.41017673983495
+Sample_1936,heart,mast cells,SYCP2L,120.02880691365927
+Sample_1939,heart,mast cells,SYCP2L,419.32756356937125
+Sample_1940,heart,mast cells,SYCP2L,284.69075466774217
+Sample_1945,heart,mast cells,SYCP2L,255.22140456846313
+Sample_1946,heart,mast cells,SYCP2L,77.49474973070573
+Sample_1934,heart,mast cells,TPSB2,651.4984464267816
+Sample_1936,heart,mast cells,TPSB2,400.09602304553096
+Sample_1939,heart,mast cells,TPSB2,1945.4049260677384
+Sample_1940,heart,mast cells,TPSB2,1779.3172166733884
+Sample_1945,heart,mast cells,TPSB2,1382.4492747458419
+Sample_1946,heart,mast cells,TPSB2,999.6822715261042
+Sample_1934,heart,mast cells,UNC13B,133.6407069593398
+Sample_1936,heart,mast cells,UNC13B,320.07681843642473
+Sample_1939,heart,mast cells,UNC13B,20.622667060788746
+Sample_1940,heart,mast cells,UNC13B,23.72422955564518
+Sample_1945,heart,mast cells,UNC13B,0.0
+Sample_1946,heart,mast cells,UNC13B,54.24632481149402
+Sample_1932,heart,neurons,ABCA10,228.85913720105276
+Sample_1934,heart,neurons,ABCA10,428.7551807917679
+Sample_1939,heart,neurons,ABCA10,29.71309039910623
+Sample_1941,heart,neurons,ABCA10,155.9616334381742
+Sample_1943,heart,neurons,ABCA10,480.542184147079
+Sample_1945,heart,neurons,ABCA10,107.63567476804512
+Sample_1946,heart,neurons,ABCA10,368.7704140764935
+Sample_1950,heart,neurons,ABCA10,22.074567890333547
+Sample_1932,heart,neurons,PDE10A,245.2062184296994
+Sample_1934,heart,neurons,PDE10A,309.65651946072126
+Sample_1939,heart,neurons,PDE10A,17.82785423946374
+Sample_1941,heart,neurons,PDE10A,25.993605573029036
+Sample_1943,heart,neurons,PDE10A,306.5527726455504
+Sample_1945,heart,neurons,PDE10A,21.527134953609025
+Sample_1946,heart,neurons,PDE10A,76.09548226975262
+Sample_1950,heart,neurons,PDE10A,0.0
+Sample_1932,heart,neurons,ABCA8,1275.072335834437
+Sample_1934,heart,neurons,ABCA8,3525.32037539898
+Sample_1939,heart,neurons,ABCA8,950.8188927713993
+Sample_1941,heart,neurons,ABCA8,961.7634062020743
+Sample_1943,heart,neurons,ABCA8,2344.7144502348856
+Sample_1945,heart,neurons,ABCA8,1205.5195574021054
+Sample_1946,heart,neurons,ABCA8,2054.578021283321
+Sample_1950,heart,neurons,ABCA8,794.6844440520076
+Sample_1932,heart,neurons,LRP1B,490.4124368593988
+Sample_1934,heart,neurons,LRP1B,119.09866133104664
+Sample_1939,heart,neurons,LRP1B,130.7375977560674
+Sample_1941,heart,neurons,LRP1B,77.9808167190871
+Sample_1943,heart,neurons,LRP1B,124.27815107252046
+Sample_1945,heart,neurons,LRP1B,0.0
+Sample_1946,heart,neurons,LRP1B,602.9103595218862
+Sample_1950,heart,neurons,LRP1B,44.149135780667095
+Sample_1932,heart,neurons,PTPRG,474.06535563075215
+Sample_1934,heart,neurons,PTPRG,357.29598399313994
+Sample_1939,heart,neurons,PTPRG,261.4751955121348
+Sample_1941,heart,neurons,PTPRG,311.9232668763484
+Sample_1943,heart,neurons,PTPRG,414.2605035750681
+Sample_1945,heart,neurons,PTPRG,129.16280972165413
+Sample_1946,heart,neurons,PTPRG,895.5852913286271
+Sample_1950,heart,neurons,PTPRG,88.29827156133419
+Sample_1932,heart,neurons,MT2A,147.1237310578196
+Sample_1934,heart,neurons,MT2A,166.73812586346529
+Sample_1939,heart,neurons,MT2A,618.0322803014096
+Sample_1941,heart,neurons,MT2A,623.8465337526968
+Sample_1943,heart,neurons,MT2A,124.27815107252046
+Sample_1945,heart,neurons,MT2A,258.32561944330826
+Sample_1946,heart,neurons,MT2A,310.2354277151453
+Sample_1950,heart,neurons,MT2A,529.7896293680051
+Sample_1934,heart,nk cells,XIST,791.9612302282156
+Sample_1935,heart,nk cells,XIST,1068.2348795207258
+Sample_1940,heart,nk cells,XIST,0.0
+Sample_1943,heart,nk cells,XIST,807.9350075364688
+Sample_1950,heart,nk cells,XIST,0.0
+Sample_1934,heart,nk cells,KDM5D,0.0
+Sample_1935,heart,nk cells,KDM5D,0.0
+Sample_1940,heart,nk cells,KDM5D,249.74331936620695
+Sample_1943,heart,nk cells,KDM5D,19.160514012722583
+Sample_1950,heart,nk cells,KDM5D,192.36626536926306
+Sample_1934,heart,nk cells,DDX3Y,0.0
+Sample_1935,heart,nk cells,DDX3Y,0.0
+Sample_1940,heart,nk cells,DDX3Y,305.2418347809196
+Sample_1943,heart,nk cells,DDX3Y,12.77367600848172
+Sample_1950,heart,nk cells,DDX3Y,90.83962531326311
+Sample_1934,heart,nk cells,LTBP1,7.265699359891887
+Sample_1935,heart,nk cells,LTBP1,11.012730716708514
+Sample_1940,heart,nk cells,LTBP1,55.49851541471266
+Sample_1943,heart,nk cells,LTBP1,12.77367600848172
+Sample_1950,heart,nk cells,LTBP1,213.74029485473676
+Sample_1934,heart,nk cells,PTPRM,268.83087631599983
+Sample_1935,heart,nk cells,PTPRM,253.29280648429585
+Sample_1940,heart,nk cells,PTPRM,27.74925770735633
+Sample_1943,heart,nk cells,PTPRM,312.9550622078022
+Sample_1950,heart,nk cells,PTPRM,69.46559582778946
+Sample_1934,heart,nk cells,ARHGAP6,50.85989551924321
+Sample_1935,heart,nk cells,ARHGAP6,33.038192150125546
+Sample_1940,heart,nk cells,ARHGAP6,110.99703082942531
+Sample_1943,heart,nk cells,ARHGAP6,25.54735201696344
+Sample_1950,heart,nk cells,ARHGAP6,288.5493980538946
+Sample_1931,heart,pericytes,FOSL2,50.34552614071575
+Sample_1932,heart,pericytes,FOSL2,85.88043131795082
+Sample_1933,heart,pericytes,FOSL2,44.68834349248342
+Sample_1934,heart,pericytes,FOSL2,83.37230819285439
+Sample_1935,heart,pericytes,FOSL2,95.84787026032282
+Sample_1936,heart,pericytes,FOSL2,78.57465574478952
+Sample_1939,heart,pericytes,FOSL2,30.82235669902293
+Sample_1940,heart,pericytes,FOSL2,25.95961894740668
+Sample_1941,heart,pericytes,FOSL2,15.94841825866056
+Sample_1943,heart,pericytes,FOSL2,44.56095276887139
+Sample_1945,heart,pericytes,FOSL2,23.359320577475774
+Sample_1946,heart,pericytes,FOSL2,46.936806872843334
+Sample_1950,heart,pericytes,FOSL2,20.252959463701632
+Sample_1931,heart,pericytes,PTCHD4,22.775357063657122
+Sample_1932,heart,pericytes,PTCHD4,23.121654585602148
+Sample_1933,heart,pericytes,PTCHD4,35.75067479398673
+Sample_1934,heart,pericytes,PTCHD4,23.72382753455206
+Sample_1935,heart,pericytes,PTCHD4,95.84787026032282
+Sample_1936,heart,pericytes,PTCHD4,0.0
+Sample_1939,heart,pericytes,PTCHD4,2.703715499914292
+Sample_1940,heart,pericytes,PTCHD4,1.730641263160445
+Sample_1941,heart,pericytes,PTCHD4,0.0
+Sample_1943,heart,pericytes,PTCHD4,59.87878028317093
+Sample_1945,heart,pericytes,PTCHD4,7.508353042760071
+Sample_1946,heart,pericytes,PTCHD4,14.027091709125594
+Sample_1950,heart,pericytes,PTCHD4,0.0
+Sample_1931,heart,pericytes,VIPR1,44.35201112396387
+Sample_1932,heart,pericytes,VIPR1,69.36496375680643
+Sample_1933,heart,pericytes,VIPR1,44.68834349248342
+Sample_1934,heart,pericytes,VIPR1,27.790769397618128
+Sample_1935,heart,pericytes,VIPR1,38.33914810412912
+Sample_1936,heart,pericytes,VIPR1,94.28958689374741
+Sample_1939,heart,pericytes,VIPR1,124.37091299605746
+Sample_1940,heart,pericytes,VIPR1,139.31662168441585
+Sample_1941,heart,pericytes,VIPR1,118.47396420719274
+Sample_1943,heart,pericytes,VIPR1,55.00492607407563
+Sample_1945,heart,pericytes,VIPR1,134.31609332048572
+Sample_1946,heart,pericytes,VIPR1,84.70205378202762
+Sample_1950,heart,pericytes,VIPR1,172.15015544146388
+Sample_1931,heart,pericytes,PPFIA2,164.22231145900136
+Sample_1932,heart,pericytes,PPFIA2,123.86600670858292
+Sample_1933,heart,pericytes,PPFIA2,80.43901828647014
+Sample_1934,heart,pericytes,PPFIA2,75.9162481105666
+Sample_1935,heart,pericytes,PPFIA2,100.64026377333896
+Sample_1936,heart,pericytes,PPFIA2,98.2183196809869
+Sample_1939,heart,pericytes,PPFIA2,68.13363059784017
+Sample_1940,heart,pericytes,PPFIA2,58.841802947455136
+Sample_1941,heart,pericytes,PPFIA2,27.340145586275245
+Sample_1943,heart,pericytes,PPFIA2,109.31358726113763
+Sample_1945,heart,pericytes,PPFIA2,41.713072459778175
+Sample_1946,heart,pericytes,PPFIA2,113.29574072755288
+Sample_1950,heart,pericytes,PPFIA2,40.505918927403265
+Sample_1931,heart,pericytes,SCGN,20.377951056956373
+Sample_1932,heart,pericytes,SCGN,18.16701431725883
+Sample_1933,heart,pericytes,SCGN,17.875337396993366
+Sample_1934,heart,pericytes,SCGN,15.589943808419926
+Sample_1935,heart,pericytes,SCGN,0.0
+Sample_1936,heart,pericytes,SCGN,23.572396723436853
+Sample_1939,heart,pericytes,SCGN,49.20762209844012
+Sample_1940,heart,pericytes,SCGN,48.45795536849247
+Sample_1941,heart,pericytes,SCGN,84.29878222434867
+Sample_1943,heart,pericytes,SCGN,45.25721765588501
+Sample_1945,heart,pericytes,SCGN,46.71864115495155
+Sample_1946,heart,pericytes,SCGN,33.4492186909918
+Sample_1950,heart,pericytes,SCGN,481.0077872629138
+Sample_1931,heart,pericytes,PDE4B,46.74941713066462
+Sample_1932,heart,pericytes,PDE4B,94.13816509852303
+Sample_1933,heart,pericytes,PDE4B,134.06503047745025
+Sample_1934,heart,pericytes,PDE4B,79.30536632978833
+Sample_1935,heart,pericytes,PDE4B,71.88590269524212
+Sample_1936,heart,pericytes,PDE4B,27.501129510676332
+Sample_1939,heart,pericytes,PDE4B,17.30377919945147
+Sample_1940,heart,pericytes,PDE4B,19.902374526345117
+Sample_1941,heart,pericytes,PDE4B,25.06180012075231
+Sample_1943,heart,pericytes,PDE4B,38.99083367276247
+Sample_1945,heart,pericytes,PDE4B,12.513921737933451
+Sample_1946,heart,pericytes,PDE4B,26.435672836429003
+Sample_1950,heart,pericytes,PDE4B,25.316199329627043
+Sample_1931,heart,smooth muscle cells,C8orf34,125.65636411406551
+Sample_1939,heart,smooth muscle cells,C8orf34,8.946304281701229
+Sample_1940,heart,smooth muscle cells,C8orf34,0.0
+Sample_1943,heart,smooth muscle cells,C8orf34,179.50245184030808
+Sample_1945,heart,smooth muscle cells,C8orf34,0.0
+Sample_1950,heart,smooth muscle cells,C8orf34,8.344737808338062
+Sample_1931,heart,smooth muscle cells,SLC38A11,247.5049596186139
+Sample_1939,heart,smooth muscle cells,SLC38A11,928.1790692265025
+Sample_1940,heart,smooth muscle cells,SLC38A11,683.2253932104477
+Sample_1943,heart,smooth muscle cells,SLC38A11,299.17075306718016
+Sample_1945,heart,smooth muscle cells,SLC38A11,963.056363618312
+Sample_1950,heart,smooth muscle cells,SLC38A11,1310.1238359090758
+Sample_1931,heart,smooth muscle cells,PDE4D,906.2489290650785
+Sample_1939,heart,smooth muscle cells,PDE4D,219.1844549016801
+Sample_1940,heart,smooth muscle cells,PDE4D,92.52010533058146
+Sample_1943,heart,smooth muscle cells,PDE4D,527.6284190457541
+Sample_1945,heart,smooth muscle cells,PDE4D,39.713664479105645
+Sample_1950,heart,smooth muscle cells,PDE4D,91.79211589171868
+Sample_1931,heart,smooth muscle cells,KCNT2,308.4292573708881
+Sample_1939,heart,smooth muscle cells,KCNT2,42.49494533808084
+Sample_1940,heart,smooth muscle cells,KCNT2,14.233862358550994
+Sample_1943,heart,smooth muscle cells,KCNT2,152.3051106523826
+Sample_1945,heart,smooth muscle cells,KCNT2,39.713664479105645
+Sample_1950,heart,smooth muscle cells,KCNT2,33.37895123335225
+Sample_1931,heart,smooth muscle cells,LMCD1,293.1981829328195
+Sample_1939,heart,smooth muscle cells,LMCD1,51.44124961978207
+Sample_1940,heart,smooth muscle cells,LMCD1,35.584655896377484
+Sample_1943,heart,smooth muscle cells,LMCD1,122.38803534566459
+Sample_1945,heart,smooth muscle cells,LMCD1,14.892624179664619
+Sample_1950,heart,smooth muscle cells,LMCD1,25.034213425014187
+Sample_1931,heart,smooth muscle cells,HIGD1B,30.462148876137096
+Sample_1939,heart,smooth muscle cells,HIGD1B,84.98989067616168
+Sample_1940,heart,smooth muscle cells,HIGD1B,149.45555476478543
+Sample_1943,heart,smooth muscle cells,HIGD1B,5.439468237585094
+Sample_1945,heart,smooth muscle cells,HIGD1B,104.24836925765233
+Sample_1950,heart,smooth muscle cells,HIGD1B,158.5500183584232
+Sample_1931,heart,t cells,FAM85B,62.041474725854236
+Sample_1932,heart,t cells,FAM85B,208.60411752435053
+Sample_1939,heart,t cells,FAM85B,11.208249271463798
+Sample_1941,heart,t cells,FAM85B,6.823353610065811
+Sample_1945,heart,t cells,FAM85B,0.0
+Sample_1946,heart,t cells,FAM85B,9.836420329913539
+Sample_1931,heart,t cells,BIRC3,356.73847967366186
+Sample_1932,heart,t cells,BIRC3,48.13941173638858
+Sample_1939,heart,t cells,BIRC3,22.416498542927595
+Sample_1941,heart,t cells,BIRC3,34.11676805032906
+Sample_1945,heart,t cells,BIRC3,30.610761213104464
+Sample_1946,heart,t cells,BIRC3,68.85494230939477
+Sample_1931,heart,t cells,AOAH,620.4147472585424
+Sample_1932,heart,t cells,AOAH,946.7417641489754
+Sample_1939,heart,t cells,AOAH,1378.6146603900472
+Sample_1941,heart,t cells,AOAH,1678.5449880761896
+Sample_1945,heart,t cells,AOAH,1737.1606988436783
+Sample_1946,heart,t cells,AOAH,1096.7608667853594
+Sample_1931,heart,t cells,FMN1,310.2073736292712
+Sample_1932,heart,t cells,FMN1,96.27882347277716
+Sample_1939,heart,t cells,FMN1,89.66599417171038
+Sample_1941,heart,t cells,FMN1,34.11676805032906
+Sample_1945,heart,t cells,FMN1,7.652690303276116
+Sample_1946,heart,t cells,FMN1,86.06867788674346
+Sample_1931,heart,t cells,FN1,62.041474725854236
+Sample_1932,heart,t cells,FN1,0.0
+Sample_1939,heart,t cells,FN1,257.78973324366734
+Sample_1941,heart,t cells,FN1,126.23204178621752
+Sample_1945,heart,t cells,FN1,61.22152242620893
+Sample_1946,heart,t cells,FN1,46.722996567089304
+Sample_1931,heart,t cells,ZRANB1,124.08294945170847
+Sample_1932,heart,t cells,ZRANB1,224.6505881031467
+Sample_1939,heart,t cells,ZRANB1,33.62474781439139
+Sample_1941,heart,t cells,ZRANB1,30.70509124529615
+Sample_1945,heart,t cells,ZRANB1,45.9161418196567
+Sample_1946,heart,t cells,ZRANB1,59.01852197948123

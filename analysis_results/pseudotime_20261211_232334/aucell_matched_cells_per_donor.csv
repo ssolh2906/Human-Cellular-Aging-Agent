@@ -1,0 +1,78 @@
+tissue,cell_type,sample,n_pooled,n_matched
+heart,cardiomyocytes,Sample_1931,300,300
+heart,cardiomyocytes,Sample_1932,300,300
+heart,cardiomyocytes,Sample_1934,300,300
+heart,cardiomyocytes,Sample_1935,300,300
+heart,cardiomyocytes,Sample_1936,300,300
+heart,cardiomyocytes,Sample_1939,300,300
+heart,cardiomyocytes,Sample_1940,300,300
+heart,cardiomyocytes,Sample_1950,300,264
+heart,cardiomyocytes,Sample_1933,195,195
+heart,cardiomyocytes,Sample_1943,300,163
+heart,cardiomyocytes,Sample_1945,300,56
+heart,cardiomyocytes,Sample_1946,300,26
+heart,endocardial cells,Sample_1931,200,200
+heart,endocardial cells,Sample_1932,200,200
+heart,endocardial cells,Sample_1933,200,200
+heart,endocardial cells,Sample_1934,200,200
+heart,endocardial cells,Sample_1936,200,200
+heart,endocardial cells,Sample_1939,200,200
+heart,endocardial cells,Sample_1935,199,199
+heart,endocardial cells,Sample_1943,189,189
+heart,endocardial cells,Sample_1950,139,139
+heart,endocardial cells,Sample_1940,70,70
+heart,endocardial cells,Sample_1945,200,54
+heart,endocardial cells,Sample_1946,200,21
+heart,endothelial cells,Sample_1931,300,300
+heart,endothelial cells,Sample_1932,300,300
+heart,endothelial cells,Sample_1934,300,300
+heart,endothelial cells,Sample_1935,300,300
+heart,endothelial cells,Sample_1939,300,300
+heart,endothelial cells,Sample_1940,300,300
+heart,endothelial cells,Sample_1950,300,215
+heart,endothelial cells,Sample_1933,207,207
+heart,endothelial cells,Sample_1946,300,98
+heart,endothelial cells,Sample_1943,300,65
+heart,endothelial cells,Sample_1945,300,62
+heart,fibroblasts,Sample_1931,300,300
+heart,fibroblasts,Sample_1932,300,300
+heart,fibroblasts,Sample_1933,300,300
+heart,fibroblasts,Sample_1934,300,300
+heart,fibroblasts,Sample_1936,300,300
+heart,fibroblasts,Sample_1939,300,300
+heart,fibroblasts,Sample_1940,300,300
+heart,fibroblasts,Sample_1945,300,165
+heart,fibroblasts,Sample_1935,300,132
+heart,fibroblasts,Sample_1950,300,101
+heart,fibroblasts,Sample_1943,300,84
+heart,fibroblasts,Sample_1946,300,76
+heart,macrophages,Sample_1931,300,300
+heart,macrophages,Sample_1932,300,300
+heart,macrophages,Sample_1934,300,300
+heart,macrophages,Sample_1935,300,300
+heart,macrophages,Sample_1936,300,300
+heart,macrophages,Sample_1939,300,300
+heart,macrophages,Sample_1940,300,300
+heart,macrophages,Sample_1933,296,296
+heart,macrophages,Sample_1945,300,190
+heart,macrophages,Sample_1950,300,161
+heart,macrophages,Sample_1946,300,107
+heart,macrophages,Sample_1943,300,104
+heart,neurons,Sample_1939,101,101
+heart,neurons,Sample_1946,80,80
+heart,neurons,Sample_1943,58,58
+heart,neurons,Sample_1950,30,30
+heart,neurons,Sample_1945,29,29
+heart,neurons,Sample_1934,28,28
+heart,pericytes,Sample_1950,137,137
+heart,pericytes,Sample_1943,300,109
+heart,pericytes,Sample_1945,300,84
+heart,pericytes,Sample_1946,300,74
+heart,pericytes,Sample_1934,300,72
+heart,pericytes,Sample_1940,300,70
+heart,pericytes,Sample_1939,300,68
+heart,smooth muscle cells,Sample_1939,200,200
+heart,smooth muscle cells,Sample_1931,151,151
+heart,smooth muscle cells,Sample_1943,124,124
+heart,smooth muscle cells,Sample_1945,113,113
+heart,smooth muscle cells,Sample_1940,86,86
