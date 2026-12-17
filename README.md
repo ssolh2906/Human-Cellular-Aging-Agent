@@ -2,8 +2,8 @@
 
 There are two ways to run the pipeline. Both need the Claude API key and the data setup below.
 
-- **Option A: Docker (recommended, reproducible).** One image holds all four Python environments, so it runs the same on Windows, macOS and Linux, including CellOracle and scGPT.
-- **Option B: without Docker.** You build the three environments yourself (Windows or macOS).
+- **[Option A: Docker](#option-a-docker) (recommended, reproducible).** One image holds all four Python environments, so it runs the same on Windows, macOS and Linux, including CellOracle and scGPT.
+- **[Option B: without Docker](#option-b-without-docker).** You build the three environments yourself (Windows or macOS).
 
 ## Option A: Docker
 
