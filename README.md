@@ -146,6 +146,8 @@ To start over, delete the specific environment folder you want to rebuild and ru
 
 **Which shell runs which stage on Windows:** stages up to `pseudotime`, and `validation`, run from PowerShell with `.venv`. `perturbation` must run from WSL with a Linux `.venv` and `.venv-celloracle` built there (the macOS/Linux commands above, inside WSL). To avoid switching, run every stage from WSL, or use Docker.
 
+**Run:** once the environments, the data and the API key are ready, go to [Running the analysis](#running-the-analysis).
+
 ## Data
 
 Either run the `download` and `preprocess` stages (needs the Google Drive credentials below), or copy a teammate's `data/broad/` and `data/converted_h5ad_data/` folders into the project. Both Docker and non-Docker runs read the same `data/` folder.
