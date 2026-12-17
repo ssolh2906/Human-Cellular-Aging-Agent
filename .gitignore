@@ -56,6 +56,9 @@ config/
 # Raw input data
 data/*
 !data/.gitkeep
+!data/broad/
+data/broad/*
+!data/broad/PUT_ALL_Sample_tar.gz_AND_metadata.json_HERE.txt
 *.tar
 *.tar.gz
 *.mtx

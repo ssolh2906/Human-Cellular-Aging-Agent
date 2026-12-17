@@ -1,0 +1,7 @@
+#ST
+Put the raw data files directly in this folder (data/broad/), not in a subfolder:
+
+  metadata.json
+  Sample_<id>.tar.gz    one per sample listed in metadata.json (do not unpack)
+
+Then follow "Option A: Docker" in README.md.

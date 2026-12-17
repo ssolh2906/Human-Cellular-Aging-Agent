@@ -11,7 +11,7 @@ There are two ways to run the pipeline. Both need the Claude API key and the dat
 
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) (Windows/macOS) or Docker Engine (Linux), and start it.
 2. Clone the repo and create `.env` (see *Setup: Claude API key*).
-3. Put the data in place (see *Data* below).
+3. Put `metadata.json` and every `Sample_<id>.tar.gz` directly in `data/broad/` (do not unpack them). No Google Drive credentials are needed then.
 4. Build the image from the project root. The first build takes a while (it compiles velocyto for CellOracle).
    ```
    docker compose build
@@ -19,9 +19,31 @@ There are two ways to run the pipeline. Both need the Claude API key and the dat
 
 **Run**
 
+This one command runs the whole pipeline on the heart samples, the same scope as our main run. Answer `y` if it asks to download a resource.
+
+```
+docker compose run --rm agent --stage all --max-iterations 60 --tissue heart
+```
+
+The final report is `analysis_results/report_<run_id>/report.md`.
+
+**Other run examples (optional)**
+
+Continue a run that stopped partway:
+
+```
+docker compose run --rm agent --stage all --max-iterations 60 --resume
+```
+
+Run all tissues instead of heart only:
+
 ```
 docker compose run --rm agent --stage all --max-iterations 60
-docker compose run --rm agent --stage all --max-iterations 60 --resume
+```
+
+Run a single stage:
+
+```
 docker compose run --rm agent --stage pseudotime --max-iterations 80
 ```
 
